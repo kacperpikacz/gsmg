@@ -1,0 +1,29 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test literal list representations of clue-derived matrix sums.",
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "tests": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 34440,
+      "decryptions": 413280,
+      "valid_padding": 1649,
+      "padding_1": 1646,
+      "padding_2": 3
+    },
+    "elapsed_seconds": 4.428,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "limitations": [
+    "Only the listed matrix definitions, list syntax and clue suffixes are tested.",
+    "The underlying matrix and answer composition remain unknown."
+  ]
+}

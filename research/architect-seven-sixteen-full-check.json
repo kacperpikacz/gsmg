@@ -1,0 +1,128 @@
+{
+  "status": "all three proposed interpretations checked; no verified address match or meaningful decryption",
+  "architect_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "groups": {
+    "zero-based-prime": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "one-based-prime": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ]
+  },
+  "group_count_basis": "distinct BIP39 words across the whole naturally segmented message",
+  "segment_counts": {
+    "before": {
+      "total": 256,
+      "bip39": 75,
+      "seven_occurrences": 7,
+      "sixteen_occurrences": 14
+    },
+    "after": {
+      "total": 77,
+      "bip39": 24,
+      "seven_occurrences": 2,
+      "sixteen_occurrences": 6
+    }
+  },
+  "runs": {
+    "intertwined-7-xor-16": {
+      "file": "research/intertwined-7-xor-16.json",
+      "sha256": "147fe8aee0a149ac7368b15b8b7b8d0ce42459f53214bfc396520322b728a521",
+      "status": "unsolved"
+    },
+    "prime-groups-and-or-results": {
+      "file": "research/prime-groups-and-or-results.json",
+      "sha256": "9d3c75b37d39d21534d8228f17911079b58ae819648835222ac189cbdba506ef",
+      "status": "unsolved",
+      "distinct_direct_keys": 405
+    },
+    "seven-intertwined-sixteen-rounds": {
+      "file": "research/seven-intertwined-sixteen-rounds.json",
+      "sha256": "115a691a92253db779dff910db3114174226f10f0ea5cd19dab5b2377491df34",
+      "status": "unsolved",
+      "counts": {
+        "seven_permutations": 5040,
+        "distinct_outputs": 151200,
+        "address_comparisons": 574560,
+        "decryptions": 604800,
+        "valid_padding": 2399
+      }
+    },
+    "architect-256-matrix-results": {
+      "file": "research/architect-256-matrix-results.json",
+      "sha256": "540c01f318137f6795be2dd884f1aa0fda3cbeac74765535f1df5bbc318488a6",
+      "status": "unsolved",
+      "counts": {
+        "distinct_32_byte_values": 1280,
+        "address_comparisons": 2560,
+        "final_blob_decryptions": 12800,
+        "valid_padding": 51,
+        "padding_1": 51
+      }
+    },
+    "architect-256-sums-results": {
+      "file": "research/architect-256-sums-results.json",
+      "sha256": "038ced277538e3e50576780914deae65813460ff8584104678e6cfa29b5a20d1",
+      "status": "unsolved"
+    },
+    "checkpoint-candidate-results": {
+      "file": "research/checkpoint-candidate-results.json",
+      "sha256": "c7015b5aa34a626bc20981957513fb8fa7fbfaa2d115241815e59ed8037a8d16",
+      "status": "unsolved",
+      "counts": {
+        "materials": 184439,
+        "distinct_private_keys": 720840,
+        "address_comparisons": 1441680
+      },
+      "mnemonic_completion_audit": {
+        "completion_trials": 2654208,
+        "distinct_checksum_valid_completions": 10597,
+        "address_comparisons": 127164,
+        "address_matches": []
+      }
+    },
+    "rabbit-prime-group-connections": {
+      "file": "research/rabbit-prime-group-connections.json",
+      "sha256": "a369c9b2f1d40b393a4dc3c65d3f049c3cb1e3f95b220537785d990247399da5",
+      "status": "unsolved",
+      "counts": {
+        "address_comparisons": 23900
+      },
+      "distinct_direct_masks": 1876,
+      "distinct_password_materials": 6340
+    }
+  },
+  "conclusions": {
+    "two_streams": "Listed bitwise and sixteen-step constructions did not validate.",
+    "mnemonic": "10597 distinct valid completions from 54 source-derived orders; no known-address match.",
+    "word_grid": "Direct masks and numeric sums failed; new rabbit overlays and combined prime masks also failed.",
+    "after_select": "24 BIP39 occurrences, but forward and reversed speech order fail checksum.",
+    "intent": "7/16/23 extraction is reproducible; these tests do not establish author intent."
+  },
+  "limits": [
+    "Bounded constructions; not every cipher, word order, passphrase, derivation path, or geometric alignment.",
+    "Existing additional completion-password tests were reviewed rather than rerun.",
+    "Checksum validity, short recognizable word fragments, and valid AES padding are not accepted as solutions."
+  ]
+}

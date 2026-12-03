@@ -1,0 +1,63 @@
+<div id="neo-colors">
+<style>
+#neo-colors {display:grid;gap:1em}
+#neo-colors .stage {display:grid;gap:.7em}
+#neo-colors .strip {display:flex;flex-wrap:wrap;gap:4px;align-items:end}
+#neo-colors .tile {display:inline-grid;min-width:2em;text-align:center;gap:2px}
+#neo-colors .face {background:var(--muted);padding:.35em .12em;border-radius:4px}
+#neo-colors .B {background:color-mix(in srgb,var(--blue) 34%,var(--background))}
+#neo-colors .Y {background:color-mix(in srgb,var(--yellow) 52%,var(--background))}
+#neo-colors .gone {text-decoration:line-through;outline:1px dashed currentColor}
+#neo-colors .map {width:min(100%,18em);display:grid;grid-template-columns:repeat(14,1fr);gap:1px;background:var(--border)}
+#neo-colors .map span {display:grid;place-items:center;aspect-ratio:1;background:var(--background);color:var(--foreground)}
+#neo-colors .map .marked {background:var(--foreground);color:var(--background)}
+#neo-colors .map .B {background:var(--blue);color:var(--background)}
+#neo-colors .map .Y {background:var(--yellow);color:#191919}
+#neo-colors .board {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+#neo-colors .board .tile {min-width:0}
+@media(max-width:460px){#neo-colors .board {grid-template-columns:repeat(7,minmax(0,1fr))}}
+</style>
+<h2>How a picture can tell you where to split a secret message</h2>
+<div class="viz-controls"><button class="btn" data-back>Back</button><span data-count class="tabular-nums"></span><button class="btn btn-primary" data-next>Next</button></div>
+<section class="stage" aria-live="polite"></section>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('neo-colors'), panel=root.querySelector('section');
+const original='BBBBYBBBYYBBBBYBBYYBYYBY', swapped=original.slice(0,20)+[...original.slice(21)].map(c=>c==='Y'?'B':'Y').join('');
+const raw='dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe';
+const digits=[...raw].map(c=>c.charCodeAt(0)-96).join('');
+const grid=['00110200101103','11210011102011','11011102001001','01102000011101','02100011030110','10011030103011','10021100010300','21104000001030','00011201111102','11211130110001','11010003011011','11110010201100','02011101030110','01201101102011'];
+const prime=n=>n>=2 && !Array.from({length:Math.max(0,Math.floor(Math.sqrt(n))-1)},(_,j)=>j+2).some(d=>n%d===0);
+let offset=0, marker=0;
+const slots=Array.from({length:84},(_,i)=>{
+ const color=prime(i+1)?swapped[marker++]:'', start=offset+1;
+ offset+=color==='Y'?2:1;
+ const token=digits.slice(start-1,offset);
+ if(color && token!==(color==='Y'?'25':'2'))throw Error('Marker mismatch');
+ return {n:i+1,start,token,color,letter:String.fromCharCode(64+Number(token))};
+});
+if(offset!==digits.length || marker!==23)throw Error('Incomplete reading');
+const tile=(label,value,style='')=>'<span class="tile"><small class="text-small">'+label+'</small><span class="face '+style+'">'+value+'</span></span>';
+const strip=items=>'<div class="strip">'+items.join('')+'</div>';
+const colors=(s,start)=>strip([...s].map((c,i)=>tile(start+i,c,c)));
+const stage=[
+()=>'<h3>Find the almost-white square</h3><p>Start at the top left. Walk down the left edge, across the bottom, then spiral inward. Every eighth square has a color.</p><div class="map" role="img" aria-label="Marker map. The star is in row 8, column 5. B means blue and Y means yellow.">'+[...grid.join('')].map(c=>c==='2'?'<span class="B">B</span>':c==='3'?'<span class="Y">Y</span>':c==='4'?'<span class="marked">★</span>':'<span></span>').join('')+'</div><p>★ marks the nearly white square. Its color is one shade below white in each channel. It is square 4 in the 21st group of eight. That gives one reading of the hint {1, 4, 21}.</p>',
+()=>'<h3>Try a change at marker 21</h3><p>Keep the first 20 colors. Look at the four left over.</p><div>Original marker numbers</div>'+colors(original.slice(20),21)+'<div>Cross out 21. Swap blue and yellow on the last three.</div>'+strip([tile(21,'Y','Y gone'),tile(22,'B','B'),tile(23,'Y','Y'),tile(24,'B','B')])+'<div>Count the surviving markers again</div>'+colors(swapped,1)+'<p>16 blue + 7 yellow = 23. The Architect asks Neo to choose 16 women and 7 men. That familiar split is a clue to try this reading.</p>',
+()=>'<h3>Give each color a numbered seat</h3><p>Imagine 84 seats in a row. Only prime-numbered seats get colors. A prime has exactly two whole-number divisors, 1 and itself. Seat 5 gets a color. Seat 6 stays plain because 2 × 3 = 6.</p><div>Seat number above · marker below</div><div class="board">'+slots.map(s=>tile(s.n,s.color||'·',s.color)).join('')+'</div><p>Walk along the seats, handing out the colors in order. The fifth marker is the first yellow. It lands on seat 11.</p>',
+()=>'<h3>Watch one yellow seat take two digits</h3><p>Number the alphabet from A = 1 to Z = 26. Blue says B, so take 2. Yellow says Y, so take 25. A plain seat takes the next single digit.</p><div>The original DBBI strip starts with D B B I → 4 2 2 9. Zoom in just before the first yellow seat.</div><div>Digit number above · original digit below</div>'+strip(Array.from({length:7},(_,i)=>tile(i+9,digits[i+8],i===2||i===3?'Y':'')))+'<div>Now put those same digits into seats</div>'+strip(slots.slice(8,14).map(s=>tile('Seat '+s.n,s.token+' → '+s.letter,s.color)))+'<p>Seat 11 eats digits 11 and 12 together. Seat 12 therefore starts at digit 13. Seat numbers and digit numbers can now differ.</p>',
+()=>'<h3>Check the whole strip</h3><p>Imagine giving every seat one digit. Each of the seven yellow seats needs one more. That is 84 + 7 = 91 digits, exactly the length of DBBI.</p><div>Each yellow seat and the two digit positions it takes</div>'+strip(slots.filter(s=>s.color==='Y').map(s=>tile('Seat '+s.n,s.start+'–'+(s.start+1),'Y'))) +'<div>The full reading · seat number above, digit or pair below</div><div class="board">'+slots.map(s=>tile(s.n,s.token,s.color)).join('')+'</div><p>All 16 blue seats contain 2. All 7 yellow seats contain 25. The last seat uses digit 91. The fit is exact. Why the author chose the color change, and how FAED fits in, are still open questions.</p>'
+];
+let page=0;
+function show(n){
+ page=Number.isInteger(n)&&n>=0&&n<stage.length?n:0;
+ panel.innerHTML=stage[page](); root.querySelector('[data-count]').textContent='Step '+(page+1)+' of '+stage.length;
+ root.querySelector('[data-back]').disabled=page===0;root.querySelector('[data-next]').disabled=page===stage.length-1;
+}
+function move(d){show(page+d);window.openai?.setWidgetState?.({modelContent:{step:page+1},privateContent:{page}})?.catch(()=>{});}
+root.querySelector('[data-back]').onclick=()=>move(-1);
+root.querySelector('[data-next]').onclick=()=>move(1);
+show(window.openai?.widgetState?.privateContent?.page);
+window.addEventListener('openai:set_globals',e=>{const s=e.detail?.globals?.widgetState;if(s)show(s.privateContent?.page)});
+})();
+</script>

@@ -1,0 +1,126 @@
+{
+  "status": "no-verified-result",
+  "hypothesis": "Author-role hypothesis: 16-word data ratcheted by seven individual passwords.\n\nHash/HMAC ratchets are explicitly speculative. Exact outputs must validate\nagainst an address or meaningful original-blob decryption.\n",
+  "groups": {
+    "zero-based-prime": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "one-based-prime": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ]
+  },
+  "distinct_output_keys": 90738,
+  "counts": {
+    "ratchet_constructions": 90720,
+    "direct_address_comparisons": 181476
+  },
+  "matches": [],
+  "tests": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 181476,
+        "decryptions": 725904,
+        "valid_padding": 2741,
+        "padding_1": 2726,
+        "padding_2": 15
+      },
+      "elapsed_seconds": 5.6,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    },
+    "salphaseion-embedded": {
+      "counts": {
+        "candidate_materials": 181476,
+        "decryptions": 725904,
+        "valid_padding": 2827,
+        "padding_1": 2822,
+        "padding_2": 5
+      },
+      "elapsed_seconds": 5.782,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 181476,
+        "decryptions": 725904,
+        "valid_padding": 2877,
+        "padding_1": 2860,
+        "padding_2": 17
+      },
+      "elapsed_seconds": 4.69,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "known-HMAC-SHA256-vector"
+  ],
+  "elapsed_seconds": 36.006,
+  "ciphertext_size_constraint": {
+    "final_ciphertext_bytes": 80,
+    "minimum_bytes_for_16_nested_padded_AES_layers": 256,
+    "scope": "Only conventional nesting with a fresh PKCS7 padding block at every layer; other mechanisms are not excluded."
+  },
+  "limitations": [
+    "No author instruction establishes a hash/HMAC ratchet.",
+    "All7! key orders exhausted for source-order sixteen-word data in three serializations only.",
+    "Hash output as a private key is separate from using it as password material.",
+    "No mnemonic, wallet paths, passphrases, network queries or transactions in this experiment."
+  ]
+}

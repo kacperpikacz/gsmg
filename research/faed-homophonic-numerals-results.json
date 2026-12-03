@@ -1,0 +1,22 @@
+{
+  "status": "no-readable-or-parsed-output",
+  "hypothesis": "Exhaust two-, three- and four-value FAED masks as complete positional integers.",
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "counts": {
+    "base2_surjective_assignments": 510,
+    "base3_surjective_assignments": 18150,
+    "base4_surjective_assignments": 186480
+  },
+  "readable_outputs": [],
+  "parsed_outputs": [],
+  "positive_controls": [
+    "Positional-weight evaluation equals direct numeral conversion for each tested base"
+  ],
+  "limitations": [
+    "Every one of570 source symbols contributes to the whole integer; no bit offsets or discarded bytes.",
+    "Leading zero digits are handled by ordinary integer conversion, not preserved as extra zero bytes.",
+    "Complete ASCII, parsed gzip/zlib and nested OpenSSL envelopes are checked; arbitrary binary output is not excluded.",
+    "Only bases2,3,4, source order, and both byte directions."
+  ],
+  "elapsed_seconds": 0.602
+}

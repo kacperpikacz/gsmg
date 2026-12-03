@@ -1,0 +1,98 @@
+{
+  "status": "unsolved",
+  "mask": "01001110111111011101110",
+  "materials": {
+    "zero-0/one-0": "pwmcrkajhbtntedhttaapro",
+    "zero-0/one-1": "phmciebjeueeaxduihalreo",
+    "zero-0/one-2": "pamcgyojlilvspdmmrasoso",
+    "zero-0/one--1": "ptmctyejpdlrktdneeaosto",
+    "zero-0/one--2": "pamchevjlllescdameasslo",
+    "zero-0/one--3": "phmcgkojeievaedmiraleuo",
+    "zero-1/one-0": "uweorkauhbtnteehttcaprn",
+    "zero-1/one-1": "uheoiebueueeaxeuihclren",
+    "zero-1/one-2": "uaeogyoulilvspemmrcsosn",
+    "zero-1/one--1": "uteotyeupdlrkteneecostn",
+    "zero-1/one--2": "uaeohevulllesceamecssln",
+    "zero-1/one--3": "uheogkoueievaeemircleun",
+    "zero-2/one-0": "zwanrkashbtntenhtttapre",
+    "zero-2/one-1": "zhaniebseueeaxnuihtlree",
+    "zero-2/one-2": "zaangyoslilvspnmmrtsose",
+    "zero-2/one--1": "ztantyespdlrktnneetoste",
+    "zero-2/one--2": "zaanhevslllescnametssle",
+    "zero-2/one--3": "zhangkoseievaenmirtleue",
+    "zero--1/one-0": "ewelrkathbtntelhttlapre",
+    "zero--1/one-1": "eheliebteueeaxluihllree",
+    "zero--1/one-2": "eaelgyotlilvsplmmrlsose",
+    "zero--1/one--1": "eteltyetpdlrktlneeloste",
+    "zero--1/one--2": "eaelhevtlllesclamelssle",
+    "zero--1/one--3": "ehelgkoteievaelmirlleue",
+    "zero--2/one-0": "lwrorkashbtnteahttaaprn",
+    "zero--2/one-1": "lhroiebseueeaxauihalren",
+    "zero--2/one-2": "larogyoslilvspammrasosn",
+    "zero--2/one--1": "ltrotyespdlrktaneeaostn",
+    "zero--2/one--2": "larohevslllescaameassln",
+    "zero--2/one--3": "lhrogkoseievaeamiraleun",
+    "zero--3/one-0": "zwurrkauhbtnteihttuapro",
+    "zero--3/one-1": "zhuriebueueeaxiuihulreo",
+    "zero--3/one-2": "zaurgyoulilvspimmrusoso",
+    "zero--3/one--1": "zturtyeupdlrktineeuosto",
+    "zero--3/one--2": "zaurhevulllesciameusslo",
+    "zero--3/one--3": "zhurgkoueievaeimiruleuo"
+  },
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 36,
+        "decryptions": 432
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "secondary": {
+      "counts": {
+        "candidate_materials": 36,
+        "decryptions": 432
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "direct_matches": [],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": []
+}

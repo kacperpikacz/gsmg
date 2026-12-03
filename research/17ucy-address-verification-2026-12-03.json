@@ -1,0 +1,1142 @@
+{
+  "date": "2026-12-03",
+  "description": "Rerun of the archived puzzle verification scripts and an independent search of key-labeled values in saved research reports.",
+  "report_notes": "Comparison counts include repeated candidates, both public key encodings, and each eligible report stage. The neighbor check also includes public point comparisons.",
+  "run_counts": {
+    "checked": 55,
+    "not-run": 1
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 4172454,
+      "reported_matches": 0
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 4172454,
+      "reported_matches": 0
+    }
+  },
+  "runs": [
+    {
+      "name": "audit_author_design",
+      "exit": 0,
+      "seconds": 1.28,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 676,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 676,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/audit_author_design.json"
+    },
+    {
+      "name": "phase32_branches",
+      "exit": 0,
+      "seconds": 3.09,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 9744,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 9744,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/phase32_branches.json"
+    },
+    {
+      "name": "phase32_direct_key",
+      "exit": 0,
+      "seconds": 5.92,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 28608,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 28608,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/phase32_direct_key.json"
+    },
+    {
+      "name": "phase32_literal",
+      "exit": 0,
+      "seconds": 0.69,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1360,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1360,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/phase32_literal.json"
+    },
+    {
+      "name": "phase32_search",
+      "exit": 0,
+      "seconds": 1.65,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2952,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2952,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/phase32_search.json"
+    },
+    {
+      "name": "phase32_simple",
+      "exit": 0,
+      "seconds": 10.22,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 21900,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 21900,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/phase32_simple.json"
+    },
+    {
+      "name": "probe_cryptojs_streams",
+      "exit": 0,
+      "seconds": 43.62,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 302352,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 302352,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/probe_cryptojs_streams.json"
+    },
+    {
+      "name": "scan_17ucy_from_mnemonic",
+      "exit": 0,
+      "seconds": 169.07,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 800048,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 800048,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/scan_17ucy_from_mnemonic.json"
+    },
+    {
+      "name": "search_fixed24_matrix_routes",
+      "exit": 0,
+      "seconds": 23.34,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 102714,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 102714,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/search_fixed24_matrix_routes.json"
+    },
+    {
+      "name": "search_popcount_color_order",
+      "exit": 0,
+      "seconds": 2.94,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12958,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12958,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/search_popcount_color_order.json"
+    },
+    {
+      "name": "search_popcount_source_grid_order",
+      "exit": 0,
+      "seconds": 0.13,
+      "status": "not-run",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/search_popcount_source_grid_order.json",
+      "reason": "None of the 276 mnemonic candidates passed the BIP39 checksum."
+    },
+    {
+      "name": "search_rabbit24_word_routes",
+      "exit": 0,
+      "seconds": 88.05,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 395352,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 395352,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/search_rabbit24_word_routes.json"
+    },
+    {
+      "name": "test_architect_group_halves",
+      "exit": 0,
+      "seconds": 32.63,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 96970,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 96970,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_architect_group_halves.json"
+    },
+    {
+      "name": "test_author_zero_path",
+      "exit": 0,
+      "seconds": 64.51,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 524284,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 524284,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_author_zero_path.json"
+    },
+    {
+      "name": "test_dual_rank_cipher_blocks",
+      "exit": 0,
+      "seconds": 1.62,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 11484,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 11484,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_dual_rank_cipher_blocks.json"
+    },
+    {
+      "name": "test_dual_rank_control",
+      "exit": 0,
+      "seconds": 2.02,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2234,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2234,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_dual_rank_control.json"
+    },
+    {
+      "name": "test_dual_walk_64_classes",
+      "exit": 0,
+      "seconds": 0.41,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2096,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2096,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_dual_walk_64_classes.json"
+    },
+    {
+      "name": "test_dual_walk_edge_checksum",
+      "exit": 0,
+      "seconds": 4.89,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 64,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 64,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_dual_walk_edge_checksum.json"
+    },
+    {
+      "name": "test_faed_marker_password",
+      "exit": 0,
+      "seconds": 11.74,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 2,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_faed_marker_password.json"
+    },
+    {
+      "name": "test_faed_nonprime_sum_keys",
+      "exit": 0,
+      "seconds": 1.12,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 3,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_faed_nonprime_sum_keys.json"
+    },
+    {
+      "name": "test_last_words_author_recipe",
+      "exit": 0,
+      "seconds": 23.24,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 108196,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 108196,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_last_words_author_recipe.json"
+    },
+    {
+      "name": "test_neighbor_42",
+      "exit": 0,
+      "seconds": 0.47,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 80,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 80,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "includes_public_point_comparisons": true,
+      "report_sections": 2,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_neighbor_42.json"
+    },
+    {
+      "name": "test_original_audio_command",
+      "exit": 0,
+      "seconds": 0.19,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 160,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 160,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_original_audio_command.json"
+    },
+    {
+      "name": "test_seed_residual_identity",
+      "exit": 0,
+      "seconds": 0.29,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 304,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 304,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_seed_residual_identity.json"
+    },
+    {
+      "name": "test_source_336_words",
+      "exit": 0,
+      "seconds": 1.69,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 6078,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 6078,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_336_words.json"
+    },
+    {
+      "name": "test_source_422_bitplanes",
+      "exit": 0,
+      "seconds": 0.41,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1696,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1696,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_422_bitplanes.json"
+    },
+    {
+      "name": "test_source_84_edge_walk",
+      "exit": 0,
+      "seconds": 6.77,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 46044,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 46044,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_84_edge_walk.json"
+    },
+    {
+      "name": "test_source_90_distances",
+      "exit": 0,
+      "seconds": 1.31,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2048,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2048,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_90_distances.json"
+    },
+    {
+      "name": "test_source_alternating_sum_window",
+      "exit": 0,
+      "seconds": 0.24,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 428,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 428,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_alternating_sum_window.json"
+    },
+    {
+      "name": "test_source_beaufort_cycles",
+      "exit": 0,
+      "seconds": 1.14,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 3302,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 3302,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_beaufort_cycles.json"
+    },
+    {
+      "name": "test_source_block77",
+      "exit": 0,
+      "seconds": 0.79,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2206,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2206,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_block77.json"
+    },
+    {
+      "name": "test_source_bracket_key_bytes",
+      "exit": 0,
+      "seconds": 8.53,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 74572,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 74572,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_bracket_key_bytes.json"
+    },
+    {
+      "name": "test_source_checkerboard_84_91",
+      "exit": 0,
+      "seconds": 2.05,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 192,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 192,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_checkerboard_84_91.json"
+    },
+    {
+      "name": "test_source_checkerboard_triples",
+      "exit": 0,
+      "seconds": 0.31,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 824,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 824,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_checkerboard_triples.json"
+    },
+    {
+      "name": "test_source_cipher_pair",
+      "exit": 0,
+      "seconds": 0.31,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1010,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1010,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_cipher_pair.json"
+    },
+    {
+      "name": "test_source_color_prime_factors",
+      "exit": 0,
+      "seconds": 23.01,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 178400,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 178400,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_color_prime_factors.json"
+    },
+    {
+      "name": "test_source_color_prime_routes",
+      "exit": 0,
+      "seconds": 1.38,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 228,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 228,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_color_prime_routes.json"
+    },
+    {
+      "name": "test_source_color_sum_chains",
+      "exit": 0,
+      "seconds": 3.8,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 23206,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 23206,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_color_sum_chains.json"
+    },
+    {
+      "name": "test_source_crossing_bytes",
+      "exit": 0,
+      "seconds": 22.62,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 196458,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 196458,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_crossing_bytes.json"
+    },
+    {
+      "name": "test_source_dual_rank_followup",
+      "exit": 0,
+      "seconds": 0.24,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 244,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 244,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_dual_rank_followup.json"
+    },
+    {
+      "name": "test_source_dual_walk_residual",
+      "exit": 0,
+      "seconds": 1.22,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 5184,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 5184,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_dual_walk_residual.json"
+    },
+    {
+      "name": "test_source_g_groups",
+      "exit": 0,
+      "seconds": 11.22,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 80648,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 80648,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 3,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_g_groups.json"
+    },
+    {
+      "name": "test_source_left_marker_brackets",
+      "exit": 0,
+      "seconds": 14.76,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 118096,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 118096,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_left_marker_brackets.json"
+    },
+    {
+      "name": "test_source_length_alignment",
+      "exit": 0,
+      "seconds": 1.12,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 144,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 144,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_length_alignment.json"
+    },
+    {
+      "name": "test_source_lock_difference",
+      "exit": 0,
+      "seconds": 1.04,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 6912,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 6912,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_lock_difference.json"
+    },
+    {
+      "name": "test_source_marker_intertwining",
+      "exit": 0,
+      "seconds": 2.07,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 15572,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 15572,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_marker_intertwining.json"
+    },
+    {
+      "name": "test_source_marker_wallet",
+      "exit": 0,
+      "seconds": 3.89,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 11272,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 11272,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_marker_wallet.json"
+    },
+    {
+      "name": "test_source_prime_hash_mask",
+      "exit": 0,
+      "seconds": 0.22,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 260,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 260,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_prime_hash_mask.json"
+    },
+    {
+      "name": "test_source_prime_units",
+      "exit": 0,
+      "seconds": 2.8,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 21388,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 21388,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_prime_units.json"
+    },
+    {
+      "name": "test_source_privatekey_42_columns",
+      "exit": 0,
+      "seconds": 0.37,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1508,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1508,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_privatekey_42_columns.json"
+    },
+    {
+      "name": "test_source_seven_parses",
+      "exit": 0,
+      "seconds": 9.57,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 74480,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 74480,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_seven_parses.json"
+    },
+    {
+      "name": "test_source_shared_word_marker",
+      "exit": 0,
+      "seconds": 15.46,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 46608,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 46608,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_shared_word_marker.json"
+    },
+    {
+      "name": "test_source_two_seed_orders",
+      "exit": 0,
+      "seconds": 0.36,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 150,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 150,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_two_seed_orders.json"
+    },
+    {
+      "name": "test_source_yellow_triplets",
+      "exit": 0,
+      "seconds": 3.35,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_yellow_triplets.json"
+    },
+    {
+      "name": "test_source_zero_poster_primes",
+      "exit": 0,
+      "seconds": 94.81,
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 786432,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 786432,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/test_source_zero_poster_primes.json"
+    },
+    {
+      "exit": 0,
+      "name": "recorded-candidates",
+      "status": "checked",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 42284,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 42284,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "report_sections": 1,
+      "report": "/private/tmp/gsmg-dual-address-validation/full-run/recorded-candidates.json"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "status": "unsolved",
+  "prime_color_audit": {
+    "source": "https://github.com/CoruNethron/salph-cosmic-extra-solution",
+    "source_caution": "Its proposed AES result is explicitly an educational false solution. Only the structural claim is independently examined here.",
+    "rule": "a..i -> 1..9; tokenize as A1Z26; every 1-based prime output position must be B=2 or Y=25; nonprime positions may be any A1Z26 letter.",
+    "original_digits": "4229262833257298125259825775752522758852886212648256634226333726255775325439262667972555125",
+    "original_image_spiral_colors": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "readings": [
+      {
+        "length": 84,
+        "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+        "prime_positions": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61,
+          67,
+          71,
+          73,
+          79,
+          83
+        ],
+        "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYB",
+        "counts": {
+          "B": 17,
+          "Y": 6
+        },
+        "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEAE",
+        "matching_image_prefix_length": 14,
+        "image_disagreements_1based": [
+          15,
+          21
+        ]
+      },
+      {
+        "length": 83,
+        "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+        "prime_positions": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61,
+          67,
+          71,
+          73,
+          79,
+          83
+        ],
+        "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYY",
+        "counts": {
+          "B": 16,
+          "Y": 7
+        },
+        "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEA",
+        "matching_image_prefix_length": 14,
+        "image_disagreements_1based": [
+          15,
+          21,
+          23
+        ]
+      },
+      {
+        "length": 84,
+        "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+        "prime_positions": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61,
+          67,
+          71,
+          73,
+          79,
+          83
+        ],
+        "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+        "counts": {
+          "B": 16,
+          "Y": 7
+        },
+        "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE",
+        "matching_image_prefix_length": 20,
+        "image_disagreements_1based": [
+          21
+        ]
+      },
+      {
+        "length": 83,
+        "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+        "prime_positions": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61,
+          67,
+          71,
+          73,
+          79,
+          83
+        ],
+        "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+        "counts": {
+          "B": 15,
+          "Y": 8
+        },
+        "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA",
+        "matching_image_prefix_length": 20,
+        "image_disagreements_1based": [
+          21,
+          23
+        ]
+      }
+    ],
+    "status": "ambiguous structural hypothesis, not verified plaintext"
+  },
+  "new_hint": {
+    "source": "https://github.com/Naddiseo/gsmgio-5btc-puzzle#2026-07-12-hint",
+    "status": "reported public July 2026 hint; not authenticated independently",
+    "interpretation": "Close friends may point to familiarity with the author, or wordplay. No personal information or identities are inferred or searched."
+  },
+  "targets": [
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe"
+  ],
+  "tests": {
+    "parses": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 4126,
+        "decryptions": 49512,
+        "valid_padding": 200,
+        "padding_1": 200
+      },
+      "elapsed_seconds": 0.523,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    },
+    "matrix": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 29794,
+        "decryptions": 357528,
+        "valid_padding": 1386,
+        "padding_1": 1380,
+        "padding_2": 6
+      },
+      "elapsed_seconds": 3.746,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    },
+    "compose": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 29056,
+        "decryptions": 348672,
+        "valid_padding": 1344,
+        "padding_1": 1339,
+        "padding_2": 5
+      },
+      "elapsed_seconds": 3.506,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    },
+    "zeroing": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 244,
+        "decryptions": 2928,
+        "valid_padding": 13,
+        "padding_1": 13
+      },
+      "elapsed_seconds": 0.032,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "structural_controls": {
+    "shuffle_seed": 20261017,
+    "shuffled_samples": 1000,
+    "shuffle_parse_count_histogram": {
+      "0": 1000
+    },
+    "shuffle_caution": "Checks one fixed parsing rule on shuffled digits; not a global p-value or proof of intended decoding.",
+    "zero_insertion_model": "Nonprime output positions may be missing zero tokens or A1Z26 tokens; prime positions must reproduce all 24 original spiral colors.",
+    "zero_insertion_solution_counts": {
+      "89": 0,
+      "90": 0,
+      "91": 0,
+      "92": 0,
+      "93": 0,
+      "94": 0,
+      "95": 0,
+      "96": 0
+    }
+  }
+}

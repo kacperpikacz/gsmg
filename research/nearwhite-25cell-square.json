@@ -1,0 +1,2123 @@
+{
+  "status": "no-verified-solution",
+  "hypothesis": "Use all25 image markers as a9/16 partition of a complete25-letter square.",
+  "mask25": "BBBBYBBBYYBBBBYBBYYBBYYBY",
+  "definitions": [
+    {
+      "label": "DBBI/reverse9False/reverse16False/rows/flip00/reverseFalse",
+      "square": "KLMNDOPQBIRSTUFVWHCXYEGZA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/rows/flip00/reverseTrue",
+      "square": "AZGEYXCHWVFUTSRIBQPODNMLK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/rows/flip10/reverseFalse",
+      "square": "YEGZAVWHCXRSTUFOPQBIKLMND"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/rows/flip10/reverseTrue",
+      "square": "DNMLKIBQPOFUTSRXCHWVAZGEY"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/columns/flip00/reverseFalse",
+      "square": "KORVYLPSWEMQTHGNBUCZDIFXA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/columns/flip00/reverseTrue",
+      "square": "AXFIDZCUBNGHTQMEWSPLYVROK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/columns/flip10/reverseFalse",
+      "square": "DIFXANBUCZMQTHGLPSWEKORVY"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/columns/flip10/reverseTrue",
+      "square": "YVROKEWSPLGHTQMZCUBNAXFID"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-rows/flip00/reverseFalse",
+      "square": "KLMNDIBQPORSTUFXCHWVYEGZA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-rows/flip00/reverseTrue",
+      "square": "AZGEYVWHCXFUTSROPQBIDNMLK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-rows/flip10/reverseFalse",
+      "square": "YEGZAXCHWVRSTUFIBQPOKLMND"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-rows/flip10/reverseTrue",
+      "square": "DNMLKOPQBIFUTSRVWHCXAZGEY"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-columns/flip00/reverseFalse",
+      "square": "KIRXYLBSCEMQTHGNPUWZDOFVA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-columns/flip00/reverseTrue",
+      "square": "AVFODZWUPNGHTQMECSBLYXRIK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-columns/flip10/reverseFalse",
+      "square": "DOFVANPUWZMQTHGLBSCEKIRXY"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-columns/flip10/reverseTrue",
+      "square": "YXRIKECSBLGHTQMZWUPNAVFOD"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/diagonals/flip00/reverseFalse",
+      "square": "KLNPRMDQSVOBTWXIUHYGFCEZA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/diagonals/flip00/reverseTrue",
+      "square": "AZECFGYHUIXWTBOVSQDMRPNLK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/diagonals/flip10/reverseFalse",
+      "square": "FCEZAIUHYGOBTWXMDQSVKLNPR"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/diagonals/flip10/reverseTrue",
+      "square": "RPNLKVSQDMXWTBOGYHUIAZECF"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-diagonals/flip00/reverseFalse",
+      "square": "KLOPFMDQUVNBTWEISHYGRCXZA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-diagonals/flip00/reverseTrue",
+      "square": "AZXCRGYHSIEWTBNVUQDMFPOLK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-diagonals/flip10/reverseFalse",
+      "square": "RCXZAISHYGNBTWEMDQUVKLOPF"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-diagonals/flip10/reverseTrue",
+      "square": "FPOLKVUQDMEWTBNGYHSIAZXCR"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip00/reverseFalse",
+      "square": "KVFUTLWZGSMHAERNCXYIDOPQB"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip00/reverseTrue",
+      "square": "AIRSTZBLMUGQKNFEPODVYXCHW"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip10/reverseFalse",
+      "square": "DOPQBNCXYIMHAERLWZGSKVFUT"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip10/reverseTrue",
+      "square": "YXCHWEPODVGQKNFZBLMUAIRST"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip01/reverseFalse",
+      "square": "TUFVKSGZWLREAHMIYXCNBQPOD"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip01/reverseTrue",
+      "square": "TSRIAUMLBZFNKQGVDOPEWHCXY"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip11/reverseFalse",
+      "square": "BQPODIYXCNREAHMSGZWLTUFVK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip11/reverseTrue",
+      "square": "WHCXYVDOPEFNKQGUMLBZTSRIA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip00/reverseFalse",
+      "square": "KLMNDVWHCOFZAXPUGEYQTSRIB"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip00/reverseTrue",
+      "square": "AZGEYIBQPXRLKOCSMNDHTUFVW"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip10/reverseFalse",
+      "square": "TSRIBUGEYQFZAXPVWHCOKLMND"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip10/reverseTrue",
+      "square": "TUFVWSMNDHRLKOCIBQPXAZGEY"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip01/reverseFalse",
+      "square": "DNMLKOCHWVPXAZFQYEGUBIRST"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip01/reverseTrue",
+      "square": "YEGZAXPQBICOKLRHDNMSWVFUT"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip11/reverseFalse",
+      "square": "BIRSTQYEGUPXAZFOCHWVDNMLK"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-right/flip11/reverseTrue",
+      "square": "WVFUTHDNMSCOKLRXPQBIYEGZA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/rows/flip00/reverseFalse",
+      "square": "ZYXWDVUTBISRQPFONHCMLEGKA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/rows/flip00/reverseTrue",
+      "square": "AKGELMCHNOFPQRSIBTUVDWXYZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/rows/flip10/reverseFalse",
+      "square": "LEGKAONHCMSRQPFVUTBIZYXWD"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/rows/flip10/reverseTrue",
+      "square": "DWXYZIBTUVFPQRSMCHNOAKGEL"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/columns/flip00/reverseFalse",
+      "square": "ZVSOLYURNEXTQHGWBPCKDIFMA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/columns/flip00/reverseTrue",
+      "square": "AMFIDKCPBWGHQTXENRUYLOSVZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/columns/flip10/reverseFalse",
+      "square": "DIFMAWBPCKXTQHGYURNEZVSOL"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/columns/flip10/reverseTrue",
+      "square": "LOSVZENRUYGHQTXKCPBWAMFID"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-rows/flip00/reverseFalse",
+      "square": "ZYXWDIBTUVSRQPFMCHNOLEGKA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-rows/flip00/reverseTrue",
+      "square": "AKGELONHCMFPQRSVUTBIDWXYZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-rows/flip10/reverseFalse",
+      "square": "LEGKAMCHNOSRQPFIBTUVZYXWD"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-rows/flip10/reverseTrue",
+      "square": "DWXYZVUTBIFPQRSONHCMAKGEL"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-columns/flip00/reverseFalse",
+      "square": "ZISMLYBRCEXTQHGWUPNKDVFOA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-columns/flip00/reverseTrue",
+      "square": "AOFVDKNPUWGHQTXECRBYLMSIZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-columns/flip10/reverseFalse",
+      "square": "DVFOAWUPNKXTQHGYBRCEZISML"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-columns/flip10/reverseTrue",
+      "square": "LMSIZECRBYGHQTXKNPUWAOFVD"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/diagonals/flip00/reverseFalse",
+      "square": "ZYWUSXDTROVBQNMIPHLGFCEKA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/diagonals/flip00/reverseTrue",
+      "square": "AKECFGLHPIMNQBVORTDXSUWYZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/diagonals/flip10/reverseFalse",
+      "square": "FCEKAIPHLGVBQNMXDTROZYWUS"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/diagonals/flip10/reverseTrue",
+      "square": "SUWYZORTDXMNQBVGLHPIAKECF"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-diagonals/flip00/reverseFalse",
+      "square": "ZYVUFXDTPOWBQNEIRHLGSCMKA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-diagonals/flip00/reverseTrue",
+      "square": "AKMCSGLHRIENQBWOPTDXFUVYZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-diagonals/flip10/reverseFalse",
+      "square": "SCMKAIRHLGWBQNEXDTPOZYVUF"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/snake-diagonals/flip10/reverseTrue",
+      "square": "FUVYZOPTDXENQBWGLHRIAKMCS"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip00/reverseFalse",
+      "square": "ZOFPQYNKGRXHAESWCMLIDVUTB"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip00/reverseTrue",
+      "square": "AISRQKBYXPGTZWFEUVDOLMCHN"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip10/reverseFalse",
+      "square": "DVUTBWCMLIXHAESYNKGRZOFPQ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip10/reverseTrue",
+      "square": "LMCHNEUVDOGTZWFKBYXPAISRQ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip01/reverseFalse",
+      "square": "QPFOZRGKNYSEAHXILMCWBTUVD"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip01/reverseTrue",
+      "square": "QRSIAPXYBKFWZTGODVUENHCML"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip11/reverseFalse",
+      "square": "BTUVDILMCWSEAHXRGKNYQPFOZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip11/reverseTrue",
+      "square": "NHCMLODVUEFWZTGPXYBKQRSIA"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip00/reverseFalse",
+      "square": "ZYXWDONHCVFKAMUPGELTQRSIB"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip00/reverseTrue",
+      "square": "AKGELIBTUMSYZVCRXWDHQPFON"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip10/reverseFalse",
+      "square": "QRSIBPGELTFKAMUONHCVZYXWD"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip10/reverseTrue",
+      "square": "QPFONRXWDHSYZVCIBTUMAKGEL"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip01/reverseFalse",
+      "square": "DWXYZVCHNOUMAKFTLEGPBISRQ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip01/reverseTrue",
+      "square": "LEGKAMUTBICVZYSHDWXRNOFPQ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip11/reverseFalse",
+      "square": "BISRQTLEGPUMAKFVCHNODWXYZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-right/flip11/reverseTrue",
+      "square": "NOFPQHDWXRCVZYSMUTBILEGKA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/rows/flip00/reverseFalse",
+      "square": "KLMNAOPQGERSTUCVWHFXYIBZD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/rows/flip00/reverseTrue",
+      "square": "DZBIYXFHWVCUTSREGQPOANMLK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/rows/flip10/reverseFalse",
+      "square": "YIBZDVWHFXRSTUCOPQGEKLMNA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/rows/flip10/reverseTrue",
+      "square": "ANMLKEGQPOCUTSRXFHWVDZBIY"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/columns/flip00/reverseFalse",
+      "square": "KORVYLPSWIMQTHBNGUFZAECXD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/columns/flip00/reverseTrue",
+      "square": "DXCEAZFUGNBHTQMIWSPLYVROK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/columns/flip10/reverseFalse",
+      "square": "AECXDNGUFZMQTHBLPSWIKORVY"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/columns/flip10/reverseTrue",
+      "square": "YVROKIWSPLBHTQMZFUGNDXCEA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-rows/flip00/reverseFalse",
+      "square": "KLMNAEGQPORSTUCXFHWVYIBZD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-rows/flip00/reverseTrue",
+      "square": "DZBIYVWHFXCUTSROPQGEANMLK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-rows/flip10/reverseFalse",
+      "square": "YIBZDXFHWVRSTUCEGQPOKLMNA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-rows/flip10/reverseTrue",
+      "square": "ANMLKOPQGECUTSRVWHFXDZBIY"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-columns/flip00/reverseFalse",
+      "square": "KERXYLGSFIMQTHBNPUWZAOCVD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-columns/flip00/reverseTrue",
+      "square": "DVCOAZWUPNBHTQMIFSGLYXREK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-columns/flip10/reverseFalse",
+      "square": "AOCVDNPUWZMQTHBLGSFIKERXY"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-columns/flip10/reverseTrue",
+      "square": "YXREKIFSGLBHTQMZWUPNDVCOA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/diagonals/flip00/reverseFalse",
+      "square": "KLNPRMAQSVOGTWXEUHYBCFIZD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/diagonals/flip00/reverseTrue",
+      "square": "DZIFCBYHUEXWTGOVSQAMRPNLK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/diagonals/flip10/reverseFalse",
+      "square": "CFIZDEUHYBOGTWXMAQSVKLNPR"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/diagonals/flip10/reverseTrue",
+      "square": "RPNLKVSQAMXWTGOBYHUEDZIFC"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-diagonals/flip00/reverseFalse",
+      "square": "KLOPCMAQUVNGTWIESHYBRFXZD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-diagonals/flip00/reverseTrue",
+      "square": "DZXFRBYHSEIWTGNVUQAMCPOLK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-diagonals/flip10/reverseFalse",
+      "square": "RFXZDESHYBNGTWIMAQUVKLOPC"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/snake-diagonals/flip10/reverseTrue",
+      "square": "CPOLKVUQAMIWTGNBYHSEDZXFR"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip00/reverseFalse",
+      "square": "KVCUTLWZBSMHDIRNFXYEAOPQG"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip00/reverseTrue",
+      "square": "DERSTZGLMUBQKNCIPOAVYXFHW"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip10/reverseFalse",
+      "square": "AOPQGNFXYEMHDIRLWZBSKVCUT"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip10/reverseTrue",
+      "square": "YXFHWIPOAVBQKNCZGLMUDERST"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip01/reverseFalse",
+      "square": "TUCVKSBZWLRIDHMEYXFNGQPOA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip01/reverseTrue",
+      "square": "TSREDUMLGZCNKQBVAOPIWHFXY"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip11/reverseFalse",
+      "square": "GQPOAEYXFNRIDHMSBZWLTUCVK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-down/flip11/reverseTrue",
+      "square": "WHFXYVAOPICNKQBUMLGZTSRED"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip00/reverseFalse",
+      "square": "KLMNAVWHFOCZDXPUBIYQTSREG"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip00/reverseTrue",
+      "square": "DZBIYEGQPXRLKOFSMNAHTUCVW"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip10/reverseFalse",
+      "square": "TSREGUBIYQCZDXPVWHFOKLMNA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip10/reverseTrue",
+      "square": "TUCVWSMNAHRLKOFEGQPXDZBIY"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip01/reverseFalse",
+      "square": "ANMLKOFHWVPXDZCQYIBUGERST"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip01/reverseTrue",
+      "square": "YIBZDXPQGEFOKLRHANMSWVCUT"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip11/reverseFalse",
+      "square": "GERSTQYIBUPXDZCOFHWVANMLK"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16False/spiral-right/flip11/reverseTrue",
+      "square": "WVCUTHANMSFOKLRXPQGEYIBZD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/rows/flip00/reverseFalse",
+      "square": "ZYXWAVUTGESRQPCONHFMLIBKD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/rows/flip00/reverseTrue",
+      "square": "DKBILMFHNOCPQRSEGTUVAWXYZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/rows/flip10/reverseFalse",
+      "square": "LIBKDONHFMSRQPCVUTGEZYXWA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/rows/flip10/reverseTrue",
+      "square": "AWXYZEGTUVCPQRSMFHNODKBIL"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/columns/flip00/reverseFalse",
+      "square": "ZVSOLYURNIXTQHBWGPFKAECMD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/columns/flip00/reverseTrue",
+      "square": "DMCEAKFPGWBHQTXINRUYLOSVZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/columns/flip10/reverseFalse",
+      "square": "AECMDWGPFKXTQHBYURNIZVSOL"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/columns/flip10/reverseTrue",
+      "square": "LOSVZINRUYBHQTXKFPGWDMCEA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-rows/flip00/reverseFalse",
+      "square": "ZYXWAEGTUVSRQPCMFHNOLIBKD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-rows/flip00/reverseTrue",
+      "square": "DKBILONHFMCPQRSVUTGEAWXYZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-rows/flip10/reverseFalse",
+      "square": "LIBKDMFHNOSRQPCEGTUVZYXWA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-rows/flip10/reverseTrue",
+      "square": "AWXYZVUTGECPQRSONHFMDKBIL"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-columns/flip00/reverseFalse",
+      "square": "ZESMLYGRFIXTQHBWUPNKAVCOD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-columns/flip00/reverseTrue",
+      "square": "DOCVAKNPUWBHQTXIFRGYLMSEZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-columns/flip10/reverseFalse",
+      "square": "AVCODWUPNKXTQHBYGRFIZESML"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-columns/flip10/reverseTrue",
+      "square": "LMSEZIFRGYBHQTXKNPUWDOCVA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/diagonals/flip00/reverseFalse",
+      "square": "ZYWUSXATROVGQNMEPHLBCFIKD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/diagonals/flip00/reverseTrue",
+      "square": "DKIFCBLHPEMNQGVORTAXSUWYZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/diagonals/flip10/reverseFalse",
+      "square": "CFIKDEPHLBVGQNMXATROZYWUS"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/diagonals/flip10/reverseTrue",
+      "square": "SUWYZORTAXMNQGVBLHPEDKIFC"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-diagonals/flip00/reverseFalse",
+      "square": "ZYVUCXATPOWGQNIERHLBSFMKD"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-diagonals/flip00/reverseTrue",
+      "square": "DKMFSBLHREINQGWOPTAXCUVYZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-diagonals/flip10/reverseFalse",
+      "square": "SFMKDERHLBWGQNIXATPOZYVUC"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/snake-diagonals/flip10/reverseTrue",
+      "square": "CUVYZOPTAXINQGWBLHREDKMFS"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip00/reverseFalse",
+      "square": "ZOCPQYNKBRXHDISWFMLEAVUTG"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip00/reverseTrue",
+      "square": "DESRQKGYXPBTZWCIUVAOLMFHN"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip10/reverseFalse",
+      "square": "AVUTGWFMLEXHDISYNKBRZOCPQ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip10/reverseTrue",
+      "square": "LMFHNIUVAOBTZWCKGYXPDESRQ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip01/reverseFalse",
+      "square": "QPCOZRBKNYSIDHXELMFWGTUVA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip01/reverseTrue",
+      "square": "QRSEDPXYGKCWZTBOAVUINHFML"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip11/reverseFalse",
+      "square": "GTUVAELMFWSIDHXRBKNYQPCOZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-down/flip11/reverseTrue",
+      "square": "NHFMLOAVUICWZTBPXYGKQRSED"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip00/reverseFalse",
+      "square": "ZYXWAONHFVCKDMUPBILTQRSEG"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip00/reverseTrue",
+      "square": "DKBILEGTUMSYZVFRXWAHQPCON"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip10/reverseFalse",
+      "square": "QRSEGPBILTCKDMUONHFVZYXWA"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip10/reverseTrue",
+      "square": "QPCONRXWAHSYZVFEGTUMDKBIL"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip01/reverseFalse",
+      "square": "AWXYZVFHNOUMDKCTLIBPGESRQ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip01/reverseTrue",
+      "square": "LIBKDMUTGEFVZYSHAWXRNOCPQ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip11/reverseFalse",
+      "square": "GESRQTLIBPUMDKCVFHNOAWXYZ"
+    },
+    {
+      "label": "DBBI/reverse9True/reverse16True/spiral-right/flip11/reverseTrue",
+      "square": "NOCPQHAWXRFVZYSMUTGELIBKD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/rows/flip00/reverseFalse",
+      "square": "KLMNDOPQIFRSTUHVWCGXYAEZB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/rows/flip00/reverseTrue",
+      "square": "BZEAYXGCWVHUTSRFIQPODNMLK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/rows/flip10/reverseFalse",
+      "square": "YAEZBVWCGXRSTUHOPQIFKLMND"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/rows/flip10/reverseTrue",
+      "square": "DNMLKFIQPOHUTSRXGCWVBZEAY"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/columns/flip00/reverseFalse",
+      "square": "KORVYLPSWAMQTCENIUGZDFHXB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/columns/flip00/reverseTrue",
+      "square": "BXHFDZGUINECTQMAWSPLYVROK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/columns/flip10/reverseFalse",
+      "square": "DFHXBNIUGZMQTCELPSWAKORVY"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/columns/flip10/reverseTrue",
+      "square": "YVROKAWSPLECTQMZGUINBXHFD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-rows/flip00/reverseFalse",
+      "square": "KLMNDFIQPORSTUHXGCWVYAEZB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-rows/flip00/reverseTrue",
+      "square": "BZEAYVWCGXHUTSROPQIFDNMLK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-rows/flip10/reverseFalse",
+      "square": "YAEZBXGCWVRSTUHFIQPOKLMND"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-rows/flip10/reverseTrue",
+      "square": "DNMLKOPQIFHUTSRVWCGXBZEAY"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-columns/flip00/reverseFalse",
+      "square": "KFRXYLISGAMQTCENPUWZDOHVB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-columns/flip00/reverseTrue",
+      "square": "BVHODZWUPNECTQMAGSILYXRFK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-columns/flip10/reverseFalse",
+      "square": "DOHVBNPUWZMQTCELISGAKFRXY"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-columns/flip10/reverseTrue",
+      "square": "YXRFKAGSILECTQMZWUPNBVHOD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/diagonals/flip00/reverseFalse",
+      "square": "KLNPRMDQSVOITWXFUCYEHGAZB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/diagonals/flip00/reverseTrue",
+      "square": "BZAGHEYCUFXWTIOVSQDMRPNLK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/diagonals/flip10/reverseFalse",
+      "square": "HGAZBFUCYEOITWXMDQSVKLNPR"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/diagonals/flip10/reverseTrue",
+      "square": "RPNLKVSQDMXWTIOEYCUFBZAGH"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-diagonals/flip00/reverseFalse",
+      "square": "KLOPHMDQUVNITWAFSCYERGXZB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-diagonals/flip00/reverseTrue",
+      "square": "BZXGREYCSFAWTINVUQDMHPOLK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-diagonals/flip10/reverseFalse",
+      "square": "RGXZBFSCYENITWAMDQUVKLOPH"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-diagonals/flip10/reverseTrue",
+      "square": "HPOLKVUQDMAWTINEYCSFBZXGR"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip00/reverseFalse",
+      "square": "KVHUTLWZESMCBARNGXYFDOPQI"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip00/reverseTrue",
+      "square": "BFRSTZILMUEQKNHAPODVYXGCW"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip10/reverseFalse",
+      "square": "DOPQINGXYFMCBARLWZESKVHUT"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip10/reverseTrue",
+      "square": "YXGCWAPODVEQKNHZILMUBFRST"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip01/reverseFalse",
+      "square": "TUHVKSEZWLRABCMFYXGNIQPOD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip01/reverseTrue",
+      "square": "TSRFBUMLIZHNKQEVDOPAWCGXY"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip11/reverseFalse",
+      "square": "IQPODFYXGNRABCMSEZWLTUHVK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-down/flip11/reverseTrue",
+      "square": "WCGXYVDOPAHNKQEUMLIZTSRFB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip00/reverseFalse",
+      "square": "KLMNDVWCGOHZBXPUEAYQTSRFI"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip00/reverseTrue",
+      "square": "BZEAYFIQPXRLKOGSMNDCTUHVW"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip10/reverseFalse",
+      "square": "TSRFIUEAYQHZBXPVWCGOKLMND"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip10/reverseTrue",
+      "square": "TUHVWSMNDCRLKOGFIQPXBZEAY"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip01/reverseFalse",
+      "square": "DNMLKOGCWVPXBZHQYAEUIFRST"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip01/reverseTrue",
+      "square": "YAEZBXPQIFGOKLRCDNMSWVHUT"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip11/reverseFalse",
+      "square": "IFRSTQYAEUPXBZHOGCWVDNMLK"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/spiral-right/flip11/reverseTrue",
+      "square": "WVHUTCDNMSGOKLRXPQIFYAEZB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/rows/flip00/reverseFalse",
+      "square": "ZYXWDVUTIFSRQPHONCGMLAEKB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/rows/flip00/reverseTrue",
+      "square": "BKEALMGCNOHPQRSFITUVDWXYZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/rows/flip10/reverseFalse",
+      "square": "LAEKBONCGMSRQPHVUTIFZYXWD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/rows/flip10/reverseTrue",
+      "square": "DWXYZFITUVHPQRSMGCNOBKEAL"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/columns/flip00/reverseFalse",
+      "square": "ZVSOLYURNAXTQCEWIPGKDFHMB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/columns/flip00/reverseTrue",
+      "square": "BMHFDKGPIWECQTXANRUYLOSVZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/columns/flip10/reverseFalse",
+      "square": "DFHMBWIPGKXTQCEYURNAZVSOL"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/columns/flip10/reverseTrue",
+      "square": "LOSVZANRUYECQTXKGPIWBMHFD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-rows/flip00/reverseFalse",
+      "square": "ZYXWDFITUVSRQPHMGCNOLAEKB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-rows/flip00/reverseTrue",
+      "square": "BKEALONCGMHPQRSVUTIFDWXYZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-rows/flip10/reverseFalse",
+      "square": "LAEKBMGCNOSRQPHFITUVZYXWD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-rows/flip10/reverseTrue",
+      "square": "DWXYZVUTIFHPQRSONCGMBKEAL"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-columns/flip00/reverseFalse",
+      "square": "ZFSMLYIRGAXTQCEWUPNKDVHOB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-columns/flip00/reverseTrue",
+      "square": "BOHVDKNPUWECQTXAGRIYLMSFZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-columns/flip10/reverseFalse",
+      "square": "DVHOBWUPNKXTQCEYIRGAZFSML"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-columns/flip10/reverseTrue",
+      "square": "LMSFZAGRIYECQTXKNPUWBOHVD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/diagonals/flip00/reverseFalse",
+      "square": "ZYWUSXDTROVIQNMFPCLEHGAKB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/diagonals/flip00/reverseTrue",
+      "square": "BKAGHELCPFMNQIVORTDXSUWYZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/diagonals/flip10/reverseFalse",
+      "square": "HGAKBFPCLEVIQNMXDTROZYWUS"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/diagonals/flip10/reverseTrue",
+      "square": "SUWYZORTDXMNQIVELCPFBKAGH"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-diagonals/flip00/reverseFalse",
+      "square": "ZYVUHXDTPOWIQNAFRCLESGMKB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-diagonals/flip00/reverseTrue",
+      "square": "BKMGSELCRFANQIWOPTDXHUVYZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-diagonals/flip10/reverseFalse",
+      "square": "SGMKBFRCLEWIQNAXDTPOZYVUH"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-diagonals/flip10/reverseTrue",
+      "square": "HUVYZOPTDXANQIWELCRFBKMGS"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip00/reverseFalse",
+      "square": "ZOHPQYNKERXCBASWGMLFDVUTI"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip00/reverseTrue",
+      "square": "BFSRQKIYXPETZWHAUVDOLMGCN"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip10/reverseFalse",
+      "square": "DVUTIWGMLFXCBASYNKERZOHPQ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip10/reverseTrue",
+      "square": "LMGCNAUVDOETZWHKIYXPBFSRQ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip01/reverseFalse",
+      "square": "QPHOZREKNYSABCXFLMGWITUVD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip01/reverseTrue",
+      "square": "QRSFBPXYIKHWZTEODVUANCGML"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip11/reverseFalse",
+      "square": "ITUVDFLMGWSABCXREKNYQPHOZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-down/flip11/reverseTrue",
+      "square": "NCGMLODVUAHWZTEPXYIKQRSFB"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip00/reverseFalse",
+      "square": "ZYXWDONCGVHKBMUPEALTQRSFI"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip00/reverseTrue",
+      "square": "BKEALFITUMSYZVGRXWDCQPHON"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip10/reverseFalse",
+      "square": "QRSFIPEALTHKBMUONCGVZYXWD"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip10/reverseTrue",
+      "square": "QPHONRXWDCSYZVGFITUMBKEAL"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip01/reverseFalse",
+      "square": "DWXYZVGCNOUMBKHTLAEPIFSRQ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip01/reverseTrue",
+      "square": "LAEKBMUTIFGVZYSCDWXRNOHPQ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip11/reverseFalse",
+      "square": "IFSRQTLAEPUMBKHVGCNODWXYZ"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/spiral-right/flip11/reverseTrue",
+      "square": "NOHPQCDWXRGVZYSMUTIFLAEKB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/rows/flip00/reverseFalse",
+      "square": "KLMNBOPQEARSTUGVWCHXYFIZD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/rows/flip00/reverseTrue",
+      "square": "DZIFYXHCWVGUTSRAEQPOBNMLK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/rows/flip10/reverseFalse",
+      "square": "YFIZDVWCHXRSTUGOPQEAKLMNB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/rows/flip10/reverseTrue",
+      "square": "BNMLKAEQPOGUTSRXHCWVDZIFY"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/columns/flip00/reverseFalse",
+      "square": "KORVYLPSWFMQTCINEUHZBAGXD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/columns/flip00/reverseTrue",
+      "square": "DXGABZHUENICTQMFWSPLYVROK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/columns/flip10/reverseFalse",
+      "square": "BAGXDNEUHZMQTCILPSWFKORVY"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/columns/flip10/reverseTrue",
+      "square": "YVROKFWSPLICTQMZHUENDXGAB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-rows/flip00/reverseFalse",
+      "square": "KLMNBAEQPORSTUGXHCWVYFIZD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-rows/flip00/reverseTrue",
+      "square": "DZIFYVWCHXGUTSROPQEABNMLK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-rows/flip10/reverseFalse",
+      "square": "YFIZDXHCWVRSTUGAEQPOKLMNB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-rows/flip10/reverseTrue",
+      "square": "BNMLKOPQEAGUTSRVWCHXDZIFY"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-columns/flip00/reverseFalse",
+      "square": "KARXYLESHFMQTCINPUWZBOGVD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-columns/flip00/reverseTrue",
+      "square": "DVGOBZWUPNICTQMFHSELYXRAK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-columns/flip10/reverseFalse",
+      "square": "BOGVDNPUWZMQTCILESHFKARXY"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-columns/flip10/reverseTrue",
+      "square": "YXRAKFHSELICTQMZWUPNDVGOB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/diagonals/flip00/reverseFalse",
+      "square": "KLNPRMBQSVOETWXAUCYIGHFZD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/diagonals/flip00/reverseTrue",
+      "square": "DZFHGIYCUAXWTEOVSQBMRPNLK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/diagonals/flip10/reverseFalse",
+      "square": "GHFZDAUCYIOETWXMBQSVKLNPR"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/diagonals/flip10/reverseTrue",
+      "square": "RPNLKVSQBMXWTEOIYCUADZFHG"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-diagonals/flip00/reverseFalse",
+      "square": "KLOPGMBQUVNETWFASCYIRHXZD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-diagonals/flip00/reverseTrue",
+      "square": "DZXHRIYCSAFWTENVUQBMGPOLK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-diagonals/flip10/reverseFalse",
+      "square": "RHXZDASCYINETWFMBQUVKLOPG"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-diagonals/flip10/reverseTrue",
+      "square": "GPOLKVUQBMFWTENIYCSADZXHR"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip00/reverseFalse",
+      "square": "KVGUTLWZISMCDFRNHXYABOPQE"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip00/reverseTrue",
+      "square": "DARSTZELMUIQKNGFPOBVYXHCW"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip10/reverseFalse",
+      "square": "BOPQENHXYAMCDFRLWZISKVGUT"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip10/reverseTrue",
+      "square": "YXHCWFPOBVIQKNGZELMUDARST"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip01/reverseFalse",
+      "square": "TUGVKSIZWLRFDCMAYXHNEQPOB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip01/reverseTrue",
+      "square": "TSRADUMLEZGNKQIVBOPFWCHXY"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip11/reverseFalse",
+      "square": "EQPOBAYXHNRFDCMSIZWLTUGVK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-down/flip11/reverseTrue",
+      "square": "WCHXYVBOPFGNKQIUMLEZTSRAD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip00/reverseFalse",
+      "square": "KLMNBVWCHOGZDXPUIFYQTSRAE"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip00/reverseTrue",
+      "square": "DZIFYAEQPXRLKOHSMNBCTUGVW"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip10/reverseFalse",
+      "square": "TSRAEUIFYQGZDXPVWCHOKLMNB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip10/reverseTrue",
+      "square": "TUGVWSMNBCRLKOHAEQPXDZIFY"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip01/reverseFalse",
+      "square": "BNMLKOHCWVPXDZGQYFIUEARST"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip01/reverseTrue",
+      "square": "YFIZDXPQEAHOKLRCBNMSWVGUT"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip11/reverseFalse",
+      "square": "EARSTQYFIUPXDZGOHCWVBNMLK"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/spiral-right/flip11/reverseTrue",
+      "square": "WVGUTCBNMSHOKLRXPQEAYFIZD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/rows/flip00/reverseFalse",
+      "square": "ZYXWBVUTEASRQPGONCHMLFIKD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/rows/flip00/reverseTrue",
+      "square": "DKIFLMHCNOGPQRSAETUVBWXYZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/rows/flip10/reverseFalse",
+      "square": "LFIKDONCHMSRQPGVUTEAZYXWB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/rows/flip10/reverseTrue",
+      "square": "BWXYZAETUVGPQRSMHCNODKIFL"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/columns/flip00/reverseFalse",
+      "square": "ZVSOLYURNFXTQCIWEPHKBAGMD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/columns/flip00/reverseTrue",
+      "square": "DMGABKHPEWICQTXFNRUYLOSVZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/columns/flip10/reverseFalse",
+      "square": "BAGMDWEPHKXTQCIYURNFZVSOL"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/columns/flip10/reverseTrue",
+      "square": "LOSVZFNRUYICQTXKHPEWDMGAB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-rows/flip00/reverseFalse",
+      "square": "ZYXWBAETUVSRQPGMHCNOLFIKD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-rows/flip00/reverseTrue",
+      "square": "DKIFLONCHMGPQRSVUTEABWXYZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-rows/flip10/reverseFalse",
+      "square": "LFIKDMHCNOSRQPGAETUVZYXWB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-rows/flip10/reverseTrue",
+      "square": "BWXYZVUTEAGPQRSONCHMDKIFL"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-columns/flip00/reverseFalse",
+      "square": "ZASMLYERHFXTQCIWUPNKBVGOD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-columns/flip00/reverseTrue",
+      "square": "DOGVBKNPUWICQTXFHREYLMSAZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-columns/flip10/reverseFalse",
+      "square": "BVGODWUPNKXTQCIYERHFZASML"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-columns/flip10/reverseTrue",
+      "square": "LMSAZFHREYICQTXKNPUWDOGVB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/diagonals/flip00/reverseFalse",
+      "square": "ZYWUSXBTROVEQNMAPCLIGHFKD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/diagonals/flip00/reverseTrue",
+      "square": "DKFHGILCPAMNQEVORTBXSUWYZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/diagonals/flip10/reverseFalse",
+      "square": "GHFKDAPCLIVEQNMXBTROZYWUS"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/diagonals/flip10/reverseTrue",
+      "square": "SUWYZORTBXMNQEVILCPADKFHG"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-diagonals/flip00/reverseFalse",
+      "square": "ZYVUGXBTPOWEQNFARCLISHMKD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-diagonals/flip00/reverseTrue",
+      "square": "DKMHSILCRAFNQEWOPTBXGUVYZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-diagonals/flip10/reverseFalse",
+      "square": "SHMKDARCLIWEQNFXBTPOZYVUG"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-diagonals/flip10/reverseTrue",
+      "square": "GUVYZOPTBXFNQEWILCRADKMHS"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip00/reverseFalse",
+      "square": "ZOGPQYNKIRXCDFSWHMLABVUTE"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip00/reverseTrue",
+      "square": "DASRQKEYXPITZWGFUVBOLMHCN"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip10/reverseFalse",
+      "square": "BVUTEWHMLAXCDFSYNKIRZOGPQ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip10/reverseTrue",
+      "square": "LMHCNFUVBOITZWGKEYXPDASRQ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip01/reverseFalse",
+      "square": "QPGOZRIKNYSFDCXALMHWETUVB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip01/reverseTrue",
+      "square": "QRSADPXYEKGWZTIOBVUFNCHML"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip11/reverseFalse",
+      "square": "ETUVBALMHWSFDCXRIKNYQPGOZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-down/flip11/reverseTrue",
+      "square": "NCHMLOBVUFGWZTIPXYEKQRSAD"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip00/reverseFalse",
+      "square": "ZYXWBONCHVGKDMUPIFLTQRSAE"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip00/reverseTrue",
+      "square": "DKIFLAETUMSYZVHRXWBCQPGON"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip10/reverseFalse",
+      "square": "QRSAEPIFLTGKDMUONCHVZYXWB"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip10/reverseTrue",
+      "square": "QPGONRXWBCSYZVHAETUMDKIFL"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip01/reverseFalse",
+      "square": "BWXYZVHCNOUMDKGTLFIPEASRQ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip01/reverseTrue",
+      "square": "LFIKDMUTEAHVZYSCBWXRNOGPQ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip11/reverseFalse",
+      "square": "EASRQTLFIPUMDKGVHCNOBWXYZ"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/spiral-right/flip11/reverseTrue",
+      "square": "NOGPQCBWXRHVZYSMUTEALFIKD"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/rows/flip00/reverseFalse",
+      "square": "KLMNAOPQBCRSTUDVWEFXYGHZI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/rows/flip00/reverseTrue",
+      "square": "IZHGYXFEWVDUTSRCBQPOANMLK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/rows/flip10/reverseFalse",
+      "square": "YGHZIVWEFXRSTUDOPQBCKLMNA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/rows/flip10/reverseTrue",
+      "square": "ANMLKCBQPODUTSRXFEWVIZHGY"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/columns/flip00/reverseFalse",
+      "square": "KORVYLPSWGMQTEHNBUFZACDXI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/columns/flip00/reverseTrue",
+      "square": "IXDCAZFUBNHETQMGWSPLYVROK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/columns/flip10/reverseFalse",
+      "square": "ACDXINBUFZMQTEHLPSWGKORVY"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/columns/flip10/reverseTrue",
+      "square": "YVROKGWSPLHETQMZFUBNIXDCA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-rows/flip00/reverseFalse",
+      "square": "KLMNACBQPORSTUDXFEWVYGHZI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-rows/flip00/reverseTrue",
+      "square": "IZHGYVWEFXDUTSROPQBCANMLK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-rows/flip10/reverseFalse",
+      "square": "YGHZIXFEWVRSTUDCBQPOKLMNA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-rows/flip10/reverseTrue",
+      "square": "ANMLKOPQBCDUTSRVWEFXIZHGY"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-columns/flip00/reverseFalse",
+      "square": "KCRXYLBSFGMQTEHNPUWZAODVI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-columns/flip00/reverseTrue",
+      "square": "IVDOAZWUPNHETQMGFSBLYXRCK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-columns/flip10/reverseFalse",
+      "square": "AODVINPUWZMQTEHLBSFGKCRXY"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-columns/flip10/reverseTrue",
+      "square": "YXRCKGFSBLHETQMZWUPNIVDOA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/diagonals/flip00/reverseFalse",
+      "square": "KLNPRMAQSVOBTWXCUEYHDFGZI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/diagonals/flip00/reverseTrue",
+      "square": "IZGFDHYEUCXWTBOVSQAMRPNLK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/diagonals/flip10/reverseFalse",
+      "square": "DFGZICUEYHOBTWXMAQSVKLNPR"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/diagonals/flip10/reverseTrue",
+      "square": "RPNLKVSQAMXWTBOHYEUCIZGFD"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-diagonals/flip00/reverseFalse",
+      "square": "KLOPDMAQUVNBTWGCSEYHRFXZI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-diagonals/flip00/reverseTrue",
+      "square": "IZXFRHYESCGWTBNVUQAMDPOLK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-diagonals/flip10/reverseFalse",
+      "square": "RFXZICSEYHNBTWGMAQUVKLOPD"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/snake-diagonals/flip10/reverseTrue",
+      "square": "DPOLKVUQAMGWTBNHYESCIZXFR"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip00/reverseFalse",
+      "square": "KVDUTLWZHSMEIGRNFXYCAOPQB"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip00/reverseTrue",
+      "square": "ICRSTZBLMUHQKNDGPOAVYXFEW"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip10/reverseFalse",
+      "square": "AOPQBNFXYCMEIGRLWZHSKVDUT"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip10/reverseTrue",
+      "square": "YXFEWGPOAVHQKNDZBLMUICRST"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip01/reverseFalse",
+      "square": "TUDVKSHZWLRGIEMCYXFNBQPOA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip01/reverseTrue",
+      "square": "TSRCIUMLBZDNKQHVAOPGWEFXY"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip11/reverseFalse",
+      "square": "BQPOACYXFNRGIEMSHZWLTUDVK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-down/flip11/reverseTrue",
+      "square": "WEFXYVAOPGDNKQHUMLBZTSRCI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip00/reverseFalse",
+      "square": "KLMNAVWEFODZIXPUHGYQTSRCB"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip00/reverseTrue",
+      "square": "IZHGYCBQPXRLKOFSMNAETUDVW"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip10/reverseFalse",
+      "square": "TSRCBUHGYQDZIXPVWEFOKLMNA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip10/reverseTrue",
+      "square": "TUDVWSMNAERLKOFCBQPXIZHGY"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip01/reverseFalse",
+      "square": "ANMLKOFEWVPXIZDQYGHUBCRST"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip01/reverseTrue",
+      "square": "YGHZIXPQBCFOKLREANMSWVDUT"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip11/reverseFalse",
+      "square": "BCRSTQYGHUPXIZDOFEWVANMLK"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip11/reverseTrue",
+      "square": "WVDUTEANMSFOKLRXPQBCYGHZI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/rows/flip00/reverseFalse",
+      "square": "ZYXWAVUTBCSRQPDONEFMLGHKI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/rows/flip00/reverseTrue",
+      "square": "IKHGLMFENODPQRSCBTUVAWXYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/rows/flip10/reverseFalse",
+      "square": "LGHKIONEFMSRQPDVUTBCZYXWA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/rows/flip10/reverseTrue",
+      "square": "AWXYZCBTUVDPQRSMFENOIKHGL"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/columns/flip00/reverseFalse",
+      "square": "ZVSOLYURNGXTQEHWBPFKACDMI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/columns/flip00/reverseTrue",
+      "square": "IMDCAKFPBWHEQTXGNRUYLOSVZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/columns/flip10/reverseFalse",
+      "square": "ACDMIWBPFKXTQEHYURNGZVSOL"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/columns/flip10/reverseTrue",
+      "square": "LOSVZGNRUYHEQTXKFPBWIMDCA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-rows/flip00/reverseFalse",
+      "square": "ZYXWACBTUVSRQPDMFENOLGHKI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-rows/flip00/reverseTrue",
+      "square": "IKHGLONEFMDPQRSVUTBCAWXYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-rows/flip10/reverseFalse",
+      "square": "LGHKIMFENOSRQPDCBTUVZYXWA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-rows/flip10/reverseTrue",
+      "square": "AWXYZVUTBCDPQRSONEFMIKHGL"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-columns/flip00/reverseFalse",
+      "square": "ZCSMLYBRFGXTQEHWUPNKAVDOI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-columns/flip00/reverseTrue",
+      "square": "IODVAKNPUWHEQTXGFRBYLMSCZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-columns/flip10/reverseFalse",
+      "square": "AVDOIWUPNKXTQEHYBRFGZCSML"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-columns/flip10/reverseTrue",
+      "square": "LMSCZGFRBYHEQTXKNPUWIODVA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/diagonals/flip00/reverseFalse",
+      "square": "ZYWUSXATROVBQNMCPELHDFGKI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/diagonals/flip00/reverseTrue",
+      "square": "IKGFDHLEPCMNQBVORTAXSUWYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/diagonals/flip10/reverseFalse",
+      "square": "DFGKICPELHVBQNMXATROZYWUS"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/diagonals/flip10/reverseTrue",
+      "square": "SUWYZORTAXMNQBVHLEPCIKGFD"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-diagonals/flip00/reverseFalse",
+      "square": "ZYVUDXATPOWBQNGCRELHSFMKI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-diagonals/flip00/reverseTrue",
+      "square": "IKMFSHLERCGNQBWOPTAXDUVYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-diagonals/flip10/reverseFalse",
+      "square": "SFMKICRELHWBQNGXATPOZYVUD"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/snake-diagonals/flip10/reverseTrue",
+      "square": "DUVYZOPTAXGNQBWHLERCIKMFS"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip00/reverseFalse",
+      "square": "ZODPQYNKHRXEIGSWFMLCAVUTB"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip00/reverseTrue",
+      "square": "ICSRQKBYXPHTZWDGUVAOLMFEN"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip10/reverseFalse",
+      "square": "AVUTBWFMLCXEIGSYNKHRZODPQ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip10/reverseTrue",
+      "square": "LMFENGUVAOHTZWDKBYXPICSRQ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip01/reverseFalse",
+      "square": "QPDOZRHKNYSGIEXCLMFWBTUVA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip01/reverseTrue",
+      "square": "QRSCIPXYBKDWZTHOAVUGNEFML"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip11/reverseFalse",
+      "square": "BTUVACLMFWSGIEXRHKNYQPDOZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip11/reverseTrue",
+      "square": "NEFMLOAVUGDWZTHPXYBKQRSCI"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip00/reverseFalse",
+      "square": "ZYXWAONEFVDKIMUPHGLTQRSCB"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip00/reverseTrue",
+      "square": "IKHGLCBTUMSYZVFRXWAEQPDON"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip10/reverseFalse",
+      "square": "QRSCBPHGLTDKIMUONEFVZYXWA"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip10/reverseTrue",
+      "square": "QPDONRXWAESYZVFCBTUMIKHGL"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip01/reverseFalse",
+      "square": "AWXYZVFENOUMIKDTLGHPBCSRQ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip01/reverseTrue",
+      "square": "LGHKIMUTBCFVZYSEAWXRNODPQ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip11/reverseFalse",
+      "square": "BCSRQTLGHPUMIKDVFENOAWXYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-right/flip11/reverseTrue",
+      "square": "NODPQEAWXRFVZYSMUTBCLGHKI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/rows/flip00/reverseFalse",
+      "square": "KLMNIOPQHGRSTUFVWEDXYCBZA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/rows/flip00/reverseTrue",
+      "square": "AZBCYXDEWVFUTSRGHQPOINMLK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/rows/flip10/reverseFalse",
+      "square": "YCBZAVWEDXRSTUFOPQHGKLMNI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/rows/flip10/reverseTrue",
+      "square": "INMLKGHQPOFUTSRXDEWVAZBCY"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/columns/flip00/reverseFalse",
+      "square": "KORVYLPSWCMQTEBNHUDZIGFXA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/columns/flip00/reverseTrue",
+      "square": "AXFGIZDUHNBETQMCWSPLYVROK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/columns/flip10/reverseFalse",
+      "square": "IGFXANHUDZMQTEBLPSWCKORVY"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/columns/flip10/reverseTrue",
+      "square": "YVROKCWSPLBETQMZDUHNAXFGI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-rows/flip00/reverseFalse",
+      "square": "KLMNIGHQPORSTUFXDEWVYCBZA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-rows/flip00/reverseTrue",
+      "square": "AZBCYVWEDXFUTSROPQHGINMLK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-rows/flip10/reverseFalse",
+      "square": "YCBZAXDEWVRSTUFGHQPOKLMNI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-rows/flip10/reverseTrue",
+      "square": "INMLKOPQHGFUTSRVWEDXAZBCY"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-columns/flip00/reverseFalse",
+      "square": "KGRXYLHSDCMQTEBNPUWZIOFVA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-columns/flip00/reverseTrue",
+      "square": "AVFOIZWUPNBETQMCDSHLYXRGK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-columns/flip10/reverseFalse",
+      "square": "IOFVANPUWZMQTEBLHSDCKGRXY"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-columns/flip10/reverseTrue",
+      "square": "YXRGKCDSHLBETQMZWUPNAVFOI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/diagonals/flip00/reverseFalse",
+      "square": "KLNPRMIQSVOHTWXGUEYBFDCZA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/diagonals/flip00/reverseTrue",
+      "square": "AZCDFBYEUGXWTHOVSQIMRPNLK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/diagonals/flip10/reverseFalse",
+      "square": "FDCZAGUEYBOHTWXMIQSVKLNPR"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/diagonals/flip10/reverseTrue",
+      "square": "RPNLKVSQIMXWTHOBYEUGAZCDF"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-diagonals/flip00/reverseFalse",
+      "square": "KLOPFMIQUVNHTWCGSEYBRDXZA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-diagonals/flip00/reverseTrue",
+      "square": "AZXDRBYESGCWTHNVUQIMFPOLK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-diagonals/flip10/reverseFalse",
+      "square": "RDXZAGSEYBNHTWCMIQUVKLOPF"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/snake-diagonals/flip10/reverseTrue",
+      "square": "FPOLKVUQIMCWTHNBYESGAZXDR"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip00/reverseFalse",
+      "square": "KVFUTLWZBSMEACRNDXYGIOPQH"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip00/reverseTrue",
+      "square": "AGRSTZHLMUBQKNFCPOIVYXDEW"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip10/reverseFalse",
+      "square": "IOPQHNDXYGMEACRLWZBSKVFUT"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip10/reverseTrue",
+      "square": "YXDEWCPOIVBQKNFZHLMUAGRST"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip01/reverseFalse",
+      "square": "TUFVKSBZWLRCAEMGYXDNHQPOI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip01/reverseTrue",
+      "square": "TSRGAUMLHZFNKQBVIOPCWEDXY"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip11/reverseFalse",
+      "square": "HQPOIGYXDNRCAEMSBZWLTUFVK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-down/flip11/reverseTrue",
+      "square": "WEDXYVIOPCFNKQBUMLHZTSRGA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip00/reverseFalse",
+      "square": "KLMNIVWEDOFZAXPUBCYQTSRGH"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip00/reverseTrue",
+      "square": "AZBCYGHQPXRLKODSMNIETUFVW"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip10/reverseFalse",
+      "square": "TSRGHUBCYQFZAXPVWEDOKLMNI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip10/reverseTrue",
+      "square": "TUFVWSMNIERLKODGHQPXAZBCY"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip01/reverseFalse",
+      "square": "INMLKODEWVPXAZFQYCBUHGRST"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip01/reverseTrue",
+      "square": "YCBZAXPQHGDOKLREINMSWVFUT"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip11/reverseFalse",
+      "square": "HGRSTQYCBUPXAZFODEWVINMLK"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16False/spiral-right/flip11/reverseTrue",
+      "square": "WVFUTEINMSDOKLRXPQHGYCBZA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/rows/flip00/reverseFalse",
+      "square": "ZYXWIVUTHGSRQPFONEDMLCBKA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/rows/flip00/reverseTrue",
+      "square": "AKBCLMDENOFPQRSGHTUVIWXYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/rows/flip10/reverseFalse",
+      "square": "LCBKAONEDMSRQPFVUTHGZYXWI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/rows/flip10/reverseTrue",
+      "square": "IWXYZGHTUVFPQRSMDENOAKBCL"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/columns/flip00/reverseFalse",
+      "square": "ZVSOLYURNCXTQEBWHPDKIGFMA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/columns/flip00/reverseTrue",
+      "square": "AMFGIKDPHWBEQTXCNRUYLOSVZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/columns/flip10/reverseFalse",
+      "square": "IGFMAWHPDKXTQEBYURNCZVSOL"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/columns/flip10/reverseTrue",
+      "square": "LOSVZCNRUYBEQTXKDPHWAMFGI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-rows/flip00/reverseFalse",
+      "square": "ZYXWIGHTUVSRQPFMDENOLCBKA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-rows/flip00/reverseTrue",
+      "square": "AKBCLONEDMFPQRSVUTHGIWXYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-rows/flip10/reverseFalse",
+      "square": "LCBKAMDENOSRQPFGHTUVZYXWI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-rows/flip10/reverseTrue",
+      "square": "IWXYZVUTHGFPQRSONEDMAKBCL"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-columns/flip00/reverseFalse",
+      "square": "ZGSMLYHRDCXTQEBWUPNKIVFOA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-columns/flip00/reverseTrue",
+      "square": "AOFVIKNPUWBEQTXCDRHYLMSGZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-columns/flip10/reverseFalse",
+      "square": "IVFOAWUPNKXTQEBYHRDCZGSML"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-columns/flip10/reverseTrue",
+      "square": "LMSGZCDRHYBEQTXKNPUWAOFVI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/diagonals/flip00/reverseFalse",
+      "square": "ZYWUSXITROVHQNMGPELBFDCKA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/diagonals/flip00/reverseTrue",
+      "square": "AKCDFBLEPGMNQHVORTIXSUWYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/diagonals/flip10/reverseFalse",
+      "square": "FDCKAGPELBVHQNMXITROZYWUS"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/diagonals/flip10/reverseTrue",
+      "square": "SUWYZORTIXMNQHVBLEPGAKCDF"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-diagonals/flip00/reverseFalse",
+      "square": "ZYVUFXITPOWHQNCGRELBSDMKA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-diagonals/flip00/reverseTrue",
+      "square": "AKMDSBLERGCNQHWOPTIXFUVYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-diagonals/flip10/reverseFalse",
+      "square": "SDMKAGRELBWHQNCXITPOZYVUF"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/snake-diagonals/flip10/reverseTrue",
+      "square": "FUVYZOPTIXCNQHWBLERGAKMDS"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip00/reverseFalse",
+      "square": "ZOFPQYNKBRXEACSWDMLGIVUTH"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip00/reverseTrue",
+      "square": "AGSRQKHYXPBTZWFCUVIOLMDEN"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip10/reverseFalse",
+      "square": "IVUTHWDMLGXEACSYNKBRZOFPQ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip10/reverseTrue",
+      "square": "LMDENCUVIOBTZWFKHYXPAGSRQ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip01/reverseFalse",
+      "square": "QPFOZRBKNYSCAEXGLMDWHTUVI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip01/reverseTrue",
+      "square": "QRSGAPXYHKFWZTBOIVUCNEDML"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip11/reverseFalse",
+      "square": "HTUVIGLMDWSCAEXRBKNYQPFOZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-down/flip11/reverseTrue",
+      "square": "NEDMLOIVUCFWZTBPXYHKQRSGA"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip00/reverseFalse",
+      "square": "ZYXWIONEDVFKAMUPBCLTQRSGH"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip00/reverseTrue",
+      "square": "AKBCLGHTUMSYZVDRXWIEQPFON"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip10/reverseFalse",
+      "square": "QRSGHPBCLTFKAMUONEDVZYXWI"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip10/reverseTrue",
+      "square": "QPFONRXWIESYZVDGHTUMAKBCL"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip01/reverseFalse",
+      "square": "IWXYZVDENOUMAKFTLCBPHGSRQ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip01/reverseTrue",
+      "square": "LCBKAMUTHGDVZYSEIWXRNOFPQ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip11/reverseFalse",
+      "square": "HGSRQTLCBPUMAKFVDENOIWXYZ"
+    },
+    {
+      "label": "alphabet-control/reverse9True/reverse16True/spiral-right/flip11/reverseTrue",
+      "square": "NOFPQEIWXRDVZYSMUTHGLCBKA"
+    }
+  ],
+  "distinct_squares": 480,
+  "periods": [
+    5,
+    7,
+    13,
+    19,
+    23,
+    25,
+    30,
+    42,
+    60,
+    83,
+    91,
+    95,
+    114,
+    190,
+    285,
+    570
+  ],
+  "classical_attempts": 18240,
+  "distinct_password_materials": 18240,
+  "language_reviews": [],
+  "top_ranked": [
+    {
+      "label": "DBBI/reverse9False/reverse16False/spiral-down/flip00/reverseFalse/reverseTrue/bifid/period114",
+      "score": -5.628857893986394,
+      "text": "CGXOAGXQIDAGRMKARSDFIBERESRRBDXGBTDPIBPPPQYOPOXQYOBBEWRSHECGYSDPLXAZEIDPVEXQPVMXCQHGYSIDXOAXBDWYRMLXGIYOAEAEFEGIXQAXRNXPAWOUVEWYOUVEXOYBECOQBDCQHYPQBDDFXOACAEGISNESFHURPPTRZCCQXWXONPHGAXQVCGCGHEWYLXQVCGFHPUMXZXYWAYWYPQWYXPZYXOAZHGQOURZCTRRMQOYSHGXZBKKABKAGAWAYSNDFQTCQGCIBNPXOAWCQHGCGIBYBOQISEINZXQCQQBAGFERSGCDFAGCQCGRLEWSNHGMAHGECHEOUACNPERTMNPYBCQCGYOYBUHLXZYOUAXERSNRILXTMZXWYAYQVXWHYXQWYPQZCPORIXGIDHEXQAXCGOQYWACAHCGMXAGPQTMCGXOAASNYBQOKAZXZXMAMAGIXGPQPVYSFASNYWHEOQFHHEGCZYAXMXZXGIVEWYRMAYPPPPWYYSHERIWYRNMAWYRMTMXQDPEHTMXPEHWYVEACZCTRPPSNTRYOMXILZYXQHGHEBDAGAAMZ"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/snake-columns/flip00/reverseFalse/reverseTrue/bifid/period95",
+      "score": -5.639408636901808,
+      "text": "EZYSGUYLIEGZAAFTGNORYSVOGPAALBEZDYSBIESBBLILBBIEKBEBQZTPOAEPEPCSHOGPCOBBVQISAREDIETZSZYLIESFEBGTUAMQOHDILORHPAADIHOVYATYSEZLOCASAKBEFEOCOYSGPORAMQFAKOTXEYELAESCSYSEFESESARXLBOVFGAMFGUAQAGLEFHZMZSAKSVRXBGUYEDALLQUGDQNQNOTHDOFCPHDQDQOQOVQEPHDQNBOOTVASUCFGALFHDOOCFHUVFGUCEATHOAGAALBENQZEMFEZRSGPCSAREUXETDOAFKOMOKBOHNBDOYFTYSGALPEEATGPGUGATFGFEBYEMOCBYLOTEOQFYBBOEOCLBZAMBOGOHOOICPAOOEZLFGPEEATEUYBVFHFXSEEFQGOGADFAFHAEZDKOQXETAGAEZRESNOQEOQADOXEFREBVGAIOATAEFEUGPGOEFGFEATUGZEEOCBEEGASZADBFGFEADOGAAAATYLBSAOOTYEDATFAGLAMOAGSBHADGYBCFEUGFXSHPOAEEMPOOHZSAMPYBAFAREZMOGAGZT"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/rows/flip10/reverseFalse/reverseTrue/foursquare-shared-key",
+      "score": -5.642094490068087,
+      "text": "KTKSSKEPKXUEKCTIYUTUUTUTTUHHDKITCHDRPUWESKKTRESDCEESEENESEGCEWEWOUOUUUUYDROUBEHIDGTISDESPPEUNECGNEESXKEZEXPUGDBBREBBSKZPEXPURETTRETTZUEBCCKNOUNETKUUGCYKKDCCYKPZCBGDDSESESKCZEHCCCCCKSHDXEBCZPHHERZUKSDUHCHHNEDKCCCCOKCHEMDKCBCBBEKCISNEPETIIHZPXKGCEXZUESUUKSIHUUTIDGUUSINKEXKSHIHCKCGCEZERCEKTISYKSEEZPZCGEWPUDHUOHHCCDSSEUTMEESBBTIMECCYKXENEHDCHPUPUUUKTUPCCWECECBNEBCYKERDSDSDGUEREITGDDKCGUOKTCETUNEECCEKYPUCCKTKOCBEUYUPZCEDGHCCBCGISEWBCCEDHHHENBBXEKCZUKOEEPPREUYKODHDUPECCBBCCNEBETTDHBEBCCEEPTUEPUEENCBOUENREHDSKDUKCGCKSEZHDCHDHEBPESEEXEBCESESDZPEXWEOKZEHDCHISEZTIPZBBCCWEEP"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-diagonals/flip10/reverseFalse/reverseTrue/bifid/period91",
+      "score": -5.646994227723085,
+      "text": "ENAFLOAFIFLOIOEXHLMFICIKLHALBLEWDSBPISRKBLNFBOICIFBPLLHKALFNETBLBSOHELBLCRASQFEKIFLOSINSNCEIFSBBSFLKKEGRFGCISQCLOIHVSBYDSCGTCENSKSPSLTSFPSLEKISOLVFSRBFDCSRICIEEOBPGOAEEKGKGKDFIFSHAOGEABFVSRFGSFOVFEGOHHLCPISMYIEHHASAKGPLPGCLKLOSXGCIHETGEBSXCGCSREIXSHLCOSXIKEAELREEKGYIHEOLLTKLHKGCLLALHKELTLMSEKIFIPGSCWIFLLRKDSCNIFGEALMCSGMCSOLOSLQCSXISRFSNGPSGHOHKGSBFGSRKIFGSBPISCSOACGYGKBSRPSOENISALTEEKSIBKSIEHAHENELHPGKSGETAFIKGSTEBHERGSRSALAPGFSAVCEZICGSXSFTACEIFGFOGSLRODSEICRGCSAAOBKEBAOBEBSEHEOGCBYSGXFIKSHBKGLXSETALFOBCSKIKGYILEXACBKIOSRIFAKGYSGFKGYSZGLBFBSTDFWLSAGERSKLPLGHTHDF"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip10/reverseFalse/reverseTrue/playfair/decryptTrue",
+      "score": -5.649990647483818,
+      "text": "MSKGGKVWKPXUYTQBQUSUUSUSSUKKBWBQLGSVMEOIGKMSEXTSTXIEBBLEEINGIOIOCVCVEEUQSVCVVXLRSFQBTSIEWWUXLEGNLEIEPKUZIPMEFSXXEXXXGKOMIPMEEXTTEXTTKMXVIINLCVLESMEENGQMWBIIQMMOXIFSSTIEIEYTZUGLIIIIKGLSPIIXOMKKXEKMKGBTGLKKLEBWIIIIWLLGFVBWXIXIVXYTRTLEWVQBRLOMPKNGIPKMIEEEKGRLEEQBSFEETRLNIPKGLRGLYTNGUZXETXMSRTQMEIUZMOGNIOMESLVCKKIISTEIUSVFIEXXQBVFIIQMPILELSLGMEMEEEMSEMIIOITXXILEIXQMXESTSTSFXUEXBQFSBWGNVCMSTXSULEXTTXMQMEIIMSLWXIUXQUMOTXSFGLXIGNRTIOIXTXSLKKELXXPIYTKMLWBBWWEXUQLWSLBTWVIIXXIILEVXTTSLVXIXTXVWSUVWXUELXICVELEXLSGKBTYTNGKGUZLSLGSLXVWVEIIPXVTXEITSOMIPOIWLZULSLGRTUZQBMOXXIIOIVW"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16False/columns/flip10/reverseFalse/reverseTrue/bifid/period95",
+      "score": -5.652676500650097,
+      "text": "ZLAUGSANINGLAKFTGLIFAUXVGWAKNCZLDDUBINUBBNINBBINDCZBQLTPIKZWZPCUHVGPWOBBXQIUAFEKINTLULANINSRZCGTSAMQOHKINIFHWAKDIHOXDATAUZLLOWKSKDCEREOWVAUGPIFAMQRADITXNANLKZUCUAUERZUZUAFXNPOXRGKMRGSAHAMNNFHLMLSKDUXFXCGSANDKNNQSGKQLQLITHKIRCPHKQKQOQOXHZPHKQLPOITXKUSWRGKLRHKIOWRHSXRGSCNATHVAMAKNCZLQLZMRZLFUGPCUAFZSXNTKIKFDIMIDPOHLPKIDFTAUGKNWZNATGWGSGKTRGRZCANMOCCANITEOQRABPVEOCNBLAMPVGOHOIICWAIVZLLRGWZNATZSABXRHRXUZNFHGVGKDRARHKZLDDIQXNTKGKZLFNULIHEOQKDOXNFFZBXMAIIKTKERZSGWGVERGREKTSGLZEOCCZNGKULAKPRGREKDVGKAKATANBUAOITANDKTRAMLKMVAMUBHKDMABWRZSGRXUHPIKZNMPIOHLSKMWACARAFZLMVGKGLT"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16True/snake-columns/flip00/reverseFalse/reverseFalse/bifid/period95",
+      "score": -5.652987067244552,
+      "text": "RVMFRFGGOIDXERFEOVEVCWVAODZYVAHPFKGQOTTPLEDDQKYVFFGVVVDIRBVGDTDZVIXGDTLYAFRYVVVIGTTBARHDSFYFXUVZEOTHVVIGTEFREOQOTAFRBVLLEIKBIFGIWVDGAEEIGHGFGMFSFRGIUIDDGMFRWVXVDRFREFDBQFKRWTPDQOTLFYEOTVGHYVFRCKDLQKRETVLRCDXUEEVSDIGAVTIGFFXKGGFFBIGIRDGTHEOTLFYRODGQDTFDIVTVCUTDIVIDFBTDRGFPOIDIXUOQFGOIGMECGHFBBAEFFRULFYUOXEUHUTWTDRUVDGTEPHBEUDATVCDQPHEIKGLQDQDQPHWTDRUIVCVCDGTCDBBVGDTHRFKFPDVEVOVCFDBVFEDTOIGDGXTUTGFKDIBIBTVQDIYKZEVGLRFUIDDIQVDIDAOQFETUVTERDVEVTUVGOQDTLFIKQKDBEEHKIGIDQKQVDTHRFBTEGIGLRHVHGIVVIDQDAIKBATUHFRKXPHRMYVAHVOLYRDGDLXGIDBLYGDLYDDGHFBBEEHYEPDIIVOTFBAEMRIGDTOQLRO"
+    },
+    {
+      "label": "DBBI/reverse9False/reverse16True/spiral-down/flip00/reverseFalse/reverseFalse/bifid/period570",
+      "score": -5.6535179843444885,
+      "text": "FAESALBZKMKLACAMUOOEMNUVTOESUVSYHGKCYMMNSSTQLRPHALTOBQGIPSTOKCTBKCLBGIESHEEIBZRWNLMTAHFHSXXMIYGCANGCRIMKDFHEWUSRACAKAHAGUUHEAGCTKLLNAMWUFEKCVTPHYMHLOENLHELVFAHEDUMVFHHEKCSSAMGIACESIYGIUTUVACXARWFENLNLSWHLGCGIAHOEVTHECGNLFHMKBZUUACLBOEPSHESSOEMGLVVPAESYYMTOSWHLOEKMENENIYKLKCESEIGCTQHLDUSRXKXMKCHLNLAKMGEIRWSSBQFETBBQIBAEGIEIZAIYCTWKRWKCLBFEUPMGGIAEAEKLGCPSDUIDNLSXMUMNQXTBHGHLWKAHALCGDULRAMWUXALBCGHLBBGCBBGCMTACLNUPAMRIYMQSKLSWRIESEIBQYMRIZAIDMTIYMTMTMVOELBOEXKKMKMLRNLOEKMVPIRUPGIGIECFHLRUTSWEIWURIALFHCTBBGCLVUUKCKCRIERERQSTBIRRILBQSBZECSRAMUOFATQSXKCWUMKUOTBERMVLRGC"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16True/spiral-down/flip00/reverseFalse/reverseTrue/playfair/decryptTrue",
+      "score": -5.6535179843444885,
+      "text": "MSKGGKVWKPXUYTCSQUSUUSUSSUKKBWSCHPSVMEOIGKMSEXTSTXIEBBLEEINGIOIOCVCVEEUQSVCVVXLRSFCSTSIEWWUXLEGNLEIEPKUZIPMEFSXXEXXXGKOMIPMEEXTTEXTTUKXVIINLCVLESMEENGQMWBIIQMMOXIFSSTIEIEYTZUPHIIIIKGLSPIIXOMKKXEUKKGBTPHKKLEBWIIIIWLHPNEBWXIXIVXYTRTLEWVCSRLOMPKNGIPUKIEEEKGRLEECSSFEETRLNIPKGLRPHYTNGUZXETXMSRTQMEIUZMOGNIOMESLVCKKIISTEIUSENIEXXCSENIIQMPILELSHPMEMEEEMSEMIIOITXXILEIXQMXESTSTSFXUEXSCFSBWGNVCMSTXSULEXTTXMQMEIIMSLWXIUXQUMOTXSFPHXIGNRTIOIXTXSLKKELXXPIYTUKLWBBWWEXUQLWSLBTWVIIXXIILEVXTTSLVXIXTXVWSUVWXUELXICVELEXLSGKBTYTNGKGUZLSHPSLXVWVEIIPXVTXEITSOMIPOIWLZULSHPRTUZCSMOXXIIOIVW"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16True/snake-rows/flip00/reverseFalse/reverseTrue/playfair/decryptFalse",
+      "score": -5.654048901444425,
+      "text": "GTRVVRLIOVRYRBEOVDVAAVAVVASSEGOEORKLITXBVRGTTAAOYAAREEIMRAQBBXBXVLVLTTDVKLVLEKOQXEEOAOARIIYRIMBQIMARVOBYOYITEXKKTAKKVRZVOYITTALLTALLYVKECCSVVLIMTGTTQBXOGECCXOVZACEXOAARARRBYBROCCCCRVNCYOCAZVSSATYVRVELROSSIMEGCCCCTMORLTEGACACEKRBODIMILEOQOZVVOQBOYYVARTTRVQOTTEOXETTDOVSOYRVOQRORBQBBYATYAGTODXORABYVZBQBXITCNLVSSCCOARAAVTLARKKEOTLCCXOYOIMNCORITITTTGTTICCXBYAACIMCAXOATOAOAXERYTAOEEXEGBQLVGTYAVAIMAYYAOXITCCGTMTACYRVDVZYAXEROACBQODBXCAYACNSSMIKKYORBYVMTEEIITADVMTCNELILCCKKCCIMEKLLCNEKCAYALIVALIRYMIACVLMITANCVRELRBQBRVBYNCORCNKEILRAOYKEYARAAOZVOYXBTMYBNCORODBYEOVZKKCCXBLI"
+    },
+    {
+      "label": "remainder60/reverse9True/reverse16False/snake-diagonals/flip10/reverseFalse/reverseTrue/bifid/period5",
+      "score": -5.654611086210958,
+      "text": "SEILDDASRFSLAZHSEDPBBSILVBSRSXINBCLVAFOSCLDSIFSMIGKLAOIGKSOLEADOFBSFLVBYHOFBSCREESCWBGOGOIIDIOEDIFLGRKDIIDLTOSFCECSEAIODGLDLFESVCBVSVCHIRLOGFGVSFINSOSXLAFIOODKITCLGIVIGLIDSARHGGGGGXIIKILKGOFHSDAFILRYSHALODOGIDIGLOGFDSNSTEIGLNNAHYSFLKPECNDCIHOHIDDGDLISLIKHIWSLCFSIWSHIFKDXASKSKKHCSSHDLNGKSWSDGIEADOEKHFSDGFINBAEGPLLGGOVCSLOSPESFFGFDGITDGGINLFLILFILITIGOLLRGOFIGGLTCHSGGPBFSAEIESCTBSRSWEFLAFIIGVIFIHCRGFGILOIOSFFIZSODDOSHOHIGOEHCHAVKGFIISFDCDFIFAHIHXOIIXIHFFSQCDKPSTIIXLOLGGGLNEIVSQIXESKGLIZEIHNGIFOFYLGOELCLLAPHHCSRHILCDDGLXCLAHFGILLRLNGPSGGDKFKGTAFLAINLKLVYSHXEOHGFLLROF"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-diagonals/flip10/reverseFalse/reverseFalse/bifid/period285",
+      "score": -5.6548314367164405,
+      "text": "EBAHELVFGSBFSHELQSERSTBPDSNKBPLOLOBFGSEINLQCSICRSKDCDSRYSGQFGCBOBFIFGSNKAOSKDCBCGSTSNKEBALELCTBSHLXFBSCIVCIOACLLCLHKAKLKBKIOLLASXYSIEKIFSGRFGLERGCELEZGFIKISFXIOGLTCSXIOGSNOSLREEKIKSIXFGLRKSPILXYSRGFGSELFLXFBSALEXGKILEIRCSRENDCGKEKIFSRSBAHALFREITFDCILKPGSVEELEPSGRYLOHKSTGSXYIKEHBCDSCKGNKASFLMEAKSKLOALHOGYLKHKEIACLKVFBSHOSXLLRPIFISFWSHETGLASASETLLASHLASTCISRYIFDYDCBEEPLOLKDFSGMEEIHKSIROIOEGRSFXGKLKIKHLCKALXSEHBSCLETAKEGFKHLBYSNEXGCGFBSRFEINPGSEZLLHLBEHKGOIKISKOACVCIFSKLOHKSRVSEOGCGSQEBCSIAYLOGSRFBSBEBFLKALQSTOHHAEBFACGCGKBCSKENBCSKVYSGCNVCBEBCAOSWSAVSFOHHACICSAACGSC"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/snake-diagonals/flip10/reverseFalse/reverseFalse/bifid/period190",
+      "score": -5.654921652805413,
+      "text": "CBNLSKMSRSGESHFLMSCBSNRHQEIORLLKLOZSRESATLDFSNCBCHDFDCXSYGQEBERLZSIEGEIKNLEHVEGCRSNSTHSBNLYLSAREHHBEGEFIDENLAELOSHKLTHPLGKNHPLTSXEFISHIFSXXSGOFGRSCLSRZSIONSCBTHRLNSSRNHXSNLCHXSSOIKFABEGHGOCHCHCIGHYICHIEAHTEEAFLBHBEGOXSAEYLFIVESKBERECGXSSOGEIOFHQSXSGCEBTSAECITSTSNSCGWSYGKLGEBEEAZSSRZSDCEADCREXESKFGSNRHEHCHAEGECHFGIERLGEICXHGFGEBEKLLOSRRLFIRSNSSXQEFLLKEHVEFGVENHXETSEAQSZLOLIEEABESBMSSKXSXEDFGFCINSKLREGCREGCGEHHIODETHKHIFREIEZSRHXSCLFAGFFHDFYGSAUSGEGEAHFICIMSSKOHTETSFINSXEFGRHSBCGOLGCBETLSHWSQSGKRHSHAERLRHSOICTEEBVERECGQSKHTSFHFHCLNEYLSOFHCAAECBQSZSVEIKOHVETSXSBECGLO"
+    },
+    {
+      "label": "remainder60/reverse9False/reverse16False/diagonals/flip00/reverseTrue/reverseTrue/foursquare-shared-key",
+      "score": -5.655983487005286,
+      "text": "INDPPDEHDUNDCECFQDLDDLDLLDEECHFCEDFAIPQIPDINLIDADCDOCCIEODAKIQIQFEFEOODQFAFEAHKCHFCFDADOKKDNIEKAIEDOUDDSDTIPFHFFLIFFPDUIDTIPLIAALIAATOHADDEKFEIENIOOAKSIHCDDSIIUIAFHADDODOCESDDEDDDDDPICTDAIUIEEILTODPACDEEEIECHDDDDHKEDKFCHIAIAAHCEAEIEHECFCKUIUDAKDTTODOOODPCKOOCFHFOOEAKEDTDPKCDECEAKDSILDCINAESIODDSIUKAIQIPCIEFEEDDADODDLFKDOFFCFFKDDSITDIEICEDIPIPOOINPIDDQIDCIAIEAISIILADADHFNDLIFCFHCHKAEFINDCLDIECDDCISIPDDINKHIADNQDIUDCHFDEIAKAAEIQAIDCCIEEEIFFTDCETOKHCCKKLIDQKHCIACHEDDFFDDIEAHAACIAHAIDCEHLDEHNDEIIAFEEILIICPDACCEAKDPDSICEDCIHAHEODDTHADCODDAUIDTQIHKSDICEDAEDSCFIUFFDDQIEH"
+    },
+    {
+      "label": "alphabet-control/reverse9False/reverse16False/spiral-right/flip00/reverseTrue/reverseFalse/bifid/period83",
+      "score": -5.656514404105222,
+      "text": "RVANEVVOYMISATNTVROUCYQPVRSSQPYRHOGSHMBGASDRCIOUSVWRTKYSOUUKYSPPYNYIGAASSNEVVLZSINYASHSAENVYAEDESPIHSQBCCATAAGAFTGEHAEUMTHSHAESOVXCASQZIAFTPGVFQQEUZYKTRVASAAFDXZIITLSHAYSGIODWRPGYSAAAAYEHSOTPQYIISSMIICIRTCQYRSDXINSATPZCCPHETGYNMIYQIATPPYNXBIMZGEVXITYSNVOTHIPCHSHZCCISHEHSGRHKFTQBBIISIZRVWLSUZRSTTLRTDRSSHSIICITRPCIFHYQIGAESHINWDKEENQIIFQICPESKTHNFWQPYRASGFNTAMISSTHSATPIASOTATHOGEQGOTHSISGSISPZMSGAFUIRGOYEHKXBSEHIGYSSAXGXGWLSTIKYYHIPYHGGSKWQCRTOTGKYSHAESADYITOPQXQETIIPCPBMUIZZZRVWRHMRVWOGLZHEUMVEULPXIHIGBBLTBCOVTKSDULSTSTZLISZZZMRTMMENZIZMGASNGACCEDIHHYPGIKIISTTKIILT"
+    }
+  ],
+  "tests": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 18240,
+        "decryptions": 218880,
+        "valid_padding": 901,
+        "padding_1": 897,
+        "padding_2": 4
+      },
+      "elapsed_seconds": 1.562,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "salphaseion-embedded": {
+      "counts": {
+        "candidate_materials": 18240,
+        "decryptions": 218880,
+        "valid_padding": 908,
+        "padding_1": 906,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 1.561,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 18240,
+        "decryptions": 218880,
+        "valid_padding": 863,
+        "padding_1": 859,
+        "padding_2": 4
+      },
+      "elapsed_seconds": 1.239,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "limits": [
+    "Near-white is hypothesized to be an extra B; all25 markers are used.",
+    "Y9 cells hold A-I in DBBI/remainder first-occurrence order; B16 cells hold K-Z in canonical order. Reversal controls included.",
+    "Square fill uses explicit routes, rotations/reflections/reversal, not arbitrary25! permutations.",
+    "Bifid listed periods, Playfair both directions, four-square with shared keyed squares only.",
+    "No BTCSEED prefix or other short substring is used as evidence.",
+    "This repurposes all25 markers as a square, but does not prove the23-prime prefix is an intended instruction."
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Bifid HADNAAZDSP -> FLEEATONCE",
+    "Playfair published textbook example"
+  ],
+  "elapsed_seconds": 6.504
+}

@@ -1,0 +1,53 @@
+<div id="gsmg-hint-weave">
+  <h2>Weaving the two hint phrases</h2>
+  <p class="inputs"><span class="blue"><strong>B</strong> <code>yellowblueprimes</code></span><span class="yellow"><strong>Y</strong> <code>yinyang</code></span></p>
+  <div class="groups" aria-label="DBBI marker, then the next letter from that marker’s phrase"></div>
+  <p class="result">Result <code>yellyowbinluepyrianmegs</code></p>
+</div>
+<style>
+  #gsmg-hint-weave { display: grid; gap: calc(var(--font-size-base) * .7); }
+  #gsmg-hint-weave .inputs, #gsmg-hint-weave .groups { display: flex; flex-wrap: wrap; gap: .45em; }
+  #gsmg-hint-weave .inputs > span { padding: .22em .45em; border-radius: 3px; }
+  #gsmg-hint-weave .blue { background: color-mix(in srgb, var(--blue) 24%, var(--background)); }
+  #gsmg-hint-weave .yellow { background: color-mix(in srgb, var(--yellow) 32%, var(--background)); }
+  #gsmg-hint-weave .groups > table { flex: 1 1 174px; table-layout: fixed; border-spacing: 2px; text-align: center; }
+  #gsmg-hint-weave th, #gsmg-hint-weave td { padding: .18em 0; font-weight: 400; }
+  #gsmg-hint-weave th[scope=row] { width: 3.3em; text-align: left; }
+  #gsmg-hint-weave .result { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6em; }
+  #gsmg-hint-weave strong { font-weight: 500; }
+</style>
+<script>
+  {
+    const root = document.getElementById('gsmg-hint-weave');
+    const mask = 'BBBBYBBBYYBBBBYBBYYBBYB';
+    const sources = { B: 'yellowblueprimes', Y: 'yinyang' };
+    const used = { B: 0, Y: 0 };
+    const letters = Array.from(mask, mark => sources[mark][used[mark]++]);
+    function addCell(row, tag, value, scope) {
+      const node = document.createElement(tag);
+      node.textContent = value;
+      if (scope) node.scope = scope;
+      row.append(node);
+      return node;
+    }
+    const groups = root.querySelector('.groups');
+    for (let start = 0; start < mask.length; start += 8) {
+      const end = Math.min(start + 8, mask.length);
+      const table = document.createElement('table');
+      table.setAttribute('aria-label', `Slots ${start + 1} to ${end}`);
+      const positions = table.createTHead().insertRow();
+      const markers = table.createTBody().insertRow();
+      const output = table.tBodies[0].insertRow();
+      addCell(positions, 'th', 'Slot', 'col');
+      addCell(markers, 'th', 'Marker', 'row');
+      addCell(output, 'th', 'Letter', 'row');
+      for (let i = start; i < end; i++) {
+        const color = mask[i] === 'B' ? 'blue' : 'yellow';
+        addCell(positions, 'th', i + 1, 'col');
+        addCell(markers, 'td', mask[i]).classList.add(color);
+        addCell(output, 'td', letters[i]).classList.add(color);
+      }
+      groups.append(table);
+    }
+  }
+</script>

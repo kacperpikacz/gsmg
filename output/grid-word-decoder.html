@@ -1,0 +1,170 @@
+<section id="grid-word-decoder">
+  <h1>14 × 14 word decoder</h1>
+  <div class="readout tabular-nums" aria-live="polite">
+    <span class="location">Word 01 of 24 · Row 1, column 6</span>
+    <strong class="word">royal</strong>
+    <span class="shift">1509 − 6 → 1503</span>
+    <code class="bits">10111011111</code>
+  </div>
+  <div class="board" role="group" aria-label="Grid with numbered word squares"></div>
+  <div class="legend text-small">
+    <span class="blue-key">Blue: subtract square number</span>
+    <span class="yellow-key">Yellow: add square number</span>
+  </div>
+</section>
+<style>
+  #grid-word-decoder {
+    --blue-mark: color-mix(in srgb, var(--blue, var(--viz-series-1)) 30%, var(--background));
+    --yellow-mark: color-mix(in srgb, var(--yellow, var(--viz-series-2)) 37%, var(--background));
+  }
+  #grid-word-decoder .readout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: calc(var(--font-size-base) * .75);
+    row-gap: calc(var(--font-size-base) * .25);
+    margin-block: calc(var(--font-size-base) * .5);
+  }
+  #grid-word-decoder .location { color: var(--muted-foreground); }
+  #grid-word-decoder .word { font-weight: 500; }
+  #grid-word-decoder .board {
+    display: grid;
+    grid-template-columns: repeat(14, minmax(0, 1fr));
+    grid-template-rows: repeat(14, minmax(0, 1fr));
+    width: min(100%, 490px);
+    min-block-size: 351px;
+    aspect-ratio: 1;
+    gap: 1px;
+    padding: 1px;
+    background: var(--border);
+  }
+  #grid-word-decoder .plain { background: var(--background); }
+  #grid-word-decoder .blocked {
+    background: color-mix(in srgb, var(--foreground) 24%, var(--background));
+  }
+  #grid-word-decoder .star {
+    display: grid;
+    place-items: center;
+    color: var(--muted-foreground);
+  }
+  #grid-word-decoder .word-slot {
+    display: grid;
+    place-items: center;
+    background: var(--secondary);
+  }
+  #grid-word-decoder .blue-slot { --secondary: var(--blue-mark); }
+  #grid-word-decoder .yellow-slot { --secondary: var(--yellow-mark); }
+  #grid-word-decoder .ordinal {
+    position: absolute;
+    pointer-events: none;
+  }
+  #grid-word-decoder .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--font-size-base) * .35) calc(var(--font-size-base));
+    margin-block-start: calc(var(--font-size-base) * .5);
+  }
+  #grid-word-decoder .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: .4em;
+  }
+  #grid-word-decoder .legend span::before {
+    content: "";
+    width: .85em;
+    aspect-ratio: 1;
+  }
+  #grid-word-decoder .blue-key::before { background: var(--blue-mark); }
+  #grid-word-decoder .yellow-key::before { background: var(--yellow-mark); }
+</style>
+<script>
+(() => {
+  const root = document.getElementById("grid-word-decoder");
+  const board = root.querySelector(".board");
+  const rows = [
+    "..##.B..#.##.Y",
+    "##B#..###.B.##",
+    "##.###.B..#..#",
+    ".##.B....###.#",
+    ".B#...##.Y.##.",
+    "#..##.Y.#.Y.##",
+    "#..B##...#.Y..",
+    "B##.......#.Y.",
+    "...##B.#####.B",
+    "##B###Y.##...#",
+    "##.#...Y.##.##",
+    "####..#.B.##..",
+    ".B.###.#.Y.##.",
+    ".#B.##.##.B.##",
+  ];
+  const strip = [
+    ["royal", 1509], ["report", 1463], ["potato", 1350], ["medal", 1106],
+    ["afraid", 36], ["endless", 589], ["meadow", 1101], ["video", 1950],
+    ["poverty", 1352], ["gain", 758], ["unable", 1890], ["burger", 245],
+    ["gaze", 773], ["autumn", 125], ["situate", 1613], ["cave", 294],
+    ["quit", 1406], ["giggle", 783], ["able", 2], ["broom", 230],
+    ["boost", 205], ["roast", 1496], ["violin", 1954], ["vast", 1933],
+  ];
+  const location = root.querySelector(".location");
+  const wordDisplay = root.querySelector(".word");
+  const shiftDisplay = root.querySelector(".shift");
+  const bitsDisplay = root.querySelector(".bits");
+  let wordIndex = 0;
+  let activeTile;
+
+  for (const [zeroBasedSquare, mark] of Array.from(rows.join("")).entries()) {
+    const square = zeroBasedSquare + 1;
+    if (mark === "#" || mark === ".") {
+      const cell = document.createElement("span");
+      cell.className = mark === "#" ? "blocked" : "plain";
+      cell.setAttribute("aria-hidden", "true");
+      if (square === 103) {
+        cell.classList.add("star");
+        cell.textContent = "★";
+      }
+      board.append(cell);
+      continue;
+    }
+
+    const row = Math.floor(zeroBasedSquare / 14) + 1;
+    const column = zeroBasedSquare % 14 + 1;
+    const [word, encoded] = strip[wordIndex];
+    const ordinal = String(++wordIndex).padStart(2, "0");
+    const blue = mark === "B";
+    const color = blue ? "Blue" : "Yellow";
+    const operator = blue ? "−" : "+";
+    const unwrapped = blue ? encoded - square : encoded + square;
+    const decoded = (unwrapped + 2048) % 2048;
+    const bits = decoded.toString(2).padStart(11, "0");
+    const shift = unwrapped === decoded
+      ? encoded + " " + operator + " " + square + " → " + decoded
+      : "(" + encoded + " " + operator + " " + square + ") mod 2048 → " + decoded;
+    const cell = document.createElement("span");
+    cell.className = "word-slot " + (blue ? "blue-slot" : "yellow-slot");
+    const tile = document.createElement("button");
+    tile.type = "button";
+    tile.className = "btn btn-sm viz-tile";
+    const label = document.createElement("span");
+    label.className = "ordinal";
+    label.textContent = ordinal;
+    tile.append(label);
+    tile.setAttribute("aria-label", color + " square, row " + row + ", column " + column + ", word " + ordinal + " " + word);
+    tile.setAttribute("aria-pressed", "false");
+    cell.append(tile);
+    board.append(cell);
+
+    function selectTile() {
+      activeTile?.setAttribute("aria-pressed", "false");
+      activeTile = tile;
+      tile.setAttribute("aria-pressed", "true");
+      location.textContent = "Word " + ordinal + " of 24 · Row " + row + ", column " + column;
+      wordDisplay.textContent = word;
+      shiftDisplay.textContent = shift;
+      bitsDisplay.textContent = bits;
+    }
+
+    tile.addEventListener("click", selectTile);
+    if (wordIndex === 1) selectTile();
+  }
+})();
+</script>

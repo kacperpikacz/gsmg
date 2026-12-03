@@ -1,0 +1,94 @@
+{
+  "status": "unsolved",
+  "rule": "speech-order 23-bit mask selects corresponding primary/secondary blob bytes",
+  "speech_words": [
+    "puzzle",
+    "what",
+    "measure",
+    "control",
+    "right",
+    "key",
+    "above",
+    "just",
+    "help",
+    "build",
+    "tell",
+    "never",
+    "task",
+    "expect",
+    "denial",
+    "human",
+    "time",
+    "three",
+    "actual",
+    "also",
+    "process",
+    "result",
+    "one"
+  ],
+  "mask": "01001110111111011101110",
+  "zero_count": 7,
+  "one_count": 16,
+  "materials": 2080,
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 2080,
+        "decryptions": 24960,
+        "valid_padding": 109,
+        "padding_1": 107,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 0.178,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "secondary": {
+      "counts": {
+        "candidate_materials": 2080,
+        "decryptions": 24960,
+        "valid_padding": 103,
+        "padding_1": 103
+      },
+      "elapsed_seconds": 0.178,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "direct_matches": [],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": []
+}

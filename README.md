@@ -5,7 +5,8 @@ The GSMG puzzle was a public cryptocurrency puzzle challenge built around a
 web pages, hidden messages, cryptography, pop-culture references, and Bitcoin
 key material.
 
-At a high level, the puzzle has two roads.
+Open the [GSMG browser wiki](output/index.html) for the interactive puzzle grid,
+the creator’s message archive, and research on the Architect and SalPhaseIon.
 
 ## Primary Road
 
@@ -52,6 +53,14 @@ At a high level, the puzzle has two roads.
     another GSMG URL.
   - That URL opens the SalPhaseIon / Cosmic Duality page, a secondary branch of
     the puzzle.
+
+## Research records
+
+- [Author-design audit](research/author-design-audit.json)
+- [Original rabbit image comparison](research/original-rabbit-residual.json)
+- [Phase 3.2 and secondary-branch follow-up](research/phase32-followup-results.json)
+- [Architect prime-word tests](research/phase32-prime-words-results.json)
+- [Original-source investigation](output/gsmg-original-investigation-2026-11-22/report.md)
 
 ## Themes
 

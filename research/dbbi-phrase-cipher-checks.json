@@ -1,0 +1,48 @@
+{
+  "source_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "target": "yellowblueprimes",
+  "streams": 18,
+  "raw_routes": 78,
+  "candidate_keys": [
+    "matrixsumlist",
+    "lastwordsbeforearchichoice",
+    "yinyang",
+    "thispassword",
+    "enter",
+    "hashthetext",
+    "theseedisplanted",
+    "followthewhiterabbit",
+    "thematrixhasyou",
+    "dbifhcega"
+  ],
+  "trials": {
+    "Bacon": 3744,
+    "paired base-9 substitution": 18720,
+    "straddling checkerboard": 335974,
+    "vigenere": 2412,
+    "beaufort": 2412,
+    "variant-beaufort": 2412,
+    "Bifid": 14476
+  },
+  "hits": [],
+  "crib_fitted_vigenere": {
+    "start_1based": 16,
+    "end_1based": 31,
+    "ciphertext": "habebeihbeggegeb",
+    "key": "jwqtnihwharpwua",
+    "period": 15,
+    "plaintext": "yellowblueprimes",
+    "round_trip": true,
+    "scope": "Shortest crib-fitted Vigenere period across forward contiguous raw DBBI windows."
+  },
+  "address_checks": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "result": "No candidate private keys were generated."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "result": "No candidate private keys were generated."
+    }
+  }
+}

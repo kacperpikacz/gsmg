@@ -1,0 +1,84 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Ordered answers from yellowblueprimes, matrixsumlist, lastwordsbeforearchichoice; yinyang either omitted as a later checkpoint or appended literally.",
+  "limitations": "Overlaps earlier primitive candidates. Does not establish intended matrix weights, phrase boundaries, cipher, or complete password coverage.",
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "target": {
+    "blob": "U2FsdGVkX1+0Wl49gnWTyiimluu7V3+vl7st0gUt9sWDzNLxDmlPMsDSiuW2a46zgKlIi8aaqY5gpJPPEzW1n9n3/26qs4zstWtPKF8Zs/BTNN4IiEh4qu18mdC0NAv4",
+    "salt_hex": "b45a5e3d827593ca",
+    "ciphertext_bytes": 80,
+    "envelope_sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+  },
+  "tests": {
+    "boundary": {
+      "counts": {
+        "candidate_materials": 968,
+        "decryptions": 3872,
+        "valid_padding": 14,
+        "padding_1": 14
+      },
+      "elapsed_seconds": 0.045,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    },
+    "ordered-composition": {
+      "counts": {
+        "candidate_materials": 286020,
+        "decryptions": 1144080,
+        "valid_padding": 4486,
+        "padding_1": 4464,
+        "padding_2": 21,
+        "padding_3": 1
+      },
+      "elapsed_seconds": 8.541,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    },
+    "sum-indices-and-complements": {
+      "counts": {
+        "candidate_materials": 25976,
+        "decryptions": 103904,
+        "valid_padding": 385,
+        "padding_1": 385
+      },
+      "elapsed_seconds": 0.875,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    }
+  }
+}

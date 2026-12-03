@@ -14,45 +14,18 @@ At that location there is a large question mark. Interacting with the bottom of 
 
 ## Get The Audio
 
-Using Decentraland tooling, inspect the parcel:
-
-```bash
-dcl status -41,-17
-```
-
-The parcel references:
+The parcel at `-41,-17` references this audio file:
 
 ```text
 puzzlepiece.mp3
 QmeRy5MjmEZ2W6J3DwhQfht5HKBKXBFpoGzSkzmjeGKiDK
 ```
 
-Download it from the Decentraland content API:
-
-```bash
-curl https://peer.decentraland.org/content/contents/QmeRy5MjmEZ2W6J3DwhQfht5HKBKXBFpoGzSkzmjeGKiDK > puzzlepiece.mp3
-```
+[Saved puzzle audio](../../research/source-secondary-audio.mp3) · [Decentraland content API](https://peer.decentraland.org/content/contents/QmeRy5MjmEZ2W6J3DwhQfht5HKBKXBFpoGzSkzmjeGKiDK)
 
 ## Decode The Audio
 
 The audio has left and right channels. Invert one channel, combine it with the other, then inspect the spectrogram.
-
-```python
-import numpy as np
-import soundfile as sf
-import matplotlib.pyplot as plt
-
-data, samplerate = sf.read("puzzlepiece.mp3")
-left = data[..., 0]
-right = data[..., 1]
-
-new_right = np.array([(-1 ** i) * x for i, x in enumerate(right)])
-mono = left + new_right
-
-plt.figure(figsize=(15, 5))
-plt.specgram(mono, Fs=samplerate)
-plt.show()
-```
 
 The spectrogram reveals hex-like numbers:
 
@@ -60,14 +33,7 @@ The spectrogram reveals hex-like numbers:
 48 41 53 48 54 48 45 54 45 58 54
 ```
 
-Decode as hex ASCII:
-
-```python
-numbers = ["48", "41", "53", "48", "54", "48", "45", "54", "45", "58", "54"]
-print("".join(chr(int(n, 16)) for n in numbers))
-```
-
-Result:
+Decoding the bytes as ASCII gives:
 
 ```text
 HASHTHETEXT
@@ -81,14 +47,7 @@ Hash all text from the original image, including the Bitcoin address:
 GSMGIO5BTCPUZZLECHALLENGE1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe
 ```
 
-```python
-import hashlib
-
-text = "GSMGIO5BTCPUZZLECHALLENGE1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe"
-print(hashlib.sha256(text.encode()).hexdigest())
-```
-
-Output:
+The SHA-256 digest is:
 
 ```text
 89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32

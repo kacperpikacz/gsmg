@@ -1,0 +1,60 @@
+{
+  "given": "X 2 S H 4 Y 0 Q B 15",
+  "model": {
+    "H": -42,
+    "B": -16,
+    "S": 32
+  },
+  "unconstrained": [
+    "X",
+    "Y",
+    "Q"
+  ],
+  "ascending_rankings": 720,
+  "preserved_btcseed": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 31648,
+      "decryptions": 379776,
+      "valid_padding": 1520,
+      "padding_1": 1516,
+      "padding_2": 4
+    },
+    "elapsed_seconds": 4.943,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": []
+}

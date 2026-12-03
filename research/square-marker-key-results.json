@@ -1,0 +1,30 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test the 16/7 prime groups as an AES key and an IV with one marker entry.\n\nSixteen 16-bit indices fit a 32-byte AES key. Seven such indices leave one\n16-bit entry missing from the IV. This is a hypothesis, not the solved KDF.\n",
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "marker": {
+    "rgb_hex": "FEFEFE",
+    "row": 8,
+    "column": 5,
+    "row_major_position1": 103,
+    "spiral_position1": 164,
+    "url_byte1": 21,
+    "bit_in_byte1": 4
+  },
+  "counts": {
+    "distinct_key_iv_pairs": 323776,
+    "decryptions": 971328
+  },
+  "elapsed_seconds": 3.709,
+  "review_candidates": [],
+  "limitations": [
+    "Bypasses the established OpenSSL password KDF; an explicit alternative hypothesis.",
+    "Only the listed marker values, key orders and IV permutations are tested.",
+    "IV changes affect only the first block; padding matches across IV guesses are correlated."
+  ]
+}

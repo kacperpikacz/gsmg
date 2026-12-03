@@ -1,0 +1,38 @@
+{
+  "hypothesis": "The DBBI page\u2019s forward 84-slot speech-order interleave supplies the first 23 BIP39 words. The missing word goes last.",
+  "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "fresh_test": {
+    "method": "Check the BIP39 checksum for each dictionary word in slot 24, with the first 23 words fixed.",
+    "word_trials": 2048,
+    "checksum_valid": 8,
+    "aes_decryption": "not run",
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "result": null
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "result": null
+      }
+    }
+  },
+  "historical_audit": {
+    "result_file": "research/prime-group-bridge-results.json",
+    "exact_order_label": "parse-84/speech/reverse-groups-False/reverse-mask-False",
+    "position_24_covered": true,
+    "basis": "Exact prefix matched an aligned order in the saved result. The recorded trial count covers every dictionary word in all 24 positions for all listed orders. The recorded address comparison count is 12 per distinct checksum-valid phrase. The loop in scripts/search_square_prime_groups.py compares each generated address to both listed targets.",
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": true,
+        "result": "no match in the saved sweep"
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": true,
+        "result": "no match in the saved sweep"
+      }
+    },
+    "address_comparisons_all_orders": 36984,
+    "scope": "Archived run with empty BIP39 passphrase, three raw interpretations and BIP32 paths m, m/44h/0h/0h/0/0 and m/0h/0/0."
+  }
+}

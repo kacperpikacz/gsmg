@@ -1,0 +1,45 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test hash-round interpretations of the 23/16/7 binary lead.",
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "tests": {
+    "counts": {
+      "candidate_materials": 6432,
+      "decryptions": 154368,
+      "valid_padding": 616,
+      "padding_1": 615,
+      "padding_2": 1
+    },
+    "elapsed_seconds": 1.0,
+    "kdf_modes": [
+      "sha256",
+      "md5",
+      "sha1",
+      "sha512"
+    ],
+    "cipher_bits": [
+      128,
+      192,
+      256
+    ],
+    "password_transforms": [
+      "raw",
+      "sha256-hex"
+    ],
+    "review_candidates": []
+  },
+  "explicit_rounds_of_interest": [
+    7,
+    16,
+    23
+  ],
+  "limitations": [
+    "Hash chaining is inferred from the numbers and prior gates, not explicitly specified.",
+    "Only SHA-256 chains feed the tested OpenSSL KDF and cipher variants."
+  ]
+}

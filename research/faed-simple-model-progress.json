@@ -1,0 +1,64 @@
+{
+  "goal": "solve fead, think out of the box and keep it simple.",
+  "goal_state": "No verified FAED plaintext, wallet match, or encrypted payload match.",
+  "progress_classification": "Independent bounded decoding families were executed and recorded; no verified plaintext.",
+  "confirmed_findings": [
+    "All surjective mappings of the nine source symbols to ternary digits fail to produce a fully printable114-byte message in exact five-symbol groups, in either within-group direction.",
+    "195-symbol near-white completion and seven-row nine-symbol Bifid models produced no verified result.",
+    "All18150 surjective symbol-to-dot/dash/separator assignments were evaluated in both text directions.270 produce permissive Morse parses but zero satisfy standard gaps with A-Z/0-9 tokens. None is coherent English.",
+    "Standard source-order Morbit is structurally impossible: every A-I ciphertext symbol has an interior doubled occurrence, so whichever symbol represents xx yields forbidden xxxx.",
+    "All4354560 injective digit assignments for source-order base9, bijective base9 and decimal whole integers fail full ASCII and the checked gzip/zlib/OpenSSL formats.",
+    "All205140 masks were tested as homophonic binary, ternary and quaternary whole integers:510+18150+186480=205140 assignments, with no full ASCII or checked format.",
+    "FAED has104 prime positions, matching the neighboring binary instruction length.5806080 prime/removal/zeroing base9 numeral trials found no full ASCII output. Four printable prime-XOR strings were nonsentences and failed every tested blob/address validation.",
+    "No consistent14-value pairwise key fits all91 DBBI values under the112 registered relation/traversal/convention models."
+  ],
+  "results": [
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-five-symbol-codes-results.json",
+      "sha256": "279a0a4cd5e678dea2c095302b755d08b060e37a09cde11ec44caf5567f2bb77",
+      "status": "no-accepted-decoding"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-nearwhite-completion-results.json",
+      "sha256": "fde0429794848068b1e20046ac51fc85dc8eff5c3748dcbf5785a3b21ccc1bbd",
+      "status": "no-verified-result"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-seven-row-bifid-results.json",
+      "sha256": "9b7aa8254952c44d18002d3e6b50c44c8fa9d74ba926c27c73fd9e9b20188109",
+      "status": "no-accepted-decoding"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-homophonic-morse-results.json",
+      "sha256": "1c3f96a080366456b46d1353fad0d45c4f57121336fcb748fee5c1dab859adcb",
+      "status": "no-accepted-decoding"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-morbit-exclusion.json",
+      "sha256": "422a273817234f819430a4f1cd8cb31e795e66d9938cc91c6132e1b3f67b8c40",
+      "status": "structurally-impossible-in-source-order"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-all-numeral-alphabets-results.json",
+      "sha256": "343961983d88dcd335e21c1b879b731f8fed9f3e59277c30b636c3efacc2e756",
+      "status": "no-readable-or-parsed-output"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-homophonic-numerals-results.json",
+      "sha256": "247432ccc991e043005c9c10cf5638ff2ef40467cd988d13db071c9becf5fc61",
+      "status": "no-readable-or-parsed-output"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-prime-numeral-channels-results.json",
+      "sha256": "69e9f02eed258b333912b1c8561e25c979dee784e042f783214f602e07478657",
+      "status": "no-verified-result"
+    },
+    {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/dbbi-pairwise14-results.json",
+      "sha256": "d7c0a6f1cc7a0a44b02a74f9434be03e1b2a6d53cf3b8af95dc147dd7a98e96e",
+      "status": "no-consistent-pairwise-key"
+    }
+  ],
+  "next_finite_hypothesis": "Investigate relationships between the source DBBI and FAED blocks; require a complete inverse construction and independent validation.",
+  "completion_evidence_required": "A complete coherent FAED decoding with an exact inverse construction and an independent check against a puzzle payload or known address when applicable."
+}

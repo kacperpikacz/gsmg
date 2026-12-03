@@ -1,0 +1,126 @@
+{
+  "rule": "Match marker number against original unchanged image marker number; remove only equal colors. No realignment or image edits.",
+  "target": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "results": [
+    {
+      "parse_length": 84,
+      "marker_sequence": "BBBBYBBBYYBBBBBBBYYBBYB",
+      "removed_matching_marker_count": 21,
+      "kept_mismatching_markers": [
+        {
+          "marker_number": 15,
+          "decoded_position": 47,
+          "DBBI_color": "B",
+          "image_color": "Y"
+        },
+        {
+          "marker_number": 21,
+          "decoded_position": 73,
+          "DBBI_color": "B",
+          "image_color": "Y"
+        }
+      ],
+      "remaining_letters": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHBEFFCDZCCCGFEGGECDCIFBFFGIGEEAE",
+      "remaining_digits": "4968337981559877575275885886164825663426333765775343962667975515",
+      "remaining_dbbi_characters": "difhccgihaeeihggegebgehhehhfafdhbeffcdbfcccgfeggecdcifbffgigeeae",
+      "remaining_digit_count": 64,
+      "remaining_letter_count": 63,
+      "unpaired_image_markers": [
+        {
+          "marker_number": 24,
+          "color": "Y"
+        }
+      ]
+    },
+    {
+      "parse_length": 83,
+      "marker_sequence": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "removed_matching_marker_count": 20,
+      "kept_mismatching_markers": [
+        {
+          "marker_number": 15,
+          "decoded_position": 47,
+          "DBBI_color": "B",
+          "image_color": "Y"
+        },
+        {
+          "marker_number": 21,
+          "decoded_position": 73,
+          "DBBI_color": "B",
+          "image_color": "Y"
+        },
+        {
+          "marker_number": 23,
+          "decoded_position": 83,
+          "DBBI_color": "Y",
+          "image_color": "B"
+        }
+      ],
+      "remaining_letters": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHBEFFCDZCCCGFEGGECDCIFBFFGIGEEAY",
+      "remaining_digits": "49683379815598775752758858861648256634263337657753439626679755125",
+      "remaining_dbbi_characters": "difhccgihaeeihggegebgehhehhfafdhbeffcdbfcccgfeggecdcifbffgigeeabe",
+      "remaining_digit_count": 65,
+      "remaining_letter_count": 63,
+      "unpaired_image_markers": [
+        {
+          "marker_number": 24,
+          "color": "Y"
+        }
+      ]
+    },
+    {
+      "parse_length": 84,
+      "marker_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "removed_matching_marker_count": 22,
+      "kept_mismatching_markers": [
+        {
+          "marker_number": 21,
+          "decoded_position": 73,
+          "DBBI_color": "B",
+          "image_color": "Y"
+        }
+      ],
+      "remaining_letters": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFBFFGIGEEAE",
+      "remaining_digits": "49683379815598775752758858861648663426333765775343962667975515",
+      "remaining_dbbi_characters": "difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifbffgigeeae",
+      "remaining_digit_count": 62,
+      "remaining_letter_count": 62,
+      "unpaired_image_markers": [
+        {
+          "marker_number": 24,
+          "color": "Y"
+        }
+      ]
+    },
+    {
+      "parse_length": 83,
+      "marker_sequence": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "removed_matching_marker_count": 21,
+      "kept_mismatching_markers": [
+        {
+          "marker_number": 21,
+          "decoded_position": 73,
+          "DBBI_color": "B",
+          "image_color": "Y"
+        },
+        {
+          "marker_number": 23,
+          "decoded_position": 83,
+          "DBBI_color": "Y",
+          "image_color": "B"
+        }
+      ],
+      "remaining_letters": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFBFFGIGEEAY",
+      "remaining_digits": "496833798155987757527588588616486634263337657753439626679755125",
+      "remaining_dbbi_characters": "difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifbffgigeeabe",
+      "remaining_digit_count": 63,
+      "remaining_letter_count": 62,
+      "unpaired_image_markers": [
+        {
+          "marker_number": 24,
+          "color": "Y"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "status": "unsolved",
+  "audit": {
+    "natural_word_count": 334,
+    "bip39_occurrences": 100,
+    "distinct_bip39_words": 67,
+    "selected_words": [
+      {
+        "word": "puzzle",
+        "speech_position1": 19,
+        "occurrences": 2,
+        "index0": 1399,
+        "position1": 1400,
+        "prime0": true,
+        "prime1": false
+      },
+      {
+        "word": "what",
+        "speech_position1": 39,
+        "occurrences": 3,
+        "index0": 1998,
+        "position1": 1999,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "measure",
+        "speech_position1": 65,
+        "occurrences": 1,
+        "index0": 1103,
+        "position1": 1104,
+        "prime0": true,
+        "prime1": false
+      },
+      {
+        "word": "control",
+        "speech_position1": 67,
+        "occurrences": 1,
+        "index0": 379,
+        "position1": 380,
+        "prime0": true,
+        "prime1": false
+      },
+      {
+        "word": "right",
+        "speech_position1": 82,
+        "occurrences": 1,
+        "index0": 1486,
+        "position1": 1487,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "key",
+        "speech_position1": 107,
+        "occurrences": 2,
+        "index0": 976,
+        "position1": 977,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "above",
+        "speech_position1": 122,
+        "occurrences": 1,
+        "index0": 4,
+        "position1": 5,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "just",
+        "speech_position1": 146,
+        "occurrences": 2,
+        "index0": 971,
+        "position1": 972,
+        "prime0": true,
+        "prime1": false
+      },
+      {
+        "word": "help",
+        "speech_position1": 147,
+        "occurrences": 1,
+        "index0": 856,
+        "position1": 857,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "build",
+        "speech_position1": 149,
+        "occurrences": 1,
+        "index0": 238,
+        "position1": 239,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "tell",
+        "speech_position1": 169,
+        "occurrences": 1,
+        "index0": 1782,
+        "position1": 1783,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "never",
+        "speech_position1": 178,
+        "occurrences": 1,
+        "index0": 1192,
+        "position1": 1193,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "task",
+        "speech_position1": 182,
+        "occurrences": 1,
+        "index0": 1776,
+        "position1": 1777,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "expect",
+        "speech_position1": 184,
+        "occurrences": 1,
+        "index0": 642,
+        "position1": 643,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "denial",
+        "speech_position1": 190,
+        "occurrences": 1,
+        "index0": 467,
+        "position1": 468,
+        "prime0": true,
+        "prime1": false
+      },
+      {
+        "word": "human",
+        "speech_position1": 197,
+        "occurrences": 1,
+        "index0": 886,
+        "position1": 887,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "time",
+        "speech_position1": 208,
+        "occurrences": 1,
+        "index0": 1810,
+        "position1": 1811,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "three",
+        "speech_position1": 261,
+        "occurrences": 1,
+        "index0": 1800,
+        "position1": 1801,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "actual",
+        "speech_position1": 273,
+        "occurrences": 1,
+        "index0": 23,
+        "position1": 24,
+        "prime0": true,
+        "prime1": false
+      },
+      {
+        "word": "also",
+        "speech_position1": 278,
+        "occurrences": 1,
+        "index0": 58,
+        "position1": 59,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "process",
+        "speech_position1": 289,
+        "occurrences": 1,
+        "index0": 1372,
+        "position1": 1373,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "result",
+        "speech_position1": 291,
+        "occurrences": 2,
+        "index0": 1470,
+        "position1": 1471,
+        "prime0": false,
+        "prime1": true
+      },
+      {
+        "word": "one",
+        "speech_position1": 331,
+        "occurrences": 1,
+        "index0": 1237,
+        "position1": 1238,
+        "prime0": true,
+        "prime1": false
+      }
+    ],
+    "counts": {
+      "zero_based_prime": 7,
+      "one_based_prime": 16,
+      "union": 23,
+      "overlap": 0
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "tests": {
+    "seven-hash-interleaving": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 20162,
+        "decryptions": 241944,
+        "valid_padding": 947,
+        "padding_1": 941,
+        "padding_2": 6
+      },
+      "elapsed_seconds": 2.813,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    },
+    "sixteen-ordered-steps": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 256,
+        "decryptions": 3072,
+        "valid_padding": 12,
+        "padding_1": 12
+      },
+      "elapsed_seconds": 0.03,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    }
+  },
+  "limitations": [
+    "Natural spacing and first-occurrence order are assumptions.",
+    "All 7! hash interleavings are exhaustive for the seven-word group.",
+    "The sixteen-step family is deterministic and bounded, not every possible cipher."
+  ]
+}

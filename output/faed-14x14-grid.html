@@ -1,0 +1,88 @@
+<section id="faed-14-grid">
+  <style>
+    #faed-14-grid { display: grid; gap: calc(var(--font-size-base) * .75); }
+    #faed-14-grid .board { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); width: 100%; max-width: 420px; gap: 2px; }
+    #faed-14-grid .cell { display: grid; place-items: center; aspect-ratio: 1; min-width: 0; }
+    #faed-14-grid .W { background: color-mix(in srgb, var(--foreground) 5%, var(--background)); }
+    #faed-14-grid .K { background: color-mix(in srgb, var(--foreground) 74%, var(--background)); }
+    #faed-14-grid .X { background: var(--muted); box-shadow: inset 0 0 0 2px var(--muted-foreground); color: var(--foreground); }
+    #faed-14-grid .B { background: color-mix(in srgb, var(--blue) 40%, var(--background)); }
+    #faed-14-grid .Y { background: color-mix(in srgb, var(--yellow) 51%, var(--background)); }
+    #faed-14-grid .missing { background: var(--muted); box-shadow: inset 0 0 0 1px var(--border); }
+    #faed-14-grid .marker { color: var(--foreground); font-weight: 500; }
+    #faed-14-grid .neutral { background: transparent; box-shadow: inset 0 0 0 1px var(--border); }
+    #faed-14-grid .changed { box-shadow: inset 0 0 0 2px var(--foreground); }
+    #faed-14-grid .legend { display: flex; flex-wrap: wrap; column-gap: .8em; row-gap: .35em; }
+    #faed-14-grid .swatch { display: inline-block; vertical-align: middle; inline-size: 1em; block-size: 1em; margin-inline-end: .3em; }
+  </style>
+  <h2>FAED on the 14 × 14 poster grid</h2>
+  <div class="viz-row" role="group" aria-label="Grid data">
+    <button class="btn" type="button" data-view="faed" aria-pressed="true">FAED markers</button>
+    <button class="btn" type="button" data-view="poster" aria-pressed="false">Original poster</button>
+    <button class="btn" type="button" data-view="dbbi" aria-pressed="false">DBBI 16/7</button>
+  </div>
+  <div class="text-small text-muted" data-summary aria-live="polite"></div>
+  <div class="board" role="img" aria-label="14 by 14 grid of FAED marker colors" data-board></div>
+  <div class="legend text-small" aria-label="Cell colors">
+    <span><span class="swatch B" aria-hidden="true"></span>B · Blue</span>
+    <span><span class="swatch Y" aria-hidden="true"></span>Y · Yellow</span>
+    <span><span class="swatch X" aria-hidden="true"></span>× · Off-white cell on poster</span>
+    <span data-unresolved><span class="swatch neutral" aria-hidden="true"></span>Unresolved cell</span>
+  </div>
+  <div class="text-small tabular-nums" data-detail></div>
+</section>
+<script>
+  (() => {
+    const root = document.getElementById("faed-14-grid");
+    const poster = [
+      "WWKKWBWWKWKKWY", "KKBKWWKKKWBWKK", "KKWKKKWBWWKWWK",
+      "WKKWBWWWWKKKWK", "WBKWWWKKWYWKKW", "KWWKKWYWKWYWKK",
+      "KWWBKKWWWKWYWW", "BKKWXWWWWWKWYW", "WWWKKBWKKKKKWB",
+      "KKBKKKYWKKWWWK", "KKWKWWWYWKKWKK", "KKKKWWKWBWKKWW",
+      "WBWKKKWKWYWKKW", "WKBWKKWKKWBWKK"
+    ].join("");
+    const maskCells = [98, 184, 192, 125, 13, 5, 57, 169, 177, 110, 24, 16, 128, 162, 95, 35, 87, 147, 80, 46, 132, 65, 117, 76];
+    const markerAt = new Map(maskCells.map((cell, rank) => [cell, rank + 1]));
+    const residuals = "hheagaeicciieifihcdadfbc";
+    const faedColors = Array.from(residuals, c => "abehi".includes(c) ? "B" : "Y").join("");
+    const dbbiColors = "BBBBYBBBYYBBBBYBBYYBBYB";
+    const boards = {
+      faed: { name: "FAED marker reconstruction", note: "15 blue, 9 yellow · all 24 match the original poster" },
+      poster: { name: "Original poster color grid", note: "15 blue, 9 yellow · black, white, and off-white sampled from the original PNG" },
+      dbbi: { name: "DBBI 16/7 marker positions", note: "16 blue, 7 yellow · marker 21 flips to blue and marker 24 is omitted" }
+    };
+    const board = root.querySelector("[data-board]");
+    const legend = root.querySelector("[data-unresolved]");
+    const detail = root.querySelector("[data-detail]");
+    const colorNames = { B: "blue", Y: "yellow", W: "white", K: "black", X: "off-white", missing: "omitted", neutral: "unresolved" };
+    function render(view) {
+      const active = boards[view];
+      board.setAttribute("aria-label", active.name + ", 14 columns and 14 rows. " + active.note);
+      root.querySelector("[data-summary]").textContent = active.note;
+      legend.hidden = view === "poster";
+      root.querySelectorAll("[data-view]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.view === view)));
+      const cells = document.createDocumentFragment();
+      for (let i = 0; i < poster.length; i++) {
+        const rank = markerAt.get(i);
+        const offWhite = poster[i] === "X";
+        let paint = "neutral";
+        if (view === "poster") paint = poster[i];
+        else if (rank) paint = view === "faed" ? faedColors[rank - 1] : dbbiColors[rank - 1] || "missing";
+        else if (offWhite) paint = "X";
+        const cell = document.createElement("span");
+        const row = Math.floor(i / 14) + 1;
+        const col = i % 14 + 1;
+        cell.className = "cell " + paint + (rank ? " marker" : "") + (rank === 21 || rank === 24 ? " changed" : "");
+        cell.textContent = rank === 21 ? "21" : rank === 24 ? "24" : offWhite ? "×" : rank ? paint : "";
+        cell.dataset.tooltip = "Row " + row + ", column " + col + " · " + (rank ? "marker " + rank + " · " : "") + colorNames[paint];
+        cells.append(cell);
+      }
+      board.replaceChildren(cells);
+      detail.textContent = view === "faed" ? "Marker 21 · row 10, column 7 · FAED symbol 46 yields yellow" :
+        view === "dbbi" ? "Marker 21 · row 10, column 7 · blue · marker 24 omitted" :
+        "Off-white cell · row 8, column 5 · spiral position 164";
+    }
+    root.querySelectorAll("[data-view]").forEach(button => button.addEventListener("click", () => render(button.dataset.view)));
+    render("faed");
+  })();
+</script>

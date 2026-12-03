@@ -1,0 +1,111 @@
+{
+  "parses": [
+    {
+      "slots": 84,
+      "ends": "key",
+      "groups": {
+        "b": [
+          "this",
+          "puzzle",
+          "have",
+          "what",
+          "you",
+          "right",
+          "please",
+          "wise",
+          "end",
+          "build",
+          "like",
+          "task",
+          "human",
+          "code",
+          "carry",
+          "private"
+        ],
+        "be": [
+          "measure",
+          "puzzle",
+          "that",
+          "you",
+          "will",
+          "you",
+          "three"
+        ]
+      },
+      "ordinary_counterexample": [
+        "you",
+        [
+          "i",
+          "i",
+          "h",
+          "e",
+          "c",
+          "f",
+          "f"
+        ]
+      ]
+    },
+    {
+      "slots": 83,
+      "ends": "private",
+      "groups": {
+        "b": [
+          "this",
+          "puzzle",
+          "have",
+          "what",
+          "you",
+          "right",
+          "please",
+          "wise",
+          "end",
+          "build",
+          "like",
+          "task",
+          "human",
+          "code",
+          "carry"
+        ],
+        "be": [
+          "measure",
+          "puzzle",
+          "that",
+          "you",
+          "will",
+          "you",
+          "three",
+          "private"
+        ]
+      },
+      "ordinary_counterexample": [
+        "you",
+        [
+          "i",
+          "i",
+          "h",
+          "e",
+          "c",
+          "f",
+          "f"
+        ]
+      ]
+    }
+  ],
+  "permutations_7": 2520,
+  "counts": {
+    "answer_materials": 7786,
+    "decryptions": 124576
+  },
+  "reviews": [],
+  "direct_aes128": 1024,
+  "raw_reviews": [],
+  "address_matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

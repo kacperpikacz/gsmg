@@ -1,0 +1,226 @@
+{
+  "literal_character_choices": {
+    "speech/000": {
+      "yin": [
+        12,
+        19
+      ],
+      "yang": [],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "speech/001": {
+      "yin": [
+        12,
+        18,
+        19
+      ],
+      "yang": [
+        10
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "speech/010": {
+      "yin": [
+        5,
+        14,
+        21
+      ],
+      "yang": [
+        10
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "speech/011": {
+      "yin": [
+        5,
+        6,
+        18,
+        21
+      ],
+      "yang": [
+        10
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "speech/100": {
+      "yin": [
+        10,
+        14
+      ],
+      "yang": [
+        18
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "speech/101": {
+      "yin": [
+        10,
+        18
+      ],
+      "yang": [
+        18
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "speech/110": {
+      "yin": [
+        5,
+        14
+      ],
+      "yang": [],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "speech/111": {
+      "yin": [
+        5,
+        6,
+        18
+      ],
+      "yang": [
+        18
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/000": {
+      "yin": [
+        12,
+        19
+      ],
+      "yang": [],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/001": {
+      "yin": [
+        12,
+        19
+      ],
+      "yang": [
+        19
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/010": {
+      "yin": [
+        5,
+        12,
+        21
+      ],
+      "yang": [],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/011": {
+      "yin": [
+        5,
+        12,
+        21
+      ],
+      "yang": [],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/100": {
+      "yin": [],
+      "yang": [
+        18
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/101": {
+      "yin": [],
+      "yang": [
+        18,
+        19
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/110": {
+      "yin": [
+        5
+      ],
+      "yang": [],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    },
+    "marker/111": {
+      "yin": [
+        5,
+        21
+      ],
+      "yang": [
+        19
+      ],
+      "yinyang": [],
+      "yingyang": [],
+      "youwon": []
+    }
+  },
+  "distinct_numeric_outputs": 1280,
+  "numeric_hits": {
+    "yin": 3,
+    "yang": 0,
+    "yinyang": 0,
+    "yingyang": 0,
+    "youwon": 0
+  },
+  "yin_examples": {
+    "dryinmxkebatwnfrktdtohw": [
+      "speech/001",
+      1,
+      2,
+      3,
+      3,
+      1,
+      1,
+      1
+    ],
+    "okakpdicfnyinmwypvxvbtw": [
+      "marker/001",
+      1,
+      2,
+      3,
+      3,
+      1,
+      1,
+      0
+    ],
+    "miyinbgadlwglkuwntvtzru": [
+      "marker/001",
+      1,
+      2,
+      3,
+      3,
+      1,
+      1,
+      1
+    ]
+  },
+  "limitation": "The generous literal test can choose any letter in any of the three aligned words independently at every position; a hit needs a separate extraction rule."
+}

@@ -1,0 +1,456 @@
+{
+  "status": "no exact match in tested models",
+  "DBBI": "DBBIBFBHCCBEGBIHABEBEIHBEGGEGEBEBBGEHHEBHHFBABFDHBEFFCDBBFCCCGBFBEEGGECBEDCIBFBFFGIGBEEEABE",
+  "DBBI_sha256": "8012ee6fe4fe8c6511ac30b4efd9e46935172292b6a6d9aef61d131ee017411a",
+  "digits": "4229262833257298125259825775752522758852886212648256634226333726255775325439262667972555125",
+  "target": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "target_length": 24,
+  "target_counts": {
+    "B": 15,
+    "Y": 9
+  },
+  "existing_A1Z26_prime_parses": [
+    {
+      "length": 84,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYB",
+      "counts": {
+        "B": 17,
+        "Y": 6
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEAE",
+      "matching_image_prefix_length": 14,
+      "image_disagreements_1based": [
+        15,
+        21
+      ]
+    },
+    {
+      "length": 83,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEA",
+      "matching_image_prefix_length": 14,
+      "image_disagreements_1based": [
+        15,
+        21,
+        23
+      ]
+    },
+    {
+      "length": 84,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21
+      ]
+    },
+    {
+      "length": 83,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "counts": {
+        "B": 15,
+        "Y": 8
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21,
+        23
+      ]
+    }
+  ],
+  "length_bound": {
+    "24th_prime": 89,
+    "minimum_output_length_one_based": 89,
+    "yellow_tokens_requiring_two_digits": 9,
+    "minimum_input_digits": 98,
+    "actual_input_digits": 91
+  },
+  "zero_restoration_counts": {
+    "89": 0,
+    "90": 0,
+    "91": 0,
+    "92": 0,
+    "93": 0,
+    "94": 0,
+    "95": 0,
+    "96": 0
+  },
+  "alternate_model_trials": [
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "A-I=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 0,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": false,
+      "prime_position_origin": 1,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 0,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 25,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 25,
+      "Y": 2,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 2,
+      "Y": 3,
+      "count": 0
+    },
+    {
+      "mapping": "DBIFHCEGA=1-9",
+      "reverse_source": true,
+      "prime_position_origin": 1,
+      "B": 3,
+      "Y": 2,
+      "count": 0
+    }
+  ],
+  "matches": [],
+  "limitations": [
+    "Tests A1Z26 and listed numeral/color conventions; not all possible ciphers.",
+    "DBIFHCEGA digit order and B=2,Y=3 are exploratory alternatives.",
+    "Zero restoration permits omitted nonprime zero tokens only.",
+    "The original image marker stream is never edited."
+  ]
+}

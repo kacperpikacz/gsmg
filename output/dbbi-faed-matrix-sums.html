@@ -1,0 +1,122 @@
+<section id="dbbi-faed-matrix-sums" aria-labelledby="dbbi-faed-sums-title">
+  <style>
+    #dbbi-faed-matrix-sums { display: grid; gap: calc(var(--font-size-base, 16px) * .75); }
+    #dbbi-faed-matrix-sums .matrix-header { display: grid; gap: .25rem; }
+    #dbbi-faed-matrix-sums .matrix-controls { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: end; }
+    #dbbi-faed-matrix-sums .matrix-row-picker { display: grid; gap: .25rem; }
+    #dbbi-faed-matrix-sums table { width: 100%; margin: 0; }
+    #dbbi-faed-matrix-sums th, #dbbi-faed-matrix-sums td { padding-inline: .2rem; }
+    #dbbi-faed-matrix-sums thead th:not(:first-child),
+    #dbbi-faed-matrix-sums td { text-align: center; }
+    #dbbi-faed-matrix-sums .adjusted td, #dbbi-faed-matrix-sums tfoot td {
+      background: color-mix(in srgb, var(--viz-series-1, var(--blue)) 14%, var(--background));
+    }
+    #dbbi-faed-matrix-sums .extra {
+      background: color-mix(in srgb, var(--viz-series-2, var(--orange)) 15%, var(--background));
+    }
+    #dbbi-faed-matrix-sums .matrix-readout { margin: 0 0 .4rem; }
+  </style>
+  <header class="matrix-header">
+    <h2 id="dbbi-faed-sums-title">DBBI → FAED → column sums</h2>
+    <p class="text-small text-muted">91 rows × 6 matrix cells + 24 prime-row extras = 570 FAED symbols</p>
+  </header>
+  <div class="matrix-controls">
+    <label class="matrix-row-picker" for="matrix-dbbi-row">
+      Raw DBBI position
+      <select class="form-select" id="matrix-dbbi-row">
+        <option value="1">1</option>
+      </select>
+    </label>
+    <output class="matrix-readout tabular-nums" for="matrix-dbbi-row" aria-live="polite">
+      DBBI <code data-letter>d</code> = <span data-key>3</span> · FAED <span data-range>1–6</span> · Row sum <span data-sum>15</span>
+    </output>
+  </div>
+  <table class="table table-sm tabular-nums" aria-label="Selected FAED row and totals across all 91 rows">
+    <thead>
+      <tr><th scope="col">Matrix column</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col" class="extra">Extra</th></tr>
+    </thead>
+    <tbody>
+      <tr data-symbols><th scope="row">Raw FAED</th><td>f</td><td>a</td><td>e</td><td>d</td><td>g</td><td>g</td><td class="extra">—</td></tr>
+      <tr data-values><th scope="row">a = 0 … i = 8</th><td>5</td><td>0</td><td>4</td><td>3</td><td>6</td><td>6</td><td class="extra">—</td></tr>
+      <tr data-adjusted class="adjusted"><th scope="row">After subtracting DBBI (mod 9)</th><td>2</td><td>6</td><td>1</td><td>0</td><td>3</td><td>3</td><td>—</td></tr>
+    </tbody>
+    <tfoot>
+      <tr data-totals><th scope="row">Sum of all 91 rows</th><td>374</td><td>368</td><td>359</td><td>356</td><td>340</td><td>404</td><td>—</td></tr>
+    </tfoot>
+  </table>
+  <p class="text-small text-muted">The seventh character appears only at prime DBBI positions. The six column sums use the first six characters of each row.</p>
+  <script>
+    (() => {
+      const root = document.getElementById('dbbi-faed-matrix-sums');
+      const picker = root.querySelector('#matrix-dbbi-row');
+      const dbbi = 'dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe';
+      const faed = 'faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic';
+      const value = letter => letter.charCodeAt(0) - 97;
+      function isPrime(position) {
+        if (position < 2) return false;
+        for (let factor = 2; factor * factor <= position; factor++) {
+          if (position % factor === 0) return false;
+        }
+        return true;
+      }
+
+      let offset = 0;
+      const rows = Array.from(dbbi, (letter, index) => {
+        const prime = isPrime(index + 1);
+        const start = offset + 1;
+        offset += prime ? 7 : 6;
+        const symbols = Array.from(faed.slice(start - 1, offset));
+        const digits = symbols.map(value);
+        const key = value(letter);
+        const adjusted = digits.slice(0, 6).map(digit => (digit - key + 9) % 9);
+        const sum = adjusted.reduce((total, digit) => total + digit, 0);
+        return {letter, key, prime, start, end: offset, symbols, digits, adjusted, sum};
+      });
+
+      const totals = rows[0].adjusted.map((_, column) =>
+        rows.reduce((total, row) => total + row.adjusted[column], 0));
+      const fields = Object.fromEntries(['letter', 'key', 'range', 'sum'].map(name =>
+        [name, root.querySelector('[data-' + name + ']')]));
+      const cells = Object.fromEntries(['symbols', 'values', 'adjusted', 'totals'].map(name =>
+        [name, root.querySelectorAll('[data-' + name + '] td')]));
+
+      function writeCells(name, values) {
+        cells[name].forEach((cell, index) => {
+          cell.textContent = values[index] ?? '—';
+        });
+      }
+
+      function select(position) {
+        const row = rows[position - 1];
+        picker.value = String(position);
+        fields.letter.textContent = row.letter;
+        fields.key.textContent = row.key;
+        fields.range.textContent = row.start + '–' + row.end;
+        fields.sum.textContent = row.sum;
+        writeCells('symbols', row.symbols);
+        writeCells('values', row.digits);
+        writeCells('adjusted', row.adjusted);
+      }
+
+      rows.slice(1).forEach(({prime}, index) => {
+        const position = index + 2;
+        const option = document.createElement('option');
+        option.value = String(position);
+        option.textContent = prime ? position + ' · prime' : position;
+        picker.append(option);
+      });
+      picker.addEventListener('change', () => {
+        const position = Number(picker.value);
+        select(position);
+        window.openai?.setWidgetState?.({modelContent: {dbbiPosition: position}})?.catch(() => {});
+      });
+      function restore(state) {
+        const position = state?.modelContent?.dbbiPosition ?? state?.dbbiPosition;
+        select(Number.isInteger(position) && position >= 1 && position <= rows.length ? position : 1);
+      }
+      window.addEventListener('openai:set_globals', event => restore(event.detail?.globals?.widgetState));
+      writeCells('totals', totals);
+      restore(window.openai?.widgetState);
+    })();
+  </script>
+</section>

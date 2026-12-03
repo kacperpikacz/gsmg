@@ -1,0 +1,25 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test 16-word SHA-256 keys with seven-word hash/intertwined IVs.",
+  "group_order_pairs": 50,
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "counts": {
+    "distinct_key_iv_pairs": 719075,
+    "decryptions": 2157225,
+    "valid_padding": 1470,
+    "padding_1": 1455,
+    "padding_2": 15
+  },
+  "elapsed_seconds": 8.696,
+  "review_candidates": [],
+  "limitations": [
+    "Direct key/IV use bypasses the established OpenSSL password derivation.",
+    "The seven-word permutation set uses the source-order sixteen-word group.",
+    "Valid padding alone is rejected."
+  ]
+}

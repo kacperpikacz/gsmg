@@ -1,0 +1,81 @@
+{
+  "origins": 2048,
+  "natural": {
+    "normal_origin": [
+      7,
+      16,
+      0
+    ],
+    "exact_offsets": [
+      0,
+      558,
+      629,
+      829,
+      1067,
+      1418
+    ],
+    "reversed_split": 3,
+    "union23": 159,
+    "split_with_at_least_this_imbalance": 8
+  },
+  "historical": {
+    "normal_origin": [
+      7,
+      16,
+      0
+    ],
+    "exact_offsets": [
+      0,
+      1317
+    ],
+    "reversed_split": 1,
+    "union23": 131,
+    "split_with_at_least_this_imbalance": 5
+  },
+  "film": {
+    "normal_origin": [
+      5,
+      7,
+      0
+    ],
+    "exact_offsets": [],
+    "reversed_split": 0,
+    "union23": 0,
+    "split_with_at_least_this_imbalance": 0
+  },
+  "exact_in_both_transcriptions": [
+    0
+  ],
+  "removed_dictionary_words": [
+    "man",
+    "note",
+    "wise"
+  ],
+  "removed_selected_by_offset": {
+    "0": [],
+    "558": [
+      "man"
+    ],
+    "629": [
+      "wise"
+    ],
+    "829": [
+      "man"
+    ],
+    "1067": [
+      "man",
+      "wise"
+    ],
+    "1418": [
+      "man"
+    ]
+  },
+  "film_at_joint_offsets": {
+    "0": [
+      5,
+      7,
+      0
+    ]
+  },
+  "control": "Rotate all 2048 dictionary labels by one common offset. Text and relative dictionary spacing are fixed. Counts are reference frequencies, not discovery probabilities."
+}

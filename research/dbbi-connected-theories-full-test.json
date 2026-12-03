@@ -1,0 +1,69 @@
+{
+  "status": "all proposed roles tested within documented bounded families; no verified solution",
+  "verified_anchor_chain": {
+    "DBBI_sum_A0": 331,
+    "word331_one_based": "one",
+    "word331_zero_based": "ciao",
+    "distinct_bip39_word67": "one",
+    "prime_word_position67": 331,
+    "word_at_prime_word_position67": "one",
+    "suffix_BIP39_word24": "one"
+  },
+  "ordered_word_tests": {
+    "base_interleavings": 16,
+    "one_anchored_orders": 46,
+    "checksum_valid_candidates": 376,
+    "wallet_passphrases": [
+      "",
+      "one",
+      "331",
+      "67"
+    ],
+    "address_comparisons": 24588,
+    "address_matches": []
+  },
+  "extra_one_tests": {
+    "checksum_valid_insertions": 8,
+    "valid_insertions_at21": [],
+    "valid_insertions_at24": []
+  },
+  "suffix_tests": {
+    "image_reading_orders": 28,
+    "index_convention_trials": 448,
+    "checksum_valid_events": 2
+  },
+  "FAED_tests": {
+    "Bifid_period_checks": 8550,
+    "distinct_numeric_streams": 992,
+    "distinct_byte_outputs": 79048,
+    "reviews": 0
+  },
+  "evidence_files": {
+    "integrated-dbbi-architect-theories.json": {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/integrated-dbbi-architect-theories.json",
+      "sha256": "1fbcd4de49469fa3a4c7d577ad24129657f836c43da45380f740a4d8cbc3af96",
+      "status": "unsolved"
+    },
+    "prime-group-bridge-recheck.json": {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/prime-group-bridge-recheck.json",
+      "sha256": "81947280e4af71162d531601161102897bf5b23126df8811b959f9f4a3632d23",
+      "status": "unsolved"
+    },
+    "faed-architect-marker-order-results.json": {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/faed-architect-marker-order-results.json",
+      "sha256": "eb5adffb3a3f460a44236214aaf17914ce8c4246208ef1b66d35fd7cf2e97a24",
+      "status": "no-accepted-decoding"
+    },
+    "corrected-marker-grid-tests.json": {
+      "file": "/Users/kacperpikacz/Developer/Websites/gsmg/research/corrected-marker-grid-tests.json",
+      "sha256": "873ad628fad5148a66f8867d693a8385472b4237cc3edd99985ef1208fe29a4c",
+      "status": "Both hypothetical edits match the color mask; they produce different binary messages."
+    }
+  },
+  "limits": [
+    "Includes only named interleavings, one anchors, image routes, index conventions, passphrases and cipher families.",
+    "No exhaustive 23! or 24! word permutation claim.",
+    "The anchor chain is an exact relationship, not multiple independent probabilities.",
+    "Unmatched marker24 and nonprime DBBI content remain unresolved."
+  ]
+}

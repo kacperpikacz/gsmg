@@ -1,0 +1,112 @@
+{
+  "witnesses": [
+    {
+      "mapping": "aefchbgdi",
+      "embedding_count": 4022526580044595200000,
+      "forced_symbols": 32,
+      "ordinal42_bounds1": [
+        270,
+        272
+      ],
+      "max_prime_anchors": 3
+    },
+    {
+      "mapping": "cefahbgdi",
+      "embedding_count": 4833902865961451520000,
+      "forced_symbols": 32,
+      "ordinal42_bounds1": [
+        270,
+        272
+      ],
+      "max_prime_anchors": 3
+    },
+    {
+      "mapping": "dfbcgeahi",
+      "embedding_count": 4777337126544998400,
+      "forced_symbols": 43,
+      "ordinal42_bounds1": [
+        252,
+        252
+      ],
+      "max_prime_anchors": 2
+    },
+    {
+      "mapping": "hbafgcedi",
+      "embedding_count": 71442318753792000,
+      "forced_symbols": 47,
+      "ordinal42_bounds1": [
+        203,
+        203
+      ],
+      "max_prime_anchors": 6
+    },
+    {
+      "mapping": "hbfagcedi",
+      "embedding_count": 4251770530100674560,
+      "forced_symbols": 41,
+      "ordinal42_bounds1": [
+        179,
+        203
+      ],
+      "max_prime_anchors": 10
+    }
+  ],
+  "prime_capacity": {
+    "forward": {
+      "deficit": 4,
+      "group": "b",
+      "need": 25,
+      "available": 21
+    },
+    "reverse": {
+      "deficit": 13,
+      "group": "b",
+      "need": 25,
+      "available": 12
+    }
+  },
+  "oracle": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 40,
+      "decryptions": 480,
+      "valid_padding": 4,
+      "padding_1": 4
+    },
+    "elapsed_seconds": 0.014,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "direct_hits": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ]
+}

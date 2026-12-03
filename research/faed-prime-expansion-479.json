@@ -1,0 +1,215 @@
+{
+  "total_length": 570,
+  "base_lengths_by_origin": {
+    "0": [
+      479
+    ],
+    "1": []
+  },
+  "one_based_totals_at_478_479": [
+    569,
+    571
+  ],
+  "extra_symbols": 91,
+  "yellow_sum": 479,
+  "masks_with_nine_yellows": 1307504,
+  "masks_with_same_sum": 3040,
+  "privatekey_offset0": 479,
+  "prefix_subsequence_lengths": {
+    "False/False": 54,
+    "False/True": 59,
+    "True/False": 53,
+    "True/True": 60
+  },
+  "models": {
+    "False/False": {
+      "either_side_matches": 20,
+      "allowed_single_symbol_map": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": "",
+        "e": "",
+        "f": "",
+        "g": "",
+        "h": "",
+        "i": ""
+      },
+      "contradictory_ordered_pairs": {
+        "ed": "bd",
+        "gg": "bf",
+        "cb": "bi",
+        "dg": "ch",
+        "bg": "cgh",
+        "hg": "efg",
+        "eh": "bef",
+        "ga": "abg",
+        "ae": "eg",
+        "cg": "bef",
+        "be": "be",
+        "gd": "bg",
+        "bh": "ce",
+        "he": "cdef",
+        "ce": "fh",
+        "ge": "ab",
+        "ic": "ch",
+        "cd": "be",
+        "hb": "bc",
+        "bi": "def"
+      }
+    },
+    "False/True": {
+      "either_side_matches": 20,
+      "allowed_single_symbol_map": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": "",
+        "e": "",
+        "f": "",
+        "g": "",
+        "h": "",
+        "i": ""
+      },
+      "contradictory_ordered_pairs": {
+        "ed": "ae",
+        "gg": "ab",
+        "cb": "be",
+        "bg": "bci",
+        "hg": "ef",
+        "eh": "bfg",
+        "ga": "cfh",
+        "ae": "be",
+        "cg": "bfh",
+        "be": "bce",
+        "ee": "eh",
+        "gd": "dei",
+        "bh": "eg",
+        "ce": "de",
+        "ge": "fg",
+        "ic": "be",
+        "cd": "hi",
+        "hb": "gh",
+        "bi": "bhi"
+      }
+    },
+    "True/False": {
+      "either_side_matches": 22,
+      "allowed_single_symbol_map": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": "",
+        "e": "",
+        "f": "",
+        "g": "",
+        "h": "",
+        "i": ""
+      },
+      "contradictory_ordered_pairs": {
+        "ia": "ei",
+        "ii": "bch",
+        "hh": "ah",
+        "bg": "cf",
+        "de": "cei",
+        "ag": "beg",
+        "ig": "be",
+        "gg": "def",
+        "ge": "bce",
+        "df": "eh",
+        "ie": "bfg",
+        "gh": "bgh",
+        "cf": "bi",
+        "ce": "beh",
+        "da": "bg",
+        "gd": "bg",
+        "ga": "ef",
+        "gc": "ce",
+        "fe": "be",
+        "eh": "ei"
+      }
+    },
+    "True/True": {
+      "either_side_matches": 15,
+      "allowed_single_symbol_map": {
+        "a": "",
+        "b": "",
+        "c": "",
+        "d": "",
+        "e": "",
+        "f": "",
+        "g": "",
+        "h": "",
+        "i": ""
+      },
+      "contradictory_ordered_pairs": {
+        "hi": "be",
+        "ih": "bc",
+        "ia": "eh",
+        "ib": "ae",
+        "ii": "bi",
+        "hh": "fg",
+        "bg": "bi",
+        "de": "bgi",
+        "hc": "df",
+        "ag": "efi",
+        "gg": "beh",
+        "ge": "bce",
+        "df": "eg",
+        "ie": "ceg",
+        "gh": "bf",
+        "cf": "cgh",
+        "ce": "bce",
+        "da": "fh",
+        "ga": "ef",
+        "gc": "beh",
+        "fi": "ae",
+        "eh": "cg"
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 63,
+      "decryptions": 756,
+      "valid_padding": 7,
+      "padding_1": 7
+    },
+    "elapsed_seconds": 0.015,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": []
+}

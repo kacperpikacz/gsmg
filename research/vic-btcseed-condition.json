@@ -1,0 +1,76 @@
+{
+  "derived_key": "DBIFHCEGA",
+  "first_source_positions": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9,
+    12,
+    13,
+    17
+  ],
+  "unused_after_markers_cribs_and_first_occurrences": "ciheegebgehhehhfafdhffcdbfcccgfeggecdcifffgigeeae",
+  "seven_bit_ascii_test": {
+    "routes": 16,
+    "cases": 2,
+    "minimum_wrong_bits": 11
+  },
+  "source_positions_for_VIC": [
+    1,
+    4,
+    21
+  ],
+  "source_positions_for_YOUWON": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "conditional_results": {
+    "markers": {
+      "free": 61,
+      "fraction": "185207349440/901107283675599",
+      "reference_frequency": 0.000205533073358971,
+      "possible_keys": [
+        "DBIFGCEHA",
+        "DBIFHCEGA",
+        "EBIFGCDHA",
+        "EBIFHCDGA"
+      ]
+    },
+    "markers+VIC": {
+      "free": 58,
+      "fraction": "184640/18201183",
+      "reference_frequency": 0.010144395559343588,
+      "possible_keys": [
+        "DBIFGCEHA",
+        "DBIFHCEGA"
+      ]
+    },
+    "markers+YOUWON": {
+      "free": 57,
+      "fraction": "54714222931/282778192585350",
+      "reference_frequency": 0.00019348812732256852,
+      "possible_keys": [
+        "DBIFGCEHA",
+        "DBIFHCEGA",
+        "EBIFGCDHA",
+        "EBIFHCDGA"
+      ]
+    },
+    "markers+both": {
+      "free": 54,
+      "fraction": "563979106/50254497657",
+      "reference_frequency": 0.01122246032284123,
+      "possible_keys": [
+        "DBIFGCEHA",
+        "DBIFHCEGA"
+      ]
+    }
+  },
+  "scope": "Uniform shuffles of the unfixed short-block positions preserving their exact letter counts. Long-block bytes and standard square-tail convention held fixed. Retrospective comparison."
+}

@@ -1,0 +1,112 @@
+{
+  "status": "unsolved",
+  "rule": {
+    "seven_values": "zero-based BIP39 indices (prime)",
+    "seven_serialization": "7x11 matrix read by columns then reversed",
+    "sixteen_values": "one-based BIP39 positions (prime), rowwise",
+    "operation": "repeat 77-bit key to 176 bits and XOR"
+  },
+  "seven": [
+    "puzzle",
+    "measure",
+    "control",
+    "just",
+    "denial",
+    "actual",
+    "one"
+  ],
+  "sixteen": [
+    "what",
+    "right",
+    "key",
+    "above",
+    "help",
+    "build",
+    "tell",
+    "never",
+    "task",
+    "expect",
+    "human",
+    "time",
+    "three",
+    "also",
+    "process",
+    "result"
+  ],
+  "intertwined_bits": "11000010001000101110000011011111101101000010101110111000110001111111101111111",
+  "reversed_password_bits": "11111110111111110001100011101110101000010110111111011000001110100010001000011",
+  "cipher_bits": "11111001111101110011110111101000100000000101011010110010001110111111011110111100101010011101111000101010000011011011101111110001001111100001001000001110111010101110110110111111",
+  "plaintext_bits": "00000111000010000010010100000110001000010011100101101010000000011101010110100011010111100010011011101101011110001011000010001111111111111100001100011110000101010101001001111001",
+  "decoded_indices0": [
+    56,
+    521,
+    524,
+    531,
+    1205,
+    7,
+    692,
+    862,
+    311,
+    862,
+    353,
+    255,
+    2017,
+    1144,
+    682,
+    633
+  ],
+  "decoded_words": [
+    "alpha",
+    "donkey",
+    "dose",
+    "draw",
+    "note",
+    "abstract",
+    "final",
+    "hint",
+    "cheap",
+    "hint",
+    "club",
+    "cable",
+    "wire",
+    "monitor",
+    "fetch",
+    "execute"
+  ],
+  "raw_hex": "0708250621396a01d5a35e26ed78b08fffc31e155279",
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 12,
+        "decryptions": 144,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "matches": [],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": []
+}

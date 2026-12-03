@@ -1,0 +1,865 @@
+{
+  "target": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "source_order_mask": "YBYYBBBYBBBBBBYBBBYBBBY",
+  "source_order_words": [
+    "puzzle",
+    "what",
+    "measure",
+    "control",
+    "right",
+    "key",
+    "above",
+    "just",
+    "help",
+    "build",
+    "tell",
+    "never",
+    "task",
+    "expect",
+    "denial",
+    "human",
+    "time",
+    "three",
+    "actual",
+    "also",
+    "process",
+    "result",
+    "one"
+  ],
+  "seven_positions": {
+    "puzzle": [
+      19,
+      103
+    ],
+    "measure": [
+      65
+    ],
+    "control": [
+      67
+    ],
+    "just": [
+      146,
+      153
+    ],
+    "denial": [
+      190
+    ],
+    "actual": [
+      273
+    ],
+    "one": [
+      331
+    ]
+  },
+  "sixteen_positions": {
+    "what": [
+      39,
+      118,
+      133
+    ],
+    "right": [
+      82
+    ],
+    "key": [
+      107,
+      275
+    ],
+    "above": [
+      122
+    ],
+    "help": [
+      147
+    ],
+    "build": [
+      149
+    ],
+    "tell": [
+      169
+    ],
+    "never": [
+      178
+    ],
+    "task": [
+      182
+    ],
+    "expect": [
+      184
+    ],
+    "human": [
+      197
+    ],
+    "time": [
+      208
+    ],
+    "three": [
+      261
+    ],
+    "also": [
+      278
+    ],
+    "process": [
+      289
+    ],
+    "result": [
+      291,
+      313
+    ]
+  },
+  "tested_readings": [
+    {
+      "rule": "speech-order/reverse-False",
+      "mask": "YBYYBBBYBBBBBBYBBBYBBBY"
+    },
+    {
+      "rule": "speech-order/reverse-True",
+      "mask": "YBBBYBBBYBBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "dictionary-order/reverse-False",
+      "mask": "BYBBYYBBBYBYBYBYBBBBBBB"
+    },
+    {
+      "rule": "dictionary-order/reverse-True",
+      "mask": "BBBBBBBYBYBYBYBBBYYBBYB"
+    },
+    {
+      "rule": "zero-then-one/reverse-False",
+      "mask": "YYYYYYYBBBBBBBBBBBBBBBB"
+    },
+    {
+      "rule": "zero-then-one/reverse-True",
+      "mask": "BBBBBBBBBBBBBBBBYYYYYYY"
+    },
+    {
+      "rule": "one-then-zero/reverse-False",
+      "mask": "BBBBBBBBBBBBBBBBYYYYYYY"
+    },
+    {
+      "rule": "one-then-zero/reverse-True",
+      "mask": "YYYYYYYBBBBBBBBBBBBBBBB"
+    },
+    {
+      "rule": "rotate-0/columns/reverse-False",
+      "mask": "YBBBYYBYYBBBBBBBYBBBBBY"
+    },
+    {
+      "rule": "rotate-0/columns/reverse-True",
+      "mask": "YBBBBBYBBBBBBBYYBYYBBBY"
+    },
+    {
+      "rule": "rotate-0/snake/reverse-False",
+      "mask": "YBBYYBBYBBBBYBBBBBYBBYB"
+    },
+    {
+      "rule": "rotate-0/snake/reverse-True",
+      "mask": "BYBBYBBBBBYBBBBYBBYYBBY"
+    },
+    {
+      "rule": "rotate-0/spiral/reverse-False",
+      "mask": "YBBBYBBYYYBYBBBBBBBBBYB"
+    },
+    {
+      "rule": "rotate-0/spiral/reverse-True",
+      "mask": "BYBBBBBBBBBYBYYYBBYBBBY"
+    },
+    {
+      "rule": "rotate-0/mirror/rows/reverse-False",
+      "mask": "BYBYYBBYBBBBYBBBBBBBYYB"
+    },
+    {
+      "rule": "rotate-0/mirror/rows/reverse-True",
+      "mask": "BYYBBBBBBBYBBBBYBBYYBYB"
+    },
+    {
+      "rule": "rotate-0/mirror/columns/reverse-False",
+      "mask": "BBYYBBBBYBBBBBYBBYBYYBB"
+    },
+    {
+      "rule": "rotate-0/mirror/columns/reverse-True",
+      "mask": "BBYYBYBBYBBBBBYBBBBYYBB"
+    },
+    {
+      "rule": "rotate-0/mirror/snake/reverse-False",
+      "mask": "BYYYBBBYBBBBBBYBBBBBYBY"
+    },
+    {
+      "rule": "rotate-0/mirror/snake/reverse-True",
+      "mask": "YBYBBBBBYBBBBBBYBBBYYYB"
+    },
+    {
+      "rule": "rotate-0/mirror/spiral/reverse-False",
+      "mask": "BBYBBBYYYBBBBBYBYBBBYBB"
+    },
+    {
+      "rule": "rotate-0/mirror/spiral/reverse-True",
+      "mask": "BBYBBBYBYBBBBBYYYBBBYBB"
+    },
+    {
+      "rule": "rotate-90/rows/reverse-False",
+      "mask": "BBBYYBYYBBYBBBBBYBBBBYB"
+    },
+    {
+      "rule": "rotate-90/rows/reverse-True",
+      "mask": "BYBBBBYBBBBBYBBYYBYYBBB"
+    },
+    {
+      "rule": "rotate-90/columns/reverse-False",
+      "mask": "BYYBBBBBBBBYBBYBBBBYYYB"
+    },
+    {
+      "rule": "rotate-90/columns/reverse-True",
+      "mask": "BYYYBBBBYBBYBBBBBBBBYYB"
+    },
+    {
+      "rule": "rotate-90/snake/reverse-False",
+      "mask": "BBBYYYBYBBYBBBBBYBBBBBY"
+    },
+    {
+      "rule": "rotate-90/snake/reverse-True",
+      "mask": "YBBBBBYBBBBBYBBYBYYYBBB"
+    },
+    {
+      "rule": "rotate-90/spiral/reverse-False",
+      "mask": "BYBBYYBBYBBBBBYBYBBBYBB"
+    },
+    {
+      "rule": "rotate-90/spiral/reverse-True",
+      "mask": "BBYBBBYBYBBBBBYBBYYBBYB"
+    },
+    {
+      "rule": "rotate-90/mirror/snake/reverse-False",
+      "mask": "YBBBYBYYYBBBBBBBYBBBBYB"
+    },
+    {
+      "rule": "rotate-90/mirror/snake/reverse-True",
+      "mask": "BYBBBBYBBBBBBBYYYBYBBBY"
+    },
+    {
+      "rule": "rotate-90/mirror/spiral/reverse-False",
+      "mask": "YBBYBBBYYBYBBBBBYBBBYBB"
+    },
+    {
+      "rule": "rotate-90/mirror/spiral/reverse-True",
+      "mask": "BBYBBBYBBBBBYBYYBBBYBBY"
+    },
+    {
+      "rule": "rotate-180/rows/reverse-False",
+      "mask": "YBBBBYBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "rotate-180/rows/reverse-True",
+      "mask": "YYBYBBBBYBBBBYBBBYBBBBY"
+    },
+    {
+      "rule": "rotate-180/columns/reverse-False",
+      "mask": "YBBBBBYBBYBBBBBBYYBYBBY"
+    },
+    {
+      "rule": "rotate-180/columns/reverse-True",
+      "mask": "YBBYBYYBBBBBBYBBYBBBBBY"
+    },
+    {
+      "rule": "rotate-180/snake/reverse-False",
+      "mask": "YBYBBBBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "rotate-180/snake/reverse-True",
+      "mask": "YYBYBBBBYBBBBYBBBBBBYBY"
+    },
+    {
+      "rule": "rotate-180/spiral/reverse-False",
+      "mask": "YBBYYBBBBBBYBYBYBBBBYBB"
+    },
+    {
+      "rule": "rotate-180/spiral/reverse-True",
+      "mask": "BBYBBBBYBYBYBBBBBBYYBBY"
+    },
+    {
+      "rule": "rotate-180/mirror/snake/reverse-False",
+      "mask": "BYBBBYBBBBBYBBYBBBBYYYB"
+    },
+    {
+      "rule": "rotate-180/mirror/snake/reverse-True",
+      "mask": "BYYYBBBBYBBYBBBBBYBBBYB"
+    },
+    {
+      "rule": "rotate-180/mirror/spiral/reverse-False",
+      "mask": "BBBYYBBYYBYYBBBBBBBBBYB"
+    },
+    {
+      "rule": "rotate-180/mirror/spiral/reverse-True",
+      "mask": "BYBBBBBBBBBYYBYYBBYYBBB"
+    },
+    {
+      "rule": "rotate-270/snake/reverse-False",
+      "mask": "BBYBBBYBBYBBBBBBYYBYBBY"
+    },
+    {
+      "rule": "rotate-270/snake/reverse-True",
+      "mask": "YBBYBYYBBBBBBYBBYBBBYBB"
+    },
+    {
+      "rule": "rotate-270/spiral/reverse-False",
+      "mask": "BYYBBBYBBYYBYBBBBBBBBYB"
+    },
+    {
+      "rule": "rotate-270/spiral/reverse-True",
+      "mask": "BYBBBBBBBBYBYYBBYBBBYYB"
+    },
+    {
+      "rule": "rotate-270/mirror/snake/reverse-False",
+      "mask": "YBBYBBBBYBBBBBYBBYBYYBB"
+    },
+    {
+      "rule": "rotate-270/mirror/snake/reverse-True",
+      "mask": "BBYYBYBBYBBBBBYBBBBYBBY"
+    },
+    {
+      "rule": "rotate-270/mirror/spiral/reverse-False",
+      "mask": "YBBBYYBBBBBYBYYBBBBBBYB"
+    },
+    {
+      "rule": "rotate-270/mirror/spiral/reverse-True",
+      "mask": "BYBBBBBBYYBYBBBBBYYBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/rows/first",
+      "mask": "YBYYBBBYBBBBBBYBBBYBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/rows/last",
+      "mask": "YYBYBBBBYBBBBYBBBYBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/columns/first",
+      "mask": "BBBYBBYBYYYBBBBYBBYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/columns/last",
+      "mask": "BBBYBYYYBBBBYBBBYBBBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/snake/first",
+      "mask": "YBYYBBBYBBBBBYBBBBBYBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/snake/last",
+      "mask": "YYBYBBBBYBBBYBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/spiral/first",
+      "mask": "BBYBBBYYBBBBBYYBBBYBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/spiral/last",
+      "mask": "BBYBBBBBBBYYYBBYYBBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/rows/first",
+      "mask": "YBYYBBBYBBBBBYBBBBBYBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/rows/last",
+      "mask": "YYBYBBBBYBBBYBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/columns/first",
+      "mask": "BYBBBBYBBBYBBBBYYBYYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/columns/last",
+      "mask": "BBBBYBBYBBBBYYBYBYYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/snake/first",
+      "mask": "YBYYBBBYBBBBBBYBBBYBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/snake/last",
+      "mask": "YYBYBBBBYBBBBYBBBYBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/spiral/first",
+      "mask": "BYBBYBBYBBBBYBBBBYYBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-0/mirror/spiral/last",
+      "mask": "BYBBBBBBYBBBBYYYBBBYYBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/rows/first",
+      "mask": "BBBBYYBYBYYBBBBYBBYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/rows/last",
+      "mask": "BBBYYBYYBBBBYBBBYBBBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/columns/first",
+      "mask": "YBBYBBBBBBYBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/columns/last",
+      "mask": "YBBYBBBBBYBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/snake/first",
+      "mask": "BBBBYBYYBYYBBBBYBBYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/snake/last",
+      "mask": "BBBYYBYYBBBBYBBBYBBBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/spiral/first",
+      "mask": "YBBBBYYBBBBBBYYBBBYBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/spiral/last",
+      "mask": "YBBBBBBBBBYYBBYYBBBYYBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/rows/first",
+      "mask": "BBBYBBYBYYYBBBBYBBYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/rows/last",
+      "mask": "BBBYBYYYBBBBYBBBYBBBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/columns/first",
+      "mask": "YBYYBBBYBBBBBBYBBBYBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/columns/last",
+      "mask": "YYBYBBBBYBBBBYBBBYBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/snake/first",
+      "mask": "BBBYBYBBYYYBBBBYBBYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/snake/last",
+      "mask": "BBBYBYYYBBBBYBBBYBBBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/spiral/first",
+      "mask": "BYBBYYBBBBBBYBYBBBYBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-90/mirror/spiral/last",
+      "mask": "BYBBBBBBYBBYBBYYBBBYYBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/rows/first",
+      "mask": "YBBBBYBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/rows/last",
+      "mask": "YBBBYBBBYBBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/columns/first",
+      "mask": "BYBBBBYBBBYBBBBYYYBYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/columns/last",
+      "mask": "BBBBYBBYBBBBYYYBYBBYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/snake/first",
+      "mask": "YBBBBYBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/snake/last",
+      "mask": "YBBBYBBBYBBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/spiral/first",
+      "mask": "BBBYYYBBBBBBYBBBYYBBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/spiral/last",
+      "mask": "BBBYBBBBBYBBBYYYBBBYYBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/rows/first",
+      "mask": "YBBYBBBBBBYBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/rows/last",
+      "mask": "YBBYBBBBBYBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/columns/first",
+      "mask": "BBBBYYBYBYYBBBBYBBYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/columns/last",
+      "mask": "BBBYYBYYBBBBYBBBYBBBBYB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/snake/first",
+      "mask": "YBBYBBBBBBYBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/snake/last",
+      "mask": "YBBYBBBBBYBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/spiral/first",
+      "mask": "BBBYBYYBBBBBYBYBBBYBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-180/mirror/spiral/last",
+      "mask": "BBBYBBBBYBBYYBBYYBBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/rows/first",
+      "mask": "BYBBBBYBBBYBBBBYYBYYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/rows/last",
+      "mask": "BBBBYBBYBBBBYYBYBYYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/columns/first",
+      "mask": "YBYYBBBYBBBBBYBBBBBYBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/columns/last",
+      "mask": "YYBYBBBBYBBBYBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/snake/first",
+      "mask": "BYBBBBYBBBYBBBBYYYBYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/snake/last",
+      "mask": "BBBBYBBYBBBBYYYBBYBYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/spiral/first",
+      "mask": "BBYBYBBYBBBBBYYYBBBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/spiral/last",
+      "mask": "BBYBBBBBBBYYYYBBYBBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/rows/first",
+      "mask": "BYBBBBYBBBYBBBBYYYBYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/rows/last",
+      "mask": "BBBBYBBYBBBBYYYBYBBYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/columns/first",
+      "mask": "YBBBBYBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/columns/last",
+      "mask": "YBBBYBBBYBBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/snake/first",
+      "mask": "BYBBBBYBBBYBBBBYYBYYBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/snake/last",
+      "mask": "BBBBYBBYBBBBYYBYYBYBBBB"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/spiral/first",
+      "mask": "YBBBBBYYBBBBBYBYYBBBBBY"
+    },
+    {
+      "rule": "whole/14-columns/rotate-270/mirror/spiral/last",
+      "mask": "YBBBBBBBBBYYYYBBBYBBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/rows/first",
+      "mask": "YBYYBBBYBBBBBBYBBBYBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/rows/last",
+      "mask": "YYBYBBBBYBBBBYBBBYBBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/columns/first",
+      "mask": "YYBBYBYYBBBBBBBBBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/columns/last",
+      "mask": "YYBBBYBBBBBBBYBYBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/snake/first",
+      "mask": "YBYYBBBYBBBYBBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/snake/last",
+      "mask": "YYBYBBBBYBYBBBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/spiral/first",
+      "mask": "YYBYBBYBBYYBBYBBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/spiral/last",
+      "mask": "YYBYBBBYBBYBBBBBBBYBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/rows/first",
+      "mask": "YBYYBBBYBBBYBBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/rows/last",
+      "mask": "YYBYBBBBYBYBBBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/columns/first",
+      "mask": "BYBYBYBBBBYBBBBBYBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/columns/last",
+      "mask": "BYYBBBBBBBBBYYBBBBYBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/snake/first",
+      "mask": "YBYYBBBYBBBBBBYBBBYBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/snake/last",
+      "mask": "YYBYBBBBYBBBBYBBBYBBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/spiral/first",
+      "mask": "BYBYYBBYBYYBBYBBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-0/mirror/spiral/last",
+      "mask": "BYBYYBBYBBYBBBBBBBBYYBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/rows/first",
+      "mask": "BYYBYBBBBYYBBBBBBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/rows/last",
+      "mask": "BYYBBBYBBBBBYBBBBYBYBYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/columns/first",
+      "mask": "YBBYBBBBBBBBYBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/columns/last",
+      "mask": "YBBYBBBBBBBYBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/snake/first",
+      "mask": "BYYBYBBBBYYBBBBBBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/snake/last",
+      "mask": "BYYBBBYBBBBBYBBBBYBYBYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/spiral/first",
+      "mask": "YBYYBBYBYBYBYBBBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/spiral/last",
+      "mask": "YBYYBBBBYYBBBBBBBBBYBYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/rows/first",
+      "mask": "YYBBYBYYBBBBBBBBBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/rows/last",
+      "mask": "YYBBBYBBBBBBBYBYBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/columns/first",
+      "mask": "YBYYBBBYBBBBBBYBBBYBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/columns/last",
+      "mask": "YYBYBBBBYBBBBYBBBYBBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/snake/first",
+      "mask": "YYBBYBYYBBBBBBBBBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/snake/last",
+      "mask": "YYBBBYBBBBBBBYBYBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/spiral/first",
+      "mask": "BYBYYYBBYBBYBBYBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-90/mirror/spiral/last",
+      "mask": "BYBYYBBYBBYBBBBBBBYBYBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/rows/first",
+      "mask": "YBBBBYBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/rows/last",
+      "mask": "YBBBYBBBYBBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/columns/first",
+      "mask": "BYYBBBBYBYBBBBBBBYBBBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/columns/last",
+      "mask": "BYYBBBBBBBBBBBBYYBYBBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/snake/first",
+      "mask": "YBBYBBBBBBBBYBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/snake/last",
+      "mask": "YBBYBBBBBBBYBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/spiral/first",
+      "mask": "BYYBYYBYBBYBYBBBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/spiral/last",
+      "mask": "BYYBYBBYYBBBBBBBBBBYBYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/rows/first",
+      "mask": "YBBYBBBBBBBBYBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/rows/last",
+      "mask": "YBBYBBBBBBBYBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/columns/first",
+      "mask": "BYYBYBBBBYYBBBBBBBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/columns/last",
+      "mask": "BYYBBBYBBBBBYBBBBYBYBYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/snake/first",
+      "mask": "YBBBBYBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/snake/last",
+      "mask": "YBBBYBBBYBBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/spiral/first",
+      "mask": "BYYBYBYBYBBBYBYBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-180/mirror/spiral/last",
+      "mask": "BYYBYBBBBYYBBBBBBBYBBYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/rows/first",
+      "mask": "BYBYBYBBBBYBBBBBYBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/rows/last",
+      "mask": "BYYBBBBBBBBBYYBBBBYBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/columns/first",
+      "mask": "YBYYBBBYBBBYBBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/columns/last",
+      "mask": "YYBYBBBBYBYBBBBBBBBYBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/snake/first",
+      "mask": "BYYBBBBYBYBBBBBBBYBBBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/snake/last",
+      "mask": "BYYBBBBBBBBBBBBYYBYBBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/spiral/first",
+      "mask": "YYBYBYBYBBBYBBYBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/spiral/last",
+      "mask": "YYBYBBBYBBYBBBBBBBYBBBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/rows/first",
+      "mask": "BYYBBBBYBYBBBBBBBYBBBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/rows/last",
+      "mask": "BYYBBBBBBBBBBBBYYBYBBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/columns/first",
+      "mask": "YBBBBYBBBYBBBBYBBBBYBYY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/columns/last",
+      "mask": "YBBBYBBBYBBBBBBYBBBYYBY"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/snake/first",
+      "mask": "BYBYBYBBBBYBBBBBYBBBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/snake/last",
+      "mask": "BYYBBBBBBBBBYYBBBBYBYYB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/spiral/first",
+      "mask": "YBYYBBBYBYBBYBYBBBBBBBB"
+    },
+    {
+      "rule": "whole/16-columns/rotate-270/mirror/spiral/last",
+      "mask": "YBYYBBBBBYYBBBBBBBYBBYB"
+    }
+  ],
+  "exact_matches": [],
+  "imposed_target_interleaving": [
+    "what",
+    "right",
+    "key",
+    "above",
+    "puzzle",
+    "help",
+    "build",
+    "tell",
+    "measure",
+    "control",
+    "never",
+    "task",
+    "expect",
+    "human",
+    "just",
+    "time",
+    "three",
+    "denial",
+    "actual",
+    "also",
+    "process",
+    "one",
+    "result"
+  ],
+  "limitation": "Imposing the target as a group-consumption schedule is not independently deriving it from the speech."
+}

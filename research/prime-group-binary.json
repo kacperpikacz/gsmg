@@ -1,0 +1,194 @@
+{
+  "status": "interesting exact binary fragment; no verified password or key",
+  "natural_architect_word_count": 334,
+  "distinct_bip39_words": 67,
+  "groups": {
+    "zero-based-prime": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "one-based-prime": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ]
+  },
+  "combined_speech_order": [
+    "puzzle",
+    "what",
+    "measure",
+    "control",
+    "right",
+    "key",
+    "above",
+    "just",
+    "help",
+    "build",
+    "tell",
+    "never",
+    "task",
+    "expect",
+    "denial",
+    "human",
+    "time",
+    "three",
+    "actual",
+    "also",
+    "process",
+    "result",
+    "one"
+  ],
+  "reverse_speech_order": [
+    "one",
+    "result",
+    "process",
+    "also",
+    "actual",
+    "three",
+    "time",
+    "human",
+    "denial",
+    "expect",
+    "task",
+    "never",
+    "tell",
+    "build",
+    "help",
+    "just",
+    "above",
+    "key",
+    "right",
+    "control",
+    "measure",
+    "what",
+    "puzzle"
+  ],
+  "mapping": {
+    "zero-based-prime-group": "0",
+    "one-based-prime-group": "1"
+  },
+  "raw_23_bits": "01110111011111101110010",
+  "all_printable_single_bit_insertions": [
+    {
+      "zero_based_insertion_offset": 8,
+      "bit_position1": 9,
+      "inserted_bit": "0",
+      "bits": "011101110011111101110010",
+      "ascii": "w?r"
+    },
+    {
+      "zero_based_insertion_offset": 9,
+      "bit_position1": 10,
+      "inserted_bit": "0",
+      "bits": "011101110011111101110010",
+      "ascii": "w?r"
+    },
+    {
+      "zero_based_insertion_offset": 10,
+      "bit_position1": 11,
+      "inserted_bit": "0",
+      "bits": "011101110101111101110010",
+      "ascii": "w_r"
+    },
+    {
+      "zero_based_insertion_offset": 11,
+      "bit_position1": 12,
+      "inserted_bit": "0",
+      "bits": "011101110110111101110010",
+      "ascii": "wor"
+    },
+    {
+      "zero_based_insertion_offset": 12,
+      "bit_position1": 13,
+      "inserted_bit": "0",
+      "bits": "011101110111011101110010",
+      "ascii": "wwr"
+    },
+    {
+      "zero_based_insertion_offset": 13,
+      "bit_position1": 14,
+      "inserted_bit": "0",
+      "bits": "011101110111101101110010",
+      "ascii": "w{r"
+    },
+    {
+      "zero_based_insertion_offset": 14,
+      "bit_position1": 15,
+      "inserted_bit": "0",
+      "bits": "011101110111110101110010",
+      "ascii": "w}r"
+    },
+    {
+      "zero_based_insertion_offset": 15,
+      "bit_position1": 16,
+      "inserted_bit": "0",
+      "bits": "011101110111111001110010",
+      "ascii": "w~r"
+    },
+    {
+      "zero_based_insertion_offset": 16,
+      "bit_position1": 17,
+      "inserted_bit": "0",
+      "bits": "011101110111111001110010",
+      "ascii": "w~r"
+    }
+  ],
+  "exact_wor_insertion": {
+    "zero_based_insertion_offset": 11,
+    "bit_position1": 12,
+    "inserted_bit": "0",
+    "bits": "011101110110111101110010",
+    "ascii": "wor"
+  },
+  "missing_word_hypothesis": {
+    "word": "word",
+    "bip39_index0": 2027,
+    "bip39_position1": 2028,
+    "zero_based_index_is_prime": true,
+    "one_based_position_is_prime": false,
+    "insertion_slot1": 12,
+    "resulting_24_group_bits": "011101110110111101110010",
+    "resulting_ascii": "wor",
+    "phrase": "one result process also actual three time human denial expect task word never tell build help just above key right control measure what puzzle",
+    "bip39_checksum_valid": false,
+    "checksum_actual": 119,
+    "checksum_expected": 142,
+    "entropy_hex_if_interpreted_as_mnemonic": "9ab6faae03a02fc23893763a6a0b787eb951bd877358796011e85ce2f713fe75"
+  },
+  "fixed_rule_random_sample_model": {
+    "dictionary_category_sizes": {
+      "zero_only": 308,
+      "one_only": 308,
+      "both": 1,
+      "neither": 1431
+    },
+    "sample_size": 67,
+    "probability_exact_labeled_7_16_0_44": 0.002099069037745576,
+    "caution": "This is a fixed-rule hypergeometric reference only. The rule was noticed after exploration, so it is not a discovery p-value."
+  },
+  "limitations": [
+    "Natural word boundaries and first-occurrence deduplication are assumptions.",
+    "Single-bit insertion was searched after observing a 23-bit stream.",
+    "The 24-word sequence containing word fails its BIP39 checksum.",
+    "Passwords word, wor, equations and common choice phrases did not decrypt the unresolved blobs.",
+    "A readable three-byte fragment is evidence for a lead, not proof of author intent."
+  ]
+}

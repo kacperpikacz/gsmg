@@ -1,0 +1,22 @@
+{
+  "status": "no-readable-or-parsed-output",
+  "hypothesis": "Exhaust all injective nine-symbol digit alphabets before whole-integer decoding.",
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "counts": {
+    "base9-A0_integers": 362880,
+    "bijective-base9-A1_integers": 362880,
+    "decimal_integers": 3628800
+  },
+  "readable_outputs": [],
+  "parsed_outputs": [],
+  "positive_controls": [
+    "Independent numeral polynomial equals explicit substituted decimal integer"
+  ],
+  "limitations": [
+    "Source order preserved. All570 symbols used. No plaintext bytes are dropped, added or XORed.",
+    "Both byte directions tested for full ASCII and recognized compression/OpenSSL envelopes.",
+    "Base9 uses every0..8 assignment and every1..9 bijective assignment; decimal uses every injective9-of-10 assignment.",
+    "This excludes these simple numeral models for whole ASCII/recognized payloads, not an additional encryption layer or arbitrary binary data."
+  ],
+  "elapsed_seconds": 11.986
+}

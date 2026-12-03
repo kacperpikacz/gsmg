@@ -1,0 +1,79 @@
+{
+  "status": "exact structural relationship, no verified final solution",
+  "image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "pixel_verification": "Blue, yellow and near-white cell centers read directly from the original PNG. Underlying binary grid uses the established transcription to avoid rabbit artwork.",
+  "marker": {
+    "row1": 8,
+    "column1": 5,
+    "spiral_bit_position1": 164,
+    "byte_position1": 21,
+    "bit_in_byte1": 4,
+    "rgb_hex": "FEFEFE"
+  },
+  "original_byte_marker_colors": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "operation": "Omit the end-of-byte color marker for the byte containing the near-white tile; swap B/Y in all subsequent markers.",
+  "prefix": "BBBBYBBBYYBBBBYBBYYB",
+  "omitted_marker": "Y",
+  "original_suffix": "YBY",
+  "inverted_suffix": "BYB",
+  "result": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "matching_secondary_readings": [
+    {
+      "parse_length": 84,
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "all_matching_deleted_byte_positions1": [
+        19,
+        20,
+        21
+      ],
+      "matches_marker_rule": true,
+      "decoded_a1z26_reading": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+    }
+  ],
+  "interleaved_prime_groups": [
+    "what",
+    "right",
+    "key",
+    "above",
+    "puzzle",
+    "help",
+    "build",
+    "tell",
+    "measure",
+    "control",
+    "never",
+    "task",
+    "expect",
+    "human",
+    "just",
+    "time",
+    "three",
+    "denial",
+    "actual",
+    "also",
+    "process",
+    "one",
+    "result"
+  ],
+  "dated_hint": {
+    "id": 6884,
+    "date": "2021-04-01T06:57:38+00:00",
+    "text": "Hint: \"another door might be found on {1 },{4} ,{21}\"",
+    "caution": "The numbers also spell the publication date, 1 April 2021; bit-coordinate meaning is unverified."
+  },
+  "set_marker_bit_to_one": {
+    "original_url": "gsmg.io/theseedisplanted",
+    "altered_url": "gsmg.io/theseedispla~ted",
+    "live_check_file": "research/marker-url-check.json"
+  },
+  "limitations": [
+    "The omit-and-invert rule was proposed after seeing the mismatch; it is not an explicit recovered instruction.",
+    "Deletion positions 19, 20 and 21 give the same color output, so the marker position is compatible but not unique.",
+    "The first-block A1Z26 interpretation has four valid parsings; this rule selects one, but its nonprime letters remain unexplained.",
+    "The matching interleaving was already tested in the prime-group bridge search without successful decryption."
+  ]
+}

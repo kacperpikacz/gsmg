@@ -1,0 +1,85 @@
+{
+  "txid": "a82052a216cad8f57dee2a039c3b5cef9b5fcb2bc1c3bffa94d713cee0b30e2b",
+  "redeem_address": "3GSMG24TujqfMJG1kQoBX18DzJHQLeJYMK",
+  "OP_RETURN": "GSMG.io neighbors, half and double",
+  "verified_outputs": [
+    {
+      "operation": "minus-one",
+      "output_index": 1,
+      "address": "1G1kRAFR68y6CUq1SAJMzHmjd6sEEgtVUT"
+    },
+    {
+      "operation": "half",
+      "output_index": 2,
+      "address": "16eEXbSuKN8tvcos1iKjdju6dAaWWRBMEs"
+    },
+    {
+      "operation": "double",
+      "output_index": 3,
+      "address": "1KHMK2C8uBptRz67FbrXy43yHzhZG16Hbm"
+    },
+    {
+      "operation": "plus-one",
+      "output_index": 4,
+      "address": "1PhXF3xVQ8Sg9FomBcmRwRbvvGfm3Y2os1"
+    }
+  ],
+  "message_provenance": "Jrk disclaimed the blockchain messages in archived reply 12653 to 12580. The verified point relationships remain usable as mathematical controls.",
+  "additional_transforms": [
+    "42-times",
+    "divide-by-42",
+    "add-42",
+    "subtract-42",
+    "42-doublings",
+    "42-halvings"
+  ],
+  "comparison_hits": [],
+  "ciphertext_substring_16_overlap": {
+    "terminal/salphaseion": 0,
+    "terminal/cosmic": 0,
+    "salphaseion/cosmic": 0
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 178,
+      "decryptions": 2136,
+      "valid_padding": 5,
+      "padding_1": 5
+    },
+    "elapsed_seconds": 0.022,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  }
+}

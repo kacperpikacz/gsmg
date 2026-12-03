@@ -31,17 +31,7 @@ The URL and quote point at *The Matrix Reloaded*. The relevant Merovingian idea 
 causality
 ```
 
-Hash it:
-
-```python
-import hashlib
-
-password = "causality"
-digest = hashlib.sha256(password.encode()).hexdigest()
-print(digest)
-```
-
-Result:
+The SHA-256 digest of `causality` is:
 
 ```text
 eb3efb5151e6255994711fe8f2264427ceeebf88109e1d7fad5b0a8b6d07e5bf

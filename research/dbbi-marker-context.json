@@ -1,0 +1,194 @@
+{
+  "83": {
+    "sample_size": 22,
+    "marker21": [
+      21,
+      6,
+      6,
+      "B"
+    ],
+    "rules": {
+      "left": {
+        "minimum_errors": 4,
+        "conflict_example": [
+          6,
+          4,
+          18
+        ],
+        "held_out": {
+          "correct": 9,
+          "undetermined": 8,
+          "wrong": 5
+        }
+      },
+      "right": {
+        "minimum_errors": 4,
+        "conflict_example": [
+          7,
+          11,
+          5
+        ],
+        "held_out": {
+          "correct": 10,
+          "undetermined": 9,
+          "wrong": 3
+        }
+      },
+      "sum": {
+        "minimum_errors": 5,
+        "conflict_example": [
+          15,
+          3,
+          9
+        ],
+        "held_out": {
+          "correct": 7,
+          "undetermined": 10,
+          "wrong": 5
+        }
+      },
+      "signed_difference": {
+        "minimum_errors": 4,
+        "conflict_example": [
+          3,
+          3,
+          10
+        ],
+        "held_out": {
+          "correct": 8,
+          "undetermined": 8,
+          "wrong": 6
+        }
+      },
+      "absolute_difference": {
+        "minimum_errors": 4,
+        "conflict_example": [
+          3,
+          3,
+          10
+        ],
+        "held_out": {
+          "correct": 7,
+          "undetermined": 10,
+          "wrong": 5
+        }
+      },
+      "ordered_pair": {
+        "minimum_errors": 0,
+        "conflict_example": null,
+        "held_out": {
+          "correct": 4,
+          "undetermined": 18
+        }
+      },
+      "unordered_pair": {
+        "minimum_errors": 0,
+        "conflict_example": null,
+        "held_out": {
+          "correct": 8,
+          "undetermined": 14
+        }
+      }
+    }
+  },
+  "84": {
+    "sample_size": 23,
+    "marker21": [
+      21,
+      6,
+      6,
+      "B"
+    ],
+    "rules": {
+      "left": {
+        "minimum_errors": 3,
+        "conflict_example": [
+          6,
+          4,
+          18
+        ],
+        "held_out": {
+          "correct": 13,
+          "undetermined": 7,
+          "wrong": 3
+        }
+      },
+      "right": {
+        "minimum_errors": 4,
+        "conflict_example": [
+          6,
+          3,
+          15
+        ],
+        "held_out": {
+          "correct": 5,
+          "undetermined": 16,
+          "wrong": 2
+        }
+      },
+      "sum": {
+        "minimum_errors": 6,
+        "conflict_example": [
+          15,
+          3,
+          9
+        ],
+        "held_out": {
+          "correct": 6,
+          "undetermined": 10,
+          "wrong": 7
+        }
+      },
+      "signed_difference": {
+        "minimum_errors": 3,
+        "conflict_example": [
+          3,
+          3,
+          10
+        ],
+        "held_out": {
+          "correct": 10,
+          "undetermined": 10,
+          "wrong": 3
+        }
+      },
+      "absolute_difference": {
+        "minimum_errors": 5,
+        "conflict_example": [
+          3,
+          3,
+          10
+        ],
+        "held_out": {
+          "correct": 7,
+          "undetermined": 13,
+          "wrong": 3
+        }
+      },
+      "ordered_pair": {
+        "minimum_errors": 0,
+        "conflict_example": null,
+        "held_out": {
+          "correct": 6,
+          "undetermined": 17
+        }
+      },
+      "unordered_pair": {
+        "minimum_errors": 1,
+        "conflict_example": [
+          [
+            6,
+            8
+          ],
+          4,
+          15
+        ],
+        "held_out": {
+          "correct": 8,
+          "wrong": 2,
+          "undetermined": 13
+        }
+      }
+    }
+  }
+}

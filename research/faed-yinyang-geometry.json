@@ -1,0 +1,528 @@
+{
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "status": "bounded-image-search-not-a-decryption",
+  "layouts": 28,
+  "templates_per_layout": 32,
+  "binary_symbol_maps_per_template": 512,
+  "positive_control_accuracy": 1.0,
+  "best": {
+    "balanced_accuracy": 0.6257309941520468,
+    "segment": "second-half",
+    "width": 19,
+    "height": 15,
+    "boustrophedon": false,
+    "angle_45deg_steps": 3,
+    "dots": false,
+    "disk_only": false,
+    "symbol_bits_a_to_i": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "top20": [
+    {
+      "balanced_accuracy": 0.6257309941520468,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": false,
+      "angle_45deg_steps": 3,
+      "dots": false,
+      "disk_only": false,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6257309941520468,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": false,
+      "angle_45deg_steps": 3,
+      "dots": true,
+      "disk_only": false,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6197177726926011,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": false,
+      "angle_45deg_steps": 7,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6197177726926011,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": false,
+      "angle_45deg_steps": 7,
+      "dots": true,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.618421052631579,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 3,
+      "dots": false,
+      "disk_only": false,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6162852784134248,
+      "segment": "odd",
+      "width": 15,
+      "height": 19,
+      "boustrophedon": true,
+      "angle_45deg_steps": 7,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.616094584286804,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": false,
+      "angle_45deg_steps": 3,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.616094584286804,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": false,
+      "angle_45deg_steps": 3,
+      "dots": true,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6160183066361556,
+      "segment": "even",
+      "width": 15,
+      "height": 19,
+      "boustrophedon": false,
+      "angle_45deg_steps": 7,
+      "dots": true,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6157894736842106,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 1,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6156369183829138,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 3,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6154970760233918,
+      "segment": "even",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 6,
+      "dots": false,
+      "disk_only": false,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6154462242562929,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 2,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6140350877192983,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 5,
+      "dots": false,
+      "disk_only": false,
+      "symbol_bits_a_to_i": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6117848970251716,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 7,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6117467581998475,
+      "segment": "odd",
+      "width": 15,
+      "height": 19,
+      "boustrophedon": false,
+      "angle_45deg_steps": 6,
+      "dots": true,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6116323417238749,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 6,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6112890922959573,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 5,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6112509534706331,
+      "segment": "odd",
+      "width": 15,
+      "height": 19,
+      "boustrophedon": true,
+      "angle_45deg_steps": 3,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6111365369946605,
+      "segment": "second-half",
+      "width": 15,
+      "height": 19,
+      "boustrophedon": false,
+      "angle_45deg_steps": 7,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "shuffles": 499,
+  "shuffles_at_least_observed": 282,
+  "familywise_empirical_p": 0.566,
+  "null_max_accuracy_median": 0.6287185354691076,
+  "limits": [
+    "Only direct symbol-to-binary images, full block and contiguous/interleaved halves.",
+    "Rectangles use all symbols in each segment; no padding. Aspect ratios normalized to a disk.",
+    "Angles every 45 degrees; dots optional; disk-only scoring explicitly ignores exterior.",
+    "Balanced accuracy equally weights reference black and white pixels.",
+    "Each shuffle repeats every layout, template, and optimized symbol assignment.",
+    "Negative result does not exclude encrypted images, run lengths, or a semantic yin-yang clue."
+  ],
+  "illustrated_layouts": [
+    {
+      "balanced_accuracy": 0.6257309941520468,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": false,
+      "angle_45deg_steps": 3,
+      "dots": false,
+      "disk_only": false,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.618421052631579,
+      "segment": "second-half",
+      "width": 19,
+      "height": 15,
+      "boustrophedon": true,
+      "angle_45deg_steps": 3,
+      "dots": false,
+      "disk_only": false,
+      "symbol_bits_a_to_i": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "balanced_accuracy": 0.6162852784134248,
+      "segment": "odd",
+      "width": 15,
+      "height": 19,
+      "boustrophedon": true,
+      "angle_45deg_steps": 7,
+      "dots": false,
+      "disk_only": true,
+      "symbol_bits_a_to_i": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    }
+  ]
+}

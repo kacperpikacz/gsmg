@@ -1,0 +1,36 @@
+{
+  "faed_length": 570,
+  "placements": {
+    "83": {
+      "score": -196.8002241496021,
+      "better": 29,
+      "tied": 2,
+      "distinct": 51
+    },
+    "84": {
+      "score": -194.96372288188496,
+      "better": 1,
+      "tied": 2,
+      "distinct": 51
+    }
+  },
+  "paired_validation_overlapping_windows": {
+    "33": {
+      "win": 33,
+      "loss": 27,
+      "tie": 5
+    },
+    "61": {
+      "tie": 6,
+      "loss": 22,
+      "win": 34
+    }
+  },
+  "log2_score_84_minus_83": 1.836501267717125,
+  "validation_tasks": 69,
+  "validation_tied_or_sole_best": 1,
+  "validation_sole_best": 1,
+  "mean_validation_midrank_fraction": 0.4737200192833225,
+  "controls": "Leave out one complete 61-symbol chunk. Each E removal in that chunk is a task. Tasks within a chunk are dependent.",
+  "assumption": "Forward FAED transitions with unit pseudocounts transfer to the residual. Circular comparison neutralizes endpoint transition counts."
+}

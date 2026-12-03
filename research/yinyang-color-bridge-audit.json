@@ -1,0 +1,191 @@
+{
+  "status": "exact cross-source color relationship; yin-yang interpretation unverified",
+  "source_hashes": {
+    "image": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+  },
+  "image_marker": {
+    "row1": 8,
+    "column1": 5,
+    "rgb_hex": "FEFEFE",
+    "spiral_bit_position1": 164,
+    "byte_position1": 21,
+    "bit_in_byte1": 4
+  },
+  "primary_colors": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "primary_counts": {
+    "B": 15,
+    "Y": 9
+  },
+  "shared_prefix20": "BBBBYBBBYYBBBBYBBYYB",
+  "omitted_byte_end_color": "Y",
+  "tail_before": "YBY",
+  "tail_after": "BYB",
+  "transformed_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "secondary_prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "DBBI_interpretation": {
+    "alphabet": "a..i -> 1..9; A1Z26 tokenization",
+    "all_valid_prime_color_parses": 4,
+    "selected_parse_length": 84,
+    "selected_parse": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+    "prime_positions": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83
+    ],
+    "counts": {
+      "B": 16,
+      "Y": 7
+    },
+    "nonprime_letters": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE"
+  },
+  "architect_connection": {
+    "zero_based_prime_words": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "one_based_prime_words": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ],
+    "counts_match": {
+      "Y": 7,
+      "B": 16
+    },
+    "words_before_select": 256
+  },
+  "conditional_exact_controls": {
+    "fixed_marker_delete_invert": {
+      "accepted_distinct_marker_strings": 1,
+      "possible_15B_9Y_strings": 1307504,
+      "exact_conditional_fraction": 7.648160158592249e-07,
+      "observed_recipes": [
+        {
+          "parse": 2,
+          "reverse_target": false,
+          "complement_target": false,
+          "invert_tail": true,
+          "deleted_position1": 21,
+          "omitted": "Y"
+        }
+      ]
+    },
+    "all_deletion_positions_delete_invert": {
+      "accepted_distinct_marker_strings": 9,
+      "possible_15B_9Y_strings": 1307504,
+      "exact_conditional_fraction": 6.883344142733024e-06,
+      "observed_recipes": [
+        {
+          "parse": 2,
+          "reverse_target": false,
+          "complement_target": false,
+          "invert_tail": true,
+          "deleted_position1": 19,
+          "omitted": "Y"
+        },
+        {
+          "parse": 2,
+          "reverse_target": false,
+          "complement_target": false,
+          "invert_tail": true,
+          "deleted_position1": 20,
+          "omitted": "B"
+        },
+        {
+          "parse": 2,
+          "reverse_target": false,
+          "complement_target": false,
+          "invert_tail": true,
+          "deleted_position1": 21,
+          "omitted": "Y"
+        }
+      ]
+    },
+    "expanded_directions_complements_delete_only_or_invert": {
+      "accepted_distinct_marker_strings": 56,
+      "possible_15B_9Y_strings": 1307504,
+      "exact_conditional_fraction": 4.2829696888116596e-05,
+      "observed_recipes": [
+        {
+          "parse": 2,
+          "reverse_target": false,
+          "complement_target": false,
+          "invert_tail": true,
+          "deleted_position1": 19,
+          "omitted": "Y"
+        },
+        {
+          "parse": 2,
+          "reverse_target": false,
+          "complement_target": false,
+          "invert_tail": true,
+          "deleted_position1": 20,
+          "omitted": "B"
+        },
+        {
+          "parse": 2,
+          "reverse_target": false,
+          "complement_target": false,
+          "invert_tail": true,
+          "deleted_position1": 21,
+          "omitted": "Y"
+        }
+      ]
+    }
+  },
+  "controls": [
+    "Unique near-white center and all colored centers verified from original PNG",
+    "All colored markers occur at byte-end positions",
+    "Color bits equal URL character parity; explicitly dependent observations",
+    "Selected A1Z26 parse re-encodes to all91 original DBBI symbols",
+    "Inverse enumeration agrees with independent toy exhaustive forward search"
+  ],
+  "limitations": [
+    "The author hint establishes yin-yang as a checkpoint but gives no explicit omit-and-invert instruction.",
+    "The DBBI parsing rule was proposed after exploration; its four parses were constructed with B/Y at prime positions.",
+    "Exact color-match fractions are conditional on these fixed parsings and the declared finite edit family; not global discovery p-values.",
+    "Image colors encode the parity of a meaningful URL; uniformly random color order is only a reference, not a full puzzle-generation model.",
+    "Deletion positions19,20,21 produce the same observed output; the anomaly selects a compatible point, not a unique algebraic match.",
+    "The counts16/7 match distinct prime-index word groups; this does not uniquely associate colors with words or determine an ordering.",
+    "No further plaintext, password, address match, or literal yin-yang icon has been recovered."
+  ]
+}

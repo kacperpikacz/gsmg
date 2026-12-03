@@ -1,0 +1,22 @@
+{
+  "status": "no-complete-readable-or-recognized-format",
+  "hypothesis": "Exhaustive inverse numeral test for DBBI, including every injective decimal alphabet.",
+  "source_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "counts": {
+    "base9-zero-based": 725760,
+    "base9-bijective": 725760,
+    "decimal": 7257600
+  },
+  "readable": [],
+  "formats": [],
+  "positive_controls": [
+    "Independent numeral weights equal explicit digit substitution",
+    "Exact whole-integer ASCII fixture round trip"
+  ],
+  "limitations": [
+    "Only complete whole-integer numeral substitution models.",
+    "No transposition beyond reversing the source or bytes; no inserted or discarded symbols.",
+    "No conclusion about encrypted or arbitrary binary output."
+  ],
+  "elapsed_seconds": 13.458
+}

@@ -1,0 +1,21 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test literal sixteen-byte group material with all 7! intertwined IV/key forms.",
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "counts": {
+    "seven_permutations": 5040,
+    "pairs": 2177280,
+    "decryptions": 2177280,
+    "valid_padding": 5952
+  },
+  "reviews": [],
+  "elapsed_seconds": 12.806,
+  "limitations": [
+    "Direct AES key/IV interpretation; OpenSSL salt/KDF intentionally bypassed."
+  ]
+}

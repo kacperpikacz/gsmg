@@ -1,0 +1,147 @@
+{
+  "question": "Does a simple traversal of the QR mask reproduce the existing prime-selected BIP39 word group order?",
+  "B": "seven zero-based-prime words / seven border pixels",
+  "I": "sixteen one-based-prime words / sixteen interior pixels",
+  "speech_order": [
+    "puzzle",
+    "what",
+    "measure",
+    "control",
+    "right",
+    "key",
+    "above",
+    "just",
+    "help",
+    "build",
+    "tell",
+    "never",
+    "task",
+    "expect",
+    "denial",
+    "human",
+    "time",
+    "three",
+    "actual",
+    "also",
+    "process",
+    "result",
+    "one"
+  ],
+  "speech_group_sequence": "BIBBIIIBIIIIIIBIIIBIIIB",
+  "trials": [
+    {
+      "flip": false,
+      "quarter_turns": 0,
+      "reading": "rows",
+      "group_sequence": "BIIIIIBIIIIBIIBIIIIIBBB",
+      "mismatches": 8
+    },
+    {
+      "flip": false,
+      "quarter_turns": 0,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    },
+    {
+      "flip": false,
+      "quarter_turns": 1,
+      "reading": "rows",
+      "group_sequence": "BBBIIIIIIIIIIIIBIIIIBBB",
+      "mismatches": 8
+    },
+    {
+      "flip": false,
+      "quarter_turns": 1,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    },
+    {
+      "flip": false,
+      "quarter_turns": 2,
+      "reading": "rows",
+      "group_sequence": "BBBIIIIIBIIBIIIIBIIIIIB",
+      "mismatches": 8
+    },
+    {
+      "flip": false,
+      "quarter_turns": 2,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    },
+    {
+      "flip": false,
+      "quarter_turns": 3,
+      "reading": "rows",
+      "group_sequence": "BBBIIIIBIIIIIIIIIIIIBBB",
+      "mismatches": 6
+    },
+    {
+      "flip": false,
+      "quarter_turns": 3,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    },
+    {
+      "flip": true,
+      "quarter_turns": 0,
+      "reading": "rows",
+      "group_sequence": "BIIIIIBBIIIIIIBIIIIIBBB",
+      "mismatches": 6
+    },
+    {
+      "flip": true,
+      "quarter_turns": 0,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    },
+    {
+      "flip": true,
+      "quarter_turns": 1,
+      "reading": "rows",
+      "group_sequence": "BBBBIIIIIIIIIIIIBIIIIBB",
+      "mismatches": 6
+    },
+    {
+      "flip": true,
+      "quarter_turns": 1,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    },
+    {
+      "flip": true,
+      "quarter_turns": 2,
+      "reading": "rows",
+      "group_sequence": "BBBIIIIIBIIIIIIBBIIIIIB",
+      "mismatches": 8
+    },
+    {
+      "flip": true,
+      "quarter_turns": 2,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    },
+    {
+      "flip": true,
+      "quarter_turns": 3,
+      "reading": "rows",
+      "group_sequence": "BBIIIIBIIIIIIIIIIIIBBBB",
+      "mismatches": 10
+    },
+    {
+      "flip": true,
+      "quarter_turns": 3,
+      "reading": "spiral",
+      "group_sequence": "BBBBBBBIIIIIIIIIIIIIIII",
+      "mismatches": 8
+    }
+  ],
+  "exact_matches": [],
+  "caveat": "This compares an existing candidate BIP39 extraction, not a validated solution. Sixteen prespecified reading/orientation combinations were checked."
+}

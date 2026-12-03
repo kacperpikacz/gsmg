@@ -1,0 +1,65 @@
+{
+  "status": "unsolved",
+  "orders_tested": 70,
+  "tests": {
+    "seven-alone": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 40320,
+        "decryptions": 483840,
+        "valid_padding": 1926,
+        "padding_1": 1914,
+        "padding_2": 12
+      },
+      "elapsed_seconds": 7.224,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    },
+    "zero-hex": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 74548,
+        "decryptions": 894576,
+        "valid_padding": 3489,
+        "padding_1": 3480,
+        "padding_2": 9
+      },
+      "elapsed_seconds": 43.415,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    },
+    "paired": {
+      "mode": "branches",
+      "counts": {
+        "candidate_materials": 2301,
+        "decryptions": 27612,
+        "valid_padding": 113,
+        "padding_1": 113
+      },
+      "elapsed_seconds": 0.568,
+      "ciphers": [
+        "aes-256-cbc"
+      ],
+      "review_candidates": []
+    }
+  },
+  "direct_key_audit": {
+    "address_comparisons": 306216,
+    "matches": []
+  },
+  "limitations": [
+    "The 7/16 split and all subsequent representations remain hypotheses.",
+    "Removing zero digits is one interpretation of zeroed out, not an established instruction.",
+    "No network balance queries; addresses are compared locally to the two known targets."
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

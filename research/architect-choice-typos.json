@@ -1,0 +1,81 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test exact Matrix Architect-choice phrases and all Damerau edit-distance-1 typos.",
+  "bases": [
+    "theproblemis",
+    "theproblemischoice",
+    "asyouadequatelyputtheproblemischoice",
+    "thereisnothingyoucandotostopit",
+    "wewont",
+    "hope",
+    "trinity",
+    "love",
+    "visavislove",
+    "choice",
+    "source",
+    "theone",
+    "returntothesource",
+    "specificlove"
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "checkpoint_controls": [
+    {
+      "name": "flower",
+      "construction": "sha256",
+      "address": "1AD2wfwXukZ1kUAy848hTQQ72aSBZPB75r"
+    },
+    {
+      "name": "causality",
+      "construction": "sha256",
+      "address": "1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ"
+    },
+    {
+      "name": "seven-parts",
+      "construction": "sha256",
+      "address": "1M5ypvDbp124ZtKPbg3GJg1JqNs1x7TPoN"
+    },
+    {
+      "name": "phase32-answer",
+      "construction": "sha256",
+      "address": "1K23RS1y2fnuZRkhw5nUpFr5Jk5WN11Zeq"
+    },
+    {
+      "name": "digit-riddle",
+      "construction": "sha256",
+      "address": "18CchrjA3Uzfrzy4DFqao9ric6YfK4hjdc"
+    },
+    {
+      "name": "prize-address-text",
+      "construction": "sha256",
+      "address": "1GyT5WrLYpwFkuiVoPDJZa1Q6jtjbjuBff"
+    },
+    {
+      "name": "url",
+      "construction": "raw-left-zero-padded",
+      "address": "148XH2YBmLr4oAJXQcG84FpNYoBmqnVPHQ"
+    },
+    {
+      "name": "url-bit-reversed",
+      "construction": "raw-left-zero-padded",
+      "address": "13HGhjkmKUkP8sk9k63BLmhkxRjy7uK4Rp"
+    }
+  ],
+  "counts": {
+    "candidates": 9460,
+    "decryptions": 75680,
+    "valid_padding": 308,
+    "address_comparisons": 18920
+  },
+  "matches": [],
+  "reviews": [],
+  "elapsed_seconds": 2.589,
+  "limitations": [
+    "Only compact lowercase phrases and edit distance one.",
+    "Both established SHA256-hex answer convention and exact-password control; SHA256/MD5 legacy KDF."
+  ]
+}

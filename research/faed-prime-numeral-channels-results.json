@@ -1,0 +1,137 @@
+{
+  "status": "no-verified-result",
+  "hypothesis": "Use the 104-bit neighboring instruction to test FAED's 104 prime positions.",
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "instruction_bit_length": 104,
+  "prime_count": 104,
+  "channels": [
+    "position-origin=1/prime-only",
+    "position-origin=1/nonprime-only",
+    "position-origin=1/zero-prime",
+    "position-origin=1/zero-nonprime",
+    "position-origin=0/prime-only",
+    "position-origin=0/nonprime-only",
+    "position-origin=0/zero-prime",
+    "position-origin=0/zero-nonprime"
+  ],
+  "counts": {
+    "prime_instruction_xor_trials": 2040,
+    "prime_numeral_trials": 5806080
+  },
+  "readable_outputs": [
+    {
+      "label": "prime-xor/origin1/mapping(0, 0, 0, 0, 0, 1, 0, 0, 0)/reverse-keyFalse",
+      "text": "m!rsmxruOlIsv",
+      "score": -7.762893032734829
+    },
+    {
+      "label": "prime-xor/origin0/mapping(0, 0, 0, 0, 0, 0, 1, 0, 0)/reverse-keyFalse",
+      "text": "Oct[+xyul~{st",
+      "score": -7.762893032734829
+    },
+    {
+      "label": "prime-xor/origin0/mapping(0, 1, 0, 0, 0, 0, 0, 0, 0)/reverse-keyFalse",
+      "text": "eAtvixrtmley\\",
+      "score": -7.762893032734829
+    },
+    {
+      "label": "prime-xor/origin0/mapping(0, 1, 0, 0, 0, 0, 1, 0, 0)/reverse-keyFalse",
+      "text": "GCt_+xxtl~wy\\",
+      "score": -7.762893032734829
+    }
+  ],
+  "parsed_outputs": [],
+  "positive_controls": [
+    "Zero-masked positional polynomial equals an explicit masked base9 numeral"
+  ],
+  "limitations": [
+    "Primality is tested under both0-based and1-based conventions.",
+    "Every base9 digit permutation and corresponding1..9 interpretation is tested in each named channel.",
+    "Instruction XOR uses every nonconstant binary symbol partition; all-zero tautology reproducing matrixsumlist is excluded.",
+    "No general exclusion of additional encryption, unknown permutations or binary payloads."
+  ],
+  "elapsed_seconds": 8.738,
+  "candidate_validation": {
+    "manual_reading": "Four printable XOR outputs are not coherent text. None of the numeral-channel outputs was printable.",
+    "blob_tests": {
+      "primary": {
+        "counts": {
+          "candidate_materials": 4,
+          "decryptions": 48
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      },
+      "salphaseion": {
+        "counts": {
+          "candidate_materials": 4,
+          "decryptions": 48,
+          "valid_padding": 1,
+          "padding_1": 1
+        },
+        "elapsed_seconds": 0.001,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      },
+      "cosmic": {
+        "counts": {
+          "candidate_materials": 4,
+          "decryptions": 48
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      }
+    },
+    "sha256_address_matches": [],
+    "positive_controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ]
+  }
+}

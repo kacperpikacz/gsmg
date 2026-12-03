@@ -1,0 +1,163 @@
+{
+  "hypothesis": "b/g variable-prefix DBBI is a substituted64-character SHA256 digest",
+  "tokens": [
+    "d",
+    "bb",
+    "i",
+    "bf",
+    "bh",
+    "c",
+    "c",
+    "be",
+    "gb",
+    "i",
+    "h",
+    "a",
+    "be",
+    "be",
+    "i",
+    "h",
+    "be",
+    "gg",
+    "e",
+    "ge",
+    "be",
+    "bb",
+    "ge",
+    "h",
+    "h",
+    "e",
+    "bh",
+    "h",
+    "f",
+    "ba",
+    "bf",
+    "d",
+    "h",
+    "be",
+    "f",
+    "f",
+    "c",
+    "d",
+    "bb",
+    "f",
+    "c",
+    "c",
+    "c",
+    "gb",
+    "f",
+    "be",
+    "e",
+    "gg",
+    "e",
+    "c",
+    "be",
+    "d",
+    "c",
+    "i",
+    "bf",
+    "bf",
+    "f",
+    "gi",
+    "gb",
+    "e",
+    "e",
+    "e",
+    "a",
+    "be"
+  ],
+  "token_counts": {
+    "d": 4,
+    "bb": 3,
+    "i": 4,
+    "bf": 4,
+    "bh": 2,
+    "c": 8,
+    "be": 9,
+    "gb": 3,
+    "h": 6,
+    "a": 2,
+    "gg": 2,
+    "e": 7,
+    "ge": 2,
+    "f": 6,
+    "ba": 1,
+    "gi": 1
+  },
+  "prefix_shape_controls": [
+    {
+      "prefixes": "bc",
+      "tokens": 64,
+      "types": 18
+    },
+    {
+      "prefixes": "bd",
+      "tokens": 65,
+      "types": 16
+    },
+    {
+      "prefixes": "bf",
+      "tokens": 66,
+      "types": 16
+    },
+    {
+      "prefixes": "bg",
+      "tokens": 64,
+      "types": 16
+    },
+    {
+      "prefixes": "bi",
+      "tokens": 67,
+      "types": 16
+    },
+    {
+      "prefixes": "cg",
+      "tokens": 78,
+      "types": 16
+    },
+    {
+      "prefixes": "ch",
+      "tokens": 79,
+      "types": 16
+    }
+  ],
+  "stored_files_scanned": 200,
+  "stored_counts": {
+    "candidate_materials": 1215220,
+    "hashes_compared": 2430440
+  },
+  "hits": [],
+  "status": "no-pattern-match",
+  "counts": {
+    "candidate_materials": 5569780,
+    "hashes_compared": 11139560
+  },
+  "elapsed_seconds": 23.1,
+  "positive_controls": [
+    "Synthetic unknown-substitution SHA256 pattern recovered; unrelated digest rejected"
+  ],
+  "limitations": [
+    "This is a published unproved digest hypothesis, not a decoded instruction.",
+    "All16 token identities must agree bijectively with all64 hash nibbles; forward and reversed token order.",
+    "Stored result strings and100-character-bounded Architect substrings are not all ephemeral materials from prior searches.",
+    "FAED numeral sweep covers9! relabelings, bases9/10/16, digit origins0/1, both byte directions; other encodings/encryptions remain open.",
+    "A matching hash-pattern would need downstream confirmation; a null does not reject all DBBI interpretations."
+  ],
+  "standard_monome_dinome_constraint": {
+    "doubled_symbols": {
+      "g": 28,
+      "e": 9,
+      "h": 9,
+      "d": 2,
+      "a": 4,
+      "b": 4,
+      "f": 3,
+      "i": 13,
+      "c": 2
+    },
+    "eligible_observed_row_indicators": [],
+    "conclusion": "No direct standard Monome-Dinome representation in current symbol order; every observed symbol is doubled.",
+    "source": "https://www.cryptogram.org/resources/downloads/AutomatedCryptogramSolving.V1.pdf",
+    "scope": "Does not exclude a preceding transformation or a different checkerboard construction."
+  }
+}

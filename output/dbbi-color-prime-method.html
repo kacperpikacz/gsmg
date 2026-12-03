@@ -1,0 +1,148 @@
+<section id="dbbi-color-prime-method" aria-labelledby="dbbi-method-title">
+  <h2 id="dbbi-method-title">DBBI → yellowblueprimes</h2>
+  <div class="viz-controls">
+    <label class="form-label">A1Z26 parse
+      <select class="form-select" data-parse></select>
+    </label>
+  </div>
+
+  <section class="dbbi-stage" aria-labelledby="dbbi-token-title">
+    <h3 id="dbbi-token-title">Map a–i to 1–9, then split into A1Z26 values</h3>
+    <p class="text-small text-muted">First 13 tokens · parsed position, source letters, digits, decoded letter</p>
+    <ol class="dbbi-grid" data-tokens></ol>
+  </section>
+
+  <section class="dbbi-stage" aria-labelledby="dbbi-primes-title">
+    <h3 id="dbbi-primes-title">Keep the prime positions</h3>
+    <p class="viz-row text-small"><span class="dbbi-blue dbbi-mark">2 → B · blue</span><span class="dbbi-yellow dbbi-mark">25 → Y · yellow</span></p>
+    <ol class="dbbi-grid" data-primes></ol>
+  </section>
+
+  <section class="dbbi-stage" aria-labelledby="dbbi-output-title">
+    <h3 id="dbbi-output-title">Name the rarer color first, then append “primes”</h3>
+    <div class="dbbi-result" aria-live="polite" data-result></div>
+  </section>
+</section>
+
+<style>
+  #dbbi-color-prime-method { display: grid; gap: calc(var(--font-size-base) * 0.9); }
+  #dbbi-color-prime-method .dbbi-stage { display: grid; gap: calc(var(--font-size-base) * 0.35); }
+  #dbbi-color-prime-method .dbbi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(2.35em, 1fr));
+    gap: calc(var(--font-size-base) * 0.2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  #dbbi-color-prime-method .dbbi-grid li { display: grid; text-align: center; }
+  #dbbi-color-prime-method .dbbi-mark { padding: 0.12em 0.4em; }
+  #dbbi-color-prime-method .dbbi-blue { background: color-mix(in srgb, var(--blue) 23%, var(--background)); }
+  #dbbi-color-prime-method .dbbi-yellow { background: color-mix(in srgb, var(--yellow) 28%, var(--background)); }
+  #dbbi-color-prime-method .dbbi-result { display: grid; justify-items: start; gap: 0.3em; }
+  #dbbi-color-prime-method .dbbi-result code span { padding: 0.15em 0; }
+</style>
+
+<script>
+  {
+    const root = document.getElementById('dbbi-color-prime-method');
+    const raw = 'dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe';
+    const digits = Array.from(raw, letter => letter.charCodeAt(0) - 96).join('');
+    const colors = { 2: { letter: 'B', name: 'blue' }, 25: { letter: 'Y', name: 'yellow' } };
+    const parse = root.querySelector('[data-parse]');
+    const sample = root.querySelector('[data-tokens]');
+    const primeStrip = root.querySelector('[data-primes]');
+    const result = root.querySelector('[data-result]');
+
+    function isPrime(position) {
+      if (position < 2) return false;
+      for (let divisor = 2; divisor * divisor <= position; divisor++) {
+        if (position % divisor === 0) return false;
+      }
+      return true;
+    }
+
+    const memo = new Map();
+    function readings(offset, position) {
+      if (offset === digits.length) return [[]];
+      const key = `${offset}/${position}`;
+      if (memo.has(key)) return memo.get(key);
+      const prime = isPrime(position);
+      const matches = [];
+      for (const width of [1, 2]) {
+        const numeral = digits.slice(offset, offset + width);
+        const value = Number(numeral);
+        if (numeral.length !== width || value > 26 || (prime && !colors[value])) continue;
+        const token = { position, prime, numeral, value, source: raw.slice(offset, offset + width) };
+        for (const tail of readings(offset + width, position + 1)) matches.push([token, ...tail]);
+      }
+      memo.set(key, matches);
+      return matches;
+    }
+
+    function el(name, value, className = '') {
+      const element = document.createElement(name);
+      element.textContent = value;
+      element.className = className;
+      return element;
+    }
+
+    const candidates = readings(0, 1);
+    const defaultIndex = 2;
+    candidates.forEach((tokens, index) => {
+      const option = el('option', `Parse ${index + 1} · ${tokens.length} letters`);
+      option.value = String(index);
+      parse.append(option);
+    });
+
+    function render(index) {
+      const tokens = candidates[index];
+      const primeTokens = tokens.filter(token => token.prime);
+      sample.replaceChildren(...tokens.slice(0, 13).map(token => {
+        const cell = el('li', '');
+        const color = token.prime ? colors[token.value] : null;
+        const letter = String.fromCharCode(64 + token.value);
+        cell.append(
+          el('span', token.position, 'text-small text-muted tabular-nums'),
+          el('code', token.source),
+          el('code', token.numeral),
+          el('code', letter, color ? `dbbi-mark dbbi-${color.name}` : '')
+        );
+        return cell;
+      }));
+
+      const counts = { blue: 0, yellow: 0 };
+      primeStrip.replaceChildren(...primeTokens.map(token => {
+        const color = colors[token.value];
+        counts[color.name]++;
+        const cell = el('li', '');
+        cell.append(el('span', token.position, 'text-small text-muted tabular-nums'),
+          el('code', color.letter, `dbbi-mark dbbi-${color.name}`));
+        return cell;
+      }));
+
+      const ordered = Object.keys(counts).sort((a, b) => counts[a] - counts[b] || a.localeCompare(b));
+      const phrase = el('code', '');
+      phrase.append(...ordered.map(name => el('span', name, `dbbi-${name}`)), 'primes');
+      result.replaceChildren(el('span', ordered.map(name => `${counts[name]} ${name}`).join(' < '),
+        'text-small tabular-nums'), phrase);
+    }
+
+    function restore(state) {
+      const index = state?.modelContent?.parseIndex;
+      parse.value = String(Number.isInteger(index) && candidates[index] ? index : defaultIndex);
+      render(Number(parse.value));
+    }
+
+    parse.addEventListener('change', () => {
+      const index = Number(parse.value);
+      render(index);
+      window.openai?.setWidgetState?.({ modelContent: { parseIndex: index } })?.catch(() => {});
+    });
+    window.addEventListener('openai:set_globals', event => {
+      const globals = event.detail?.globals;
+      if (globals && 'widgetState' in globals) restore(globals.widgetState);
+    });
+    restore(window.openai?.widgetState);
+  }
+</script>

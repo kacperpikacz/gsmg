@@ -1,0 +1,139 @@
+{
+  "predictions": [
+    {
+      "run_size": 34,
+      "marker_position1": 42,
+      "marker": "R",
+      "in_previous_text": 0,
+      "in_preceding_run": 0
+    },
+    {
+      "run_size": 55,
+      "marker_position1": 98,
+      "marker": "Z",
+      "in_previous_text": 0,
+      "in_preceding_run": 0
+    },
+    {
+      "run_size": 89,
+      "marker_position1": 188,
+      "marker": "K",
+      "in_previous_text": 5,
+      "in_preceding_run": 2
+    },
+    {
+      "run_size": 144,
+      "marker_position1": 333,
+      "marker": "C",
+      "in_previous_text": 57,
+      "in_preceding_run": 25
+    },
+    {
+      "run_size": 233,
+      "marker_position1": 567,
+      "marker": "C",
+      "in_previous_text": 95,
+      "in_preceding_run": 37
+    }
+  ],
+  "trailing": "IEL",
+  "word_invariant": [
+    {
+      "field": "34",
+      "length": 34,
+      "allowed_words": 76,
+      "c_plus_d": 13,
+      "vowels": 6,
+      "word_weight_ceiling": 0,
+      "field_weight": 1
+    },
+    {
+      "field": "55",
+      "length": 55,
+      "allowed_words": 230,
+      "c_plus_d": 24,
+      "vowels": 10,
+      "word_weight_ceiling": 0,
+      "field_weight": 4
+    },
+    {
+      "field": "89",
+      "length": 89,
+      "allowed_words": 570,
+      "c_plus_d": 37,
+      "vowels": 16,
+      "word_weight_ceiling": 0,
+      "field_weight": 5
+    },
+    {
+      "field": "with-R",
+      "length": 90,
+      "allowed_words": 917,
+      "c_plus_d": 37,
+      "vowels": 16,
+      "word_weight_ceiling": 0,
+      "field_weight": 5
+    },
+    {
+      "field": "with-R-Z",
+      "length": 91,
+      "allowed_words": 933,
+      "c_plus_d": 37,
+      "vowels": 16,
+      "word_weight_ceiling": 0,
+      "field_weight": 5
+    }
+  ],
+  "compatible_four_letter_prefixes": 834,
+  "max_letters_in_24_abbreviated_words": 88,
+  "unique_packets": 240,
+  "canonical_last_byte": 203,
+  "canonical_required_checksum": 213,
+  "checksum_passes": [],
+  "compressed_SEC_points": 0,
+  "address_matches": [],
+  "hash_matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 498,
+      "decryptions": 5976,
+      "valid_padding": 21,
+      "padding_1": 21
+    },
+    "elapsed_seconds": 0.072,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  }
+}

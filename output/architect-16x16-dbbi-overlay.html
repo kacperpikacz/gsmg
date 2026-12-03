@@ -1,0 +1,103 @@
+<div id="gsmg-word-matrix">
+  <h2>The 256 words before <code>select</code></h2>
+  <div class="viz-controls">
+    <label class="form-label">Cell labels
+      <select class="form-select" data-labels>
+        <option value="overlay">DBBI and poster</option>
+        <option value="positions">Architect word positions</option>
+      </select>
+    </label>
+    <label class="form-label">Inspect a word
+      <select class="form-select" data-position></select>
+    </label>
+  </div>
+  <p data-detail aria-live="polite"></p>
+  <div class="matrix tabular-nums" role="img" aria-label="The 14 by 14 poster centered in a 16 by 16 spiral of Architect words. Sixty DBBI letters line the outer border. The additional e is at the off-white cell, word position 224."></div>
+  <div class="viz-row text-small legend" aria-label="Legend">
+    <span><i class="border-cell" aria-hidden="true"></i>60 border letters</span>
+    <span><i class="blue" aria-hidden="true"></i>Blue poster marker</span>
+    <span><i class="yellow" aria-hidden="true"></i>Yellow poster marker</span>
+    <span><i class="extra" aria-hidden="true"></i>Off-white cell with extra <code>e</code></span>
+  </div>
+</div>
+<style>
+  #gsmg-word-matrix { display: grid; gap: calc(var(--font-size-base) * .66); }
+  #gsmg-word-matrix .matrix { display: grid; grid-template-columns: repeat(16,minmax(0,1fr)); gap: 1px; width: min(100%, 560px); }
+  #gsmg-word-matrix .point { aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; background: var(--muted); color: var(--foreground); }
+  #gsmg-word-matrix .point.text-small { font-variant-numeric: tabular-nums; }
+  #gsmg-word-matrix .ink { background: color-mix(in srgb,var(--foreground) 69%,var(--background)); color: var(--background); }
+  #gsmg-word-matrix .blue { background: color-mix(in srgb,var(--blue) 32%,var(--background)); }
+  #gsmg-word-matrix .yellow { background: color-mix(in srgb,var(--yellow) 43%,var(--background)); }
+  #gsmg-word-matrix .border-cell { background: color-mix(in srgb,var(--foreground) 18%,var(--background)); }
+  #gsmg-word-matrix .extra { background: color-mix(in srgb,var(--orange) 32%,var(--background)); }
+  #gsmg-word-matrix .point.selected { box-shadow: inset 0 0 0 2px var(--foreground); }
+  #gsmg-word-matrix .legend span { display: inline-flex; align-items: center; gap: .33em; }
+  #gsmg-word-matrix .legend i { width: .9em; height: .9em; display: inline-block; }
+</style>
+<script>
+  {
+    const root = document.getElementById('gsmg-word-matrix');
+    const words = `your life is the sum of a remainder of an unbalanced equation inherent to the programming
+of this puzzle you are the eventuality of an anomaly which despite my sincerest efforts i
+have been unable to eliminate from what is otherwise a harmony of mathematical precision while it
+remains a burden to sedulously avoid it it is not unexpected and thus not beyond a
+measure of control which has led you inexorably here you you havent answered my question me
+quite right interesting that was quicker than the others please if you find a way to
+complete the last part of the puzzle take the private key youve earned it but please
+take this to heart that what a wise man above hinted at is worth hundred fourty
+of the investment thats what us guys at gsmg are trying to accomplish in the end
+please just help us build it instead of just waisting your lifetime by hunting for worthless
+prices and throphies like this im sorry to tell you that youve come this far but
+youll never finish the last task i expect you to say bullshit well denial is the
+most predictable of all human responses but rest assured this will not be the last time
+i have destroyed a restless soul and i have become exceedingly efficient at it the function
+of the you is now to return to the source codes allowing a temporary dissemination of
+the code you hopefully carry reinserting the prime basics after which you will be required to`.split(/\s+/);
+    const poster = [
+      '00110B0010110Y', '11B1001110B011', '1101110B001001', '0110B000011101',
+      '0B1000110Y0110', '100110Y010Y011', '100B1100010Y00', 'B110E0000010Y0',
+      '00011B0111110B', '11B111Y0110001', '1101000Y011011', '11110010B01100',
+      '0B0111010Y0110', '01B0110110B011'
+    ];
+    const dbbi = 'difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifffgigeeae';
+    const route = [];
+    for (let start = 0; start < 8; start++) {
+      const end = 15 - start;
+      for (let r = start; r < end; r++) route.push([r,start]);
+      for (let c = start; c < end; c++) route.push([end,c]);
+      for (let r = end; r > start; r--) route.push([r,end]);
+      for (let c = end; c > start; c--) route.push([start,c]);
+    }
+    const position = root.querySelector('[data-position]');
+    const labels = root.querySelector('[data-labels]');
+    const matrix = root.querySelector('.matrix');
+    const cells = [];
+    for (let i = 0; i < 256; i++) cells.push(document.createElement('span'));
+    matrix.append(...cells);
+    const extraPosition = route.findIndex(([r,c]) => poster[r-1]?.[c-1] === 'E');
+    const metadata = route.map(([r,c], i) => {
+      const type = i < 60 ? 'border' : poster[r-1][c-1];
+      const overlay = i < 60 ? dbbi[i] : ({E:'e', B:'B', Y:'Y'}[type] || '');
+      const cell = cells[r*16+c];
+      const role = {border:'border-cell', E:'extra', B:'blue', Y:'yellow', 1:'ink'}[type] || '';
+      cell.className = 'point text-small' + (role ? ' ' + role : '');
+      cell.setAttribute('aria-hidden','true');
+      position.add(new Option(`${i+1} · ${words[i]}`, String(i)));
+      return {cell, type, overlay, r, c};
+    });
+    position.value = String(extraPosition);
+    function render() {
+      const current = Number(position.value);
+      for (const [i, entry] of metadata.entries()) {
+        entry.cell.textContent = labels.value === 'positions' ? String(i+1) : entry.overlay;
+        entry.cell.classList.toggle('selected',i === current);
+      }
+      const item = metadata[current];
+      const detail = {border:`Border DBBI letter ${item.overlay}`, E:'Off-white cell · extra DBBI e', B:'Original blue marker', Y:'Original yellow marker'}[item.type];
+      root.querySelector('[data-detail]').textContent = `Word ${current+1} · ${words[current]} · Row ${item.r+1}, column ${item.c+1}` + (detail ? ` · ${detail}` : '');
+    }
+    position.addEventListener('change',render);
+    labels.addEventListener('change',render);
+    render();
+  }
+</script>

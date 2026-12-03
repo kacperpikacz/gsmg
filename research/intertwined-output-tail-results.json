@@ -1,0 +1,39 @@
+{
+  "materials": 120,
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 120,
+        "decryptions": 1440,
+        "valid_padding": 8,
+        "padding_1": 8
+      },
+      "elapsed_seconds": 0.012,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": [],
+  "status": "unsolved"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "unsolved",
+  "materials": 336,
+  "tests": {
+    "phase32": {
+      "counts": {
+        "candidate_materials": 336,
+        "decryptions": 4032,
+        "valid_padding": 14,
+        "padding_1": 14
+      },
+      "elapsed_seconds": 0.027,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "small": {
+      "counts": {
+        "candidate_materials": 336,
+        "decryptions": 4032,
+        "valid_padding": 8,
+        "padding_1": 8
+      },
+      "elapsed_seconds": 0.024,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "direct_matches": [],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": []
+}

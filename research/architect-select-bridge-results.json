@@ -1,0 +1,126 @@
+{
+  "prefix_words": 256,
+  "prefix_bytes": 1143,
+  "prefix_last_eleven_words": [
+    "reinserting",
+    "the",
+    "prime",
+    "basics",
+    "after",
+    "which",
+    "you",
+    "will",
+    "be",
+    "required",
+    "to"
+  ],
+  "joined_sha256": "474b7eab5457c7948dbc9511f8df13932094927bfc0adcabc766267cb5aaf6ff",
+  "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "color_order": [
+    "what",
+    "right",
+    "key",
+    "above",
+    "puzzle",
+    "help",
+    "build",
+    "tell",
+    "measure",
+    "control",
+    "never",
+    "task",
+    "expect",
+    "human",
+    "just",
+    "time",
+    "three",
+    "denial",
+    "actual",
+    "also",
+    "process",
+    "one",
+    "result"
+  ],
+  "color_order_prefix_positions1": [
+    39,
+    82,
+    107,
+    122,
+    19,
+    147,
+    149,
+    169,
+    65,
+    67,
+    178,
+    182,
+    184,
+    197,
+    146,
+    208,
+    190
+  ],
+  "ciphertext_targets": [
+    "salphaseion-embedded",
+    "cosmic-duality",
+    "phase32-final"
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "password_search": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 679,
+      "decryptions": 8148,
+      "valid_padding": 36,
+      "padding_1": 36
+    },
+    "elapsed_seconds": 0.093,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "direct_aes_check": {
+    "mode": "direct-key",
+    "counts": {
+      "candidate_materials": 1,
+      "decryptions": 84
+    },
+    "elapsed_seconds": 0.0,
+    "review_candidates": [],
+    "hypothesis": "SHA-256 output used directly as AES key, bypassing OpenSSL password derivation; explicitly speculative IV conventions."
+  },
+  "digest_addresses": [
+    "1NarFHyJMm9FuaUpQ6w7GxVUk1gPdMxP2S",
+    "1Fe9wvWLYBnfpfrLMPbPYaky9ReRYTWsKn"
+  ],
+  "digest_address_matches": []
+}

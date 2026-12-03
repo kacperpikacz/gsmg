@@ -1,0 +1,213 @@
+<section id="salphaseion-pairs">
+  <h1>SalPhaseIon source pairs</h1>
+  <div class="spans">
+    <div class="span-row">
+      <span>Left source</span>
+      <div class="rail left-rail" aria-hidden="true"><i></i></div>
+      <code>FAED[49:285]</code>
+    </div>
+    <div class="span-row">
+      <span>Right source</span>
+      <div class="rail right-rail" aria-hidden="true"><i></i></div>
+      <code>FAED[334:570]</code>
+    </div>
+  </div>
+  <div class="selector">
+    <label class="form-label" for="salphaseion-pair-position">Source pair <output class="position tabular-nums" for="salphaseion-pair-position">49</output></label>
+    <input id="salphaseion-pair-position" class="form-range" type="range" min="48" max="284" value="49" step="1">
+  </div>
+  <div class="trace tabular-nums" role="status" aria-live="polite">
+    <span class="trace-input"><span class="text-small text-muted">Left symbol</span><code class="left-symbol">[49] G (1,2)</code></span>
+    <span class="trace-input"><span class="text-small text-muted">Right symbol</span><code class="right-symbol">[334] C (1,0)</code></span>
+    <span class="trace-output"><span class="text-small text-muted">Rows → odd</span><code class="odd-symbol">[98] E</code></span>
+    <span class="trace-output"><span class="text-small text-muted">Columns → even</span><code class="even-symbol">[99] L</code></span>
+  </div>
+  <div class="matrix-wrap">
+    <h2>Even symbols with I and O omitted</h2>
+    <div class="matrix" aria-label="16 by 16 matrix of retained even symbols in their original order" role="img"></div>
+    <div class="legend text-small">
+      <span class="before-key">Through Z at output 97</span>
+      <span class="after-key">211 after Z</span>
+      <span class="matrix-position"></span>
+    </div>
+  </div>
+  <div class="evidence">
+    <h2>Post-Z row ordering</h2>
+    <p class="text-small text-muted">Conditional permutation p-values · 10,000 shuffles</p>
+    <dl class="measures tabular-nums">
+      <div class="joint"><dt>Joint column pairs</dt><dd>0.001</dd></div>
+      <div><dt>Left columns alone</dt><dd>0.135</dd></div>
+      <div><dt>Right columns alone</dt><dd>0.238</dd></div>
+    </dl>
+  </div>
+</section>
+<style>
+  #salphaseion-pairs {
+    --left-tint: color-mix(in srgb, var(--blue, var(--viz-series-1)) 33%, var(--background));
+    --right-tint: color-mix(in srgb, var(--purple, var(--viz-series-2)) 31%, var(--background));
+    --post-tint: color-mix(in srgb, var(--viz-series-1) 15%, var(--background));
+    --selection: 17.37%;
+  }
+  #salphaseion-pairs .spans, #salphaseion-pairs .selector, #salphaseion-pairs .trace,
+  #salphaseion-pairs .matrix-wrap, #salphaseion-pairs .evidence {
+    margin-block-start: calc(var(--font-size-base) * .75);
+  }
+  #salphaseion-pairs .spans {
+    display: grid;
+    grid-template-columns: max-content minmax(28px, 1fr) max-content;
+    align-items: center;
+    gap: calc(var(--font-size-base) * .35) calc(var(--font-size-base) * .6);
+  }
+  #salphaseion-pairs .span-row { display: contents; }
+  #salphaseion-pairs .rail {
+    position: relative;
+    height: 1em;
+    background: linear-gradient(to right, var(--muted) 17.193%, var(--rail-tint) 17.193%);
+  }
+  #salphaseion-pairs .left-rail { --rail-tint: var(--left-tint); }
+  #salphaseion-pairs .right-rail { --rail-tint: var(--right-tint); }
+  #salphaseion-pairs .rail i {
+    position: absolute;
+    inset-block: -2px;
+    left: var(--selection);
+    width: 2px;
+    transform: translateX(-50%);
+    background: var(--foreground);
+  }
+  #salphaseion-pairs .selector { display: grid; gap: calc(var(--font-size-base) * .25); }
+  #salphaseion-pairs .selector label { margin: 0; }
+  #salphaseion-pairs .selector output { color: var(--muted-foreground); margin-inline-start: .4em; }
+  #salphaseion-pairs .trace {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: calc(var(--font-size-base) * .65);
+  }
+  #salphaseion-pairs .trace > span { display: grid; gap: .15em; }
+  #salphaseion-pairs .trace code { width: fit-content; }
+  #salphaseion-pairs .matrix {
+    display: grid;
+    grid-template-columns: repeat(16, minmax(0, 1fr));
+    width: min(100%, 430px);
+    margin-block-start: calc(var(--font-size-base) * .35);
+    gap: 1px;
+  }
+  #salphaseion-pairs .matrix > span {
+    display: grid;
+    min-block-size: 1.3em;
+    place-items: center;
+    background: var(--muted);
+    color: var(--muted-foreground);
+    font-family: ui-monospace, monospace;
+  }
+  #salphaseion-pairs .matrix .post {
+    background: var(--post-tint);
+    color: var(--foreground);
+  }
+  #salphaseion-pairs .matrix .selected { background: var(--primary); color: var(--primary-foreground); }
+  #salphaseion-pairs .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .3em 1em;
+    margin-block-start: calc(var(--font-size-base) * .35);
+  }
+  #salphaseion-pairs .legend span { display: inline-flex; align-items: center; gap: .4em; }
+  #salphaseion-pairs .before-key::before, #salphaseion-pairs .after-key::before {
+    content: "";
+    width: .75em;
+    aspect-ratio: 1;
+    background: var(--muted);
+  }
+  #salphaseion-pairs .after-key::before { background: var(--post-tint); }
+  #salphaseion-pairs .measures {
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--font-size-base) * .35) calc(var(--font-size-base) * 1.1);
+    margin: calc(var(--font-size-base) * .4) 0 0;
+  }
+  #salphaseion-pairs .measures > div { display: grid; gap: .1em; }
+  #salphaseion-pairs .measures dt { color: var(--muted-foreground); }
+  #salphaseion-pairs .measures dd { margin: 0; }
+  #salphaseion-pairs .measures .joint dd { font-weight: 500; }
+  @media (max-width: 490px) {
+    #salphaseion-pairs .trace { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
+<script>
+(() => {
+  const root = document.getElementById("salphaseion-pairs");
+  const parts = [
+    "FAEDGGEEDFCBDABHHGGCADCFEDDGFDGBGIGAAEDGGIAFAECGHGGCDAIHEHAHBAHIGCEIFGBFGEFGAIFABIFAGAEGEACGBBEAGFGGEEGGAFBACGFCDBEIFFAAFCIDAHGDEEFGHHCGGAEGDEBHHEGEGHCEGADFBDIAGEFCICGGIFDCGAAGGFBIGAICFBHECAECBCEIAICEBGBGIECDEGGFGEGAEDGGFIICIIIFIFHGGCGFGDCDGGEFCBEEIGEFIBGIBGGGHHFBCGIFDEHEDFDAGICDBHICG",
+    "AIEDAEHAHGHHCIHDGHFHBIICECBIICHIHIIIGIDDGEHHDFDCHCBAFGFBHAHEAGEGECAFEHGCFGGGGCAGFHHGHBAIHIDIEHHFDEGGDGCIHGGGGGHADAHIGIGBGECGEDFCDGGACCDEHIICIGFBFFHGGAEIDBBEIBBEIIFDGFDHIEEEIEEECIFDGDAHDIGGFHEGFIAFFIGGBCBCEHCEABFBEDBIIBFBFDEDEEHGIGFAAIGGAGBEIICHIEDIFBEHGBCCAHHBIIBIBBIBDCBAHAIDHFAHIIHIC",
+  ];
+  const square = "DBIFHCEGAKLMNOPQRSTUVWXYZ";
+  const cutoff = 48;
+  const items = Array.from(parts[0], (left, i) => {
+    const right = parts[1][i];
+    const [a, b] = [left, right].map(ch => square.indexOf(ch));
+    const leftRow = Math.floor(a / 5);
+    const rightRow = Math.floor(b / 5);
+    const leftColumn = a % 5;
+    const rightColumn = b % 5;
+    return {
+      left, right, leftRow, rightRow, leftColumn, rightColumn,
+      odd: square[leftRow * 5 + rightRow],
+      even: square[leftColumn * 5 + rightColumn],
+    };
+  });
+  if (parts.some(part => part.length !== 285) || items[cutoff].even !== "Z") {
+    throw new Error("Invalid SalPhaseIon source spans");
+  }
+
+  const slider = root.querySelector(".form-range");
+  const matrix = root.querySelector(".matrix");
+  const position = root.querySelector(".position");
+  const leftSymbol = root.querySelector(".left-symbol");
+  const rightSymbol = root.querySelector(".right-symbol");
+  const oddSymbol = root.querySelector(".odd-symbol");
+  const evenSymbol = root.querySelector(".even-symbol");
+  const matrixPosition = root.querySelector(".matrix-position");
+  const cells = new Map();
+  let selectedCell;
+
+  for (const [i, item] of items.entries()) {
+    if (item.even === "I" || item.even === "O") continue;
+    const cell = document.createElement("span");
+    cell.className = i > cutoff ? "post text-small" : "text-small";
+    cell.textContent = item.even;
+    cells.set(i, { cell, offset: cells.size });
+    matrix.append(cell);
+  }
+  const render = (i) => {
+    const item = items[i];
+    position.textContent = i;
+    leftSymbol.textContent = "[" + i + "] " + item.left + " (" + item.leftRow + "," + item.leftColumn + ")";
+    rightSymbol.textContent = "[" + (i + 285) + "] " + item.right + " (" + item.rightRow + "," + item.rightColumn + ")";
+    oddSymbol.textContent = "[" + (2 * i) + "] " + item.odd;
+    evenSymbol.textContent = "[" + (2 * i + 1) + "] " + item.even;
+    root.style.setProperty("--selection", ((i + .5) / 285 * 100) + "%");
+    selectedCell?.classList.remove("selected");
+    const selected = cells.get(i);
+    selectedCell = selected?.cell;
+    selectedCell?.classList.add("selected");
+    matrixPosition.textContent = selected
+      ? "Matrix row " + (Math.floor(selected.offset / 16) + 1) + ", column " + (selected.offset % 16 + 1)
+      : item.even + " omitted from matrix";
+    slider.setAttribute("aria-valuetext", "Source pair " + i + ", " + item.left + " and " + item.right +
+      ", output " + item.odd + " " + item.even + ", " + matrixPosition.textContent);
+  };
+  function select(i, persist) {
+    if (!Number.isInteger(i) || i < 48 || i > 284) return;
+    slider.value = i;
+    render(i);
+    if (persist) window.openai?.setWidgetState?.({ privateContent: { salphaseionPair: i } })?.catch(() => {});
+  }
+  slider.addEventListener("input", () => select(Number(slider.value), false));
+  slider.addEventListener("change", () => select(Number(slider.value), true));
+  window.addEventListener("openai:set_globals", (event) => {
+    select(event.detail?.globals?.widgetState?.privateContent?.salphaseionPair, false);
+  });
+  select(49, false);
+  select(window.openai?.widgetState?.privateContent?.salphaseionPair, false);
+})();
+</script>

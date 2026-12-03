@@ -1,0 +1,803 @@
+{
+  "status": "no-consistent-pairwise-key",
+  "hypothesis": "Test91=choose(14,2) as a full pairwise-relation key, without fitted edges.",
+  "source_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "vertices": 14,
+  "edges": 91,
+  "models_checked": 112,
+  "solutions": [],
+  "checks": [
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "columns",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "diagonals",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": false,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "integer-sum",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "xor",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "absolute-difference",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-sum-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-sum-10",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-difference-9",
+      "solution_count": 0
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral-upper",
+      "reverse": true,
+      "model": "modular-difference-10",
+      "solution_count": 0
+    }
+  ],
+  "positive_controls": [
+    "Synthetic14-node sums, XOR, distances and modular sum/difference recovered and checked against all91 relations"
+  ],
+  "limitations": [
+    "Four named triangular traversals and their reversals, A0/A1 only.",
+    "No arbitrary edge reorderings, relabeled digit alphabets, noisy constraints or fitted exceptions.",
+    "No FAED decryption follows without an exactly consistent key."
+  ]
+}

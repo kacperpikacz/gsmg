@@ -1,0 +1,131 @@
+{
+  "summary": {
+    "width": {
+      "total": 350,
+      "exact_128": 1,
+      "fits_16_bytes": 4,
+      "minimum_bits": 119,
+      "maximum_bits": 616
+    },
+    "endpoint": {
+      "total": 12,
+      "exact_128": 1,
+      "fits_16_bytes": 1,
+      "minimum_bits": 128,
+      "maximum_bits": 616
+    },
+    "left": {
+      "total": 2,
+      "exact_128": 1,
+      "fits_16_bytes": 1,
+      "minimum_bits": 128,
+      "maximum_bits": 616
+    }
+  },
+  "fitting": [
+    {
+      "ordering": "028157634",
+      "bits": 127,
+      "end": 51,
+      "left": 106,
+      "fraction": 0.4820902142524237
+    },
+    {
+      "ordering": "035841276",
+      "bits": 128,
+      "end": 68,
+      "left": 91,
+      "fraction": 0.9641804285048474
+    },
+    {
+      "ordering": "064573821",
+      "bits": 126,
+      "end": 78,
+      "left": 109,
+      "fraction": 0.24104510712621185
+    },
+    {
+      "ordering": "081574236",
+      "bits": 119,
+      "end": 79,
+      "left": 93,
+      "fraction": 0.0018831648994235301
+    }
+  ],
+  "endpoint": [
+    [
+      "012345678",
+      91,
+      616
+    ],
+    [
+      "017483256",
+      98,
+      132
+    ],
+    [
+      "024135687",
+      88,
+      268
+    ],
+    [
+      "035841276",
+      91,
+      128
+    ],
+    [
+      "085217346",
+      92,
+      143
+    ],
+    [
+      "087153462",
+      96,
+      163
+    ],
+    [
+      "128475603",
+      96,
+      177
+    ],
+    [
+      "142063785",
+      92,
+      205
+    ],
+    [
+      "148053762",
+      98,
+      179
+    ],
+    [
+      "184276503",
+      99,
+      172
+    ],
+    [
+      "241576308",
+      97,
+      197
+    ],
+    [
+      "387254601",
+      93,
+      159
+    ]
+  ],
+  "aes": {
+    "answer_materials": 1060,
+    "decryptions": 16960
+  },
+  "reviews": [],
+  "matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

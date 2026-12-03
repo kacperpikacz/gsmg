@@ -1,0 +1,46 @@
+{
+  "known_payloads": {
+    "meetings": {
+      "tests": 24,
+      "compatible": []
+    },
+    "last_words": {
+      "tests": 18,
+      "compatible": []
+    },
+    "principal": {
+      "tests": 24,
+      "compatible": [
+        [
+          "source",
+          false,
+          "big",
+          "exact"
+        ]
+      ]
+    },
+    "actual_key": {
+      "tests": 24,
+      "compatible": []
+    },
+    "source_block": {
+      "tests": 24,
+      "compatible": []
+    }
+  },
+  "full_rank_supplied_checksum_mnemonics": 19,
+  "matches": [],
+  "aes": {
+    "answer_materials": 38,
+    "decryptions": 608
+  },
+  "reviews": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

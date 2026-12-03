@@ -1,0 +1,59 @@
+{
+  "status": "conditional-null-calculated; intent-unresolved",
+  "observed_key": "DBIFHCEGA",
+  "construction": "Standard5x5 Bifid, J merged into I, full570 period; permute first nine square cells only",
+  "prefix": "BTCSEED",
+  "all_key_orders": 362880,
+  "matching_prefix_counts": {
+    "B": 35280,
+    "BT": 1440,
+    "BTC": 240,
+    "BTCS": 96,
+    "BTCSE": 36,
+    "BTCSEE": 36,
+    "BTCSEED": 8
+  },
+  "uniform_key_order_probability": 2.2045855379188714e-05,
+  "exact_histogram_shuffle_probability": 6.564701982627932e-05,
+  "matching_keys": [
+    {
+      "key": "DBIFGCEHA",
+      "shuffle_probability": 3.711120261956997e-06
+    },
+    {
+      "key": "DBIFHCEGA",
+      "shuffle_probability": 2.7869410480294223e-06
+    },
+    {
+      "key": "DCGAHBEIF",
+      "shuffle_probability": 2.1131473579131742e-07
+    },
+    {
+      "key": "DCHAGBEIF",
+      "shuffle_probability": 1.9932214308070822e-07
+    },
+    {
+      "key": "EBIFGCDHA",
+      "shuffle_probability": 3.3544615477634606e-05
+    },
+    {
+      "key": "EBIFHCDGA",
+      "shuffle_probability": 2.3041052622194263e-05
+    },
+    {
+      "key": "ECGAHBDIF",
+      "shuffle_probability": 1.115841628276894e-06
+    },
+    {
+      "key": "ECHAGBDIF",
+      "shuffle_probability": 1.0368119093151126e-06
+    }
+  ],
+  "limitations": [
+    "BTCSEED was observed before this test; it was not a preregistered target.",
+    "This conditions on the cipher, period, square convention, location and chosen target string.",
+    "No correction for earlier searches or alternative recognizable prefixes is included.",
+    "A nonzero null probability does not prove coincidence; a small one does not prove intention.",
+    "Reencryption is an implementation control and cannot establish the intended plaintext."
+  ]
+}

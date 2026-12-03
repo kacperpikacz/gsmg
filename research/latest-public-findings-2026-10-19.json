@@ -1,0 +1,102 @@
+{
+  "checked_date": "2026-10-19",
+  "scope": "Latest public findings review, not a solved-puzzle claim.",
+  "independent_reproductions": {
+    "BYTENPHASE": {
+      "source": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/115",
+      "source_block_sha256": "585ee5d801486348f3396b3301bc87f14420204ed3242e67bc53d60cfed14664",
+      "dropped_prefix": "FAE",
+      "groups_of": 9,
+      "key": "THEPROBLEMIS",
+      "key_length": 12,
+      "plaintext_before_XOR": "YINCDMUQMALWSOWKDGUMGBPFWBLONLRHESWTBLKOFABMBGTGVZVLNFKHACCVHBF",
+      "XOR_matrix": [
+        "BY4LE",
+        "YJSKO",
+        "TKD2D",
+        "ESBLB",
+        "NVTMG",
+        "PHASE"
+      ],
+      "spiral_output": "BYTENPHASEGBDOEL4YJKSVTML2KSDB",
+      "status": "arithmetic reproduced; intended interpretation unverified",
+      "correction": "Issue formula says key mod11, but actual key length12 is required to reproduce its displayed result."
+    },
+    "square_expansion": {
+      "source": "https://github.com/Naddiseo/gsmgio-5btc-puzzle/issues/14",
+      "mapping": {
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "d": "bb",
+        "e": "bc",
+        "f": "cc",
+        "g": "bbc",
+        "h": "bcc",
+        "i": "ccc"
+      },
+      "results": {
+        "DBBI": {
+          "input_length": 91,
+          "expanded_length": 169,
+          "square_side": 13,
+          "exact_square": true
+        },
+        "FAED": {
+          "input_length": 570,
+          "expanded_length": 1225,
+          "square_side": 35,
+          "exact_square": true
+        }
+      },
+      "status": "lengths reproduced; no decoded message established"
+    }
+  },
+  "recent_sources": [
+    {
+      "date": "2026-10-18",
+      "url": "https://github.com/floflo777/open-crypto-puzzles/issues/46",
+      "finding": "Oracle omitted hex/WIF key decoding; reporter synthetic witness reproduced and fixed by maintainer.80 ciphertext bytes imply64-79 plaintext bytes under CBC/PKCS7."
+    },
+    {
+      "date": "2026-10-15",
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/116",
+      "finding": "Arabic AI-assisted research log; author says not confirmed solution; novelty disputed."
+    },
+    {
+      "date": "2026-10-09",
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/115",
+      "finding": "BYTENPHASE multi-step extraction; arithmetic reproduced here, choices disputed."
+    },
+    {
+      "date": "2026-10-08",
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/114",
+      "finding": "Request for complete creator Telegram corpus; follow-up12Oct says page-local derivation likely, contributor inference not creator confirmation."
+    },
+    {
+      "date": "2026-10-05",
+      "url": "https://github.com/Naddiseo/gsmgio-5btc-puzzle/issues/17",
+      "finding": "Claimed chain2 reproduction; cosmic continuation fails; depends on disputed prior chain."
+    },
+    {
+      "date": "2026-09-07",
+      "url": "https://github.com/Naddiseo/gsmgio-5btc-puzzle/issues/14",
+      "finding": "Expansion to13x13 and35x35 squares; simple reads reported unsuccessful."
+    },
+    {
+      "date": "2026-09-05",
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/110",
+      "finding": "Two witness addresses reproduced by researcher; full12-address claim unverified and cosmic decryption disputed."
+    },
+    {
+      "date": "2026-08-27",
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/108",
+      "finding": "Two-base64-character repair and chain closure claimed; strongly disputed, no target keys supplied."
+    }
+  ],
+  "limitations": [
+    "Public repositories and discussions, not private Telegram access.",
+    "Did not independently reproduce oracle bug; maintainer reports reproduction.",
+    "No publicly verified target mnemonic or private key found in reviewed sources."
+  ]
+}

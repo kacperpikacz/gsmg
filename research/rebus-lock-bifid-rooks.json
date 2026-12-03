@@ -1,0 +1,90 @@
+{
+  "lock": {
+    "changed_pixels": 25,
+    "closed_icon_white": 648,
+    "open_icon_white": 623,
+    "core_center0": [
+      25,
+      16
+    ],
+    "blue_png_center1": [
+      26,
+      17
+    ],
+    "red_png_center1": [
+      42,
+      17
+    ],
+    "open_png_left_margin": 16
+  },
+  "rook_white_destination": "c6",
+  "rook_black_destination": "h7",
+  "key": "DBIFHCEGA",
+  "square_rows": [
+    "DBIFH",
+    "CEGAK",
+    "LMNOP",
+    "QRSTU",
+    "VWXYZ"
+  ],
+  "R_position1": 42,
+  "Z_position1": 98,
+  "enclosed_letters": 55,
+  "conditional_possible_R_positions_given_header_and_delimiter": 44,
+  "all_nine_letter_keys": 362880,
+  "keys_with_R42_Z98": 2880,
+  "keys_with_R42_Z98_only_R_before_Z": 576,
+  "keys_with_R42_Z98_and_header": [
+    "DBIFHCEGA",
+    "EBIFHCDGA"
+  ],
+  "keys_also_unique_R": [
+    "DBIFHCEGA"
+  ],
+  "before_R_field": "DEOEMCKEADHBSCHDKBDCSDKDVBXCPCOCHC",
+  "known_address_direct_mapping_hits": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 291,
+      "decryptions": 3492,
+      "valid_padding": 9,
+      "padding_1": 9
+    },
+    "elapsed_seconds": 0.036,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "hashed_address_hits": []
+}

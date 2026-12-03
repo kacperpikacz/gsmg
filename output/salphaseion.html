@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SalPhaseIon · Puzzle stage</title>
+<style>
+:root { color-scheme: dark; background: #0b1117; color: #eff5fa; font: 16px/1.6 system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 62rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+h1 { font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1; letter-spacing: -.055em; margin: 0 0 1rem; }
+h2 { font-size: 1.3rem; margin: 2.3rem 0 .1rem; }
+p { margin: .35rem 0; }
+header p, .note, small { color: #adbfcc; }
+.note { margin-bottom: 1rem; }
+main { padding-bottom: 13rem; }
+.stream { padding: clamp(.85rem, 3vw, 1.5rem); background: #131e28; border: 1px solid #263a4a; border-radius: .65rem; }
+.stream h3 { margin: 1.15rem 0 .45rem; font-size: 1rem; }
+.source, code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; }
+.source { line-height: 1.85; }
+.segment, .legend span { color: var(--state, #adbfcc); }
+.segment { cursor: pointer; scroll-margin-bottom: 13rem; }
+.decoded { --state: #78e0ba; }
+.partial { --state: #ffd47b; }
+.unresolved { --state: #ffac9d; }
+.segment:hover, .segment[aria-expanded="true"] { background: #314253; text-decoration: underline; }
+.segment:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: .15rem 1rem; margin-bottom: .7rem; font-size: .875rem; }
+.inspector { position: fixed; z-index: 1; inset-inline: 1rem; bottom: 1rem; max-width: 58rem; margin-inline: auto; padding: .8rem 1rem; border: 1px solid #476174; border-radius: .45rem; background: #0f1922; box-shadow: 0 .5rem 1.5rem #0008; }
+.inspector:not([data-pinned]) { pointer-events: none; }
+.segment-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 .8rem; font-weight: 650; }
+.detail-label, .inspector p { color: #c3d1dc; }
+.detail-label { font-size: .875rem; }
+footer { margin-top: 1.5rem; color: #adbfcc; font-size: .875rem; }
+a { color: #a4d5ff; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>SalPhaseIon</h1>
+<p>Hover over a segment or focus it with Tab to see its reading. Click or tap to keep it open.</p>
+</header>
+<h2>Source stream</h2>
+<p class="note">Positions count symbols from 1, with whitespace removed.</p>
+<div class="legend"><span class="decoded">Decoded</span><span class="partial">Candidate</span><span class="unresolved">Unresolved</span><span>Visible clue</span></div>
+<div class="stream" aria-label="SalPhaseIon source and Cosmic Duality ciphertext">
+<div class="source"><span class="segment partial" role="button" tabindex="0" aria-label="DBBI · 1–91Candidate" aria-controls="detail-0" aria-expanded="false">dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe</span><span class="segment decoded" role="button" tabindex="0" aria-label="Binary instruction · 92–195Decoded" aria-controls="detail-1" aria-expanded="false">abbabbababbaaaababbbabaaabbbaabaabbabaababbbbaaaabbbaabbabbbabababbabbababbabbaaabbabaababbbaabbabbbabaa</span><span class="segment unresolved" role="button" tabindex="0" aria-label="FAED · 196–765Unresolved" aria-controls="detail-2" aria-expanded="false">faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic</span><span class="segment literal" role="button" tabindex="0" aria-label="Separator · 766Visible clue" aria-controls="detail-3" aria-expanded="false">z</span><span class="segment decoded" role="button" tabindex="0" aria-label="Decimal instruction · 767–829Decoded" aria-controls="detail-4" aria-expanded="false">agdafaoaheiecggchgicbbhcgbehcfcoabicfdhhcdbbcagbdaiobbgbeadedde</span><span class="segment literal" role="button" tabindex="0" aria-label="Separator · 830Visible clue" aria-controls="detail-5" aria-expanded="false">z</span><span class="segment decoded" role="button" tabindex="0" aria-label="Decimal instruction · 831–859Decoded" aria-controls="detail-6" aria-expanded="false">cfobfdhgdobdgooiigdocdaoofidh</span><span class="segment literal" role="button" tabindex="0" aria-label="Separator · 860Visible clue" aria-controls="detail-7" aria-expanded="false">z</span><span class="segment literal" role="button" tabindex="0" aria-label="Hash clue · 861–866Visible clue" aria-controls="detail-8" aria-expanded="false">shabef</span><span class="segment literal" role="button" tabindex="0" aria-label="Written clue · 867–895Visible clue" aria-controls="detail-9" aria-expanded="false">ourfirsthintisyourlastcommand</span><span class="segment unresolved" role="button" tabindex="0" aria-label="Embedded ciphertext · 896–959Unresolved" aria-controls="detail-10" aria-expanded="false">U2FsdGVkX186tYU0hVJBXXUnBUO7C0+X4KUWnWkCvoZSxbRD3wNsGWVHefvdrd9z</span><span class="segment decoded" role="button" tabindex="0" aria-label="Binary instruction · 960–999Decoded" aria-controls="detail-11" aria-expanded="false">abbaabababbabbbaabbbabaaabbaabababbbaaba</span><span class="segment unresolved" role="button" tabindex="0" aria-label="Embedded ciphertext, continued · 1000–1063Unresolved" aria-controls="detail-12" aria-expanded="false">QvX0t8v3jPB4okpspxebRi6sE1BMl5HI8Rku+KejUqTvdWOX6nQjSpepXwGuN/jJ</span><span class="segment literal" role="button" tabindex="0" aria-label="Hash clue · 1064–1069Visible clue" aria-controls="detail-13" aria-expanded="false">shabef</span><span class="segment literal" role="button" tabindex="0" aria-label="Answer clue · 1070–1075Visible clue" aria-controls="detail-14" aria-expanded="false">anstoo</span></div>
+<h3>Cosmic Duality</h3>
+<div class="source"><span class="segment unresolved" role="button" tabindex="0" aria-label="Cosmic Duality ciphertext · 1,792 symbolsUnresolved" aria-controls="detail-cosmic" aria-expanded="false">U2FsdGVkX18tP2/gbclQ5tNZuD4shoV3axuUd8J8aycGCAMoYfhZK0JecHTDpTFedGJh4SJIP66qRtXvo7PTpvsIjwO8prLiC/sNHthxiGMuqIrKoO224rOisFJZgARic7PaJPne4nab8XCFuV3NbfxGX2BUjNkef5hg7nsoadZx08dNyU2b6eiciWiUvu7DSATSFO7IFBiAMz7dDqIETKuGlTAP4EmMQUZrQNtfbJsURATW6V5VSbtZB5RFk0O+IymhstzrQHsU0Bugjv2nndmOEhCxGi/lqK2rLNdOOLutYGnA6RDDbFJUattggELh2SZx+SBpCdbSGjxOap27l9FOyl02r0HU6UxFdcsbfZ1utTqVEyNs91emQxtpgt+6BPZisil74Jv4EmrpRDC3ufnkmWwR8NfqVPIKhUiGDu5QflYjczT6DrA9vLQZu3kok+/ZurtRYnqqsj49UhwEF9GfUfl7uQYm0UunatW43C3Z1tyFRGAzAHQUFS6jRCd+vZGyoTlOsThjXDDCSAwoX2M+yM+oaEQoVvDwVkIqRhfDNuBmEfi+HpXuJLPBS1PbUjrgoG/Uv7o8IeyST4HBv8+5KLx7IKQS8f1kPZ2YUME+8XJx0caFYs+JS2Jdm0ojJm3JJEcYXdKEzOQvRzi4k+6dNlJ05TRZNTJvn0fPG5cM80aQb/ckUHsLsw9a4WzhHsrzBQRTIhog9sTm+k+LkXzIJiFfSzRgf250pbviFGoQaIFl1CTQPT2w29DLP9006bSiliywwnxXOor03Hn+7MJL27YxeaGQn0sFGgP5X0X4jm3vEBkWvtF4PZl0bXWZLvVL/zTn87+2Zi/u7LA6y6b2yt7YVMkpheeOL0japXaiAf3bSPeUPGz/eu8ZX/NnO3259hG1XwoEVcGdDBV0Nh0A4/phPCR0x5BG04U0OeWAT/5Udc/gGM0TT2FrEzs/AJKtmsnj31OSsqWb9wD+CoduYY2JrkzJYihE3ZcgcvqqffZXqxQkaI/83ro6JZ4Pubml0PUnAnkdmnBCpbClbZMzmo3ELZ0EQwsvkJFDMQmiRhda4nBooUW7zXOIb7WxbE9THrt3cdZP5uAgVfgguUNE4fZMN8ATEDhdSsLklJe2GvihKuZVA6uuSkWAsK6uMGo76xpPwYs3eUdLjtANS83a6/F/fhkX1GXs7zbQjh+Inzk8jhEdEogl9jPs/oDjKjbkUpFlsCWwAZGoeKlmX7c4OGuD5c+FEH+2nYHvYl8y1E/K5SDt9Uocio8XuxbDZOzhw7LMSGkD1MZxpDzsCZY1emkSNd88NFj+9U8VssIDDVMYwKMsHKfjc0x5OlzQ1f6ST0xCkwydDHHGRKKxFC4y6H6fV9sgf9OPK/65z94Rx72+mfvTyizShjxYSRplsH9otU4parl8roD0KsVTfXZoYrYXzK6cXBn1BO/OEqWlu++Dd9MiGaUGKd22fXERqNWoRAKlNn2b6EehD2D8WaAoliPURjkB0Lb/FpP9unI93Twg6NxBXAj734nctukRb3kE08RydJV70eJsvEftF5hbED4HacGx9pzisaSz6t9AKiuSoF6uoCtlTIYatyfZkQA4wg50hAJqTynOQ09ArRHEchtB/7uvWZSBGJ7+zlzRGKx99P3oDZD+Y5D8bmUs3PV6FnAp+IRSlnsQ6hChkwBoQUcngcfGSkBRvmGjsGercCetRRwBOfh9fbX2ruw4mzRYrGnz9eBtepkJXDRjD6yvhNfQMCSkm6l9zMWxKvFbv5g2ae2SLrEt/x3MP2/G</span></div>
+</div>
+<aside class="inspector" aria-label="Selected segment" hidden>
+<section id="detail-0" hidden><div class="segment-header"><span>DBBI <small>· 1–91</small></span><span class="status">Candidate</span></div>
+    <div class="detail-label">Candidate 84-letter reading</div>
+    <code>DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE</code>
+    <p>Prime positions reproduce the corrected 16 blue and 7 yellow sequence. The remaining 61 letters have no verified interpretation.</p>
+    <p><a href="dbbi.html">Explore DBBI and the Architect’s 16/7 selection</a>.</p>
+  </section>
+<section id="detail-1" hidden><div class="segment-header"><span>Binary instruction <small>· 92–195</small></span><span class="status">Decoded</span></div>
+    <div class="detail-label">Decoded output</div>
+    <code>matrixsumlist</code>
+    <p>a = 0, b = 1. Read each group of 8 bits as ASCII.</p>
+  </section>
+<section id="detail-2" hidden><div class="segment-header"><span>FAED <small>· 196–765</small></span><span class="status">Unresolved</span></div>
+    <div class="detail-label">Plaintext</div>
+    <code>Unknown</code>
+    <p>No verified reading of this 570-symbol block.</p>
+  </section>
+<section id="detail-3" hidden><div class="segment-header"><span>Separator <small>· 766</small></span><span class="status">Visible clue</span></div>
+    <div class="detail-label">Role</div>
+    <code>Field separator</code>
+    <p>This z marks the end of FAED.</p>
+  </section>
+<section id="detail-4" hidden><div class="segment-header"><span>Decimal instruction <small>· 767–829</small></span><span class="status">Decoded</span></div>
+    <div class="detail-label">Decoded output</div>
+    <code>lastwordsbeforearchichoice</code>
+    <p>Map a–i to 1–9 and o to 0. Convert the decimal integer to big-endian ASCII bytes.</p>
+  </section>
+<section id="detail-5" hidden><div class="segment-header"><span>Separator <small>· 830</small></span><span class="status">Visible clue</span></div>
+    <div class="detail-label">Role</div>
+    <code>Field separator</code>
+    <p>This z separates the decimal instructions.</p>
+  </section>
+<section id="detail-6" hidden><div class="segment-header"><span>Decimal instruction <small>· 831–859</small></span><span class="status">Decoded</span></div>
+    <div class="detail-label">Decoded output</div>
+    <code>thispassword</code>
+    <p>Uses the same decimal-to-ASCII conversion.</p>
+  </section>
+<section id="detail-7" hidden><div class="segment-header"><span>Separator <small>· 860</small></span><span class="status">Visible clue</span></div>
+    <div class="detail-label">Role</div>
+    <code>Field separator</code>
+    <p>This z ends the decimal fields.</p>
+  </section>
+<section id="detail-8" hidden><div class="segment-header"><span>Hash clue <small>· 861–866</small></span><span class="status">Visible clue</span></div>
+    <div class="detail-label">Reading</div>
+    <code>SHA-256</code>
+    <p>bef maps to 256 with the same digit alphabet.</p>
+  </section>
+<section id="detail-9" hidden><div class="segment-header"><span>Written clue <small>· 867–895</small></span><span class="status">Visible clue</span></div>
+    <div class="detail-label">Reading</div>
+    <code>our first hint is your last command</code>
+    <p>The message is already written in letters, with spaces removed.</p>
+  </section>
+<section id="detail-10" hidden><div class="segment-header"><span>Embedded ciphertext <small>· 896–959</small></span><span class="status">Unresolved</span></div>
+    <div class="detail-label">Plaintext</div>
+    <code>Unknown</code>
+    <p>First part of the salted OpenSSL Base64 blob. Its final z belongs to Base64.</p>
+  </section>
+<section id="detail-11" hidden><div class="segment-header"><span>Binary instruction <small>· 960–999</small></span><span class="status">Decoded</span></div>
+    <div class="detail-label">Decoded output</div>
+    <code>enter</code>
+    <p>Read a/b as ASCII bits. This instruction interrupts the embedded Base64.</p>
+  </section>
+<section id="detail-12" hidden><div class="segment-header"><span>Embedded ciphertext, continued <small>· 1000–1063</small></span><span class="status">Unresolved</span></div>
+    <div class="detail-label">Plaintext</div>
+    <code>Unknown</code>
+    <p>Join this to the first ciphertext part across the enter instruction.</p>
+  </section>
+<section id="detail-13" hidden><div class="segment-header"><span>Hash clue <small>· 1064–1069</small></span><span class="status">Visible clue</span></div>
+    <div class="detail-label">Reading</div>
+    <code>SHA-256</code>
+    <p>The same shabef marker appears again.</p>
+  </section>
+<section id="detail-14" hidden><div class="segment-header"><span>Answer clue <small>· 1070–1075</small></span><span class="status">Visible clue</span></div>
+    <div class="detail-label">Reading</div>
+    <code>anstoo</code>
+    <p>The literal suffix suggests “answer two.” Its referent is unresolved.</p>
+  </section>
+<section id="detail-cosmic" hidden><div class="segment-header"><span>Cosmic Duality ciphertext <small>· 1,792 symbols</small></span><span class="status">Unresolved</span></div>
+    <div class="detail-label">Plaintext</div>
+    <code>Unknown</code>
+    <p>This separately displayed salted OpenSSL blob belongs to the same captured page.</p>
+  </section>
+</aside>
+<footer>Source <a href="../src/secondary-path/phase.html">captured SalPhaseIon HTML</a></footer>
+</main>
+<script>
+const inspector = document.querySelector('.inspector');
+let shown = null;
+let pinned = null;
+
+function show(segment) {
+  if (shown) {
+    shown.setAttribute('aria-expanded', 'false');
+    document.getElementById(shown.getAttribute('aria-controls')).hidden = true;
+  }
+  shown = segment;
+  inspector.hidden = !segment;
+  inspector.toggleAttribute('data-pinned', Boolean(segment && segment === pinned));
+  if (segment) {
+    segment.setAttribute('aria-expanded', 'true');
+    document.getElementById(segment.getAttribute('aria-controls')).hidden = false;
+  }
+}
+
+for (const segment of document.querySelectorAll('.segment')) {
+  function toggle() {
+    pinned = pinned === segment ? null : segment;
+    show(pinned);
+  }
+
+  segment.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'touch') show(segment);
+  });
+  segment.addEventListener('pointerleave', () => {
+    if (shown === segment) show(pinned);
+  });
+  segment.addEventListener('focus', () => show(segment));
+  segment.addEventListener('blur', () => {
+    if (shown === segment) show(pinned);
+  });
+  segment.addEventListener('click', toggle);
+  segment.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    toggle();
+  });
+}
+
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  pinned = null;
+  show(null);
+});
+</script>
+</body>
+</html>

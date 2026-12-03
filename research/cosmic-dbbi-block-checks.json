@@ -1,0 +1,212 @@
+{
+  "envelope_blocks": 84,
+  "ciphertext_blocks": 83,
+  "models": [
+    {
+      "model": "84/envelope/False/bytes",
+      "ordinary": 61,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "84/envelope/False/popcounts",
+      "ordinary": 61,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "84/envelope/False/nibbles",
+      "ordinary": 61,
+      "rank": 33,
+      "coefficients": 33,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "84/envelope/True/bytes",
+      "ordinary": 61,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "84/envelope/True/popcounts",
+      "ordinary": 61,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "84/envelope/True/nibbles",
+      "ordinary": 61,
+      "rank": 33,
+      "coefficients": 33,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/ciphertext/False/bytes",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/ciphertext/False/popcounts",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/ciphertext/False/nibbles",
+      "ordinary": 60,
+      "rank": 33,
+      "coefficients": 33,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/ciphertext/True/bytes",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/ciphertext/True/popcounts",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/ciphertext/True/nibbles",
+      "ordinary": 60,
+      "rank": 33,
+      "coefficients": 33,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/adjacent-xor-with-envelope-header-first/False/bytes",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/adjacent-xor-with-envelope-header-first/False/popcounts",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/adjacent-xor-with-envelope-header-first/False/nibbles",
+      "ordinary": 60,
+      "rank": 33,
+      "coefficients": 33,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/adjacent-xor-with-envelope-header-first/True/bytes",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/adjacent-xor-with-envelope-header-first/True/popcounts",
+      "ordinary": 60,
+      "rank": 17,
+      "coefficients": 17,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    },
+    {
+      "model": "83/adjacent-xor-with-envelope-header-first/True/nibbles",
+      "ordinary": 60,
+      "rank": 33,
+      "coefficients": 33,
+      "distinct_letters": 9,
+      "letter_feature_intersection_dimension": 1,
+      "inconsistent_mod3": true
+    }
+  ],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 216,
+      "decryptions": 2592,
+      "valid_padding": 8,
+      "padding_1": 8
+    },
+    "elapsed_seconds": 0.029,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": []
+}

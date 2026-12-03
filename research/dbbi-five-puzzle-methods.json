@@ -1,0 +1,143 @@
+{
+  "status": "no-verified-solution",
+  "hypothesis": "Finite Braille, grille, route and extraction tests; Morbit companion is C++.",
+  "counts": {
+    "braille_readings": 224,
+    "braille_unique_materials": 1929,
+    "route_readings": 728,
+    "route_unique_materials": 24610,
+    "grille_unique_materials": 92929,
+    "extraction_unique_materials": 24119
+  },
+  "sum_vectors": 524,
+  "materials": 143587,
+  "braille_letter_only_outputs": [
+    {
+      "label": "left/local-position-prime/dot-order/both/inverseTrue",
+      "text": "unnnyqn",
+      "masks": [
+        37,
+        29,
+        29,
+        29,
+        61,
+        31,
+        29
+      ]
+    },
+    {
+      "label": "right/local-position-prime/dot-order/both/inverseTrue",
+      "text": "unnnyqn",
+      "masks": [
+        37,
+        29,
+        29,
+        29,
+        61,
+        31,
+        29
+      ]
+    }
+  ],
+  "morbit": "SUMMARY direction=0 mappings=362880 valid=0\nSUMMARY direction=1 mappings=362880 valid=0\n",
+  "tests": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 143587,
+        "decryptions": 1723044,
+        "valid_padding": 6741,
+        "padding_1": 6709,
+        "padding_2": 32
+      },
+      "elapsed_seconds": 12.023,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "salphaseion-embedded": {
+      "counts": {
+        "candidate_materials": 143587,
+        "decryptions": 1723044,
+        "valid_padding": 6800,
+        "padding_1": 6773,
+        "padding_2": 27
+      },
+      "elapsed_seconds": 12.028,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 143587,
+        "decryptions": 1723044,
+        "valid_padding": 6719,
+        "padding_1": 6684,
+        "padding_2": 35
+      },
+      "elapsed_seconds": 9.8,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "source_hashes": {
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "limits": [
+    "Braille: Grade1 letters/space only; prime values A0/A1, parity, local-prime and image-color masks; two six-cell layouts and reflections.",
+    "Grilles: fixed primality/color masks and complements, deletion versus zero preservation. No square turning-grille claim for rectangles.",
+    "Routes: rows, columns, snakes, diagonals, spirals, reflections and reversal; listed rectangular factorizations only.",
+    "Extraction: masked row/column sums as raw materials or word/letter indices, both origins, including selected words last letters.",
+    "Morbit: every bijection of nine symbols to dot/dash/separator pairs, both FAED directions, standard letters/digits/punctuation; published ACA example passes.",
+    "Screenshot is a contextual hint, not a specified modification to ciphertext or an authorization to fit a desired output."
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "ACA published Morbit example ONCE UPON A TIME"
+  ],
+  "elapsed_seconds": 37.01
+}

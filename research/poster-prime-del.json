@@ -1,0 +1,137 @@
+{
+  "poster_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "byte": 21,
+  "gray": 42,
+  "white": 63,
+  "prime_offsets0": [
+    163,
+    167
+  ],
+  "predictions": {
+    "0/toggle": {
+      "del_byte_positions": [
+        21
+      ],
+      "asterisk_positions": [
+        5
+      ],
+      "mask_at_21": 17,
+      "transformed_hex": "52673c622a386b3b6529753320712468632069657f707165"
+    },
+    "0/set": {
+      "del_byte_positions": [
+        21
+      ],
+      "asterisk_positions": [],
+      "mask_at_21": 17,
+      "transformed_hex": "77777d672e796f3f756975736575646973706d657f747565"
+    },
+    "0/clear": {
+      "del_byte_positions": [],
+      "asterisk_positions": [
+        5
+      ],
+      "mask_at_21": 17,
+      "transformed_hex": "42632c622a286b2b6428653320612468632068616e706164"
+    },
+    "1/toggle": {
+      "del_byte_positions": [],
+      "asterisk_positions": [],
+      "mask_at_21": 34,
+      "transformed_hex": "0d5bcf6d26cb670756ea45f3ef4de46b53d066694c7c4d66"
+    },
+    "1/set": {
+      "del_byte_positions": [],
+      "asterisk_positions": [],
+      "mask_at_21": 34,
+      "transformed_hex": "6f7bef6f2eeb6f2f76ea65f3ef6de46b73f06e696e7c6d66"
+    },
+    "1/clear": {
+      "del_byte_positions": [],
+      "asterisk_positions": [],
+      "mask_at_21": 34,
+      "transformed_hex": "05534d65264967075468457365456469535064614c744564"
+    }
+  },
+  "possible_DEL_placements": [
+    [
+      3,
+      46,
+      1
+    ],
+    [
+      6,
+      46,
+      1
+    ],
+    [
+      9,
+      110,
+      1
+    ],
+    [
+      11,
+      111,
+      1
+    ],
+    [
+      17,
+      111,
+      1
+    ],
+    [
+      18,
+      47,
+      1
+    ],
+    [
+      21,
+      110,
+      1
+    ]
+  ],
+  "random_order_probability_any_DEL": "33239/127512",
+  "random_order_probability_only_DEL_at_21": "530/15939",
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 53,
+      "decryptions": 636
+    },
+    "elapsed_seconds": 0.004,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "direct_matches": []
+}

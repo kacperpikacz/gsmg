@@ -1,0 +1,34 @@
+{
+  "salts": {
+    "phase2": "06286612d43ed7ed",
+    "phase3": "9fbc451d13d071f4",
+    "phase3.2": "eefc4c5befc1656a",
+    "terminal": "b45a5e3d827593ca",
+    "embedded": "3ab585348552415d",
+    "cosmic": "2d3f6fe06dc950e6"
+  },
+  "source_blocks": 542,
+  "repeated_source_blocks": [],
+  "shared_blocks": 0,
+  "trailing_xor": "bc41bd9f623c5be07ad5c6d11a03f331",
+  "xor_popcount": 309,
+  "bits": 640,
+  "impossible_hex_positions": 46,
+  "first64_high_bit": 24,
+  "raw_decryptions": 6812,
+  "raw_reviews": [],
+  "aes": {
+    "answer_materials": 268,
+    "decryptions": 4288
+  },
+  "reviews": [],
+  "address_hits": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

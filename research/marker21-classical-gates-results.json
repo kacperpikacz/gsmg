@@ -1,0 +1,78 @@
+{
+  "status": "no-matching-key-or-plaintext",
+  "source_hashes": {
+    "image": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "keys": {
+    "DBBIBFBHCCBEGBIHABEBEIHBEGGEGEBEBBGEHHEBHHFBABFDHBEFFCDBBFCCCGBFBEEGGECBEDCIBFBFFGIGBEEEABE": "header",
+    "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE": "parsed",
+    "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE": "remainder61",
+    "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFBFFGIGEEAE": "unmatched62",
+    "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIF": "before52",
+    "FFGIGEEAE": "after9",
+    "WHATRIGHTKEYABOVEPUZZLEHELPBUILDTELLMEASURECONTROLNEVERTASKEXPECTHUMANJUSTTIMETHREEDENIALACTUALALSOPROCESSONERESULT": "prefix23",
+    "WHATRIGHTKEYABOVEPUZZLEHELPBUILDTELLMEASURECONTROLNEVERTASKEXPECTHUMANJUSTTIMETHREEDENIALACTUALALSOPROCESSONERESULTASPECT": "aspect/phrase",
+    "ASPECT": "aspect/literal",
+    "WHATRIGHTKEYABOVEPUZZLEHELPBUILDTELLMEASURECONTROLNEVERTASKEXPECTHUMANJUSTTIMETHREEDENIALACTUALALSOPROCESSONERESULTSEED": "seed/phrase",
+    "SEED": "seed/literal",
+    "BBBBYBBBYYBBBBYBBYYBBYB": "dbbi23",
+    "BBBBYBBBYYBBBBYBBYYBBYBY": "corrected24",
+    "BBBBYBBBYYBBBBYBBYYBYYBY": "original24-control",
+    "BBBBYBBBYYBBBBYBBYYBYYB": "original23-control"
+  },
+  "counts": {
+    "polyalphabetic_trials": 450,
+    "checkerboard_tables": 30,
+    "Hill26_trials": 4,
+    "literal_gate_comparisons": 46872
+  },
+  "reviews": [],
+  "literal_gate_matches": [],
+  "exact_Architect_matches": [],
+  "positive_controls": [
+    "Vigenere ATTACKATDAWN/LEMON known vector",
+    "Hill ACT->POH published example",
+    "Original Architect Beaufort gate recovered exactly",
+    "Original checkerboard gate recovered exactly"
+  ],
+  "top_ranked": [
+    {
+      "label": "checkerboard/prefix23/reverseTrue/baseABCDEFGHIJKLMNOPQRSTUVWXYZ/.",
+      "bytes": 91,
+      "printable_fraction": 1.0,
+      "letter_fraction": 1.0,
+      "quadgram_mean_log10": -7.0143292825779175,
+      "ranking_score": -7.0143292825779175,
+      "preview": "HMSOYAKRLVOMOJAIRSNOSXIDHYIDAZNHBOIAXAKYUAPRMJIRDOPTOMEUAIIANDOPTOMEIDAKOPYRMAAETLMEYIRPHBA",
+      "hex": "484d534f59414b524c564f4d4f4a414952534e4f5358494448594944415a4e48424f494158414b59554150524d4a4952444f50544f4d4555414949414e444f50544f4d454944414b4f5059524d414145544c4d4559495250484241"
+    },
+    {
+      "label": "DBBI/original24-control/reverseFalse/subtract",
+      "bytes": 91,
+      "printable_fraction": 1.0,
+      "letter_fraction": 1.0,
+      "quadgram_mean_log10": -7.289475579842013,
+      "ranking_score": -7.289475579842013,
+      "preview": "CAAHDEAGEEADFAKGZDGAGKGDDFFDIDADDDFDGGGAGJHACDEFGADEHBCADHBBBFDEAGGFIGBDDCBHDEAEHIHFADGDZDG",
+      "hex": "43414148444541474545414446414b475a444741474b474444464644494441444444464447474741474a484143444546474144454842434144484242424644454147474649474244444342484445414548494846414447445a4447"
+    },
+    {
+      "label": "DBBI/corrected24/reverseFalse/subtract",
+      "bytes": 91,
+      "printable_fraction": 1.0,
+      "letter_fraction": 1.0,
+      "quadgram_mean_log10": -7.289475579842013,
+      "ranking_score": -7.289475579842013,
+      "preview": "CAAHDEAGEEADFAKGZDGADKGDDFFDIDADDDFDGGGAGJHAZDEFGADEHBCADHBBBFDEAGGFFGBDDCBHDEAEHIHFADGDZDG",
+      "hex": "43414148444541474545414446414b475a444741444b474444464644494441444444464447474741474a48415a444546474144454842434144484242424644454147474646474244444342484445414548494846414447445a4447"
+    }
+  ],
+  "limitations": [
+    "Classical tests use literal source-derived keys and their reversals; not arbitrary alphabets or unknown chained ciphers.",
+    "Checkerboard tables retain28 symbols and the verified1/4 row digits.",
+    "No padding is inserted to enable Hill on nonmultiple-of3 inputs.",
+    "Literal-gate tests are offline comparisons against already established local answers; no server submissions."
+  ]
+}

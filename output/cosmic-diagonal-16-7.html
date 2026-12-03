@@ -1,0 +1,121 @@
+<section id="cosmic-diagonal-pairs">
+  <style>
+    #cosmic-diagonal-pairs .boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: calc(var(--font-size-base) * 1.55); }
+    #cosmic-diagonal-pairs figure { margin: 0; min-width: 0; display: grid; gap: calc(var(--font-size-base) * .45); }
+    #cosmic-diagonal-pairs .board { position: relative; }
+    #cosmic-diagonal-pairs .cells { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 1px; }
+    #cosmic-diagonal-pairs .cell { display: grid; place-items: center; aspect-ratio: 1; color: var(--foreground); background: color-mix(in srgb, var(--foreground) 4%, var(--background)); min-width: 0; }
+    #cosmic-diagonal-pairs .K { background: color-mix(in srgb, var(--foreground) 17%, var(--background)); }
+    #cosmic-diagonal-pairs .B { background: color-mix(in srgb, var(--blue) 34%, var(--background)); }
+    #cosmic-diagonal-pairs .Y { background: color-mix(in srgb, var(--yellow) 38%, var(--background)); }
+    #cosmic-diagonal-pairs .X { background: var(--background); }
+    #cosmic-diagonal-pairs .paired { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--foreground) 46%, var(--background)); font-weight: 500; z-index: 1; }
+    #cosmic-diagonal-pairs .focus { box-shadow: inset 0 0 0 2px var(--foreground); }
+    #cosmic-diagonal-pairs .axis-focus { background: var(--primary); color: var(--primary-foreground); }
+    #cosmic-diagonal-pairs .pair-choice { display: flex; align-items: center; flex-wrap: wrap; gap: .5em; }
+    #cosmic-diagonal-pairs .lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    #cosmic-diagonal-pairs .lines line { vector-effect: non-scaling-stroke; stroke-width: 1.1px; }
+    #cosmic-diagonal-pairs .line-pair { stroke: color-mix(in srgb, var(--foreground) 37%, transparent); }
+    #cosmic-diagonal-pairs .line-focus { stroke: var(--foreground); }
+    #cosmic-diagonal-pairs .line-axis { stroke: color-mix(in srgb, var(--foreground) 60%, transparent); stroke-dasharray: 3 3; }
+    #cosmic-diagonal-pairs .legend { display: flex; flex-wrap: wrap; gap: .4em 1em; margin-top: calc(var(--font-size-base) * .75); }
+    #cosmic-diagonal-pairs .swatch { display: inline-block; inline-size: .8em; block-size: .8em; margin-inline-end: .3em; }
+    @media (max-width: 620px) {
+      #cosmic-diagonal-pairs .boards { grid-template-columns: 1fr; }
+    }
+  </style>
+  <div class="boards">
+    <figure>
+      <h2>16 pairs off the diagonal</h2>
+      <div data-off class="board" role="img" aria-label="Original 14 by 14 poster. The 16 numbered pairs each contain at least one colored marker. The boxed pair joins the off-white square to marker 21."></div>
+      <figcaption class="text-small">The boxed pair links the off-white square × to marker 21.</figcaption>
+    </figure>
+    <figure>
+      <h2>7 pairs on the diagonal</h2>
+      <div data-axis class="board" role="img" aria-label="Original 14 by 14 poster. The 14 diagonal cells form seven pairs, from the outermost spiral ring to the innermost."></div>
+      <figcaption class="text-small">Start at the two ends of the dashed line. Move one square inward from each end for the next pair.</figcaption>
+      <div class="pair-choice">
+        <label for="cosmic-axis-pair">Highlight pair</label>
+        <select class="form-select" id="cosmic-axis-pair">
+          <option value="0">1 · outer corners</option>
+          <option value="1">2</option>
+          <option value="2">3</option>
+          <option value="3">4</option>
+          <option value="4">5</option>
+          <option value="5">6</option>
+          <option value="6">7 · center</option>
+        </select>
+      </div>
+      <div class="text-small tabular-nums" data-axis-detail aria-live="polite"></div>
+    </figure>
+  </div>
+  <div class="legend text-small">
+    <span><span class="swatch B" aria-hidden="true"></span>Blue marker</span>
+    <span><span class="swatch Y" aria-hidden="true"></span>Yellow marker</span>
+    <span>Matching numbers identify a pair within each grid</span>
+  </div>
+</section>
+<script>
+  (() => {
+    const root = document.getElementById("cosmic-diagonal-pairs");
+    const colors = [
+      "WWKKWBWWKWKKWY", "KKBKWWKKKWBWKK", "KKWKKKWBWWKWWK",
+      "WKKWBWWWWKKKWK", "WBKWWWKKWYWKKW", "KWWKKWYWKWYWKK",
+      "KWWBKKWWWKWYWW", "BKKWXWWWWWKWYW", "WWWKKBWKKKKKWB",
+      "KKBKKKYWKKWWWK", "KKWKWWWYWKKWKK", "KKKKWWKWBWKKWW",
+      "WBWKKKWKWYWKKW", "WKBWKKWKKWBWKK"
+    ].join("");
+    const off = [[42,192],[98,188],[154,184],[125,5],[57,177],[166,16],[110,20],[54,24],[72,162],[128,158],[95,35],[87,147],[136,46],[80,50],[102,132],[106,76]];
+    const axis = [[182,13],[169,26],[156,39],[143,52],[130,65],[117,78],[104,91]];
+    const anomaly = 102;
+    const marker21 = 132;
+    const svgNS = "http://www.w3.org/2000/svg";
+    function draw(board, pairs, highlighted = []) {
+      const onAxis = highlighted.length > 0;
+      const ids = new Map();
+      const cells = document.createElement("div");
+      const lines = document.createElementNS(svgNS, "svg");
+      cells.className = "cells text-small tabular-nums";
+      lines.setAttribute("class", "lines");
+      lines.setAttribute("viewBox", "0 0 14 14");
+      lines.setAttribute("aria-hidden", "true");
+      const addLine = (a, b, style) => {
+        const line = document.createElementNS(svgNS, "line");
+        line.setAttribute("class", style);
+        line.setAttribute("x1", a % 14 + .5);
+        line.setAttribute("y1", Math.floor(a / 14) + .5);
+        line.setAttribute("x2", b % 14 + .5);
+        line.setAttribute("y2", Math.floor(b / 14) + .5);
+        lines.append(line);
+      };
+      addLine(13, 182, "line-axis");
+      if (onAxis) addLine(...highlighted, "line-focus");
+      pairs.forEach(([a, b], i) => {
+        ids.set(a, i + 1);
+        ids.set(b, i + 1);
+        if (!onAxis) addLine(a, b, a === anomaly || b === anomaly ? "line-focus" : "line-pair");
+      });
+      Array.from(colors).forEach((color, index) => {
+        const tile = document.createElement("span");
+        const id = ids.get(index);
+        const focus = !onAxis && (index === anomaly || index === marker21);
+        tile.className = ["cell", color, id ? "paired" : "", focus ? "focus" : "",
+          highlighted.includes(index) ? "axis-focus" : ""].filter(Boolean).join(" ");
+        tile.textContent = focus ? index === anomaly ? "×" : "21" : id || "";
+        cells.append(tile);
+      });
+      board.replaceChildren(lines, cells);
+    }
+    draw(root.querySelector("[data-off]"), off);
+    const choice = root.querySelector("#cosmic-axis-pair");
+    function showAxisPair() {
+      const pair = axis[Number(choice.value)];
+      draw(root.querySelector("[data-axis]"), axis, pair);
+      const coords = index => "row " + (Math.floor(index / 14) + 1) + ", column " + (index % 14 + 1);
+      root.querySelector("[data-axis-detail]").textContent =
+        coords(pair[1]) + " ↔ " + coords(pair[0]);
+    }
+    choice.addEventListener("change", showAxisPair);
+    showAxisPair();
+  })();
+</script>

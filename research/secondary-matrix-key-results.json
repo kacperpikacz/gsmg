@@ -1,0 +1,47 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test whether matrix sums key the secondary nine-symbol block.\n\nThe 84-letter reading is selected by the marker audit, not asserted plaintext.\nDigit-wise arithmetic modulo nine and the byte encodings are hypotheses.\n",
+  "selected_84_letter_reading": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+  "selected_6x14_rows": [
+    "DBBIBFBHCCYGBI",
+    "HABEBEIHYGGEGE",
+    "YBBGEHHEBHHFBA",
+    "BFDHYFFCDBBFCC",
+    "CGBFYEGGECYDCI",
+    "BFBFFGIGYEEABE"
+  ],
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "mod9-add-subtract-roundtrip"
+  ],
+  "observations": {
+    "distinct_sum_keys": 128,
+    "digit_transformations": 768,
+    "byte_decodings": 3072,
+    "readable_intermediates": []
+  },
+  "tests": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 12143,
+      "decryptions": 145716,
+      "valid_padding": 594,
+      "padding_1": 590,
+      "padding_2": 4
+    },
+    "elapsed_seconds": 1.993,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "limitations": [
+    "No established instruction specifies modulo-nine arithmetic; this is a bounded test of matrix sums as a key.",
+    "Only the documented layouts, encodings and key directions were checked.",
+    "No inference of solution proximity is made from the 23/16/7 counts."
+  ]
+}

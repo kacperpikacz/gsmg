@@ -1,0 +1,102 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test 222 prime bits + 23 origin bits + one 11-bit BIP39 word = 256.",
+  "order": [
+    "one",
+    "result",
+    "process",
+    "also",
+    "actual",
+    "three",
+    "time",
+    "human",
+    "denial",
+    "expect",
+    "task",
+    "never",
+    "tell",
+    "build",
+    "help",
+    "just",
+    "above",
+    "key",
+    "right",
+    "control",
+    "measure",
+    "what",
+    "puzzle"
+  ],
+  "prime_bits": 222,
+  "origin_bits": 23,
+  "missing_word_bits": 11,
+  "layouts": [
+    "mask-then-primes",
+    "primes-then-mask",
+    "item-bit-then-prime",
+    "item-prime-then-bit"
+  ],
+  "targets": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": "prize",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": "halving",
+    "1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9": "open-checkpoint"
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "checkpoint_controls": [
+    {
+      "name": "flower",
+      "construction": "sha256",
+      "address": "1AD2wfwXukZ1kUAy848hTQQ72aSBZPB75r"
+    },
+    {
+      "name": "causality",
+      "construction": "sha256",
+      "address": "1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ"
+    },
+    {
+      "name": "seven-parts",
+      "construction": "sha256",
+      "address": "1M5ypvDbp124ZtKPbg3GJg1JqNs1x7TPoN"
+    },
+    {
+      "name": "phase32-answer",
+      "construction": "sha256",
+      "address": "1K23RS1y2fnuZRkhw5nUpFr5Jk5WN11Zeq"
+    },
+    {
+      "name": "digit-riddle",
+      "construction": "sha256",
+      "address": "18CchrjA3Uzfrzy4DFqao9ric6YfK4hjdc"
+    },
+    {
+      "name": "prize-address-text",
+      "construction": "sha256",
+      "address": "1GyT5WrLYpwFkuiVoPDJZa1Q6jtjbjuBff"
+    },
+    {
+      "name": "url",
+      "construction": "raw-left-zero-padded",
+      "address": "148XH2YBmLr4oAJXQcG84FpNYoBmqnVPHQ"
+    },
+    {
+      "name": "url-bit-reversed",
+      "construction": "raw-left-zero-padded",
+      "address": "13HGhjkmKUkP8sk9k63BLmhkxRjy7uK4Rp"
+    }
+  ],
+  "counts": {
+    "layouts": 4,
+    "insertions": 196608,
+    "address_comparisons": 393216
+  },
+  "matches": [],
+  "elapsed_seconds": 42.053,
+  "limitations": [
+    "Only reverse speech order and insertion at selected-word boundaries.",
+    "Direct raw private scalars only; no extra hashes or derivation paths."
+  ]
+}

@@ -1,0 +1,3564 @@
+{
+  "status": "no-target-address-match",
+  "hypothesis": "Each spiral cell position k contains kth prime, then matrix sums determine colored-tile word order.",
+  "prime_grid": [
+    [
+      2,
+      239,
+      233,
+      229,
+      227,
+      223,
+      211,
+      199,
+      197,
+      193,
+      191,
+      181,
+      179,
+      173
+    ],
+    [
+      3,
+      241,
+      503,
+      499,
+      491,
+      487,
+      479,
+      467,
+      463,
+      461,
+      457,
+      449,
+      443,
+      167
+    ],
+    [
+      5,
+      251,
+      509,
+      743,
+      739,
+      733,
+      727,
+      719,
+      709,
+      701,
+      691,
+      683,
+      439,
+      163
+    ],
+    [
+      7,
+      257,
+      521,
+      751,
+      941,
+      937,
+      929,
+      919,
+      911,
+      907,
+      887,
+      677,
+      433,
+      157
+    ],
+    [
+      11,
+      263,
+      523,
+      757,
+      947,
+      1069,
+      1063,
+      1061,
+      1051,
+      1049,
+      883,
+      673,
+      431,
+      151
+    ],
+    [
+      13,
+      269,
+      541,
+      761,
+      953,
+      1087,
+      1163,
+      1153,
+      1151,
+      1039,
+      881,
+      661,
+      421,
+      149
+    ],
+    [
+      17,
+      271,
+      547,
+      769,
+      967,
+      1091,
+      1171,
+      1193,
+      1129,
+      1033,
+      877,
+      659,
+      419,
+      139
+    ],
+    [
+      19,
+      277,
+      557,
+      773,
+      971,
+      1093,
+      1181,
+      1187,
+      1123,
+      1031,
+      863,
+      653,
+      409,
+      137
+    ],
+    [
+      23,
+      281,
+      563,
+      787,
+      977,
+      1097,
+      1103,
+      1109,
+      1117,
+      1021,
+      859,
+      647,
+      401,
+      131
+    ],
+    [
+      29,
+      283,
+      569,
+      797,
+      983,
+      991,
+      997,
+      1009,
+      1013,
+      1019,
+      857,
+      643,
+      397,
+      127
+    ],
+    [
+      31,
+      293,
+      571,
+      809,
+      811,
+      821,
+      823,
+      827,
+      829,
+      839,
+      853,
+      641,
+      389,
+      113
+    ],
+    [
+      37,
+      307,
+      577,
+      587,
+      593,
+      599,
+      601,
+      607,
+      613,
+      617,
+      619,
+      631,
+      383,
+      109
+    ],
+    [
+      41,
+      311,
+      313,
+      317,
+      331,
+      337,
+      347,
+      349,
+      353,
+      359,
+      367,
+      373,
+      379,
+      107
+    ],
+    [
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97,
+      101,
+      103
+    ]
+  ],
+  "nearwhite": {
+    "row1": 8,
+    "column1": 5,
+    "spiral_position1": 164,
+    "prime": 971,
+    "word_index0": "just"
+  },
+  "last_spiral_cell": {
+    "position1": 196,
+    "prime": 1193,
+    "word_position1": "never"
+  },
+  "source_phrases": 138,
+  "distinct_permutations": 276,
+  "counts": {
+    "checksum_trials": 38088,
+    "valid_checksum_events": 147,
+    "address_comparisons": 12426
+  },
+  "sum_value_observations": [
+    {
+      "mask": "all",
+      "operation": "row",
+      "values_spiral_order": [
+        10274,
+        1026,
+        1026,
+        10116,
+        2677,
+        2677,
+        9932,
+        4284,
+        4284,
+        10274,
+        5610,
+        5610,
+        9714,
+        6880,
+        10282,
+        7812,
+        10282,
+        8650,
+        10242,
+        9234,
+        9714,
+        9932,
+        10116,
+        10242
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "all",
+      "operation": "column",
+      "values_spiral_order": [
+        281,
+        6580,
+        9374,
+        1926,
+        1926,
+        10632,
+        3590,
+        3590,
+        10352,
+        5224,
+        9374,
+        6580,
+        6580,
+        10738,
+        7668,
+        10872,
+        8638,
+        10872,
+        9374,
+        9992,
+        10866,
+        10352,
+        10632,
+        10866
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "all",
+      "operation": "sum",
+      "values_spiral_order": [
+        10555,
+        7606,
+        10400,
+        12042,
+        4603,
+        13309,
+        13522,
+        7874,
+        14636,
+        15498,
+        14984,
+        12190,
+        16294,
+        17618,
+        17950,
+        18684,
+        18920,
+        19522,
+        19616,
+        19226,
+        20580,
+        20284,
+        20748,
+        21108
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "all",
+      "operation": "sum-minus-self",
+      "values_spiral_order": [
+        10536,
+        7553,
+        10311,
+        11911,
+        4430,
+        13086,
+        13259,
+        7563,
+        14277,
+        15089,
+        14527,
+        11687,
+        15725,
+        17005,
+        17291,
+        17965,
+        18151,
+        18695,
+        18735,
+        18285,
+        19583,
+        19235,
+        19651,
+        19945
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "all",
+      "operation": "absolute-difference",
+      "values_spiral_order": [
+        9993,
+        5554,
+        8348,
+        8190,
+        751,
+        7955,
+        6342,
+        694,
+        6068,
+        5050,
+        3764,
+        970,
+        3134,
+        3858,
+        2614,
+        3060,
+        1644,
+        2222,
+        868,
+        758,
+        1152,
+        420,
+        516,
+        624
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "all",
+      "operation": "xor",
+      "values_spiral_order": [
+        10555,
+        7606,
+        8348,
+        8194,
+        3571,
+        9213,
+        10442,
+        7866,
+        14540,
+        15434,
+        12660,
+        3166,
+        15430,
+        13074,
+        13790,
+        13564,
+        2452,
+        2994,
+        3228,
+        794,
+        3968,
+        3772,
+        3596,
+        624
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored",
+      "operation": "row",
+      "values_spiral_order": [
+        428,
+        142,
+        142,
+        1228,
+        396,
+        396,
+        1312,
+        670,
+        670,
+        428,
+        960,
+        960,
+        1566,
+        613,
+        1428,
+        719,
+        1428,
+        827,
+        2044,
+        941,
+        1566,
+        1312,
+        1228,
+        2044
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored",
+      "operation": "column",
+      "values_spiral_order": [
+        19,
+        1125,
+        1427,
+        304,
+        304,
+        1320,
+        574,
+        574,
+        1408,
+        409,
+        1427,
+        1125,
+        1125,
+        613,
+        659,
+        1546,
+        769,
+        1546,
+        1427,
+        941,
+        2160,
+        1408,
+        1320,
+        2160
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored",
+      "operation": "sum",
+      "values_spiral_order": [
+        447,
+        1267,
+        1569,
+        1532,
+        700,
+        1716,
+        1886,
+        1244,
+        2078,
+        837,
+        2387,
+        2085,
+        2691,
+        1226,
+        2087,
+        2265,
+        2197,
+        2373,
+        3471,
+        1882,
+        3726,
+        2720,
+        2548,
+        4204
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored",
+      "operation": "sum-minus-self",
+      "values_spiral_order": [
+        428,
+        1214,
+        1480,
+        1401,
+        527,
+        1493,
+        1623,
+        933,
+        1719,
+        428,
+        1930,
+        1582,
+        2122,
+        613,
+        1428,
+        1546,
+        1428,
+        1546,
+        2590,
+        941,
+        2729,
+        1671,
+        1451,
+        3041
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored",
+      "operation": "absolute-difference",
+      "values_spiral_order": [
+        409,
+        983,
+        1285,
+        924,
+        92,
+        924,
+        738,
+        96,
+        738,
+        19,
+        467,
+        165,
+        441,
+        0,
+        769,
+        827,
+        659,
+        719,
+        617,
+        0,
+        594,
+        96,
+        92,
+        116
+      ],
+      "selected_prime_multiset_overlap": 1,
+      "canonical_index_multiset_overlap": 1
+    },
+    {
+      "mask": "colored",
+      "operation": "xor",
+      "values_spiral_order": [
+        447,
+        1259,
+        1309,
+        1532,
+        188,
+        1188,
+        1822,
+        160,
+        1822,
+        53,
+        1619,
+        1957,
+        635,
+        0,
+        1799,
+        1221,
+        1685,
+        1329,
+        623,
+        0,
+        3694,
+        160,
+        484,
+        3980
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored-and-nearwhite",
+      "operation": "row",
+      "values_spiral_order": [
+        1399,
+        142,
+        142,
+        1228,
+        396,
+        396,
+        1312,
+        670,
+        670,
+        1399,
+        960,
+        960,
+        1566,
+        613,
+        1428,
+        719,
+        1428,
+        827,
+        2044,
+        941,
+        1566,
+        1312,
+        1228,
+        2044
+      ],
+      "selected_prime_multiset_overlap": 1,
+      "canonical_index_multiset_overlap": 1
+    },
+    {
+      "mask": "colored-and-nearwhite",
+      "operation": "column",
+      "values_spiral_order": [
+        19,
+        1125,
+        1427,
+        304,
+        304,
+        1320,
+        574,
+        574,
+        1408,
+        409,
+        1427,
+        1125,
+        1125,
+        613,
+        659,
+        1546,
+        769,
+        1546,
+        1427,
+        1912,
+        2160,
+        1408,
+        1320,
+        2160
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored-and-nearwhite",
+      "operation": "sum",
+      "values_spiral_order": [
+        1418,
+        1267,
+        1569,
+        1532,
+        700,
+        1716,
+        1886,
+        1244,
+        2078,
+        1808,
+        2387,
+        2085,
+        2691,
+        1226,
+        2087,
+        2265,
+        2197,
+        2373,
+        3471,
+        2853,
+        3726,
+        2720,
+        2548,
+        4204
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "colored-and-nearwhite",
+      "operation": "sum-minus-self",
+      "values_spiral_order": [
+        1399,
+        1214,
+        1480,
+        1401,
+        527,
+        1493,
+        1623,
+        933,
+        1719,
+        1399,
+        1930,
+        1582,
+        2122,
+        613,
+        1428,
+        1546,
+        1428,
+        1546,
+        2590,
+        1912,
+        2729,
+        1671,
+        1451,
+        3041
+      ],
+      "selected_prime_multiset_overlap": 1,
+      "canonical_index_multiset_overlap": 1
+    },
+    {
+      "mask": "colored-and-nearwhite",
+      "operation": "absolute-difference",
+      "values_spiral_order": [
+        1380,
+        983,
+        1285,
+        924,
+        92,
+        924,
+        738,
+        96,
+        738,
+        990,
+        467,
+        165,
+        441,
+        0,
+        769,
+        827,
+        659,
+        719,
+        617,
+        971,
+        594,
+        96,
+        92,
+        116
+      ],
+      "selected_prime_multiset_overlap": 2,
+      "canonical_index_multiset_overlap": 2
+    },
+    {
+      "mask": "colored-and-nearwhite",
+      "operation": "xor",
+      "values_spiral_order": [
+        1380,
+        1259,
+        1309,
+        1532,
+        188,
+        1188,
+        1822,
+        160,
+        1822,
+        1262,
+        1619,
+        1957,
+        635,
+        0,
+        1799,
+        1221,
+        1685,
+        1329,
+        623,
+        1237,
+        3694,
+        160,
+        484,
+        3980
+      ],
+      "selected_prime_multiset_overlap": 1,
+      "canonical_index_multiset_overlap": 1
+    },
+    {
+      "mask": "blue",
+      "operation": "row",
+      "values_spiral_order": [
+        19,
+        142,
+        142,
+        1228,
+        223,
+        223,
+        263,
+        311,
+        311,
+        19,
+        960,
+        960,
+        569,
+        613,
+        769,
+        719,
+        769,
+        0,
+        0,
+        941,
+        569,
+        263,
+        1228,
+        0
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "blue",
+      "operation": "column",
+      "values_spiral_order": [
+        19,
+        1125,
+        546,
+        131,
+        131,
+        1320,
+        574,
+        574,
+        0,
+        0,
+        546,
+        1125,
+        1125,
+        613,
+        0,
+        719,
+        769,
+        719,
+        546,
+        941,
+        0,
+        0,
+        1320,
+        0
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "blue",
+      "operation": "sum",
+      "values_spiral_order": [
+        38,
+        1267,
+        688,
+        1359,
+        354,
+        1543,
+        837,
+        885,
+        311,
+        19,
+        1506,
+        2085,
+        1694,
+        1226,
+        769,
+        1438,
+        1538,
+        719,
+        546,
+        1882,
+        569,
+        263,
+        2548,
+        0
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "blue",
+      "operation": "sum-minus-self",
+      "values_spiral_order": [
+        19,
+        1214,
+        599,
+        1228,
+        354,
+        1320,
+        574,
+        574,
+        311,
+        19,
+        1049,
+        1582,
+        1125,
+        613,
+        769,
+        719,
+        769,
+        719,
+        546,
+        941,
+        569,
+        263,
+        1451,
+        0
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "blue",
+      "operation": "absolute-difference",
+      "values_spiral_order": [
+        0,
+        983,
+        404,
+        1097,
+        92,
+        1097,
+        311,
+        263,
+        311,
+        19,
+        414,
+        165,
+        556,
+        0,
+        769,
+        0,
+        0,
+        719,
+        546,
+        0,
+        569,
+        263,
+        92,
+        0
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "blue",
+      "operation": "xor",
+      "values_spiral_order": [
+        0,
+        1259,
+        684,
+        1103,
+        92,
+        1527,
+        825,
+        777,
+        311,
+        19,
+        482,
+        1957,
+        1628,
+        0,
+        769,
+        0,
+        0,
+        719,
+        546,
+        0,
+        569,
+        263,
+        484,
+        0
+      ],
+      "selected_prime_multiset_overlap": 1,
+      "canonical_index_multiset_overlap": 1
+    },
+    {
+      "mask": "yellow",
+      "operation": "row",
+      "values_spiral_order": [
+        409,
+        0,
+        0,
+        0,
+        173,
+        173,
+        1049,
+        359,
+        359,
+        409,
+        0,
+        0,
+        997,
+        0,
+        659,
+        0,
+        659,
+        827,
+        2044,
+        0,
+        997,
+        1049,
+        0,
+        2044
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "yellow",
+      "operation": "column",
+      "values_spiral_order": [
+        0,
+        0,
+        881,
+        173,
+        173,
+        0,
+        0,
+        0,
+        1408,
+        409,
+        881,
+        0,
+        0,
+        0,
+        659,
+        827,
+        0,
+        827,
+        881,
+        0,
+        2160,
+        1408,
+        0,
+        2160
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "yellow",
+      "operation": "sum",
+      "values_spiral_order": [
+        409,
+        0,
+        881,
+        173,
+        346,
+        173,
+        1049,
+        359,
+        1767,
+        818,
+        881,
+        0,
+        997,
+        0,
+        1318,
+        827,
+        659,
+        1654,
+        2925,
+        0,
+        3157,
+        2457,
+        0,
+        4204
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "yellow",
+      "operation": "sum-minus-self",
+      "values_spiral_order": [
+        409,
+        0,
+        881,
+        173,
+        173,
+        173,
+        1049,
+        359,
+        1408,
+        409,
+        881,
+        0,
+        997,
+        0,
+        659,
+        827,
+        659,
+        827,
+        2044,
+        0,
+        2160,
+        1408,
+        0,
+        3041
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "yellow",
+      "operation": "absolute-difference",
+      "values_spiral_order": [
+        409,
+        0,
+        881,
+        173,
+        0,
+        173,
+        1049,
+        359,
+        1049,
+        0,
+        881,
+        0,
+        997,
+        0,
+        0,
+        827,
+        659,
+        0,
+        1163,
+        0,
+        1163,
+        359,
+        0,
+        116
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "yellow",
+      "operation": "xor",
+      "values_spiral_order": [
+        409,
+        0,
+        881,
+        173,
+        0,
+        173,
+        1049,
+        359,
+        1255,
+        0,
+        881,
+        0,
+        997,
+        0,
+        0,
+        827,
+        659,
+        0,
+        1165,
+        0,
+        2965,
+        409,
+        0,
+        3980
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "black-blue",
+      "operation": "row",
+      "values_spiral_order": [
+        1716,
+        673,
+        673,
+        7745,
+        1254,
+        1254,
+        4014,
+        2397,
+        2397,
+        1716,
+        3722,
+        3722,
+        5811,
+        3972,
+        3877,
+        4044,
+        3877,
+        3327,
+        3448,
+        4347,
+        5811,
+        4014,
+        7745,
+        3448
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "black-blue",
+      "operation": "column",
+      "values_spiral_order": [
+        154,
+        3536,
+        5509,
+        1110,
+        1110,
+        4539,
+        2530,
+        2530,
+        4819,
+        2164,
+        5509,
+        3536,
+        3536,
+        4633,
+        3182,
+        3778,
+        6298,
+        3778,
+        5509,
+        5952,
+        2143,
+        4819,
+        4539,
+        2143
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "black-blue",
+      "operation": "sum",
+      "values_spiral_order": [
+        1870,
+        4209,
+        6182,
+        8855,
+        2364,
+        5793,
+        6544,
+        4927,
+        7216,
+        3880,
+        9231,
+        7258,
+        9347,
+        8605,
+        7059,
+        7822,
+        10175,
+        7105,
+        8957,
+        10299,
+        7954,
+        8833,
+        12284,
+        5591
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "black-blue",
+      "operation": "sum-minus-self",
+      "values_spiral_order": [
+        1851,
+        4156,
+        6093,
+        8724,
+        2364,
+        5570,
+        6281,
+        4616,
+        7216,
+        3880,
+        8774,
+        6755,
+        8778,
+        7992,
+        7059,
+        7103,
+        9406,
+        7105,
+        8957,
+        9358,
+        7954,
+        8833,
+        11187,
+        5591
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "black-blue",
+      "operation": "absolute-difference",
+      "values_spiral_order": [
+        1562,
+        2863,
+        4836,
+        6635,
+        144,
+        3285,
+        1484,
+        133,
+        2422,
+        448,
+        1787,
+        186,
+        2275,
+        661,
+        695,
+        266,
+        2421,
+        451,
+        2061,
+        1605,
+        3668,
+        805,
+        3206,
+        1305
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "black-blue",
+      "operation": "xor",
+      "values_spiral_order": [
+        1582,
+        3953,
+        5924,
+        6679,
+        176,
+        5469,
+        1612,
+        191,
+        7054,
+        3776,
+        6927,
+        858,
+        7011,
+        7581,
+        843,
+        270,
+        6079,
+        573,
+        6397,
+        1979,
+        7916,
+        7549,
+        4090,
+        1319
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "white-yellow",
+      "operation": "row",
+      "values_spiral_order": [
+        8558,
+        353,
+        353,
+        2371,
+        1423,
+        1423,
+        5918,
+        1887,
+        1887,
+        8558,
+        1888,
+        1888,
+        3903,
+        2908,
+        6405,
+        3768,
+        6405,
+        5323,
+        6794,
+        4887,
+        3903,
+        5918,
+        2371,
+        6794
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "white-yellow",
+      "operation": "column",
+      "values_spiral_order": [
+        127,
+        3044,
+        3865,
+        816,
+        816,
+        6093,
+        1060,
+        1060,
+        5533,
+        3060,
+        3865,
+        3044,
+        3044,
+        6105,
+        4486,
+        7094,
+        2340,
+        7094,
+        3865,
+        4040,
+        8723,
+        5533,
+        6093,
+        8723
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "white-yellow",
+      "operation": "sum",
+      "values_spiral_order": [
+        8685,
+        3397,
+        4218,
+        3187,
+        2239,
+        7516,
+        6978,
+        2947,
+        7420,
+        11618,
+        5753,
+        4932,
+        6947,
+        9013,
+        10891,
+        10862,
+        8745,
+        12417,
+        10659,
+        8927,
+        12626,
+        11451,
+        8464,
+        15517
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "white-yellow",
+      "operation": "sum-minus-self",
+      "values_spiral_order": [
+        8685,
+        3397,
+        4218,
+        3187,
+        2066,
+        7516,
+        6978,
+        2947,
+        7061,
+        11209,
+        5753,
+        4932,
+        6947,
+        9013,
+        10232,
+        10862,
+        8745,
+        11590,
+        9778,
+        8927,
+        11629,
+        10402,
+        8464,
+        14354
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "white-yellow",
+      "operation": "absolute-difference",
+      "values_spiral_order": [
+        8431,
+        2691,
+        3512,
+        1555,
+        607,
+        4670,
+        4858,
+        827,
+        3646,
+        5498,
+        1977,
+        1156,
+        859,
+        3197,
+        1919,
+        3326,
+        4065,
+        1771,
+        2929,
+        847,
+        4820,
+        385,
+        3722,
+        1929
+      ],
+      "selected_prime_multiset_overlap": 0,
+      "canonical_index_multiset_overlap": 0
+    },
+    {
+      "mask": "white-yellow",
+      "operation": "xor",
+      "values_spiral_order": [
+        8465,
+        2693,
+        3704,
+        2675,
+        1727,
+        4674,
+        4922,
+        891,
+        4802,
+        10906,
+        2169,
+        3204,
+        1243,
+        7301,
+        2179,
+        5390,
+        4129,
+        3965,
+        5523,
+        7391,
+        11564,
+        643,
+        7822,
+        14489
+      ],
+      "selected_prime_multiset_overlap": 1,
+      "canonical_index_multiset_overlap": 0
+    }
+  ],
+  "exact_word_value_multiset_matches": [],
+  "distinct_valid_mnemonics": 109,
+  "candidates": [
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 11
+        }
+      ],
+      "mnemonic": "measure control denial actual what right just above build never expect time help three one also just process human result puzzle key tell task"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 21
+        },
+        {
+          "mask": "all",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 4
+        }
+      ],
+      "mnemonic": "just above actual result also build process control denial three expect help never human time just what key task measure one puzzle right tell"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 9
+        }
+      ],
+      "mnemonic": "help just process what above denial actual tell also result build measure control expect human key never one just puzzle right task three time"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 18
+        }
+      ],
+      "mnemonic": "human expect one what denial above tell actual also result build key control just help just never measure process puzzle task right three time"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 21
+        },
+        {
+          "mask": "all",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 4
+        }
+      ],
+      "mnemonic": "puzzle right tell control measure human just denial expect actual help one what three key process above result build never also task time just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 3
+        },
+        {
+          "mask": "all",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 22
+        }
+      ],
+      "mnemonic": "what puzzle key just time expect three tell help task never right result control process actual one above measure just also human denial build"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 8
+        },
+        {
+          "mask": "all",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 16
+        }
+      ],
+      "mnemonic": "right what control key puzzle just just measure help tell build above never task expect denial human three actual time process also result one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "puzzle measure just control just actual denial one what right key above tell build never expect human three help result also task process time"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "above actual build also denial expect control help human just just key one never process result right tell measure what three puzzle time task"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 16
+        },
+        {
+          "mask": "all",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 8
+        }
+      ],
+      "mnemonic": "puzzle above what measure actual control right also key just help human build just never tell expect task time three denial one result process"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "puzzle denial what one build actual time measure control just process task three also human expect result tell above right key never help just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 5
+        }
+      ],
+      "mnemonic": "denial never human build help tell expect one three actual process also time result control measure what just key task above just right puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "all",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 15
+        }
+      ],
+      "mnemonic": "just never human just process one key above expect denial also build help actual tell three time control right measure result puzzle task what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "result process three actual one expect build human denial just key just never task what also time measure above help tell control puzzle right"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "just above build key human expect also result tell actual never measure control denial help process puzzle just one what task right three time"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 16
+        }
+      ],
+      "mnemonic": "puzzle control above just key task process measure denial what three tell never result right just help build human time expect actual also one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 2
+        },
+        {
+          "mask": "colored",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 23
+        }
+      ],
+      "mnemonic": "puzzle right above key just just build control tell what time never actual measure task denial expect human process help result also three one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 16
+        },
+        {
+          "mask": "colored",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 9
+        }
+      ],
+      "mnemonic": "what right puzzle result time process never task measure three expect key control tell just just human help also one actual build denial above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "what one task just puzzle control time tell just help actual three right human expect measure result also process never key denial build above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 3
+        }
+      ],
+      "mnemonic": "puzzle control key never expect human measure three task above help actual just what just build process result right time tell also denial one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "result three human build above right also one help expect never actual control process task tell just measure time what just denial key puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "sum-minus-self",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "puzzle just denial above build never control expect help actual what human also measure right one three process just task key time tell result"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 20
+        },
+        {
+          "mask": "colored",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 5
+        }
+      ],
+      "mnemonic": "expect what puzzle control also measure above three key process never denial task one right just help just build result tell time actual human"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "absolute-difference",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 16
+        }
+      ],
+      "mnemonic": "right build expect actual what measure human puzzle never one tell task control key just above time denial help just three also result process"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "absolute-difference",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "process result also three help build denial time above just key control task tell one never puzzle human measure what actual expect just right"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "one task just help three control above time just never denial puzzle actual also right build key result process expect human measure tell what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored",
+          "operation": "xor",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 23
+        }
+      ],
+      "mnemonic": "puzzle control help never expect right one build three actual also process what human above denial just result time task measure tell key just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 15
+        },
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "above just puzzle actual also never control denial just build result key measure expect help task human tell right three time process one what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 7
+        }
+      ],
+      "mnemonic": "puzzle right control help just above task expect human tell never what key result process just build three measure denial time actual one also"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 4
+        }
+      ],
+      "mnemonic": "puzzle just just right actual one build tell task above help measure denial process also what key human control never expect time result three"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 15
+        }
+      ],
+      "mnemonic": "control puzzle right above help process key task denial measure what three result tell never just just build human time expect also actual one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 6
+        }
+      ],
+      "mnemonic": "task key result time what process tell just help actual three just human expect never right also puzzle control one measure denial build above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "sum-minus-self",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 11
+        }
+      ],
+      "mnemonic": "time above task process result tell three what key measure also human right one build expect control never denial just help actual just puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "just task actual puzzle also above measure key never build just expect denial result process human help tell right control time one three what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 7
+        },
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 18
+        }
+      ],
+      "mnemonic": "result three process expect measure human build just tell also what just one puzzle never task above help key time right denial control actual"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 15
+        }
+      ],
+      "mnemonic": "puzzle control key measure time actual just never just right one expect task human three above build help result also what process denial tell"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "absolute-difference",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 4
+        }
+      ],
+      "mnemonic": "above also human actual task just control process one help denial result puzzle right tell just measure key what expect three time build never"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 16
+        },
+        {
+          "mask": "colored-and-nearwhite",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 9
+        }
+      ],
+      "mnemonic": "right build above just three task denial process just help what control expect result actual never one key human tell measure also time puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 9
+        }
+      ],
+      "mnemonic": "measure three build tell denial what key right above just help just task control expect human time also process never result puzzle actual one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "above just denial what one time three right task result also puzzle process key build just help expect human control measure never actual tell"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "just process above help time tell task never just three build right what also one denial actual control measure key puzzle expect human result"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 24
+        }
+      ],
+      "mnemonic": "just result above help three never expect task tell also build right what process one denial actual control measure key puzzle human time just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 12
+        }
+      ],
+      "mnemonic": "tell actual never just control just help human key build measure process puzzle also result task right three time one what expect denial above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 8
+        },
+        {
+          "mask": "blue",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 17
+        }
+      ],
+      "mnemonic": "time right denial just human what never tell one result expect control measure build process help above just task key also actual puzzle three"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 2
+        }
+      ],
+      "mnemonic": "also above just process build puzzle what tell three one denial time right result key human expect help control never measure just task actual"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 16
+        },
+        {
+          "mask": "blue",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 8
+        }
+      ],
+      "mnemonic": "process help denial just three right never tell actual result above what control build task just key expect time measure human also puzzle one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 22
+        },
+        {
+          "mask": "blue",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 3
+        }
+      ],
+      "mnemonic": "measure three above also actual just right key denial control human result time help never build task tell one expect what just process puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "sum-minus-self",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 18
+        }
+      ],
+      "mnemonic": "above what one also process task denial build result puzzle three just help just expect human control never key time tell right actual measure"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "sum-minus-self",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 11
+        },
+        {
+          "mask": "blue",
+          "operation": "sum-minus-self",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "process denial just just human control never tell time also one puzzle actual build right help key above expect what task three measure result"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 7
+        },
+        {
+          "mask": "blue",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 18
+        }
+      ],
+      "mnemonic": "puzzle process expect result above one never build task just denial help time what also measure control actual human right three tell just key"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "key control what expect time also never three build measure help above process just tell result right just one actual human denial task puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "absolute-difference",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 16
+        },
+        {
+          "mask": "blue",
+          "operation": "absolute-difference",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 9
+        }
+      ],
+      "mnemonic": "time control right puzzle task measure above help key expect just tell one human just result three denial what process actual build never also"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 12
+        }
+      ],
+      "mnemonic": "puzzle build never task time result key denial also right above process human three control expect tell what one just measure actual help just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 4
+        },
+        {
+          "mask": "blue",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "puzzle three tell time one also human expect right actual key result process measure task control just never help just build what above denial"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "blue",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 9
+        }
+      ],
+      "mnemonic": "above help actual measure just one what tell expect control three human process key just also denial right result time task never build puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 5
+        }
+      ],
+      "mnemonic": "time three tell one never key human control actual just task result puzzle what process just help expect measure build right also denial above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 11
+        }
+      ],
+      "mnemonic": "time three tell just never key human control actual task right puzzle process what one just help expect measure build result also denial above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 2
+        }
+      ],
+      "mnemonic": "above denial also right build measure expect help just process what puzzle result task tell actual control human key never one three time just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 22
+        }
+      ],
+      "mnemonic": "help above task three process just tell measure control actual denial what right puzzle key expect never human build also one just result time"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 11
+        },
+        {
+          "mask": "yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "key puzzle process right just one build never measure just time what denial result help three human expect above tell control also task actual"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 21
+        },
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 4
+        }
+      ],
+      "mnemonic": "one result key never tell process also actual just build right three time human help just denial above control expect what measure task puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 10
+        },
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 15
+        }
+      ],
+      "mnemonic": "result process one build help also three time just above actual human expect task key right never what denial just measure control tell puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 17
+        }
+      ],
+      "mnemonic": "actual help time one just puzzle process build tell what measure denial just key never task expect above human control also right result three"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "human help denial expect one result measure above key task process time three tell right what actual build just also control never puzzle just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "three result right also control time above human task never key just denial measure what tell build process puzzle expect one just help actual"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 8
+        }
+      ],
+      "mnemonic": "just puzzle task control also actual tell one right key never three time process just above help measure result what expect denial build human"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 11
+        },
+        {
+          "mask": "yellow",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "build puzzle task key just above human help actual tell expect what denial measure time never just three process control result also right one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 23
+        }
+      ],
+      "mnemonic": "help three just tell measure actual just denial what puzzle expect key task above control build one never human right process time also result"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 2
+        }
+      ],
+      "mnemonic": "key task time never just control also build expect above puzzle human process just actual measure denial one result help three right tell what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 24
+        },
+        {
+          "mask": "yellow",
+          "operation": "sum",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 1
+        }
+      ],
+      "mnemonic": "just control process expect help denial result human tell measure one above puzzle build right never key task time actual what three also just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "one also just process help three denial above task measure tell human build time puzzle just right control key what expect result actual never"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 5
+        },
+        {
+          "mask": "yellow",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "never result right time human expect actual task denial tell what process one also build above help key control three measure just just puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 16
+        }
+      ],
+      "mnemonic": "puzzle just actual control never expect above build also one just what right tell result task human time three measure denial key help process"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "sum-minus-self",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "help denial measure key process human time three task result tell one right what actual build also above expect control never just just puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 11
+        },
+        {
+          "mask": "yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 14
+        }
+      ],
+      "mnemonic": "key result one just process build just help control also actual three denial time human what right expect measure task puzzle above never tell"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 16
+        }
+      ],
+      "mnemonic": "control key denial time tell task process just just one measure human three also puzzle what right above help build never expect actual result"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "absolute-difference",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 5
+        },
+        {
+          "mask": "yellow",
+          "operation": "absolute-difference",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "just puzzle denial never what one build key also just expect time control result tell help human right actual three above measure task process"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 8
+        }
+      ],
+      "mnemonic": "result three what human one help key control never task also puzzle just actual just process time expect tell build above right denial measure"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "xor",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 15
+        },
+        {
+          "mask": "yellow",
+          "operation": "xor",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "one human result key above just task measure three control puzzle actual right help build process just expect tell also time never denial what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "yellow",
+          "operation": "xor",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 6
+        },
+        {
+          "mask": "yellow",
+          "operation": "xor",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "key puzzle expect one what process control never also task help time denial result tell human just right build three actual measure just above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 21
+        }
+      ],
+      "mnemonic": "time three task right what one puzzle process denial control above never measure human expect just result also help build key just tell actual"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 20
+        },
+        {
+          "mask": "black-blue",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 5
+        }
+      ],
+      "mnemonic": "task what time actual three tell expect result puzzle right measure key build help just control human process one just also denial above never"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "row",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "process just three help time never also one build task tell above key result human expect right what just puzzle actual denial control measure"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 21
+        },
+        {
+          "mask": "black-blue",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 4
+        }
+      ],
+      "mnemonic": "task what time above tell three expect result puzzle right key measure just help human control just process never build also denial actual one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 12
+        }
+      ],
+      "mnemonic": "also what control never right help measure time tell build just task just key puzzle above denial human expect one actual three process result"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 18
+        },
+        {
+          "mask": "black-blue",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 7
+        }
+      ],
+      "mnemonic": "one expect right result process help time human just three control task never above denial tell puzzle build measure what also key just actual"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 22
+        },
+        {
+          "mask": "black-blue",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "listed",
+          "insert_just_slot1": 3
+        }
+      ],
+      "mnemonic": "result tell just process also right expect task actual human control build help one never above puzzle key just measure three denial what time"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 18
+        }
+      ],
+      "mnemonic": "result task right key also three human one time denial just puzzle never measure actual process help expect just what tell control build above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "column",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "one actual also puzzle control expect time human help never tell result just key three what build measure denial task right process just above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 19
+        },
+        {
+          "mask": "black-blue",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 6
+        }
+      ],
+      "mnemonic": "one also human key result time denial actual never process right tell control just expect build measure task just what help above puzzle three"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 11
+        }
+      ],
+      "mnemonic": "what right just never just key also measure tell control help task denial above build time process three puzzle human result expect actual one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 7
+        }
+      ],
+      "mnemonic": "time puzzle task right three measure just build never tell help result process one key just also what denial expect actual human control above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 17
+        }
+      ],
+      "mnemonic": "task time help what tell one key right control puzzle expect result denial build actual above just never process measure human just also three"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 16
+        },
+        {
+          "mask": "black-blue",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 9
+        }
+      ],
+      "mnemonic": "measure right time what actual tell key above result control one also just expect help build puzzle denial process never three human task just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "three also just human measure process never what help actual tell denial result expect puzzle control key above one just right build time task"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "black-blue",
+          "operation": "xor",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 17
+        }
+      ],
+      "mnemonic": "control help puzzle result process measure what above expect task just actual time denial also just right build key never human three one tell"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "result process three actual human denial task expect what also tell help never control right above time measure just build puzzle key one just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 4
+        },
+        {
+          "mask": "white-yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 21
+        }
+      ],
+      "mnemonic": "time above actual human just also puzzle build control what expect denial measure just task key right process three one never result help tell"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 6
+        }
+      ],
+      "mnemonic": "help puzzle three one expect human process key time actual also never denial task control result build tell just above right just measure what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "row",
+          "tie": "row-major",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 24
+        }
+      ],
+      "mnemonic": "one what control just human expect actual result denial build also key help just tell above never measure process puzzle task right three time"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 15
+        },
+        {
+          "mask": "white-yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 10
+        }
+      ],
+      "mnemonic": "puzzle above tell what measure time control right denial build never just help actual just also key process task expect result human three one"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 3
+        },
+        {
+          "mask": "white-yellow",
+          "operation": "column",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "dictionary",
+          "insert_just_slot1": 22
+        }
+      ],
+      "mnemonic": "what right one time just expect three tell human process never result puzzle control just build task also measure key actual help denial above"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 19
+        }
+      ],
+      "mnemonic": "one also three build process denial human just expect actual time puzzle result key help above task tell never measure what control just right"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "sum",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 20
+        }
+      ],
+      "mnemonic": "puzzle control key expect measure help just right build just above one what three denial time tell task never process result also human actual"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "sum-minus-self",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "speech",
+          "insert_just_slot1": 24
+        }
+      ],
+      "mnemonic": "right just control what measure never tell task above help key one puzzle time also expect actual denial result human build three process just"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 18
+        }
+      ],
+      "mnemonic": "also denial what time build help just just never result above measure human tell task control right process expect actual three one key puzzle"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "forward",
+          "source_order": "dictionary",
+          "insert_just_slot1": 11
+        }
+      ],
+      "mnemonic": "also task puzzle control measure never tell expect just above just time denial key human three process actual help right build result one what"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": true,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 13
+        },
+        {
+          "mask": "white-yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "inverse",
+          "source_order": "speech",
+          "insert_just_slot1": 12
+        }
+      ],
+      "mnemonic": "puzzle never help time result right measure process just what task three actual tell denial build key human just also control one above expect"
+    },
+    {
+      "recipes": [
+        {
+          "mask": "white-yellow",
+          "operation": "absolute-difference",
+          "tie": "spiral",
+          "reverse": false,
+          "direction": "forward",
+          "source_order": "listed",
+          "insert_just_slot1": 18
+        }
+      ],
+      "mnemonic": "puzzle key one three actual expect process right control task tell human measure above result never just just help build time what denial also"
+    }
+  ],
+  "paths": [
+    "m",
+    "m/0/0",
+    "m/0/1",
+    "m/0/20",
+    "m/0/21",
+    "m/0/23",
+    "m/0/24",
+    "m/0/139",
+    "m/0/140",
+    "m/0/139'",
+    "m/0/140'",
+    "m/1/4/0",
+    "m/1/4/0'",
+    "m/1/4'/0",
+    "m/1/4'/0'",
+    "m/139",
+    "m/140",
+    "m/0'/0/0",
+    "m/0'/0/1",
+    "m/0'/0/20",
+    "m/0'/0/21",
+    "m/0'/0/23",
+    "m/0'/0/24",
+    "m/0'/0/139",
+    "m/0'/0/140",
+    "m/0'/0/139'",
+    "m/0'/0/140'",
+    "m/1'/4/0",
+    "m/1'/4/0'",
+    "m/1'/4'/0",
+    "m/1'/4'/0'",
+    "m/44'/0'/0'/0/0",
+    "m/44'/0'/0'/0/1",
+    "m/44'/0'/0'/0/20",
+    "m/44'/0'/0'/0/21",
+    "m/44'/0'/0'/0/23",
+    "m/44'/0'/0'/0/24",
+    "m/44'/0'/0'/0/139",
+    "m/44'/0'/0'/0/140",
+    "m/44'/0'/0'/0/139'",
+    "m/44'/0'/0'/0/140'",
+    "m/44'/0'/0'/1/0",
+    "m/44'/0'/0'/1/1",
+    "m/44'/0'/0'/1/20",
+    "m/44'/0'/0'/1/21",
+    "m/44'/0'/0'/1/23",
+    "m/44'/0'/0'/1/24",
+    "m/44'/0'/0'/1/139",
+    "m/44'/0'/0'/1/140",
+    "m/44'/0'/0'/1/139'",
+    "m/44'/0'/0'/1/140'",
+    "m/44'/0'/139'/0/0",
+    "m/44'/0'/139'/1/0",
+    "m/44'/0'/140'/0/0",
+    "m/44'/0'/140'/1/0",
+    "m/139'",
+    "m/140'"
+  ],
+  "passphrase": "",
+  "matches": [],
+  "primary_blob_tests": {
+    "counts": {
+      "candidate_materials": 218,
+      "decryptions": 872,
+      "valid_padding": 2,
+      "padding_1": 2
+    },
+    "elapsed_seconds": 0.006,
+    "kdf_modes": [
+      "sha256",
+      "md5"
+    ],
+    "cipher_bits": [
+      256
+    ],
+    "password_transforms": [
+      "raw",
+      "sha256-hex"
+    ],
+    "review_candidates": []
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "BIP32 published vector 1: master, hardened child, nonhardened grandchild",
+    "prime164-971-prime196-1193-controls"
+  ],
+  "elapsed_seconds": 2.716,
+  "limitations": [
+    "The prime-filled grid follows the proposed nth-prime interpretation, not a decoded instruction.",
+    "Masks, sum operations, source orders and tie-breaks remain explicit hypotheses.",
+    "Partial overlap of sum values is not accepted as evidence of a solution.",
+    "Checksum successes expected; only stated empty-passphrase derivations tested."
+  ]
+}

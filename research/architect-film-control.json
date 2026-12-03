@@ -1,0 +1,144 @@
+{
+  "status": "reproducible source control",
+  "source": "https://www.matrixfans.net/movies/the-matrix-reloaded/transcript/",
+  "source_excerpt_sha256": "62885a427344354afc4d41b37f51cac77148032be1282190508ac31af540a47d",
+  "tokenization": "lowercase ASCII words; apostrophes removed; labels and intercut reactions excluded",
+  "film_literal_digits": {
+    "word_count": 195,
+    "bip39_occurrences": 50,
+    "distinct_bip39_words": 36,
+    "prime_positions": 44,
+    "count_equality": false,
+    "zero_based_prime": [
+      "matrix",
+      "measure",
+      "control",
+      "denial",
+      "one"
+    ],
+    "one_based_prime": [
+      "what",
+      "right",
+      "human",
+      "time",
+      "process",
+      "result"
+    ],
+    "counts": {
+      "zero": 5,
+      "one": 6,
+      "union": 11
+    }
+  },
+  "film_spoken_numbers": {
+    "word_count": 199,
+    "bip39_occurrences": 53,
+    "distinct_bip39_words": 39,
+    "prime_positions": 46,
+    "count_equality": false,
+    "zero_based_prime": [
+      "matrix",
+      "measure",
+      "control",
+      "denial",
+      "one"
+    ],
+    "one_based_prime": [
+      "what",
+      "right",
+      "human",
+      "time",
+      "three",
+      "process",
+      "result"
+    ],
+    "counts": {
+      "zero": 5,
+      "one": 7,
+      "union": 12
+    }
+  },
+  "puzzle_rewrite": {
+    "word_count": 334,
+    "bip39_occurrences": 100,
+    "distinct_bip39_words": 67,
+    "prime_positions": 67,
+    "count_equality": true,
+    "zero_based_prime": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "one_based_prime": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ],
+    "counts": {
+      "zero": 7,
+      "one": 16,
+      "union": 23
+    }
+  },
+  "zero_based_prime_difference": {
+    "added_by_puzzle": [
+      "actual",
+      "just",
+      "puzzle"
+    ],
+    "removed_from_source": [
+      "matrix"
+    ],
+    "common": [
+      "control",
+      "denial",
+      "measure",
+      "one"
+    ]
+  },
+  "one_based_prime_difference": {
+    "added_by_puzzle": [
+      "above",
+      "also",
+      "build",
+      "expect",
+      "help",
+      "key",
+      "never",
+      "task",
+      "tell"
+    ],
+    "removed_from_source": [],
+    "common": [
+      "human",
+      "process",
+      "result",
+      "right",
+      "three",
+      "time",
+      "what"
+    ]
+  },
+  "limitations": [
+    "The comparison includes corresponding borrowed passages, not the entire film scene.",
+    "The public transcript writes 23/16/7 as digits; spoken-number normalization is reported separately.",
+    "Different counts establish that the result is not inherited unchanged; they do not by themselves prove deliberate tuning."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "status": "no-readable-decryption-in-exact-model",
+  "hypothesis": "all stable merges of source-order seven/ sixteen BIP39 groups",
+  "source_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "dictionary_sha256": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+  "groups": {
+    "prime-index0-seven": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "prime-index1-sixteen": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ]
+  },
+  "expected_merges": 245157,
+  "counts": {
+    "merges": 245157,
+    "distinct_answers": 490314,
+    "decryptions": 2941884
+  },
+  "per_blob_counts": {
+    "phase32-final": {
+      "decryptions": 980628,
+      "valid_padding": 3861,
+      "padding-1": 3846,
+      "padding-2": 15
+    },
+    "salphaseion-small": {
+      "decryptions": 980628,
+      "valid_padding": 3746,
+      "padding-1": 3733,
+      "padding-2": 13
+    },
+    "cosmic-duality": {
+      "decryptions": 980628,
+      "valid_padding": 3907,
+      "padding-1": 3887,
+      "padding-2": 20
+    }
+  },
+  "speech_order_seen": 1,
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "all ten small stable merges unique and order-preserving",
+    "synthetic nontrivial merged password recovered through OpenSSL AES"
+  ],
+  "address_checks": false,
+  "reviews": [],
+  "elapsed_seconds": 16.841,
+  "limitations": [
+    "Group membership, deduplication and each group order are fixed.",
+    "Joined or single-space-separated lowercase answers only.",
+    "Answer SHA256 lowercase hex feeds AES-256-CBC EVP SHA256/MD5.",
+    "No raw passwords, mnemonic completions, arbitrary word permutations, or transactions.",
+    "Negative result only excludes this explicitly enumerated construction."
+  ]
+}

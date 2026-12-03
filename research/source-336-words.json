@@ -1,0 +1,69 @@
+{
+  "groups": 60,
+  "covered_words": 334,
+  "overhang": 2,
+  "whole_dictionary_groups": [
+    {
+      "slot": 30,
+      "run": 20,
+      "start": 117,
+      "end": 118,
+      "words": [
+        "that",
+        "what"
+      ]
+    },
+    {
+      "slot": 42,
+      "run": 29,
+      "start": 174,
+      "end": 174,
+      "words": [
+        "this"
+      ]
+    },
+    {
+      "slot": 69,
+      "run": 50,
+      "start": 273,
+      "end": 275,
+      "words": [
+        "actual",
+        "private",
+        "key"
+      ]
+    }
+  ],
+  "shuffles": 100000,
+  "exact_key_group": 2399,
+  "slot42_this": 60,
+  "both": 2,
+  "chain": {
+    "slot": 42,
+    "source_word": [
+      "this"
+    ],
+    "dictionary_hit_rank": 50,
+    "destination_run": 50,
+    "word_group": [
+      "actual",
+      "private",
+      "key"
+    ],
+    "shuffled_chain_hits": 1
+  },
+  "aes": {
+    "answer_materials": 1579,
+    "decryptions": 25264
+  },
+  "reviews": [],
+  "addresses": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

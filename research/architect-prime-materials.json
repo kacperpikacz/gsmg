@@ -1,0 +1,72 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test simple answer material made only from the Architect 23/16/7 groups.",
+  "targets": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": "prize",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": "halving",
+    "1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9": "open-checkpoint"
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "checkpoint_controls": [
+    {
+      "name": "flower",
+      "construction": "sha256",
+      "address": "1AD2wfwXukZ1kUAy848hTQQ72aSBZPB75r"
+    },
+    {
+      "name": "causality",
+      "construction": "sha256",
+      "address": "1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ"
+    },
+    {
+      "name": "seven-parts",
+      "construction": "sha256",
+      "address": "1M5ypvDbp124ZtKPbg3GJg1JqNs1x7TPoN"
+    },
+    {
+      "name": "phase32-answer",
+      "construction": "sha256",
+      "address": "1K23RS1y2fnuZRkhw5nUpFr5Jk5WN11Zeq"
+    },
+    {
+      "name": "digit-riddle",
+      "construction": "sha256",
+      "address": "18CchrjA3Uzfrzy4DFqao9ric6YfK4hjdc"
+    },
+    {
+      "name": "prize-address-text",
+      "construction": "sha256",
+      "address": "1GyT5WrLYpwFkuiVoPDJZa1Q6jtjbjuBff"
+    },
+    {
+      "name": "url",
+      "construction": "raw-left-zero-padded",
+      "address": "148XH2YBmLr4oAJXQcG84FpNYoBmqnVPHQ"
+    },
+    {
+      "name": "url-bit-reversed",
+      "construction": "raw-left-zero-padded",
+      "address": "13HGhjkmKUkP8sk9k63BLmhkxRjy7uK4Rp"
+    }
+  ],
+  "counts": {
+    "distinct_materials": 1959,
+    "distinct_keys": 2059,
+    "address_comparisons": 4118,
+    "decryptions": 23508,
+    "valid_padding": 91
+  },
+  "direct_matches": [],
+  "review_candidates": [],
+  "elapsed_seconds": 0.741,
+  "limitations": [
+    "Only literal words, selected prime values/ranks, and elementary group digest combinations are included.",
+    "MD5 is retained as a compatibility control; solved primary gates use the SHA-256 KDF.",
+    "Padding alone is rejected as noise."
+  ]
+}

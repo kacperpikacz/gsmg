@@ -1,0 +1,74 @@
+{
+  "triples": 149,
+  "digit_field_offset": 1990,
+  "separator_hex": "0d0a0d0a",
+  "codes_by_length": {
+    "2": 58,
+    "1": 33
+  },
+  "conflicts": {
+    "forward": {
+      "minimum_errors": 13,
+      "example": [
+        "gga",
+        {
+          "5": 1,
+          "1": 2,
+          "2": 1
+        }
+      ]
+    },
+    "reverse": {
+      "minimum_errors": 12,
+      "example": [
+        "iic",
+        {
+          "4": 1,
+          "0": 1,
+          "1": 1
+        }
+      ]
+    }
+  },
+  "placements": 248,
+  "best_lookup_placement": [
+    8,
+    38,
+    true
+  ],
+  "additive_models": {
+    "forward direct digits parity": false,
+    "forward short mod3": false,
+    "forward plaintext parity": false,
+    "reverse direct digits parity": false,
+    "reverse short mod3": false,
+    "reverse plaintext parity": false
+  },
+  "stream_underruns": [
+    [
+      46,
+      2,
+      -1
+    ],
+    [
+      79,
+      15,
+      -1
+    ]
+  ],
+  "stream_remaining": 4,
+  "aes": {
+    "answer_materials": 412,
+    "decryptions": 6592
+  },
+  "reviews": [],
+  "addresses": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

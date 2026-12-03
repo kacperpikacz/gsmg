@@ -1,0 +1,175 @@
+{
+  "sources": {
+    "DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "numeric_convention": "a=0,...,i=8; Pearson values unchanged under a=1,...,i=9",
+  "arithmetic": {
+    "lengths": [
+      91,
+      570
+    ],
+    "length_gcd": 1,
+    "length_remainder_570_mod91": 24,
+    "A0_sums": [
+      331,
+      2509
+    ],
+    "A1_sums": [
+      422,
+      3079
+    ],
+    "mean_A0": [
+      3.6373626373626373,
+      4.401754385964912
+    ]
+  },
+  "histogram_comparison": {
+    "counts": {
+      "a": {
+        "DBBI": 3,
+        "FAED": 54
+      },
+      "b": {
+        "DBBI": 25,
+        "FAED": 49
+      },
+      "c": {
+        "DBBI": 8,
+        "FAED": 52
+      },
+      "d": {
+        "DBBI": 4,
+        "FAED": 49
+      },
+      "e": {
+        "DBBI": 18,
+        "FAED": 69
+      },
+      "f": {
+        "DBBI": 10,
+        "FAED": 57
+      },
+      "g": {
+        "DBBI": 10,
+        "FAED": 107
+      },
+      "h": {
+        "DBBI": 8,
+        "FAED": 58
+      },
+      "i": {
+        "DBBI": 5,
+        "FAED": 75
+      }
+    },
+    "homogeneity_chi_square": 40.415228835512146,
+    "df": 8,
+    "pooled_shuffle_trials": 19999,
+    "pooled_shuffles_at_least_observed": 0,
+    "empirical_p": 5e-05,
+    "descriptive_frequency_pearson_r": -0.040817302289146165
+  },
+  "ordering_tests": {
+    "sliding_abs_pearson": {
+      "observed": 0.36651680412320453,
+      "null_median": 0.34981851340328296,
+      "shuffles_at_least_observed": 641,
+      "empirical_p": 0.321,
+      "bonferroni_p_5_families": 1
+    },
+    "sliding_symbol_matches": {
+      "observed": 19,
+      "null_median": 21,
+      "shuffles_at_least_observed": 1970,
+      "empirical_p": 0.9855,
+      "bonferroni_p_5_families": 1
+    },
+    "sliding_mutual_information_G2": {
+      "observed": 102.93154264800887,
+      "null_median": 104.26190395990193,
+      "shuffles_at_least_observed": 1255,
+      "empirical_p": 0.628,
+      "bonferroni_p_5_families": 1
+    },
+    "longest_common_substring": {
+      "observed": 5,
+      "null_median": 5,
+      "shuffles_at_least_observed": 1562,
+      "empirical_p": 0.7815,
+      "bonferroni_p_5_families": 1
+    },
+    "periodic_abs_pearson": {
+      "observed": 0.08536508799101761,
+      "null_median": 0.12130562467147268,
+      "shuffles_at_least_observed": 1989,
+      "empirical_p": 0.995,
+      "bonferroni_p_5_families": 1
+    }
+  },
+  "winning_alignments": {
+    "sliding_pearson": {
+      "faed_start1": 355,
+      "header_reversed": false,
+      "pearson_r": 0.36651680412320453
+    },
+    "sliding_matches": {
+      "faed_start1": 36,
+      "header_reversed": true
+    },
+    "sliding_mutual_information": {
+      "faed_start1": 97,
+      "header_reversed": false,
+      "MI_bits_per_symbol": 0.8159276160952376
+    },
+    "common_substring_witnesses": [
+      {
+        "text": "ibfbf",
+        "header_reversed": false,
+        "header_route_start1": 76,
+        "faed_start1": 502
+      }
+    ],
+    "periodic": {
+      "key": "width13-row-sums",
+      "reverse": true,
+      "phase0": 0,
+      "pearson_r": 0.08536508799101761,
+      "key_values": [
+        49,
+        50,
+        36,
+        47,
+        55,
+        52,
+        42
+      ]
+    }
+  },
+  "ordering_shuffle_trials": 1999,
+  "scope": {
+    "sliding_windows": 480,
+    "header_directions": 2,
+    "periodic_key_models": 262,
+    "periodic_seeds": [
+      "raw DBBI",
+      "7x13 row sums",
+      "7x13 column sums",
+      "13x7 row sums",
+      "13x7 column sums"
+    ],
+    "substring_search": "All lengths, both DBBI directions"
+  },
+  "controls": [
+    "Bit-plane Pearson agrees with direct calculation",
+    "Planted exact block recovered: 91 matches, r=1, common substring length91",
+    "Planted periodic DBBI recovered at r=1"
+  ],
+  "limitations": [
+    "Every searched window, direction, phase, and sum key is repeated within each ordering shuffle.",
+    "Ordering null fixes DBBI and preserves exact FAED counts; it tests order beyond the observed histogram.",
+    "Histogram null instead randomly splits the pooled symbols; it tests a shared categorical source distribution.",
+    "The five-family correction covers this script only, not prior exploratory searches.",
+    "A significant correlation is not proof of a cipher or a decryption; a negative result does not exclude nonlinear or cryptographic keying."
+  ]
+}

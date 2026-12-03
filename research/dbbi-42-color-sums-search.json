@@ -1,0 +1,538 @@
+{
+  "status": "no-verified-solution",
+  "hypothesis": "Bounded original24 -> raw DBBI primes -> sums -> AES/FAED experiment.",
+  "source_hashes": {
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "markers": "26050b31f5684992b6882ab787e4adb548bb7385c2b4cbf873b9aecc8eccbebd"
+  },
+  "marker_assignment": "original 24 spiral markers, in order, on raw DBBI prime positions 2..89",
+  "observed_sum_lists": {
+    "A0/blue/width13/rows": [
+      10,
+      4,
+      8,
+      12,
+      7,
+      2,
+      8
+    ],
+    "A0/blue/width13/columns": [
+      5,
+      8,
+      1,
+      5,
+      10,
+      6,
+      3,
+      0,
+      0,
+      0,
+      7,
+      0,
+      6
+    ],
+    "A0/yellow/width13/rows": [
+      1,
+      7,
+      6,
+      5,
+      2,
+      8,
+      1
+    ],
+    "A0/yellow/width13/columns": [
+      1,
+      4,
+      6,
+      0,
+      0,
+      0,
+      0,
+      9,
+      2,
+      7,
+      1,
+      0,
+      0
+    ],
+    "A0/prime/width13/rows": [
+      11,
+      11,
+      14,
+      17,
+      9,
+      10,
+      9
+    ],
+    "A0/prime/width13/columns": [
+      6,
+      12,
+      7,
+      5,
+      10,
+      6,
+      3,
+      9,
+      2,
+      7,
+      8,
+      0,
+      6
+    ],
+    "A0/nonprime/width13/rows": [
+      31,
+      41,
+      41,
+      30,
+      27,
+      40,
+      40
+    ],
+    "A0/nonprime/width13/columns": [
+      15,
+      19,
+      28,
+      25,
+      7,
+      20,
+      5,
+      18,
+      26,
+      25,
+      11,
+      26,
+      25
+    ],
+    "A0/all/width13/rows": [
+      42,
+      52,
+      55,
+      47,
+      36,
+      50,
+      49
+    ],
+    "A0/all/width13/columns": [
+      21,
+      31,
+      35,
+      30,
+      17,
+      26,
+      8,
+      27,
+      28,
+      32,
+      19,
+      26,
+      31
+    ],
+    "A1/blue/width13/rows": [
+      15,
+      6,
+      10,
+      14,
+      9,
+      3,
+      9
+    ],
+    "A1/blue/width13/columns": [
+      6,
+      10,
+      2,
+      7,
+      13,
+      8,
+      5,
+      0,
+      0,
+      0,
+      8,
+      0,
+      7
+    ],
+    "A1/yellow/width13/rows": [
+      2,
+      8,
+      7,
+      6,
+      3,
+      10,
+      3
+    ],
+    "A1/yellow/width13/columns": [
+      2,
+      5,
+      7,
+      0,
+      0,
+      0,
+      0,
+      11,
+      3,
+      8,
+      3,
+      0,
+      0
+    ],
+    "A1/prime/width13/rows": [
+      17,
+      14,
+      17,
+      20,
+      12,
+      13,
+      12
+    ],
+    "A1/prime/width13/columns": [
+      8,
+      15,
+      9,
+      7,
+      13,
+      8,
+      5,
+      11,
+      3,
+      8,
+      11,
+      0,
+      7
+    ],
+    "A1/nonprime/width13/rows": [
+      38,
+      51,
+      51,
+      40,
+      37,
+      50,
+      50
+    ],
+    "A1/nonprime/width13/columns": [
+      20,
+      23,
+      33,
+      30,
+      11,
+      25,
+      10,
+      23,
+      32,
+      31,
+      15,
+      33,
+      31
+    ],
+    "A1/all/width13/rows": [
+      55,
+      65,
+      68,
+      60,
+      49,
+      63,
+      62
+    ],
+    "A1/all/width13/columns": [
+      28,
+      38,
+      42,
+      37,
+      24,
+      33,
+      15,
+      34,
+      35,
+      39,
+      26,
+      33,
+      38
+    ]
+  },
+  "numeric_vectors": 203,
+  "faed_keys": 178,
+  "candidate_materials": 50756,
+  "faed_counts": {
+    "numeric_streams": 4272,
+    "distinct_byte_outputs": 42082
+  },
+  "faed_reviews": [],
+  "faed_top_ranked": [
+    {
+      "label": "A1/left/yellow/rows/reverseFalse/mod9/A1/subtract/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "Wca@L=p:0flCQmZ\"cN0K9/@=]dEJUC7VdM.8%XhY21`fR06N6fdan5B*F_Wi[$ScdX^;`%ILhR`@:JH%R[#7&Ydog2:#jh*R5')R4''?%e%d?_VE 8!]de4?'N+T'$\" 4TiXd&[h8G_a:5ddGUSg,#9pjK@O$1! I$]PZ\\C_/&5pPd5<mj/_fge1b!!$GplOQd(7f(1p",
+      "hex": "576361404c3d703a30666c43516d5a22634e304b392f403d5d64454a55433756644d2e3825586859323160665230364e366664616e35422a465f57695b24536364585e3b6025494c685260403a4a4825525b23372659646f67323a236a682a52352729523427273f256525643f5f56452038215d6465343f274e2b54272422203454695864265b6838475f613a356464475553672c2339706a4b404f2431212049245d505a5c435f2f2635705064353c6d6a2f5f666765316221212447706c4f516428376628317020275b5025452d5f2c6155323f533a5e372e36383b364d484b6c6c404f5221265d495a20653e65335766633d626b60332548205a385b44436165552721653b25682226496a233e705d223436243f31544c696c6725",
+      "quadgram_score": -5.607978513255161,
+      "rank": -5.607978513255161
+    },
+    {
+      "label": "A0/prime-rank/B/multiplyFalse/width13/columns/reverseFalse/mod9/A1/add/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "JfpmJX1`:n-;N5ok)`I.=K:Bi_84VL32E+(;dW/JGa*Ti%cjhfUcjHL#Fh?Y$01fOG+L*TdnK/j@cG 6n##0Z%+3e5fgm&WPP9X\\<9(<> n*Q0BR<)&i_O'I0SX5Mo._3cZmLAI7-#*K:&f`ZVLg5\\ 9% CCdO);'?.*7fC@,OF2id.(9:Df`BO+hN(?YE%Wce%P!hH1",
+      "hex": "4a66706d4a5831603a6e2d3b4e356f6b2960492e3d4b3a42695f3834564c3332452b283b64572f4a47612a546925636a686655636a484c2346683f59243031664f472b4c2a54646e4b2f6a40634720366e2323305a252b33653566676d2657505039585c3c39283c3e206e2a513042523c2926695f4f2749305358354d6f2e5f33635a6d4c4149372d232a4b3a2666605a564c67355c203925204343644f293b273f2e2a376643402c4f463269642e28393a446660424f2b684e283f594525576365255021684831425b5f6c704a42637054563b3b2f6c33313a243753276230665a32352b6e5c26454b56336f37653c3f4d2c49406e54224c503b38532c27686b652d245325573e686c5a663a413c6a3866373c513d4c662122232826",
+      "quadgram_score": -5.609180189909046,
+      "rank": -5.609180189909046
+    },
+    {
+      "label": "A1/width13/columns/blue-then-yellow/reverseFalse/transpose/groupedTrue/decryptTrue/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "+n1UD<]p\\HU-PM@i4<!pH`]4W8@gE\"5U9N?YoU@HCU^Wkl^&DCJYB^NX(PP]DXcK]J:k^=$Ufgc>Q_F]F1_p\\^8lC$[d\\E1[H8e[h[j%\\&h1U%P#&Z3>$ne]5/,C\\$S-_\\\\j_HZYA0M!o:XS\\^T=/Z5lR\\% \"ZbRj?Q>_AiJH OTOeg+BX&= ZnZR=-dJ!KJFge[:V2Z",
+      "hex": "2b6e3155443c5d705c48552d504d4069343c217048605d345738406745223555394e3f596f55404843555e576b6c5e2644434a59425e4e582850505d4458634b5d4a3a6b5e3d24556667633e515f465d46315f705c5e386c43245b645c45315b4838655b685b6a255c26683155255023265a333e246e655d352f2c435c24532d5f5c5c6a5f485a5941304d216f3a58535c5e543d2f5a356c525c2520225a62526a3f513e5f41694a48204f544f65672b4258263d205a6e5a523d2d644a214b4a4667655b3a56325a265840503c2060285d48395c5133546d3a5c5d615527704c3c58272b6f56536634695c5c4c5668326d302e4b696022304e54482b335b5f6c68435a46455c432f2f575c244c3d67555a684b6a5c5b45673f263f602e",
+      "quadgram_score": -5.617073948376141,
+      "rank": -5.617073948376141
+    },
+    {
+      "label": "A0/width13/rows/blue-then-yellow/reverseTrue/mod9/A1/subtract/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "7k!Zj; !8NMiOVR[38gik_(&oR3d$C@0R+X`% )?1\"85CjD4Pn#!_;h4>Gh2QSeS# '!6WY;a\\.V#bh>\\QJYga<hm1#LZa4PLi)!%ifMWe%<Q%,710koRc>O7p=bnNCI%n/>^g\"ab=-C!f<^=\"e&e,kn@mXW5\"0/[U41TZ 1_.. >ZG4$\"a%l(eA*30SI'l(SR&Yn@Z ",
+      "hex": "376b215a6a3b2021384e4d694f56525b333867696b5f28266f52336424434030522b58602520293f31223835436a4434506e23215f3b68343e47683251536553232027213657593b615c2e562362683e5c514a5967613c686d31234c5a6134504c6929212569664d5765253c51252c3731306b6f52633e4f37703d626e4e4349256e2f3e5e672261623d2d4321663c5e3d226526652c6b6e406d58573522302f5b553431545a20315f2e2e203e5a4734242261256c2865412a33305349276c28535226596e405a20276e5d48256f4f254b43244b3865682359566f492d442b526b6c345a3558336734425427634865546870493b4c4b506d57462f54602266243763267052452d542e3c672022453c256f435d374e45276e2351342854",
+      "quadgram_score": -5.618442251447273,
+      "rank": -5.618442251447273
+    },
+    {
+      "label": "A0/prime-rank/B/multiplyTrue/width13/columns/reverseFalse/mod9/A0/add/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "FW\\Z@NC;SZ#:G:`WpV?@id&8_X4.K9)1WWA0ZM(FAMhJ_7>2]\\K\\oB8a<gQ4=m'\\HL%8hJZ/&HV6Y@%0Zaj&lQD([+VcgcDFFK3$1/o5CkZhG&T-^om_XTi5nING17k^)\\Vg8.?-?OL70mVeTK9]+nURbp93`Io1n5@VPR96%T@'VZ$:eS9\\V2T%];o5k >LY[oUl]5'",
+      "hex": "46575c5a404e433b535a233a473a605770563f40696426385f58342e4b392931575741305a4d2846414d684a5f373e325d5c4b5c6f4238613c6751343d6d275c484c2538684a5a2f26485636594025305a616a266c5144285b2b566367634446464b3324312f6f35436b5a684726542d5e6f6d5f585469356e494e4731376b5e295c5667382e3f2d3f4f4c37306d5665544b395d2b6e55526270393360496f316e3540565052393625544027565a243a6553395c563254255d3b6f356b203e4c595b6f556c5d3527386d43345c40385c6c454b313a252d5f4a266b2d4c235c6d535031475736486d3b3b5b2d5b245b3251314535366444273d3c312e493e5339575b236e4f704c2b67626c41532d3260316231313e3342274d3b606f6d",
+      "quadgram_score": -5.61961902643484,
+      "rank": -5.61961902643484
+    },
+    {
+      "label": "A0/left/all/rows/reverseFalse/mod9/A0/add/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "Y8RmYM63MNHPa3\\HT*=[P1f.9 ^aN`(2 fE:KIDoKHb2C]LgM_9RJKRJH4HEh4je9I:Q(<KiY.%PQLng.h3N(.UK#KQ%?YW_E>+'%T4O<gKUl$oe\"^c9 $TAD?Xa7;$F%0.h*(0Ye]'03[U@]ej`Ref,)bB$f^79`&)A6iS.1L&Lf#U>B[\\$%-gNSN74giA@- 8N_EjL",
+      "hex": "5938526d594d36334d4e485061335c48542a3d5b5031662e39205e614e6028322066453a4b49446f4b486232435d4c674d5f39524a4b524a4834484568346a6539493a51283c4b69592e2550514c6e672e68334e282e554b234b51253f59575f453e2b272554344f3c674b556c246f65225e633920245441443f5861373b244625302e682a283059655d2730335b55405d656a605265662c29624224665e3739602629413669532e314c264c6623553e425b5c24252d674e534e3734676941402d20384e5f456a4c363721524b365a243c304e58302f476e4e305c20684c665f44415d6d65624128293a3636245e67594842284d316d3524525e39203a30357026246c20474d68323042286f5b50542f23245a275155416b453e5d4332",
+      "quadgram_score": -5.620356822954455,
+      "rank": -5.620356822954455
+    },
+    {
+      "label": "A0/all/width7/columns/reverseFalse/mod9/A1/subtract/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "-@#>Zanh^P:Y$SH05mN>_^E(SBYXk`BeBQUVK\"g/Np.[<N4ZDdI#L+=14mjpA(YII\"\\b\\TOac@o+hX=@@ApM]6>U]NhB/ci@if(G'MM\"T[K>5fR+'MmSB82E]i!RCK9o'RpdR]HcF-S7h2>B-HYm:.O^faN,7WhUOKZ*8JF%^T0^./;*J$EfAm[g,hh(=nA!7BLMdf\\^",
+      "hex": "2d40233e5a616e685e503a5924534830356d4e3e5f5e4528534259586b604265425155564b22672f4e702e5b3c4e345a446449234c2b3d31346d6a704128594949225c625c544f6163406f2b68583d404041704d5d363e555d4e68422f63694069662847274d4d22545b4b3e3566522b274d6d53423832455d692152434b396f27527064525d4863462d533768323e422d48596d3a2e4f5e66614e2c375768554f4b5a2a384a46255e54305e2e2f3b2a4a244566416d5b672c6868283d6e412137424c4d64665c5e5f43513e4b68336668376b683a4958494d553b4b623451466141363e252d305d5a3b385f383c5b206a5439614041256f3b36554856485f5927386b662747623b54395d4624292c4b63392939323544626a26365d3b",
+      "quadgram_score": -5.628204470656484,
+      "rank": -5.628204470656484
+    },
+    {
+      "label": "A1/yellow/width7/rows/reverseFalse/mod9/A1/key-minus/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": ",H2Ep\"n) =pj\\IG_(IZ8$01Sec. +.E8Y&\"'ag*,oipf)9_Y\"O ?Uf6VC2?iF2L0SG!6pfW1G3aeKKf_DV5K<]WpXP$hYLk9k%!7oT%^H4Dp0K$Xg VecOFQ:o\"I4,D=b?<Y6A(\\Ao`8K7$Vd+.[n*9)E;\"p2&0&bd8/;5J=EO'/i%]oI &Of(O!)lYdE,=lj94F+)RX",
+      "hex": "2c48324570226e29203d706a5c49475f28495a382430315365632e202b2e45385926222761672a2c6f69706629395f59224f203f5566365643323f6946324c305347213670665731473361654b4b665f4456354b3c5d577058502468594c6b396b2521376f54255e48344470304b245867205665634f46513a6f2249342c443d623f3c593641285c416f60384b372456642b2e5b6e2a3929453b2270322630266264382f3b354a3d454f272f69255d6f4920264f66284f21296c5964452c3d6c6a3934462b295258493332472b5b2b3f704a2b264d54432e2131683e2f276c42342f384926353f56602760293b4b6d2e3f344e4a6538265442622669504a4b6b5858483d2b58225c515f3c442042385c29205625513b3f203058574437",
+      "quadgram_score": -5.628645181391828,
+      "rank": -5.628645181391828
+    },
+    {
+      "label": "A0/prime-position/B/multiplyTrue/width13/columns/reverseFalse/transpose/groupedFalse/decryptTrue/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "1^jR$]W\\j!$'dJOd64\"p*LJAY^+jKn`&3/,[\\0(F(j?ZlpLmQF&^o4/bAkR7cZMSL?1e=n*S'e[0\\fNL+>HKYOj 'FJ`(8W&\\:HVUfZJG:f9)AQ*BbVReL5//`4Cl^f:#FElihX\\?M`\"=\\&EopXI#XO<_U4QkI1lP3REC?A,=>X1>-L/EbD[o$?X9I[nDg*f?ULeD%&M",
+      "hex": "315e6a52245d575c6a212427644a4f64363422702a4c4a41595e2b6a4b6e6026332f2c5b5c302846286a3f5a6c704c6d5146265e6f342f62416b5237635a4d534c3f31653d6e2a5327655b305c664e4c2b3e484b594f6a2027464a60283857265c3a485655665a4a473a66392941512a42625652654c352f2f6034436c5e663a2346456c6968585c3f4d60223d5c26456f70584923584f3c5f5534516b49316c50335245433f412c3d3e58313e2d4c2f4562445b6f243f5839495b6e44672a663f554c654425264d37596a54422f28366e41245c255e5351555d70373a56574165552f2e26663d20405c674d536829556c5c5f394c664e5c48673e53595b2628655641386e266e655a26562d4b5b68482751416e5f4968646e46575359",
+      "quadgram_score": -5.630555453723336,
+      "rank": -5.630555453723336
+    },
+    {
+      "label": "A0/prime-rank/Y/multiplyTrue/width7/columns/reverseFalse/mod9/A0/subtract/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "m,AKj9;GJ=&aDAp<CYN>^<Zn_:Aob]_a:ISE?8\"/.M%/)2]J[\"-A(\\5O\\17#1h'(-8`b\\JVfH]63VWbM]1p\\3\"; 4.V93H5(1L?le)E2J!?;J5Rj6RR_:XYUA.6!kI8CeV?T83$HCn[5GO;onH'#FT;=fpMiU3Hmn:&0e)63<@f!&WZR6J:5Y2!KB,Hhl,5/\\:l\\\"BY!",
+      "hex": "6d2c414b6a393b474a3d26614441703c43594e3e5e3c5a6e5f3a416f625d5f613a4953453f38222f2e4d252f29325d4a5b222d41285c354f5c313723316827282d3860625c4a5666485d36335657624d5d31705c33223b20342e563933483528314c3f6c652945324a213f3b4a35526a3652525f3a585955412e36216b49384365563f5438332448436e5b35474f3b6f6e48272346543b3d66704d695533486d6e3a2630652936333c40662126575a52364a3a355932214b422c48686c2c352f5c3a6c5c22425921476b2f663f25383528356255705e58515c3b5060465d496d58354c4b25454633262065475863214d3768393936302964306f6d2e45242445375820343b3c464c644733634a2e656331384e672f66242859324c694c",
+      "quadgram_score": -5.630842737887384,
+      "rank": -5.630842737887384
+    },
+    {
+      "label": "A1/width13/columns/interleave/reverseFalse/transpose/groupedTrue/decryptTrue/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "VidU(E=n/-6?PmIp6*C\"3]0i\\96,g%<6UcPkCS>olL\\1[jnD;e?\\SbC\\i%UDH=BeXOco]5C(CTH?'e[l\\/\"cpn\"lZU\\8]\\0NZLRnD4U SAA)hU#/;Q,J'A^j8]/-H_Ah[^Ae\\ED]]_7<^2\\X@HO:A.Z([m%&M;FP5o=)KJAGI/_6P]da4&nDD\\I1^;I._9cS(Za]S65D",
+      "hex": "5669645528453d6e2f2d363f506d4970362a4322335d30695c39362c67253c365563506b43533e6f6c4c5c315b6a6e443b653f5c5362435c69255544483d4265584f636f5d3543284354483f27655b6c5c2f2263706e226c5a555c385d5c304e5a4c526e44345520534141296855232f3b512c4a27415e6a385d2f2d485f41685b5e41655c45445d5d5f373c5e325c5840484f3a412e5a285b6d25264d3b4650356f3d294b4a4147492f5f36505d646134266e44445c49315e3b492e5f396353285a615d533635445c26236457576b245453675e4b4f3367612f616e552f5f38433a5a205f38656a2e6e6f654e57286c362e60273c36255721534b392e386c5e29633a4a56485d295e2c5c70512b67475a674c6d594f5e462f292d6d59",
+      "quadgram_score": -5.631413129383366,
+      "rank": -5.631413129383366
+    },
+    {
+      "label": "A1/prime-rank/Y/multiplyTrue/width13/rows/reverseFalse/mod9/A0/key-minus/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "MA@/Xgm\"#;TaSpS1>i#YS-ddc@VBXaja@N^$.IOKi[D>O?nMMG@@RobYg<JNI/9J@Ib`;gdX9n;dRc\\+nI0U6K=Q=iR9:9<Roe*RmH,egH.=0<E>3l/c@?On,S;P,_:*ml2L(6I97]<\"\"o=\\]O9F'-64:AmU,>)*C8GQfHa$--lPT@Nh77@<>%H\"?E)/<=8Ro@+UG+(P",
+      "hex": "4d41402f58676d22233b5461537053313e692359532d64646340564258616a61404e5e242e494f4b695b443e4f3f6e4d4d474040526f6259673c4a4e492f394a404962603b676458396e3b6452635c2b6e493055364b3d513d6952393a393c526f652a526d482c6567482e3d303c453e336c2f63403f4f6e2c533b502c5f3a2a6d6c324c28364939375d3c22226f3d5c5d4f3946272d36343a416d552c3e292a43384751664861242d2d6c5054404e683737403c3e2548223f45292f3c3d38526f402b55472b28502a2c315d2e5c423c27225869626d6a46552e6e692b6e4e3b6238352f555262364758662a3f4548684a5a416721423b6e4a5c2a2924495d2c433f3735293c2b2e3361365b374c66342f3a706b4b652238613235592e",
+      "quadgram_score": -5.6325716831233175,
+      "rank": -5.6325716831233175
+    },
+    {
+      "label": "A0/prime-rank/B/multiplyFalse/width7/rows/reverseFalse/mod9/A0/add/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "\\<L2OZ,Koc9a;?=pX%\"bP_'Mo4ZdSR DANm1?mm\\ofaYSaf6-QZX3'H!+J[\\In]SDAcHaY%i-\\?;8U\"%:!9:^h89H*\"h+2f5b$SX:U^B@P:a>:%m1/Jo49>-FPZQ@c\\ciXL+H?F YV/h^L\") SRd_p;f[eX0MgNZ]ibETkV=R9fO_I(++o)Qn'9cUefiUHR46JcBYU.g",
+      "hex": "5c3c4c324f5a2c4b6f6339613b3f3d7058252262505f274d6f345a6453522044414e6d313f6d6d5c6f666159536166362d515a58332748212b4a5b5c496e5d5344416348615925692d5c3f3b385522253a21393a5e683839482a22682b326635622453583a555e4240503a613e3a256d312f4a6f34393e2d46505a5140635c6369584c2b483f462059562f685e4c2229205352645f703b665b6558304d674e5a5d696245546b563d5239664f5f49282b2b6f29516e2739635565666955485234364a634259552e673367424824454f586943535a693157466e27383c6861693c4c3f44514e5a614a6b28285b4335524e5b4041563b4b20344b6d5a4d2c5029244848325a5d2c5c246e6e5e306f6768276e5f2e592f2a3d204437495c4c",
+      "quadgram_score": -5.633017987331749,
+      "rank": -5.633017987331749
+    },
+    {
+      "label": "A1/prime-position/B/multiplyTrue/width7/rows/reverseTrue/mod9/A1/key-minus/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "kNU`?ikfi@Fe@7M1CiP5X(+)WGm/EIn.VZk!@Y_k$2:5(6KQ%.l#ClP c1<U>5\"\"750P:5M.*+d;=/Tng ^AB@Oj7KYV_f5Ya\"^/i*hB6Cg:PA!;V#5WG=UkU>iFh$Gm]#*_P\\HR>RX2!)YDjEI*d0m!HknT ,JA:Z5c38 8)=-I3ESl,i .X]=0L61ZK`5oI+i4:Lm0",
+      "hex": "6b4e55603f696b666940466540374d314369503558282b2957476d2f45496e2e565a6b2140595f6b24323a3528364b51252e6c23436c502063313c553e352222373530503a354d2e2a2b643b3d2f546e67205e4142404f6a374b59565f66355961225e2f692a68423643673a5041213b56233557473d556b553e69466824476d5d232a5f505c48523e525832212959446a45492a64306d21486b6e54202c4a413a5a356333382038293d2d493345536c2c69202e585d3d304c36315a4b60356f492b69343a4c6d303f396f3f2e3a26235e504541254a40626a2b47396466215c4f4f2e465a2d42355b5c4e385e663c243c6846443b2a5b42482b414146472e635b3743216a673c26205e4230693c5f4e675f653f6c64352664505a2329",
+      "quadgram_score": -5.634111780058029,
+      "rank": -5.634111780058029
+    },
+    {
+      "label": "A0/blue/width7/rows/reverseFalse/mod9/A0/subtract/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "<;.pN2P?TW-=@(<R<$T5DDlJK9Cc56(%eKR%3Ii<nHEX+4Zl!E6]m&*V*\".P.bQ/I!b*EXN<!A38eQ\\$mV8c1en-<W'Q*nJ4CHG=.I:> OmE=cIag#>K9j=`*O2$4HPWE],**#ER,SeeR('c(56c@C8KOY4,6f9>\\J5B9_SjNje:LHQO(T&EJ#jb7IeJ(<71*&_\"X7cf",
+      "hex": "3c3b2e704e32503f54572d3d40283c523c24543544446c4a4b39436335362825654b52253349693c6e4845582b345a6c2145365d6d262a562a222e502e62512f4921622a45584e3c2141333865515c246d56386331656e2d3c5727512a6e4a344348473d2e493a3e204f6d453d63496167233e4b396a3d602a4f322434485057455d2c2a2a2345522c53656552282763283536634043384b4f59342c3666393e5c4a3542395f536a4e6a653a4c48514f285426454a236a623749654a283c37312a265f2258376366653a362d69422b5d5242353e685a2a43536c2c696d4a6827303e25244b3f5e3e4724595a256a512f2e3426533827256e4a4f3e555e23265a3c3c5f563d2b3e596d463124545b65546a482d3b64296f44416d3d5028",
+      "quadgram_score": -5.63473736654536,
+      "rank": -5.63473736654536
+    },
+    {
+      "label": "A0/yellow/width13/columns/reverseTrue/mod9/A1/key-minus/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "CPFHP=^al8mVnOGK2:UX3[lX1]U1WigcAE-b6C<CoU:F,ag354EYknjAT-Gh1%i4m=:j:F:i.&3Z7$d/HA&n,T!j5eV&I?^JEMiJaa!/F<H:InD'a##1]5>m4G=Q#7'2gY*Ij#QgYM\"[`#V$\\Wi3`*Pm0 W1 g3 \"VXFo@WZ?5p*L6pg@lY4:)5:Eg!V-+0F75F4;Emi",
+      "hex": "43504648503d5e616c386d566e4f474b323a5558335b6c58315d55315769676341452d6236433c436f553a462c616733353445596b6e6a41542d4768312569346d3d3a6a3a463a692e26335a3724642f4841266e2c54216a35655626493f5e4a454d694a6161212f463c483a496e4427612323315d353e6d34473d512337273267592a496a235167594d225b602356245c576933602a506d3020573120673320225658466f40575a3f35702a4c367067406c59343a29353a456721562d2b3046373546343b456d695c2b623a365058596e625720566f6b3d246c2563696654354f40635145384a2355202e29472d35594723205d5a2c68626a6620624b5a523532356d473a40562629292c646c655e3033272e20645d52204f2a292123",
+      "quadgram_score": -5.634752822404502,
+      "rank": -5.634752822404502
+    },
+    {
+      "label": "A0/blue/width13/columns/reverseTrue/mod9/A1/add/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": ",Gf:7-_Xg]Tg$`H9W^FDfWihln*omQYh#de\"ZjM, /`A&L\".'lWA])b dn=iA_'P-bnb`AITCT9V55L0T i^@-0*c0\\A6Uen5W`P+p[\"a[T`&^X)  elnZIGE8-3M[M-oAm6b>.D;l'b(I\\S+mQL2RQ^U/^a&ihY<<D[Le C2Zhig1LgAg#lkXZnodE<7^J.QGLcdo-F",
+      "hex": "2c47663a372d5f58675d546724604839575e4644665769686c6e2a6f6d515968236465225a6a4d2c202f6041264c222e276c57415d296220646e3d69415f27502d626e62604149544354395635354c305420695e402d302a63305c413655656e355760502b705b22615b5460265e58292020656c6e5a494745382d334d5b4d2d6f416d36623e2e443b6c276228495c532b6d514c3252515e552f5e61266968593c3c445b4c652043325a686967314c674167236c6b585a6e6f64453c375e4a2e51474c63646f2d4657494f406f60554142456d595155425c66695342513a23564b27683364525b65685949665d343a213d4d395056485a5e4d36593550323f6d426338432d3725234d41403d675832244e3839222e63615c5a2f432649",
+      "quadgram_score": -5.635178731245012,
+      "rank": -5.635178731245012
+    },
+    {
+      "label": "A0/prime-position/B/multiplyTrue/width7/columns/reverseFalse/mod9/A0/subtract/base9-pairs/swap-True/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "(mAeY02c:nXX;hC]SCM^,P!= A(%f<W2AhjQ'@4.n4 7Z$3 bV%Aj*]F/I7=@?&;%@)a\"iJ=0gnK5Sj^g@6kOc\\\"\\n54\\0??8*k#<#UBiM'\\\\eiIj): AOP@96HQZ`+K<(o*pO$0m,jUc_\\`,_&_gL%],.IYU-plm=6HVIfCP0E+-FY%&BleX:MCJ>p?[`n?^AckVB +",
+      "hex": "286d4165593032633a6e58583b68435d53434d5e2c50213d20412825663c573241686a512740342e6e3420375a243320625625416a2a5d462f49373d403f263b2540296122694a3d30676e4b35536a5e6740366b4f635c225c6e35345c303f3f382a6b233c235542694d275c5c6569496a293a20414f5040393648515a602b4b3c286f2a704f24306d2c6a55635f5c602c5f265f674c255d2c2e4959552d706c6d3d3648564966435030452b2d46592526426c65583a4d434a3e703f5b606e3f5e41636b5642202b675a6f3927355a65375566444f7057606b476860383368645c6e54652444454f365956674f5a4d4d372138305e33523362356c6651242c2f264f3858546538436b4e4f2242502b62302b564e5934642f6553542a43",
+      "quadgram_score": -5.635608567175791,
+      "rank": -5.635608567175791
+    },
+    {
+      "label": "A1/blue/width13/columns/reverseFalse/mod9/A1/subtract/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": " AC%JFZ/,o-BSeJ>2`7W]=2Bpd_`)U3 &Kk<d^+ \"43TWN)eifS_I#p,FVh(p11dT&Wp3TRFb!k@aLPbA,#o2<&4e3b=HJ`P>b'N=9&AnUA3Qoki7*&pd.Sm9SFgma/_:_9HpJI%VC%L:$b?5)Ug#4@+& A?C*MD'-WJ)gC>1.!V!dmQP,Efg>.W;W(-:ehXcc!/M;Q1",
+      "hex": "204143254a465a2f2c6f2d4253654a3e326037575d3d324270645f6029553320264b6b3c645e2b2022343354574e29656966535f4923702c4656682870313164542657703354524662216b40614c5062412c236f323c26346533623d484a60503e62274e3d3926416e554133516f6b69372a2670642e536d395346676d612f5f3a5f3948704a49255643254c3a24623f352955672334402b2620413f432a4d44272d574a2967433e312e215621646d51502c4566673e2e573b57282d3a6568586363212f4d3b513130332e67684a405f462f29443b6e4453233224354f4e3d546f5a20674b605d264c47355f4240652a686d274a406c505227234438415e3e636c652b2029512a47685a322c2c423c68343c63605a3d3a3e416e242824",
+      "quadgram_score": -5.636561259543638,
+      "rank": -5.636561259543638
+    },
+    {
+      "label": "A0/width7/columns/abs-difference/reverseFalse/mod9/A1/add/base9-pairs/swap-False/offset-32",
+      "printable_fraction": 1.0,
+      "bytes": 285,
+      "preview": "`Q!\\J?aCo&7ASgca#j.D*8.N(bG;^1H!bO(Adi3W4\"iTcL4P0oR!93;$OMh4Y&DlRi BbpR:1ngB+S66nY%1/G$:e4+,X1FP7i2@EC%Apnd$[fX?)&2(bg.Hf_GR o+_EppZ^/I1TEa[C#$/ENDpk4Unl<I=5D(\"C-Ka%Z<Y8eF2Nf/E[*Kf_Xnp\"=(&A(Z`mb!1ogB2",
+      "hex": "6051215c4a3f61436f26374153676361236a2e442a382e4e2862473b5e314821624f28416469335734226954634c3450306f522139333b244f4d68345926446c526920426270523a316e67422b5336366e5925312f47243a65342b2c583146503769324045432541706e64245b66583f2926322862672e48665f4752206f2b5f4570705a5e2f49315445615b4323242f454e44706b34556e6c3c493d35442822432d4b61255a3c59386546324e662f455b2a4b665f586e70223d282641285a606d6221316f67423227205559645649662e5b5e20506f38573137244957344f42545a2c5c4d546c2f4b5a252767386e216831613f5c234e444146225441495e565f674630602557236a6d2f372a3f3c694e2b2247403d2a4555572c2923",
+      "quadgram_score": -5.637329232973537,
+      "rank": -5.637329232973537
+    }
+  ],
+  "tests": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 50756,
+        "decryptions": 609072,
+        "valid_padding": 2362,
+        "padding_1": 2352,
+        "padding_2": 10
+      },
+      "elapsed_seconds": 4.217,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "salphaseion-embedded": {
+      "counts": {
+        "candidate_materials": 50756,
+        "decryptions": 609072,
+        "valid_padding": 2403,
+        "padding_1": 2395,
+        "padding_2": 8
+      },
+      "elapsed_seconds": 4.159,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 50756,
+        "decryptions": 609072,
+        "valid_padding": 2344,
+        "padding_1": 2329,
+        "padding_2": 15
+      },
+      "elapsed_seconds": 3.348,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "limits": [
+    "7x13 layout; transposed13x7 as control; no marker edits, rotations, or arbitrary fitted substitutions.",
+    "A0 and A1 values, row/column and regional sums, color differences and fixed concatenations.",
+    "FAED repeating arithmetic modulo9/10 and ordinary/Myszkowski columnar transposition; no free offsets.",
+    "AES256 CBC, raw and SHA256 password forms, legacy SHA256/MD5 derivation.",
+    "No plaintext is accepted merely because padding validates; negative results cover only these operations."
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "lastwordsbeforearchichoice",
+    "thispassword"
+  ],
+  "elapsed_seconds": 16.86
+}

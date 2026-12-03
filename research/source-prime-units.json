@@ -1,0 +1,94 @@
+{
+  "common_boundaries": [
+    0,
+    6,
+    35,
+    55,
+    139,
+    146,
+    155,
+    206,
+    212,
+    257,
+    280,
+    289,
+    297,
+    354,
+    362,
+    374,
+    397,
+    404,
+    415,
+    422
+  ],
+  "short_total": 422,
+  "long_total": 3079,
+  "remainder": 125,
+  "selected_run": 27,
+  "selected_run_width": 7,
+  "units_used": 5,
+  "units_left": 2,
+  "predicted_pair": "fa",
+  "blue_units": 32,
+  "yellow_units": 49,
+  "first_yellow_unit": 42,
+  "base9_examples": [
+    {
+      "source": "raw long",
+      "bits": 257,
+      "hex": "144b5e8f7c03f9a1222a27b9233ba66a3622a37875eb479d1240517a6fcef1e20"
+    },
+    {
+      "source": "expanded lap 1",
+      "bits": 257,
+      "hex": "10ca839fa45837a6c38ae87f9ab6ac990516d5470bc928be902eacd49538254d0"
+    },
+    {
+      "source": "expanded lap 2",
+      "bits": 257,
+      "hex": "145a34d978644f6dbe73d8d960a4fca5f8078ceaea74fbbe21a959bf0d1b0e2c7"
+    },
+    {
+      "source": "expanded lap 3",
+      "bits": 257,
+      "hex": "1b0ad7a4b92e7ccf3cf9b44e624cd5dab421c279e061318c0b903f166bf16074f"
+    },
+    {
+      "source": "expanded lap 4",
+      "bits": 256,
+      "hex": "f17dcd2a4f6c41b7a0cf31749e4b754b0e6fd6fcbe8915770972e62bdcbc1a6e"
+    },
+    {
+      "source": "expanded lap 5",
+      "bits": 257,
+      "hex": "1b2b6e9d3b61622522ff97d4cada82aaf0f1e017b9774470a8edb835d787a9dff"
+    },
+    {
+      "source": "expanded lap 6",
+      "bits": 257,
+      "hex": "14609404f1216981478fc1b5df76283703276c357d86109d3abb28ec7b6d1a9e6"
+    },
+    {
+      "source": "expanded lap 7",
+      "bits": 257,
+      "hex": "17c622a00f730ce3d63a6b3f6624af5fe8298e52cb64a23033a874d72de42390d"
+    }
+  ],
+  "entropy_candidates": 22,
+  "derived_wallets": 220,
+  "materials": 5266,
+  "aes": {
+    "answer_materials": 5266,
+    "decryptions": 84256
+  },
+  "reviews": [],
+  "prize": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

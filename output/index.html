@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GSMG Puzzle Research</title>
+<style>
+:root {color-scheme:dark;background:#0b1117;color:#eff5fa;font:16px/1.55 system-ui,sans-serif}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:70rem;margin:auto;padding:clamp(1rem,5vw,3rem)}
+header {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.65rem 1.5rem;padding-bottom:1.2rem;border-bottom:1px solid #263a4a}
+header strong {font-size:1.15rem}
+a {color:#a4d5ff;text-underline-offset:.2em}
+h1 {font-size:clamp(2rem,6vw,4rem);line-height:1.05;letter-spacing:-.04em;margin:1.75rem 0 .5rem}
+h2 {font-size:1.45rem;margin:0 0 .65rem}
+p {margin:.35rem 0}
+.hint,dt,.links p {color:#adbfcc}
+.layout {display:grid;grid-template-columns:minmax(0,35rem) minmax(15rem,1fr);gap:clamp(1.1rem,4vw,2.6rem);margin-top:1.35rem}
+.board {display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:1px;background:#617484;border:1px solid #617484}
+.cell {display:grid;place-items:center;aspect-ratio:1;border:0;padding:0;min-width:0;font:inherit;font-size:.75rem;cursor:pointer}
+.white,.near-white {background:#fff;color:#0b1117}
+.black {background:#000;color:#fff}
+.blue {background:#3f48cc;color:#fff}
+.yellow {background:#fff200;color:#0b1117}
+.near-white {background:#fefefe;color:#0b1117}
+.cell[data-byte-highlight] {box-shadow:inset 0 0 0 2px #e56d24}
+.cell[aria-pressed="true"],.cell:focus-visible {outline:2px solid #ff9d61;outline-offset:1px;position:relative;z-index:1}
+.legend {display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin-top:.75rem;font-size:.875rem}
+.legend span {display:inline-flex;align-items:center;gap:.3rem}
+.swatch {width:1.05rem;height:1.05rem;display:inline-grid;place-items:center;border:1px solid #617484;border-radius:.15rem}
+aside, .links {border-top:1px solid #263a4a;padding-top:1rem}
+dl {display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem;margin:.75rem 0}
+dd {margin:0;font-variant-numeric:tabular-nums}
+.links {margin-top:2rem}
+.links article + article {margin-top:.9rem}
+.links h3 {font-size:1rem;margin:0}
+@media(max-width:690px){.layout{grid-template-columns:1fr}.cell{font-size:.7rem}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>GSMG Puzzle Research</strong><a href="salphaseion.html">SalPhaseIon</a></header>
+<section aria-labelledby="grid-title">
+<h1 id="grid-title">Original 14 × 14 grid</h1>
+<p class="hint">Select a square to see its position in the counterclockwise spiral. Use the arrow keys to move across the grid.</p>
+<div class="layout">
+<div>
+<div class="board" aria-label="Puzzle grid" role="group"></div>
+<div class="legend" aria-label="Grid legend">
+<span><i class="swatch white" aria-hidden="true"></i>White <strong data-count="white"></strong></span>
+<span><i class="swatch black" aria-hidden="true"></i>Black <strong data-count="black"></strong></span>
+<span><i class="swatch blue" aria-hidden="true"></i>Blue marker <strong data-count="blue"></strong></span>
+<span><i class="swatch yellow" aria-hidden="true"></i>Yellow marker <strong data-count="yellow"></strong></span>
+<span><i class="swatch near-white" aria-hidden="true">★</i>Near-white tile <strong data-count="near-white"></strong></span>
+</div>
+</div>
+<aside aria-labelledby="cell-title">
+<h2 id="cell-title">Selected square</h2>
+<div class="readout" aria-live="polite"></div>
+<p>The spiral starts at the top left and moves down. Blue and yellow mark the ends of the 24 message bytes.</p>
+<p><a href="../src/primary-path/phase0/puzzle.png">View the original puzzle image</a></p>
+</aside>
+</div>
+</section>
+<section class="links" aria-labelledby="research-title">
+<h2 id="research-title">Research pages</h2>
+<article>
+<h3><a href="creator-telegram.html">Creator’s Telegram archive</a></h3>
+<p>Search the saved messages from SoWut and browse the highlighted puzzle hints.</p>
+</article>
+<article>
+<h3><a href="architect.html">The Architect’s Message</a></h3>
+<p>Inspect the transcript, the choice boundary, and the proposed 23-word interleave.</p>
+</article>
+<article>
+<h3><a href="salphaseion.html">SalPhaseIon source stream</a></h3>
+<p>Explore confirmed decodings, the DBBI candidate, and the unresolved FAED block and ciphertexts.</p>
+</article>
+<article>
+<h3><a href="dbbi.html">DBBI and the Architect’s selection</a></h3>
+<p>Explore the proposed pairing of 16 blue and 7 yellow markers with the Architect’s 16 women and 7 men.</p>
+</article>
+<article>
+<h3><a href="dbbi-marker-pairing.html">Image markers and DBBI</a></h3>
+<p>Compare the blue and yellow markers with prime positions in the proposed DBBI reading.</p>
+</article>
+</section>
+</main>
+<script>
+const rows = [
+  '00110200101103', '11210011102011', '11011102001001', '01102000011101',
+  '02100011030110', '10011030103011', '10021100010300', '21104000001030',
+  '00011201111102', '11211130110001', '11010003011011', '11110010201100',
+  '02011101030110', '01201101102011'
+];
+const size = rows.length;
+const spiral = [];
+const index = (row, column) => row * size + column;
+for (let first = 0, last = size - 1; first < last; first++, last--) {
+  for (let row = first; row < last; row++) spiral.push(index(row, first));
+  for (let col = first; col < last; col++) spiral.push(index(last, col));
+  for (let row = last; row > first; row--) spiral.push(index(row, last));
+  for (let col = last; col > first; col--) spiral.push(index(first, col));
+}
+const positions = new Map(spiral.map((cell, offset) => [cell, offset]));
+const kinds = ['white', 'black', 'blue', 'yellow', 'near-white'];
+const colorCounts = Array(kinds.length).fill(0);
+for (const kind of rows.join('')) colorCounts[Number(kind)]++;
+for (const [kind, name] of kinds.entries()) {
+  document.querySelector(`[data-count="${name}"]`).textContent = colorCounts[kind];
+}
+const board = document.querySelector('.board');
+const readout = document.querySelector('.readout');
+const cells = Array.from(rows.join(''), (kind, i) => {
+  const button = document.createElement('button');
+  const name = kinds[kind];
+  button.type = 'button';
+  button.className = 'cell ' + name;
+  button.textContent = ['2', '3', '4'].includes(kind) ? {2:'B', 3:'Y', 4:'★'}[kind] : '';
+  button.setAttribute('aria-label', `Row ${Math.floor(i / size) + 1}, column ${i % size + 1}, ${name}`);
+  button.setAttribute('aria-pressed', 'false');
+  button.tabIndex = -1;
+  button.addEventListener('click', () => select(i));
+  board.append(button);
+  return button;
+});
+let selected = 0;
+let highlighted = [];
+function select(i) {
+  cells[selected].tabIndex = -1;
+  cells[selected].setAttribute('aria-pressed', 'false');
+  for (const cell of highlighted) cell.removeAttribute('data-byte-highlight');
+  selected = i;
+  cells[i].tabIndex = 0;
+  cells[i].setAttribute('aria-pressed', 'true');
+  const offset = positions.get(i);
+  const byte = Math.floor(offset / 8);
+  highlighted = offset < 192 ? spiral.slice(byte * 8, byte * 8 + 8).map(i => cells[i]) : [];
+  for (const cell of highlighted) cell.setAttribute('data-byte-highlight', '');
+  const row = Math.floor(i / size);
+  const col = i % size;
+  const kind = rows[row][col];
+  const bit = kind === '1' || kind === '2' ? 1 : 0;
+  readout.innerHTML = `<dl><dt>Row and column</dt><dd>${row+1}, ${col+1}</dd>
+    <dt>Color</dt><dd>${kind === '4' ? 'Near white (#FEFEFE)' : kinds[kind]}</dd>
+    <dt>Spiral position</dt><dd>${offset+1} of 196</dd>
+    <dt>Message position</dt><dd>${offset < 192 ? 'Byte ' + (byte+1) + ', bit ' + (offset%8+1) + ' = ' + bit : 'After the 24 message bytes'}</dd></dl>`;
+}
+board.addEventListener('keydown', event => {
+  const row = Math.floor(selected / size);
+  const col = selected % size;
+  const next = {
+    ArrowUp: index(Math.max(0, row-1), col),
+    ArrowDown: index(Math.min(size-1, row+1), col),
+    ArrowLeft: index(row, Math.max(0, col-1)),
+    ArrowRight: index(row, Math.min(size-1, col+1))
+  }[event.key];
+  if (next === undefined) return;
+  event.preventDefault();
+  select(next);
+  cells[next].focus();
+});
+select(index(7,4));
+</script>
+</body>
+</html>

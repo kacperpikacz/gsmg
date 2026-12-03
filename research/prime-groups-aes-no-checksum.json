@@ -1,0 +1,306 @@
+{
+  "status": "no-accepted-decryption",
+  "checksum_filter": false,
+  "groups": {
+    "zero-based-prime": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "one-based-prime": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ]
+  },
+  "source_sha256": "dbb752df731cab0b7da494aa6b0eb39a33cd64ad1189a590b60aa52c8c4c4201",
+  "suites": {
+    "explicit-7-16-23-and-24-word-orders": {
+      "status": "no-accepted-decryption",
+      "sequences": 3293,
+      "counts": {
+        "answer_materials": 6586,
+        "decryptions": 79032
+      },
+      "per_blob": {
+        "phase32-final": {
+          "valid_padding": 108,
+          "padding_1": 108
+        },
+        "salphaseion-embedded": {
+          "valid_padding": 104,
+          "padding_1": 104
+        },
+        "cosmic-duality": {
+          "valid_padding": 105,
+          "padding_1": 105
+        }
+      },
+      "reviews": []
+    },
+    "all-2048-extra-words-every-slot-two-orders": {
+      "status": "no-accepted-decryption",
+      "sequences": 98304,
+      "counts": {
+        "answer_materials": 196608,
+        "decryptions": 2359296
+      },
+      "per_blob": {
+        "phase32-final": {
+          "valid_padding": 3129,
+          "padding_1": 3119,
+          "padding_2": 10
+        },
+        "salphaseion-embedded": {
+          "valid_padding": 3192,
+          "padding_1": 3182,
+          "padding_2": 10
+        },
+        "cosmic-duality": {
+          "valid_padding": 2988,
+          "padding_1": 2975,
+          "padding_2": 13
+        }
+      },
+      "reviews": []
+    },
+    "all-stable-23-word-merges": {
+      "status": "no-accepted-decryption",
+      "sequences": 245157,
+      "counts": {
+        "answer_materials": 490314,
+        "decryptions": 5883768
+      },
+      "per_blob": {
+        "phase32-final": {
+          "valid_padding": 7663,
+          "padding_1": 7635,
+          "padding_2": 28
+        },
+        "salphaseion-embedded": {
+          "valid_padding": 7616,
+          "padding_1": 7587,
+          "padding_2": 29
+        },
+        "cosmic-duality": {
+          "valid_padding": 7645,
+          "padding_1": 7612,
+          "padding_2": 33
+        }
+      },
+      "reviews": [
+        {
+          "label": "merge-112641/joined",
+          "answer": "whatpuzzlerightkeyabovemeasurehelpcontrolbuildjusttellneverdenialtaskexpectactualhumantimethreealsoprocessresultone",
+          "password_transform": "raw",
+          "blob": "phase32-final",
+          "kdf": "md5",
+          "plaintext_hex": "1f8bb49cbb17a641968215b70ccfb433c751500613d273f4ddc41bc921fc807de2ad399b151c4c93d10c66e886f3d69ddf9d8e05356d08a7f945cedb26d9689a25d06ccd10eb922e70bb2e43716933",
+          "plaintext_text": "\u001f\ufffd\ufffd\ufffd\ufffd\u0017\ufffdA\ufffd\ufffd\u0015\ufffd\f\u03f43\ufffdQP\u0006\u0013\ufffds\ufffd\ufffd\ufffd\u001b\ufffd!\ufffd\ufffd}\ufffd9\ufffd\u0015\u001cL\ufffd\ufffd\ff\ufffd\ufffd\u059d\u07dd\ufffd\u00055m\b\ufffd\ufffdE\ufffd\ufffd&\ufffdh\ufffd%\ufffdl\ufffd\u0010\ufffd.p\ufffd.Cqi3",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        }
+      ]
+    },
+    "all-stable-24-word-merges-extra-just": {
+      "status": "no-accepted-decryption",
+      "sequences": 5148297,
+      "counts": {
+        "answer_materials": 10296594,
+        "decryptions": 123559128
+      },
+      "per_blob": {
+        "phase32-final": {
+          "valid_padding": 161742,
+          "padding_1": 161097,
+          "padding_2": 645
+        },
+        "salphaseion-embedded": {
+          "valid_padding": 161714,
+          "padding_1": 161074,
+          "padding_2": 637,
+          "padding_3": 3
+        },
+        "cosmic-duality": {
+          "valid_padding": 161405,
+          "padding_1": 160759,
+          "padding_2": 643,
+          "padding_3": 3
+        }
+      },
+      "reviews": [
+        {
+          "label": "just-group-variant1/merge20238/spaced",
+          "answer": "puzzle just measure what right key above help build tell never task expect human time control just three denial actual one also process result",
+          "password_transform": "sha256-hex",
+          "blob": "salphaseion-embedded",
+          "kdf": "sha256",
+          "plaintext_hex": "1f8ba664d0c4df2902482bc5ecaecc8e8b0dce38e5d0feb6de93a99004d267b8b6465fa32327bea77caf6b8f64da94f3a66914cdcc38516ce03c86046a467799651efdd617d9219ff74c026b144b96",
+          "plaintext_text": "\u001f\ufffd\ufffdd\ufffd\ufffd\ufffd)\u0002H+\ufffd\ufffd\u030e\ufffd\r\ufffd8\ufffd\ufffd\ufffd\ufffd\u0793\ufffd\ufffd\u0004\ufffdg\ufffd\ufffdF_\ufffd#'\ufffd\ufffd|\ufffdk\ufffdd\u0694\ufffdi\u0014\ufffd\ufffd8Ql\ufffd<\ufffd\u0004jFw\ufffde\u001e\ufffd\ufffd\u0017\ufffd!\ufffd\ufffdL\u0002k\u0014K\ufffd",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        },
+        {
+          "label": "just-group-variant1/merge272695/spaced",
+          "answer": "what puzzle just right key measure control just above help build tell never denial task actual expect human one time three also process result",
+          "password_transform": "sha256-hex",
+          "blob": "salphaseion-embedded",
+          "kdf": "md5",
+          "plaintext_hex": "1f8b9c81a01b7255b7651a1bc5965cae4681a0e99d3f0ddd917b7ff0a7efd26aa9ab22d8b087539365814936156a0d1c4a80a0e8e921b3dd474a77e4b33c538a4cdfa63af7777cb71bed57844a4e5a",
+          "plaintext_text": "\u001f\ufffd\ufffd\ufffd\ufffd\u001brU\ufffde\u001a\u001b\u0156\\\ufffdF\ufffd\ufffd\ufffd?\r\u0751{\u007f\ufffd\ufffd\ufffdj\ufffd\ufffd\"\u0630\ufffdS\ufffde\ufffdI6\u0015j\r\u001cJ\ufffd\ufffd\ufffd\ufffd!\ufffd\ufffdGJw\ufffd<S\ufffdL\u07e6:\ufffdw|\ufffd\u001b\ufffdW\ufffdJNZ",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        },
+        {
+          "label": "just-group-variant2/merge478948/spaced",
+          "answer": "what right puzzle key measure above help build tell never just control task expect just human time three denial also process result actual one",
+          "password_transform": "sha256-hex",
+          "blob": "salphaseion-embedded",
+          "kdf": "sha256",
+          "plaintext_hex": "1f8b6a72659e4c3f5755c1cfec4de6dbbeaed99e197d43804b1e93a719a385abf75b2e21c775e39b2a5c42f32d20b165e51b57063a8b9b36b159b4acddf1693e78919b0ef5320857004d89a43c6fdd",
+          "plaintext_text": "\u001f\ufffdjre\ufffdL?WU\ufffd\ufffd\ufffdM\ufffd\u06fe\ufffd\u065e\u0019}C\ufffdK\u001e\ufffd\ufffd\u0019\ufffd\ufffd\ufffd\ufffd[.!\ufffdu\ufffd*\\B\ufffd- \ufffde\ufffd\u001bW\u0006:\ufffd\ufffd6\ufffdY\ufffd\ufffd\ufffd\ufffdi>x\ufffd\ufffd\u000e\ufffd2\bW\u0000M\ufffd\ufffd<o\ufffd",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        },
+        {
+          "label": "just-group-variant3/merge388171/joined",
+          "answer": "whatpuzzlerightkeyabovehelpmeasurecontrolbuildtellnevertaskexpecthumantimejustthreejustalsoprocessdenialactualresultone",
+          "password_transform": "sha256-hex",
+          "blob": "cosmic-duality",
+          "kdf": "sha256",
+          "plaintext_hex": "1f8b87f0de964e3dd7a854910c6fbc7661f1cbab50dfc1bfe770a418904ce3283ed728b01ab420e5aa1dc3e4da7eabd74a5393a1d17ffcdeac2b5687197010c2414c51b668ed945ecd1411b949d7b7c21ee2cfb799897b5f222f67c47ee300d6e4f59ef6ca2647f70cee87859a0bdbce45eb67c766589b895c298fec0679045ee41803a4aadd0305e7b3f83c8e48a03a8a4edfc34c7de155a6b28f6c2c29aec0db698c6dbbc1b3dd46945a065010601dfe3c1f3891bdab1e6330591f320a8efb6c01ded855d215b353c53202e4e0657063549e9916b2746b8e7934e9d13ae600e77dcd9b87da22b296dc3fd46256320d030fb6d5da0dd4f48157cbbad3c6850fcae1c43f813e1b31e77a0effbc61146c9336a6256331d92b54315ea30a04bc1bc55426dcf6643444a2a6ba71e26264b47cda1f14bf8f5dba5ffeea734a57cb005a0a21db22e56029ac2b08d50bf940053027e08f750edc6d560a1e71f1947ae2aa7190c82c3424c6c274ef797c37be6cb59188cb0d3a836ba519e455bef0c6fdcabbc42ab319d3ae68a238ab535800ae1c0c213d02cdd172150624ca888da40b6cf90e0476c068cb4378bf2cab609b945dcc1ab8ba6d797ae462c32e5330c522345b24390723fef36683528dc9520ce9d44ca7eab0c9cd806f2d57384234e65fb87d7f16858720cc365ca9c30b21cc05d32bf9107ef4ed94c7185f807e7abc6904ce371c3ff3c4935e006f5d2065f806ca72ec06b10da6a0d53d4b2ba19a56f210809a3c4cbaf5a0119899f1c5dfd5d41247c053166d5ed093fc858e1af912840ab432f7073c1c75e8ab42ae32afba0f29caa588426efecd0132617d4ba07bee955d6c802d6965fccd0f00b0a642c1f0c8a6d2b37259b31f2cc271bdc334942f5c088eb71be1295b4f7924da4b25fa1d691fe3e98ade84d0d17add9e8e8777932967355f530cce66e50d9a5c0854c87afc072bac3e7e07160434d2975b038a80e9695eacc02ad6a5fb4a0543804d04a57fd922a2a26340549c132ae6ba4bd8810b11ab796af7f4d0105817c05a3d27a56a3769f4ddddf2c24cfef2411c232bd5af0316e396d990698658f82fb07a1f2d1cca24bfb0f78b78a0c8c9bc747f5e611de438ba937875924f7af2ad471abf433d7d668170be9523fdf69e3c3fd51ecaea681c2e804541073b9de2fbaaf6c783bf83707a446eadb1080b22490041337ae3935c79b6de2024cb7fcd557b36dc84ec2f2f963e9f5aeb91c1f663800645ea05b8ca032fb0ea51206a6e5e2bce49a1ecd3129fe62a03f2725ed7fbf7e69da3b8c383f26670d255cfc2c84adfaef4bfc7a54cf4b2d9f06a6d0da406953b37001b41fe34b6b4fbd1470b08dfc18eb907b5fcce0802173e6b3986b0eca2a1c4eb7341724bb67c29b5ab4d131c30e868bfcb3d3f40f468d7afb16be23f2d6d0a9c2510f1f4cd90ed2331e39849442630828bb800da1cc99bdd72bae93e2792fe31adb07247755793eab11ea22467727d557c277becadf7f1108534df0b2a4a4b0aa94e96b6f11884c24f0218f20af77a81cd627cd90639955817792c8eec8150aec1dcce9293a29f7b0fef7062867bd3b77e98949e6121a26462b6d954798520fb820a61884273eee055b3439341b65929aefd20b7f4e58d0447a490b895c8980fe8ab434e5bba1f20bad9d7e36bba3075b778d278d2fa40adc18ebe4b07f17ce8318338205392a907e854fe0c1ff6312fdbf132b31f46d3c19ff03ccf1f8efd3a2c1908a74306749f28f8add9272d219b116e3713ab61d83ba82f19bc30462f5f51140ece477d25b490de2e45e6b3314a235da427dc99ab741154f98345d3400d2a02487b7694d747ff344cfd804bee",
+          "plaintext_text": "\u001f\ufffd\ufffd\ufffd\u0796N=\u05e8T\ufffd\fo\ufffdva\ufffd\u02ebP\ufffd\ufffd\ufffd\ufffdp\ufffd\u0018\ufffdL\ufffd(>\ufffd(\ufffd\u001a\ufffd \ufffd\u001d\ufffd\ufffd\ufffd~\ufffd\ufffdJS\ufffd\ufffd\ufffd\u007f\ufffd\u07ac+V\ufffd\u0019p\u0010\ufffdALQ\ufffdh\ufffd^\ufffd\u0014\u0011\ufffdI\u05f7\ufffd\u001e\ufffd\u03f7\ufffd\ufffd{_\"/g\ufffd~\ufffd\u0000\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd&G\ufffd\f\ue1c5\ufffd\u000b\ufffd\ufffdE\ufffdg\ufffdfX\ufffd\ufffd\\)\ufffd\ufffd\u0006y\u0004^\ufffd\u0018\u0003\ufffd\ufffd\ufffd\u0003\u0005\ufffd\ufffd<\ufffdH\ufffd:\ufffdN\ufffd\ufffdL}\ufffdU\ufffd\ufffd\ufffdl,)\ufffd\ufffd\ufffdi\ufffdm\ufffd\ufffd\ufffd\ufffdF\ufffdZ\u0006P\u0010`\u001d\ufffd<\u001f8\ufffd\ufffd\ufffd\u001ec0Y\u001f2\n\ufffd\ufffdl\u0001\ufffd\ufffdU\ufffd\u0015\ufffdS\ufffd2\u0002\ufffd\ufffdepcT\ufffd\ufffd\u0016\ufffdtk\ufffdy4\ufffd\ufffd:\ufffd\u0000\ufffd}\u035b\ufffd\ufffd\"\ufffd\ufffd\ufffd?\ufffdbV2\r\u0003\u000f\ufffd\ufffd\ufffd\r\ufffd\ufffdW\u02fa\ufffd\u0185\u000f\ufffd\ufffd\ufffd?\ufffd>\u001b1\ufffdz\u000e\ufffd\ufffda\u0014l\ufffd6\ufffd%c1\ufffd+T1^\ufffd\n\u0004\ufffd\u001b\ufffdT&\ufffd\ufffdd4D\ufffd\ufffd\ufffdq\ufffdbd\ufffd|\ufffd\u001f\u0014\ufffd\ufffd]\ufffd_\ufffd\ufffdsJW\ufffd\u0000Z\n!\ufffd\"\ufffd`)\ufffd+\b\ufffd\u000b\ufffd@\u00050'\ufffd\ufffdu\u000e\ufffdmV\n\u001eq\ufffdz\ufffdq\ufffd\ufffd,4$\ufffd\ufffdt\ufffdy|7\ufffdl\ufffd\ufffd\ufffd\ufffd\r:\ufffdk\ufffd\u0019\ufffdU\ufffd\ufffd\ufffd\ufffd\u02bb\ufffd*\ufffd\u0019\u04eeh\ufffd8\ufffdSX\u0000\ufffd\u001c\f!=\u0002\ufffd\ufffdr\u0015\u0006$\u0288\ufffd\ufffd\u000bl\ufffd\u000e\u0004v\ufffdh\ufffdCx\ufffd,\ufffd`\ufffd\ufffd]\ufffd\u001a\ufffd\ufffdmyz\ufffdb\ufffd.S0\ufffd\"4[$9\u0007#\ufffd\ufffdf\ufffdR\ufffd\ufffdR\f\ufffd\ufffdL\ufffd\ufffd\ufffd\u0340o-W8B4\ufffd_\ufffd}\u007f\u0016\ufffd\ufffd \ufffd6\\\ufffd\ufffd\u000b!\ufffd\u0005\ufffd+\ufffd\u0010~\ufffd\ufffd\ufffd\u0018_\ufffd~z\ufffdi\u0004\ufffd7\u001c?\ufffd\u0113^\u0000o] e\ufffd\u0006\ufffdr\ufffd\u0006\ufffd\r\ufffd\ufffd\ufffd=K+\ufffd\ufffdV\ufffd\u0010\ufffd\ufffd<L\ufffd\ufffd\ufffd\u0011\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0012G\ufffdS\u0016m^\u0413\ufffd\ufffd\ufffd\u001a\ufffd\u0012\ufffd\n\ufffd2\ufffd\u0007<\u001cu\ufffdB\ufffd2\ufffd\ufffd\u000f)\u02a5\ufffdBn\ufffd\ufffd\u00012a}K\ufffd{\ufffd]l\ufffd-ie\ufffd\ufffd\u000f\u0000\ufffd\ufffdB\ufffd\ufffd\u0226\u04b3rY\ufffd\u001f,\ufffdq\ufffd\ufffd4\ufffd/\\\b\ufffd\ufffd\u001b\ufffd)[Oy$\ufffdK%\ufffd\u001di\u001f\ufffd\ufffd\u0784\ufffd\ufffdz\u075e\ufffd\ufffdw\ufffd)g5_S\f\ufffdf\ufffd\r\ufffd\\\bT\ufffdz\ufffd\u0007+\ufffd>~\u0007\u0016\u00044\u0497[\u0003\ufffd\ufffd\ufffdi^\ufffd\ufffd*\u05a5\ufffdJ\u0005C\ufffdM\u0004\ufffd\u007f\ufffd\"\ufffd\ufffdc@T\ufffd\u0013*\ufffdK\u0601\u000b\u0011\ufffdyj\ufffd\ufffd\ufffd\u0010X\u0017\ufffdZ='\ufffdj7i\ufffd\ufffd\ufffd\ufffd\ufffdL\ufffd\ufffdA\u001c#+\u056f\u0003\u0016\ufffd\u0650i\ufffdX\ufffd/\ufffdz\u001f-\u001c\ufffd$\ufffd\ufffd\ufffd\ufffdx\ufffd\ufffd\u027ct\u007f^a\u001d\ufffd8\ufffd\ufffdxu\ufffdOz\ufffdG\u001a\ufffdC=}f\ufffdp\ufffd\ufffd#\ufffd\ufffd\ufffd<?\ufffd\u001e\ufffd\ufffdh\u001c.\ufffdEA\u0007;\ufffd\ufffd\ufffd\ufffd\ufffd\u01c3\ufffd\ufffdpzDn\ufffd\ufffd\b\u000b\"I\u0000A3z\ufffd\\y\ufffd\ufffd $\ufffd\u007f\ufffdU{6\u0704\ufffd//\ufffd>\ufffdZ\ufffd\ufffd\ufffdc\ufffd\u0006E\ufffd\u0005\ufffd\ufffd\u0003/\ufffd\ufffdQ jn^+\ufffdI\ufffd\ufffd\ufffd\u0012\ufffd\ufffd*\u0003\ufffdr^\ufffd\ufffd\ufffd\u6763\ufffd\u00c3\ufffdfp\ufffdU\ufffd\ufffd\ufffdJ\u07ee\ufffd\ufffd\u01e5L\ufffd\ufffd\ufffd\ufffdjm\r\ufffd\u0006\ufffd;7\u0000\u001bA\ufffd4\ufffd\ufffd\ufffd\ufffdG\u000b\b\ufffd\ufffd\ufffd\ufffd\u0007\ufffd\ufffd\ufffd\b\u0002\u0017>k9\ufffd\ufffd\uc8a1\ufffd\ufffdsArK\ufffd|)\ufffd\ufffdM\u0013\u001c0\ufffdh\ufffd\ufffd=?@\ufffdh\u05ef\ufffdk\ufffd?-m\n\ufffd%\u0010\ufffd\ufffd\u0350\ufffd#1\ufffdID&0\ufffd\ufffd\ufffd\u0000\ufffd\u001c\u025b\ufffdr\ufffd\ufffd>'\ufffd\ufffd1\ufffd\ufffdrGuW\ufffd\ufffd\u001e\ufffd$gr}U|'{\ufffd\ufffd\ufffd\u0010\ufffd4\ufffd\u000b*JK\n\ufffdN\ufffd\ufffd\ufffd\u0018\ufffd\ufffdO\u0002\u0018\ufffd\n\ufffdz\ufffd\ufffdb|\ufffd\u00069\ufffdX\u0017y,\ufffd\ufffdP\ufffd\ufffd\ufffd\u0392\ufffd\ufffd\ufffd{\u000f\ufffdpb\ufffd{\u04f7~\ufffd\ufffd\ufffda!\ufffddb\ufffd\ufffdTy\ufffd \ufffd\ufffd\na\ufffdBs\ufffd\ufffdU\ufffdC\ufffdA\ufffdY)\ufffd\ufffd \ufffd\ufffd\ufffd\u0004G\ufffd\ufffd\ufffd\ufffd\u0218\u000f\ufffdCN[\ufffd\u001f \ufffd\ufffd\ufffd\ufffdk\ufffd0u\ufffdx\ufffdx\ufffd\ufffd@\ufffd\ufffd\ufffd\ufffdK\u0007\ufffd|\ufffd1\ufffd8 S\ufffd\ufffd\u0007\ufffdT\ufffd\f\u001f\ufffd1/\ufffd\ufffd2\ufffd\u001fF\ufffd\ufffd\ufffd\ufffd<\ufffd\u001f\ufffd\ufffd:,\u0019\b\ufffdC\u0006t\ufffd(\ufffd\ufffd\ufffd'-!\ufffd\u0011n7\u0013\ufffda\ufffd;\ufffd/\u0019\ufffd0F/_Q\u0014\u000e\ufffdG}%\ufffd\ufffd\ufffd.E\ufffd1J#]\ufffd'\u0719\ufffdt\u0011T\ufffd\ufffdE\ufffd@\r*\u0002H{v\ufffd\ufffdG\ufffd4L\ufffd\ufffdK\ufffd",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        },
+        {
+          "label": "just-group-variant3/merge540987/joined",
+          "answer": "whatrightkeypuzzlemeasureabovecontroljustjusthelpbuildtellnevertaskexpecthumantimethreedenialactualalsoprocessresultone",
+          "password_transform": "raw",
+          "blob": "phase32-final",
+          "kdf": "sha256",
+          "plaintext_hex": "1f8b94fd772fd55cb7342e7dbbe1e805ee8a58044c576712798b044ff1a76b3f6f3c5678636e3a375fb477839319163ca2cb7f8b41a781d1b37ed33f0ff732f13caddaa5d561964d19ffbc25ed3ed3",
+          "plaintext_text": "\u001f\ufffd\ufffd\ufffdw/\ufffd\\\ufffd4.}\ufffd\ufffd\ufffd\u0005\ufffdX\u0004LWg\u0012y\ufffd\u0004O\ufffdk?o<Vxcn:7_\ufffdw\ufffd\ufffd\u0019\u0016<\ufffd\ufffd\u007f\ufffdA\ufffd\ufffd\u0473~\ufffd?\u000f\ufffd2\ufffd<\ufffd\u06a5\ufffda\ufffdM\u0019\ufffd\ufffd%\ufffd>\ufffd",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        },
+        {
+          "label": "just-group-variant3/merge693233/spaced",
+          "answer": "what right key above help build puzzle measure control tell just never task expect just denial human time actual three one also process result",
+          "password_transform": "raw",
+          "blob": "phase32-final",
+          "kdf": "md5",
+          "plaintext_hex": "1f8b606c328660ff69c7674a3aafcf9532d184d9dceb1d3f983f57e8bc69950d078091976f032032750b994a1c00bfc962e24bcaee2c9dfc565e808de07bbd970be9de54e0a3cc92622d204b45a44b",
+          "plaintext_text": "\u001f\ufffd`l2\ufffd`\ufffdi\ufffdgJ:\ufffd\u03d52\u0444\ufffd\ufffd\ufffd\u001d?\ufffd?W\ufffdi\ufffd\r\u0007\ufffd\ufffd\ufffdo\u0003 2u\u000b\ufffdJ\u001c\u0000\ufffd\ufffdb\ufffdK\ufffd\ufffd,\ufffd\ufffdV^\ufffd\ufffd\ufffd{\ufffd\ufffd\u000b\ufffd\ufffdT\ufffd\u0312b- KE\ufffdK",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        },
+        {
+          "label": "just-group-variant5/merge418691/spaced",
+          "answer": "what right puzzle measure control just key above help build tell never task expect human time denial actual just one three also process result",
+          "password_transform": "sha256-hex",
+          "blob": "phase32-final",
+          "kdf": "sha256",
+          "plaintext_hex": "1f8b0c482f815a70dcdcf358bb54c1f44f0fb434ab81abfe75be7227f5d9b9c8c23a5b5b177979a5a02c6fd14972881d65be9751b89815adedad8945c941e84c55d4aabda988b3d1d673f8a339ad07",
+          "plaintext_text": "\u001f\ufffd\fH/\ufffdZp\ufffd\ufffd\ufffdX\ufffdT\ufffd\ufffdO\u000f\ufffd4\ufffd\ufffd\ufffd\ufffdu\ufffdr'\ufffd\u0679\ufffd\ufffd:[[\u0017yy\ufffd\ufffd,o\ufffdIr\ufffd\u001de\ufffd\ufffdQ\ufffd\ufffd\u0015\ufffd\ufffd\ufffd\ufffdE\ufffdA\ufffdLU\u052a\ufffd\ufffd\ufffd\ufffd\ufffd\ufffds\ufffd\ufffd9\ufffd\u0007",
+          "readable": false,
+          "recognized_container": true,
+          "exact_raw_key_payload_length": false,
+          "address_matches": [],
+          "review_outcome": "rejected-invalid-container",
+          "rejection_reason": "BadGzipFile: Unknown compression method"
+        }
+      ]
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "toy-stable-merges-count-and-order",
+    "checksum-invalid-24-word-password-CLI-roundtrip-raw-and-SHA256-both-KDFs"
+  ],
+  "limitations": [
+    "Stable merges preserve the original order within each group; not all 23! or 24! permutations.",
+    "The exhaustive 24-word stable-merge family assumes the extra word is a second just.",
+    "The any-BIP39-word insertion family uses only speech order and the selected 84-letter DBBI mask order.",
+    "Passwords are lowercase joined or single-space-separated, raw or SHA256 lowercase hexadecimal.",
+    "AES-256-CBC with legacy OpenSSL EVP derivation using SHA256 and MD5; no PBKDF2 or other ciphers.",
+    "Recognizable plaintext/container, exact raw32/raw64 payload, or at least four padding bytes triggers review; padding alone is not validation.",
+    "Some cases overlap previous searches, but no candidate is filtered by mnemonic validity."
+  ],
+  "elapsed_seconds": 706.396,
+  "selected_DBBI_23_words": [
+    "what",
+    "right",
+    "key",
+    "above",
+    "puzzle",
+    "help",
+    "build",
+    "tell",
+    "measure",
+    "control",
+    "never",
+    "task",
+    "expect",
+    "human",
+    "just",
+    "time",
+    "three",
+    "denial",
+    "actual",
+    "also",
+    "process",
+    "one",
+    "result"
+  ],
+  "review_cases_remaining": 0,
+  "total_decryptions": 131881224
+}

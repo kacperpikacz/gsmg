@@ -1,0 +1,106 @@
+{
+  "URL": "gsmg.io/theseedisplanted",
+  "even_odd_set_bits": [
+    42,
+    59
+  ],
+  "payload_zeroes": 91,
+  "grid_zeroes": 95,
+  "odd_prime_offsets": 42,
+  "zeroes_on_odd_primes": 15,
+  "yellow_record_ranks1": [
+    16,
+    29,
+    34,
+    54,
+    66,
+    70,
+    78,
+    82,
+    91
+  ],
+  "yellow_first_letters": "ciciggicc",
+  "first_digit_odd_count": 64,
+  "first_digit_odd_shifts": [
+    0
+  ],
+  "any_digit_odd_shifts": [
+    0,
+    36,
+    42,
+    52,
+    77,
+    81,
+    83,
+    88
+  ],
+  "random_nine_records_all_odd": 0.023438948146615828,
+  "offwhite_zero_rank1": 77,
+  "offwhite_dbbi": "b",
+  "offwhite_record": "eieeec",
+  "offwhite_record_parity": 63,
+  "all_parity63_records1": [
+    15,
+    48,
+    77,
+    87
+  ],
+  "interior_neighborhood_contradiction": [
+    [
+      10,
+      13,
+      "e"
+    ],
+    [
+      3,
+      10,
+      "b"
+    ]
+  ],
+  "row_check_feature_rank": 49,
+  "additive_mod3_inconsistent": true,
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 623,
+      "decryptions": 7476,
+      "valid_padding": 30,
+      "padding_1": 30
+    },
+    "elapsed_seconds": 0.092,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "direct_hits": []
+}

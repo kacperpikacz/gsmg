@@ -1,0 +1,431 @@
+{
+  "status": "unsolved-no-verified-decoding",
+  "priority_hypothesis": "DBBI supplies key/control material for deciphering FAED after the marker21 correspondence.",
+  "source_hashes": {
+    "image": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "verified_structure": {
+    "original_image_markers": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "DBBI_markers": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "operation": "Take first23 image markers; flip marker21 Y->B. Final image marker24 is Y.",
+    "anchor": {
+      "row1": 8,
+      "column1": 5,
+      "spiral_bit1": 164,
+      "byte1": 21,
+      "decoded_DBBI_position1": 73
+    },
+    "complete_parsed_DBBI": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+    "nonprime_remainder61": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE",
+    "retain_only_mismatch62": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFBFFGIGEEAE",
+    "anomaly_split": {
+      "before_length": 52,
+      "before": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIF",
+      "after_length": 9,
+      "after": "FFGIGEEAE"
+    },
+    "compatible_mnemonic_endings": [
+      {
+        "word": "aspect",
+        "index0": 107,
+        "zero_based_prime": true
+      },
+      {
+        "word": "seed",
+        "index0": 1559,
+        "zero_based_prime": true
+      }
+    ]
+  },
+  "totals": {
+    "registered_suites": 8,
+    "candidate_reviews": 0,
+    "verified_matches": 0,
+    "cipher_and_short_key_transform_evaluations": 4769716,
+    "offline_address_comparisons": 616610,
+    "numeric_stream_evaluations": 105021,
+    "qualification": "Counts are evaluations within declared suites; candidates can overlap across suites and older research."
+  },
+  "cipher_scope": {
+    "encrypted_gates": {
+      "phase2-solved": {
+        "salt_hex": "06286612d43ed7ed",
+        "ciphertext_bytes": 656,
+        "ciphertext_sha256": "b18ebfe1c42b4b0fdd20536744bfbf0ae976e84e61ed03353baf88af111345f6"
+      },
+      "phase3-solved": {
+        "salt_hex": "9fbc451d13d071f4",
+        "ciphertext_bytes": 4096,
+        "ciphertext_sha256": "769a47df0c3cdc2c666e33587f716ab46209692a1c2cf0885fde254a60ed2e50"
+      },
+      "phase32-solved": {
+        "salt_hex": "eefc4c5befc1656a",
+        "ciphertext_bytes": 2432,
+        "ciphertext_sha256": "48a77592e2f3ed1d508010157bb9af169ec4898cc8f05b9ac7cdd5aeebdb278a"
+      },
+      "phase32-final": {
+        "salt_hex": "b45a5e3d827593ca",
+        "ciphertext_bytes": 80,
+        "ciphertext_sha256": "cbbf945223b0c7a60e31b6ba7f5dfbc17f68f545bec059e937c11e7465d0117b"
+      },
+      "salphaseion-embedded": {
+        "salt_hex": "3ab585348552415d",
+        "ciphertext_bytes": 80,
+        "ciphertext_sha256": "772a637792734babebbfd69f5c88b79ce48a6dee0f09b837b056812ec2bc357b"
+      },
+      "cosmic-duality": {
+        "salt_hex": "2d3f6fe06dc950e6",
+        "ciphertext_bytes": 1328,
+        "ciphertext_sha256": "43cb531c22272449eeec4b9bf761dbaae33e34edbf1122938fcd6f10ce0d1953"
+      }
+    },
+    "ciphers": [
+      "aes-128-cbc",
+      "aes-192-cbc",
+      "aes-256-cbc",
+      "aes-128-ecb",
+      "aes-192-ecb",
+      "aes-256-ecb",
+      "camellia-128-cbc",
+      "camellia-192-cbc",
+      "camellia-256-cbc",
+      "aria-128-cbc",
+      "aria-192-cbc",
+      "aria-256-cbc",
+      "des-ede3-cbc",
+      "des-ede-cbc",
+      "bf-cbc",
+      "cast5-cbc",
+      "idea-cbc",
+      "seed-cbc",
+      "rc2-cbc",
+      "sm4-cbc",
+      "aes-256-ctr",
+      "aes-256-cfb",
+      "aes-256-ofb"
+    ],
+    "legacy_KDF_digests": [
+      "sha256",
+      "md5",
+      "sha1",
+      "sha512"
+    ],
+    "password_forms": [
+      "raw",
+      "sha256-hex",
+      "sha256-HEX",
+      "sha256-bytes",
+      "double-sha256-bytes-hex",
+      "double-sha256-text-hex"
+    ],
+    "PBKDF2_primary_materials_only": [
+      "SHA256/1000",
+      "SHA256/10000",
+      "SHA256/100000",
+      "SHA512/2048"
+    ]
+  },
+  "omitted_zero_reconstruction": {
+    "model": "Insert omitted nonprime zero tokens; retain all source digits and every prime color in order.",
+    "full24_marker_parse_counts": {
+      "original24-control": {
+        "89": 0,
+        "90": 0,
+        "91": 0,
+        "92": 0,
+        "93": 0,
+        "94": 0,
+        "95": 0,
+        "96": 0
+      },
+      "corrected24": {
+        "89": 0,
+        "90": 0,
+        "91": 0,
+        "92": 0,
+        "93": 0,
+        "94": 0,
+        "95": 0,
+        "96": 0
+      }
+    },
+    "result": "Neither the original nor marker21-corrected24-color sequence has a complete parse at lengths89..96 under this model."
+  },
+  "suites": {
+    "joint_controls": {
+      "status": "no-verified-FAED-decoding",
+      "counts": {
+        "generated_numeric_streams": 36133,
+        "distinct_numeric_streams": 33209,
+        "byte_outputs_evaluated": 1706840,
+        "fully_printable_outputs": 600742
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-faed-control-results.json",
+      "result_sha256": "f09343da14f76045f3b788f7f200a2c368b58c5761ded6c92915a60773db6b17",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_faed_control.py",
+      "positive_controls": [
+        "ACA BANANA Myszkowski known example",
+        "DBBI columnar plus base9-ASCII recovery",
+        "DBBI repeated key plus base9-ASCII recovery",
+        "Hill mod9 plus base9-ASCII recovery",
+        "English review gate accepts independent synthetic message",
+        "Complete190-byte message recovered after marker routing plus61-symbol arithmetic key",
+        "Nine-symbol fractionation exact recovery at six periods",
+        "Tail matrix hand calculation and complete-message recovery in consecutive and plane layouts"
+      ],
+      "limitations": [
+        "No arbitrary zero insertion, dropped FAED symbols, optimized alphabet permutations, or fragment acceptance.",
+        "Numerical mapping, selected cipher families, and coupling rules remain hypotheses.",
+        "All570 periods covered for the listed payload-derived nine-symbol fractionation squares.",
+        "Cyclic/matrix keys cover both key directions and every phase; source ciphertext order is forward.",
+        "English review is a filter; acceptance still requires coherent full output and independent validation.",
+        "A negative result excludes only the explicit pipelines in this script."
+      ]
+    },
+    "complete_character_codes": {
+      "status": "no-accepted-complete-decoding",
+      "counts": {
+        "keyed/digit-streams": 56312,
+        "ASCII-letters-space/attempts": 60022,
+        "ASCII-zero-stripped/attempts": 60022,
+        "A1Z26/attempts": 60022,
+        "A1Z26/complete-parses": 23104,
+        "zero/distinct-streams": 3710,
+        "zero/digit-streams": 3710,
+        "zero/byte-decodings": 7420
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-faed-codes-results.json",
+      "result_sha256": "234644731938a44ae01d2bd2885e103b4e50049e1a23193220fdac18ba66632e",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_faed_codes.py",
+      "positive_controls": [
+        "Independent complete ASCII, zero-stripped ASCII and A1Z26 messages pass the full parse/language gate"
+      ],
+      "limitations": [
+        "Dynamic programming selects the most English-looking complete allowed tokenization; its score alone is not proof.",
+        "No digits discarded or inserted during these complete tokenization tests.",
+        "Zero restoration is a separate hypothesis using only source-derived cyclic controls and one selected glyph or all flagged positions.",
+        "Control reversal is represented by the tested key/phase families where present; arbitrary digit substitutions are not added.",
+        "Negative result covers only these declared models."
+      ]
+    },
+    "coordinate_and_byte_layers": {
+      "status": "no-accepted-decoding",
+      "counts": {
+        "distinct_coordinate_streams": 4480,
+        "byte_outputs_evaluated": 629680,
+        "distinct_byte_outputs": 539184
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-coordinate-byte-results.json",
+      "result_sha256": "bfb16b5ec06d8c947385f8082b043a812ce23690519bd358b1bcbc8794ed3025",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_coordinate_bytes.py",
+      "positive_controls": [
+        "All81 pairs invert under independent coordinatewise addition/subtraction"
+      ],
+      "limitations": [
+        "Coupled coordinate gates are anchored at source position1; cyclic plain coordinate keys test all key phases.",
+        "Whole-number quotient/remainder are exploratory reductions, not automatically reversible decodings.",
+        "No arbitrary filler or dropped input symbols in coordinate and byte-route families.",
+        "The registered fractionation periods are source lengths, clue counts and exact FAED divisors.",
+        "No output is accepted solely because it contains dictionary words or readable fragments."
+      ]
+    },
+    "prime_position_schedule": {
+      "status": "no-accepted-decoding",
+      "counts": {
+        "generated_streams": 36096,
+        "distinct_streams": 36096,
+        "byte_outputs_evaluated": 1353600
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-prime-schedule-results.json",
+      "result_sha256": "a1bd799ac25f734e720da6df1a48c843df911e5076a58bca9c24eb74ec3a160d",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_prime_schedule.py",
+      "positive_controls": [
+        "Expanded prime/nonprime keys reproduce all84 parsed DBBI values exactly",
+        "Independent190-byte control survives prime-scheduled mod9 encryption/decryption"
+      ],
+      "limitations": [
+        "Uses source masks and four literal payload segments; no arbitrary mappings or dropped source characters.",
+        "Mask begins at its source phase; every numeric-key phase, both directions, both prime numberings and color inversions are tested.",
+        "Prime-gap signed operations additionally use the natural payload phase0 only.",
+        "English and format validation covers the declared full output representations only."
+      ]
+    },
+    "numeric_key_spellings_autokeys_and_Hill": {
+      "status": "no-accepted-decoding",
+      "counts": {
+        "generated_streams": 31348,
+        "distinct_streams": 31236,
+        "byte_outputs_evaluated": 1208270
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-numeric-key-encodings-results.json",
+      "result_sha256": "fdc7b6bc3b46ff0871b07e67d9abcbc2b9cd1270c3623e129d62f71b446c81ad",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_numeric_key_encodings.py",
+      "positive_controls": [
+        "Full independent base9-encoded plaintext survives the61-symbol plaintext-autokey model"
+      ],
+      "limitations": [
+        "Sum-list spellings add only concatenated decimal digits, with every cyclic phase and both key directions.",
+        "Autokey families use all literal/sum-list keys at source phase0; A0/A1 source numbering and plaintext/ciphertext extension are explicit controls.",
+        "Hill windows are contiguous9-symbol windows from the four anomaly-derived payload strings, with invertibility checked modulo9.",
+        "No arbitrary matrix entries, dropped symbols, added padding or partial plaintext acceptance."
+      ]
+    },
+    "short_key": {
+      "status": "no-verified-result",
+      "counts": {
+        "mapping_route_trials": 5242880,
+        "complete_printable_decodes": 234,
+        "address_comparisons": 836,
+        "FAED_short_key_transforms": 10868
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-short-key-results.json",
+      "result_sha256": "168bb0b82562ec754be10bfbaa73a20f4e85cb445968168e94df9b5eae48a0c8",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_short_key.py",
+      "positive_controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed",
+        "aes-128-cbc",
+        "aes-192-cbc",
+        "aes-256-cbc",
+        "aes-128-ecb",
+        "aes-192-ecb",
+        "aes-256-ecb",
+        "camellia-128-cbc",
+        "camellia-192-cbc",
+        "camellia-256-cbc",
+        "aria-128-cbc",
+        "aria-192-cbc",
+        "aria-256-cbc",
+        "des-ede3-cbc",
+        "des-ede-cbc",
+        "bf-cbc",
+        "cast5-cbc",
+        "idea-cbc",
+        "seed-cbc",
+        "rc2-cbc",
+        "sm4-cbc",
+        "aes-256-ctr",
+        "aes-256-cfb",
+        "aes-256-ofb",
+        "Independent13-byte homophonic-base4 control recovered"
+      ],
+      "limitations": [
+        "The2-bit-per-symbol interpretation is unverified; the9-symbol tail has not supplied a unique mapping.",
+        "All4^9 mappings, both within-byte digit directions and declared exact rectangle routes are tested.",
+        "Readable13-byte outputs are tested as passwords, not accepted as messages.",
+        "No literal claim that an arbitrary readable key is the intended output."
+      ]
+    },
+    "all_encrypted_gates": {
+      "status": "no-verified-result",
+      "counts": {
+        "distinct_direct_private_keys": 307887,
+        "address_comparisons": 615774,
+        "legacy_cipher_decryptions": 4312224,
+        "stream_outputs": 580304,
+        "valid_padding": 15156,
+        "padding_1": 15089,
+        "padding_2": 67,
+        "PBKDF2_cipher_decryptions": 44160,
+        "direct_cipher_decryptions": 51588,
+        "FAED_RC4_decryptions": 2240,
+        "FAED_other_cipher_decryptions": 3360,
+        "HD_children": 306432
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-cipher-sweep-results.json",
+      "result_sha256": "33940bdbcaf03df7a44b2ed2498323c6524d175cc8f16f301fe83de77eb9801f",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_cipher_sweep.py",
+      "positive_controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed",
+        "aes-128-cbc",
+        "aes-192-cbc",
+        "aes-256-cbc",
+        "aes-128-ecb",
+        "aes-192-ecb",
+        "aes-256-ecb",
+        "camellia-128-cbc",
+        "camellia-192-cbc",
+        "camellia-256-cbc",
+        "aria-128-cbc",
+        "aria-192-cbc",
+        "aria-256-cbc",
+        "des-ede3-cbc",
+        "des-ede-cbc",
+        "bf-cbc",
+        "cast5-cbc",
+        "idea-cbc",
+        "seed-cbc",
+        "rc2-cbc",
+        "sm4-cbc",
+        "aes-256-ctr",
+        "aes-256-cfb",
+        "aes-256-ofb",
+        "BIP32 published vector 1: master, hardened child, nonhardened grandchild",
+        "BIP39 abandon/about mnemonic with TREZOR passphrase: full64-byte published vector"
+      ],
+      "limitations": [
+        "Finite documented cipher/KDF/key families; not all possible encryption methods.",
+        "Historical solved gates are included as requested, with independent known-answer controls.",
+        "PBKDF2 and direct-key trials use primary materials only; legacy EVP trials use the full material set.",
+        "HD coverage:8 parent paths, indices0..1023 plus recorded clue indices, and hardened clue indices.",
+        "Only source-speech-order aspect/seed completions and listed18 passphrases; no arbitrary word reordering.",
+        "No network queries or transactions; address matches are checked offline."
+      ]
+    },
+    "classical_and_literal_gates": {
+      "status": "no-matching-key-or-plaintext",
+      "counts": {
+        "polyalphabetic_trials": 450,
+        "checkerboard_tables": 30,
+        "Hill26_trials": 4,
+        "literal_gate_comparisons": 46872
+      },
+      "review_candidates": 0,
+      "matches": 0,
+      "result_file": "research/marker21-classical-gates-results.json",
+      "result_sha256": "ce98f7ef6ee87a6e544fe737bdcf1e7fc680cd6980da6bb7fc176c919d6b017f",
+      "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_marker21_classical_gates.py",
+      "positive_controls": [
+        "Vigenere ATTACKATDAWN/LEMON known vector",
+        "Hill ACT->POH published example",
+        "Original Architect Beaufort gate recovered exactly",
+        "Original checkerboard gate recovered exactly"
+      ],
+      "limitations": [
+        "Classical tests use literal source-derived keys and their reversals; not arbitrary alphabets or unknown chained ciphers.",
+        "Checkerboard tables retain28 symbols and the verified1/4 row digits.",
+        "No padding is inserted to enable Hill on nonmultiple-of3 inputs.",
+        "Literal-gate tests are offline comparisons against already established local answers; no server submissions."
+      ]
+    }
+  },
+  "conclusions": [
+    "The image/DBBI relationship is reproduced from the original PNG and complete source digits.",
+    "No complete FAED plaintext or recognized nested OpenSSL/compressed format was accepted by the tested models.",
+    "No source-derived key or compatible mnemonic yielded a target address or successful encrypted-gate decryption.",
+    "The52/9 split is an exact consequence of the selected anomaly position; it does not independently prove a matrix-key design.",
+    "Checksum-valid endings and fully printable alphabet-constrained outputs are not validation.",
+    "The tests are finite and do not exclude every cipher, encoding, derivation, or instruction interpretation."
+  ]
+}

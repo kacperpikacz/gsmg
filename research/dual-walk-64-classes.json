@@ -1,0 +1,35 @@
+{
+  "types": 64,
+  "observed_types": 61,
+  "symbols": 192,
+  "octets": 144,
+  "cell_max": 10,
+  "canonical_count_key": "112152224433541421343410403224462233111182236a430122413323643775",
+  "distinct_first_symbols_by_phase": [
+    33,
+    32,
+    31,
+    35
+  ],
+  "max_for_printable": 24,
+  "max_including_tabs_and_lines": 26,
+  "min_errors_against_embedded_base64": [
+    66,
+    1,
+    1
+  ],
+  "matches": [],
+  "aes": {
+    "answer_materials": 676,
+    "decryptions": 10816
+  },
+  "reviews": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "status": "unsolved",
+  "targets": {
+    "1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9": "reported-open-checkpoint",
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": "original-prize",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": "halving-comparison"
+  },
+  "checkpoint_source": "https://raw.githubusercontent.com/floflo777/open-crypto-puzzles/main/1-big-prizes/gsmg-io-5btc-puzzle/data/planted-addresses.csv",
+  "positive_controls": [
+    {
+      "name": "flower",
+      "construction": "sha256",
+      "address": "1AD2wfwXukZ1kUAy848hTQQ72aSBZPB75r"
+    },
+    {
+      "name": "causality",
+      "construction": "sha256",
+      "address": "1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ"
+    },
+    {
+      "name": "seven-parts",
+      "construction": "sha256",
+      "address": "1M5ypvDbp124ZtKPbg3GJg1JqNs1x7TPoN"
+    },
+    {
+      "name": "phase32-answer",
+      "construction": "sha256",
+      "address": "1K23RS1y2fnuZRkhw5nUpFr5Jk5WN11Zeq"
+    },
+    {
+      "name": "digit-riddle",
+      "construction": "sha256",
+      "address": "18CchrjA3Uzfrzy4DFqao9ric6YfK4hjdc"
+    },
+    {
+      "name": "prize-address-text",
+      "construction": "sha256",
+      "address": "1GyT5WrLYpwFkuiVoPDJZa1Q6jtjbjuBff"
+    },
+    {
+      "name": "url",
+      "construction": "raw-left-zero-padded",
+      "address": "148XH2YBmLr4oAJXQcG84FpNYoBmqnVPHQ"
+    },
+    {
+      "name": "url-bit-reversed",
+      "construction": "raw-left-zero-padded",
+      "address": "13HGhjkmKUkP8sk9k63BLmhkxRjy7uK4Rp"
+    }
+  ],
+  "counts": {
+    "materials": 184439,
+    "distinct_private_keys": 720840,
+    "address_comparisons": 1441680
+  },
+  "mnemonic_completion_audit": {
+    "completion_trials": 2654208,
+    "distinct_checksum_valid_completions": 10597,
+    "address_comparisons": 127164,
+    "address_matches": []
+  },
+  "matches": [],
+  "elapsed_seconds": 186.797,
+  "limitations": [
+    "The role of 1NULY as a third door is reported externally, not established by these local calculations.",
+    "A failed comparison only excludes the explicit constructions generated here.",
+    "The 23/16/7 extraction remains hypothetical."
+  ]
+}

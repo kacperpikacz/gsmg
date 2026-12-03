@@ -1,0 +1,75 @@
+{
+  "block_source": [
+    "phase2",
+    "phase3",
+    "phase3.2"
+  ],
+  "order_within_layer": [
+    "key-first16",
+    "key-last16",
+    "iv"
+  ],
+  "subset_values": 512,
+  "AES256_keys": 262144,
+  "envelopes": {
+    "terminal": 80,
+    "salphaseion": 80,
+    "cosmic": 1328
+  },
+  "padding_histograms": {
+    "terminal": {
+      "1": 1028,
+      "2": 1
+    },
+    "salphaseion": {
+      "1": 1044,
+      "2": 3
+    },
+    "cosmic": {
+      "1": 1019,
+      "2": 6
+    },
+    "planted": {
+      "1": 1030,
+      "2": 4,
+      "16": 1
+    }
+  },
+  "readable_suffixes": [],
+  "address_hits": [],
+  "planted_exact_padding_hits": [
+    [
+      42,
+      21
+    ]
+  ],
+  "known_gate_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ]
+}

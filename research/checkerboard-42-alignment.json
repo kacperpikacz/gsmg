@@ -1,0 +1,196 @@
+{
+  "trace": {
+    "plaintext_position1": 30,
+    "digit_position1": 48,
+    "token": "42",
+    "decoded": "P"
+  },
+  "parallel_84": {
+    "checkerboard_halves": [
+      "PUAUDURBBUCOUARECUCARUCOOCOCUCUUOCRRCURRDU",
+      "EDXUCDDBPUDBBBOUDUCCOOCBUCSAUDUDDOAOUCCCEC"
+    ],
+    "checkerboard_doubles": [
+      [
+        1,
+        1,
+        "42",
+        "P"
+      ],
+      [
+        16,
+        17,
+        "12",
+        "E"
+      ],
+      [
+        43,
+        45,
+        "12",
+        "E"
+      ],
+      [
+        45,
+        48,
+        "48",
+        "X"
+      ],
+      [
+        51,
+        55,
+        "42",
+        "P"
+      ],
+      [
+        69,
+        74,
+        "43",
+        "S"
+      ],
+      [
+        83,
+        89,
+        "12",
+        "E"
+      ]
+    ],
+    "prime_parser_yellow_slots": [
+      11,
+      23,
+      29,
+      47,
+      61,
+      67,
+      79
+    ]
+  },
+  "source_spans": {
+    "PRIVATEKEYS": {
+      "slots1": [
+        30,
+        40
+      ],
+      "DBBI": "ebebbgehheb",
+      "numeric_riddle": "42815419131218121943"
+    },
+    "HALF": {
+      "slots1": [
+        49,
+        52
+      ],
+      "DBBI": "hbef",
+      "numeric_riddle": "149110"
+    },
+    "BETTERHALF": {
+      "slots1": [
+        56,
+        65
+      ],
+      "DBBI": "bbfcccgbfb",
+      "numeric_riddle": "3121313128149110"
+    },
+    "FUNDS": {
+      "slots1": [
+        81,
+        85
+      ],
+      "DBBI": "fgigb",
+      "numeric_riddle": "0216643"
+    },
+    "LIVE": {
+      "slots1": [
+        88,
+        91
+      ],
+      "DBBI": "eabe",
+      "numeric_riddle": "11154112"
+    }
+  },
+  "full_plaintext": "INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE",
+  "checkpoint_controls": [
+    {
+      "name": "flower",
+      "construction": "sha256",
+      "address": "1AD2wfwXukZ1kUAy848hTQQ72aSBZPB75r"
+    },
+    {
+      "name": "causality",
+      "construction": "sha256",
+      "address": "1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ"
+    },
+    {
+      "name": "seven-parts",
+      "construction": "sha256",
+      "address": "1M5ypvDbp124ZtKPbg3GJg1JqNs1x7TPoN"
+    },
+    {
+      "name": "phase32-answer",
+      "construction": "sha256",
+      "address": "1K23RS1y2fnuZRkhw5nUpFr5Jk5WN11Zeq"
+    },
+    {
+      "name": "digit-riddle",
+      "construction": "sha256",
+      "address": "18CchrjA3Uzfrzy4DFqao9ric6YfK4hjdc"
+    },
+    {
+      "name": "prize-address-text",
+      "construction": "sha256",
+      "address": "1GyT5WrLYpwFkuiVoPDJZa1Q6jtjbjuBff"
+    },
+    {
+      "name": "url",
+      "construction": "raw-left-zero-padded",
+      "address": "148XH2YBmLr4oAJXQcG84FpNYoBmqnVPHQ"
+    },
+    {
+      "name": "url-bit-reversed",
+      "construction": "raw-left-zero-padded",
+      "address": "13HGhjkmKUkP8sk9k63BLmhkxRjy7uK4Rp"
+    }
+  ],
+  "cipher_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "aes": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 443,
+      "decryptions": 5316,
+      "valid_padding": 22,
+      "padding_1": 22
+    },
+    "elapsed_seconds": 0.086,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "direct_address_hits": []
+}

@@ -1,0 +1,87 @@
+{
+  "status": "no-readable-primary-decryption-in-tested-models",
+  "target": "primary phase3.2 trailing AES blob only",
+  "target_envelope_sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9",
+  "source_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "groups": {
+    "prime-index0-seven": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "prime-position1-sixteen": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ]
+  },
+  "address_checks": false,
+  "secondary_inputs": false,
+  "positive_controls": [
+    "phase2: answer to SHA256-hex to OpenSSL to exact plaintext",
+    "phase3: answer to SHA256-hex to OpenSSL to exact plaintext",
+    "phase3.2: answer to SHA256-hex to OpenSSL to exact plaintext",
+    "Hand-checked cipher, ragged-column, and selector examples",
+    "Selector-generated answer recovered through independent OpenSSL encryption"
+  ],
+  "counts": {
+    "selectors": {
+      "generated_answers": 1920,
+      "distinct_answers": 1920,
+      "decryptions": 3840,
+      "valid_padding": 18,
+      "padding-1": 18
+    },
+    "keyed-transposition": {
+      "generated_answers": 576,
+      "distinct_answers": 540,
+      "decryptions": 1080,
+      "valid_padding": 8,
+      "padding-1": 8
+    },
+    "classical-seven-word-keys": {
+      "generated_answers": 120960,
+      "distinct_answers": 120960,
+      "decryptions": 241920,
+      "valid_padding": 959,
+      "padding-1": 951,
+      "padding-2": 8
+    },
+    "numeric-seven-word-keys": {
+      "generated_answers": 1128960,
+      "distinct_answers": 1128960,
+      "decryptions": 2257920,
+      "valid_padding": 8890,
+      "padding-1": 8854,
+      "padding-2": 36
+    }
+  },
+  "reviews": [],
+  "elapsed_seconds": 19.718,
+  "limitations": [
+    "The extraction is reproducible; its intended use is not established.",
+    "Selector and transposition models use source/dictionary orders and their reversals.",
+    "Classical models exhaust 7! keys, but sixteen-word data is source or reversed source only.",
+    "Numeric models exhaust 7! keys with canonical/selected-prime ciphertext values, repeat/autokey arithmetic and 7x11 bit intertwining.",
+    "Only SHA256(answer).hexdigest() passwords; EVP SHA256 is established, MD5 is a control.",
+    "Random short padding is counted but is not a decryption success.",
+    "This excludes these concrete constructions, not every possible use of 23/16/7."
+  ]
+}

@@ -1,0 +1,174 @@
+<div id="dbbi-marker-pairing">
+  <style>
+    #dbbi-marker-pairing {
+      --tile-gap: calc(var(--font-size-base) * .14);
+      display: grid;
+      gap: calc(var(--font-size-base) * .8);
+    }
+    #dbbi-marker-pairing .pair-views {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+      align-items: start;
+      gap: calc(var(--font-size-base) * 1.15);
+    }
+    #dbbi-marker-pairing .pair-panel { min-width: 0; }
+    #dbbi-marker-pairing .pair-panel p { margin-block: .2em .65em; }
+    #dbbi-marker-pairing .pair-detail, #dbbi-marker-pairing .pair-legend {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: calc(var(--font-size-base) * .6);
+    }
+    #dbbi-marker-pairing .pair-detail .form-control { width: auto; }
+    #dbbi-marker-pairing .pair-image {
+      display: grid;
+      grid-template-columns: repeat(14, minmax(0, 1fr));
+      gap: var(--tile-gap);
+    }
+    #dbbi-marker-pairing .pair-pixel {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      min-width: 0;
+      background: var(--muted);
+    }
+    #dbbi-marker-pairing .pair-bit { background: color-mix(in srgb, var(--foreground) 29%, var(--background)); }
+    #dbbi-marker-pairing table {
+      width: 100%;
+      table-layout: fixed;
+      border-spacing: var(--tile-gap);
+    }
+    #dbbi-marker-pairing td, #dbbi-marker-pairing th {
+      height: calc(var(--font-size-base) * 1.6);
+      text-align: center;
+      padding: 0;
+      font-weight: 400;
+    }
+    #dbbi-marker-pairing .pair-zero { background: var(--muted); color: var(--muted-foreground); }
+    #dbbi-marker-pairing .pair-blue { background: color-mix(in srgb, var(--blue) 25%, var(--background)); color: var(--foreground); }
+    #dbbi-marker-pairing .pair-yellow { background: color-mix(in srgb, var(--yellow) 30%, var(--background)); color: var(--foreground); }
+    #dbbi-marker-pairing .pair-selected { outline: 2px solid var(--foreground); outline-offset: -2px; }
+    #dbbi-marker-pairing .pair-dot { display: inline-block; width: .85em; height: .85em; margin-inline-end: .25em; }
+    #dbbi-marker-pairing .pair-sum { border-inline-start: 1px solid var(--border); font-weight: 500; }
+  </style>
+  <div class="pair-detail">
+    <label for="dbbi-marker-rank">Spiral marker</label>
+    <select class="form-control" id="dbbi-marker-rank"></select>
+    <p aria-live="polite" id="dbbi-pair-detail"></p>
+  </div>
+  <div class="pair-views">
+    <section class="pair-panel">
+      <h3>Original image · 14 × 14</h3>
+      <p class="text-small">Tiles numbered by encounter order in the counterclockwise spiral.</p>
+      <div class="pair-image tabular-nums text-small" id="dbbi-source-grid" role="group" aria-label="Original puzzle image grid with 24 numbered color markers"></div>
+    </section>
+    <section class="pair-panel">
+      <h3>DBBI · 7 × 13</h3>
+      <p class="text-small">Prime positions keep their a=0…i=8 values. The other positions become zero.</p>
+      <table class="tabular-nums text-small" aria-label="Zeroed DBBI matrix with separate blue and yellow row sums">
+        <thead><tr>
+          <th colspan="13" scope="colgroup">DBBI values</th>
+          <th class="pair-blue pair-sum" scope="col" aria-label="Blue row sum">B Σ</th>
+          <th class="pair-yellow pair-sum" scope="col" aria-label="Yellow row sum">Y Σ</th>
+        </tr></thead>
+        <tbody id="dbbi-value-grid"></tbody>
+      </table>
+    </section>
+  </div>
+  <div class="pair-legend text-small">
+    <span><span class="pair-dot pair-blue"></span>Blue marker</span>
+    <span><span class="pair-dot pair-yellow"></span>Yellow marker</span>
+    <span>Σ = row sum</span>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById('dbbi-marker-pairing');
+      const raw = 'dbbibfbhccbeg' + 'bihabebeihbeg' + 'gegebebbgehhe' +
+        'bhhfbabfdhbef' + 'fcdbbfcccgbfb' + 'eeggecbedcibf' + 'bffgigbeeeabe';
+      const primes = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89];
+      const pixels = [98, 184, 192, 125, 13, 5, 57, 169, 177, 110, 24, 16, 128, 162, 95, 35, 87, 147, 80, 46, 132, 65, 117, 76];
+      const colors = 'BBBBYBBBYYBBBBYBBYYBYYBY';
+      const imageBits = [
+        '00110100101100', '11110011101011', '11011101001001', '01101000011101',
+        '01100011000110', '10011000100011', '10011100010000', '11100000001000',
+        '00011101111101', '11111100110001', '11010000011011', '11110010101100',
+        '01011101000110', '01101101101011'
+      ].join('');
+      const selector = root.querySelector('#dbbi-marker-rank');
+      const detail = root.querySelector('#dbbi-pair-detail');
+      const sourceGrid = root.querySelector('#dbbi-source-grid');
+      const matrix = root.querySelector('#dbbi-value-grid');
+      const colorName = rank => colors[rank] === 'B' ? 'Blue' : 'Yellow';
+      const colorClass = rank => 'pair-' + colorName(rank).toLowerCase();
+
+      function mark(cell, rank) {
+        cell.classList.add(colorClass(rank));
+        cell.dataset.rank = String(rank);
+      }
+
+      primes.forEach((prime, rank) => {
+        const option = document.createElement('option');
+        option.value = rank;
+        option.textContent = String(rank + 1);
+        selector.append(option);
+      });
+
+      for (let pixel = 0; pixel < imageBits.length; pixel++) {
+        const tile = document.createElement('span');
+        tile.className = 'pair-pixel';
+        const rank = pixels.indexOf(pixel);
+        if (rank >= 0) {
+          mark(tile, rank);
+          tile.textContent = rank + 1;
+          tile.setAttribute('aria-label', colorName(rank) + ' marker ' + (rank + 1));
+        } else if (imageBits[pixel] === '1') {
+          tile.classList.add('pair-bit');
+        }
+        sourceGrid.append(tile);
+      }
+
+      for (let row = 0; row < 7; row++) {
+        const tr = document.createElement('tr');
+        const totals = { B: 0, Y: 0 };
+        for (let column = 0; column < 13; column++) {
+          const index = row * 13 + column;
+          const rank = primes.indexOf(index + 1);
+          const td = document.createElement('td');
+          if (rank >= 0) {
+            const value = raw.charCodeAt(index) - 97;
+            mark(td, rank);
+            td.textContent = value;
+            td.setAttribute('aria-label', colorName(rank) + ' at position ' + (index + 1) + ', value ' + value);
+            totals[colors[rank]] += value;
+          } else {
+            td.className = 'pair-zero';
+            td.textContent = '0';
+          }
+          tr.append(td);
+        }
+        for (const color of ['B', 'Y']) {
+          const td = document.createElement('td');
+          td.className = 'pair-sum pair-' + (color === 'B' ? 'blue' : 'yellow');
+          td.textContent = totals[color];
+          tr.append(td);
+        }
+        matrix.append(tr);
+      }
+
+      function selectPair() {
+        const rank = Number(selector.value);
+        root.querySelectorAll('[data-rank]').forEach(cell => {
+          cell.classList.toggle('pair-selected', Number(cell.dataset.rank) === rank);
+        });
+        const prime = primes[rank];
+        const letter = raw[prime - 1];
+        detail.textContent = colorName(rank) + ' ' + (rank + 1) + ' → DBBI position ' + prime +
+          ' · ' + letter + ' = ' + (raw.charCodeAt(prime - 1) - 97);
+      }
+
+      selector.value = '0';
+      selector.addEventListener('change', selectPair);
+      selectPair();
+    })();
+  </script>
+</div>

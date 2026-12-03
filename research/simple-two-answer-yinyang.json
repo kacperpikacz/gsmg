@@ -1,0 +1,103 @@
+{
+  "left": [
+    "1C:3;9",
+    "1c:3;9",
+    "1C39",
+    "1corinthians39",
+    "fellowworkers",
+    "godsbuilding"
+  ],
+  "right": [
+    "themostsimplisticequations",
+    "the most simplistic equations",
+    "theproblemischoice",
+    "the problem is choice"
+  ],
+  "materials": 648,
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 648,
+        "decryptions": 7776,
+        "valid_padding": 33,
+        "padding_1": 33
+      },
+      "elapsed_seconds": 0.055,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "secondary": {
+      "counts": {
+        "candidate_materials": 648,
+        "decryptions": 7776,
+        "valid_padding": 35,
+        "padding_1": 35
+      },
+      "elapsed_seconds": 0.056,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic": {
+      "counts": {
+        "candidate_materials": 648,
+        "decryptions": 7776,
+        "valid_padding": 30,
+        "padding_1": 30
+      },
+      "elapsed_seconds": 0.045,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": [],
+  "status": "unsolved"
+}

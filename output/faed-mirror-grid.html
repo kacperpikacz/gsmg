@@ -1,0 +1,96 @@
+<div id="faed-mirror-grid">
+<style>
+#faed-mirror-grid {display:grid;gap:.65rem}
+#faed-mirror-grid .mirror-board {display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:1px;max-width:35rem}
+#faed-mirror-grid .mirror-cell {display:grid;place-items:center;aspect-ratio:1;min-width:0;background:var(--muted);color:var(--foreground);font-family:ui-monospace,monospace}
+#faed-mirror-grid .mirror-cell[data-color="0"] {background:var(--background)}
+#faed-mirror-grid .mirror-cell[data-color="2"] {background:color-mix(in srgb,var(--blue) 27%,var(--background));text-decoration:underline}
+#faed-mirror-grid .mirror-cell[data-color="3"] {background:color-mix(in srgb,var(--yellow) 38%,var(--background));text-decoration:underline}
+#faed-mirror-grid .mirror-cell[data-color="4"] {outline:1px dotted var(--foreground);outline-offset:-2px}
+#faed-mirror-grid .mirror-cell[data-fold] {background:var(--accent);color:var(--muted-foreground)}
+#faed-mirror-grid .mirror-cell[data-selected] {outline:2px solid var(--foreground);outline-offset:-2px}
+#faed-mirror-grid .mirror-cell[data-extra] {outline:2px dashed var(--foreground);outline-offset:-2px}
+#faed-mirror-grid select {width:min(100%,19rem)}
+</style>
+<h3>FAED on the original 14 × 14 grid</h3>
+<label class="form-label">DBBI position <select class="form-control"></select></label>
+<div data-summary class="tabular-nums" aria-live="polite"></div>
+<div class="mirror-board" role="img" aria-label="Fourteen by fourteen grid of FAED triplets with a diagonal fold"></div>
+<div class="viz-row text-small"><span>╲ Diagonal fold</span><span>Solid outline · mirror pair</span><span>Dashed outline · extra symbol’s destination</span><span>★ Near-white square</span><span>Underlined · original blue or yellow marker</span></div>
+<script type="application/json" data-source>
+{"colors":"0011020010110311210011102011110111020010010110200001110102100011030110100110301030111002110001030021104000001030000112011111021121113011000111010003011011111100102011000201110103011001201101102011","dbbi":"dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe","faed":"faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic","markerCells":[98,184,192,125,13,5,57,169,177,110,24,16,128,162,95,35,87,147,80,46,132,65,117,76],"primes":[2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89]}
+</script>
+<script>
+(()=>{
+  const root=document.getElementById('faed-mirror-grid');
+  const {colors,dbbi,faed,markerCells,primes}=JSON.parse(root.querySelector('[data-source]').textContent);
+  const board=root.querySelector('.mirror-board');
+  const select=root.querySelector('select');
+  const summary=root.querySelector('[data-summary]');
+  const cells=[];
+  const pairs=[];
+  let offset=0;
+  let marker=0;
+  const coord=i=>`R${Math.floor(i/14)+1} C${i%14+1}`;
+  for(const [i,color] of [...colors].entries()){
+    const cell=document.createElement('span');
+    cell.className='mirror-cell text-small';
+    cell.dataset.color=color;
+    if(Math.floor(i/14)===i%14){
+      cell.dataset.fold='';
+      cell.textContent='╲';
+    }
+    if(color==='4')cell.dataset.near='';
+    cells.push(cell);
+    board.append(cell);
+  }
+  for(let row=0;row<14;row++){
+    for(let col=row+1;col<14;col++){
+      const a=row*14+col;
+      const b=col*14+row;
+      const n=pairs.length+1;
+      const left=faed.slice(offset,offset+3);
+      const right=faed.slice(offset+3,offset+6);
+      offset+=6;
+      const extra=primes.includes(n)?{cell:markerCells[marker++],symbol:faed[offset],position:++offset}:null;
+      pairs.push({a,b,left,right,extra});
+      for(const [i,triplet] of [[a,left],[b,right]]){
+        const cell=cells[i];
+        cell.textContent=cell.dataset.near!==undefined?'★':triplet;
+        if(cell.dataset.near!==undefined)cell.setAttribute('data-tooltip',`${coord(i)} · ★ near-white · ${triplet}`);
+        else cell.setAttribute('data-tooltip',`${coord(i)} · ${triplet}`);
+        cell.classList.add('cursor-interaction');
+        cell.addEventListener('click',()=>choose(n));
+      }
+      const option=document.createElement('option');
+      option.value=n;
+      option.textContent=`${n} · ${dbbi[n-1]} · ${coord(a)} and ${coord(b)}`;
+      select.append(option);
+    }
+  }
+  if(offset!==570 || marker!==24 || pairs.map(p=>p.left+p.right+(p.extra?.symbol??'')).join('')!==faed)throw Error('FAED mapping mismatch');
+  function show(value){
+    const n=Number.isInteger(value)&&value>=1&&value<=pairs.length?value:2;
+    const {a,b,left,right,extra}=pairs[n-1];
+    select.value=n;
+    for(const cell of cells){
+      cell.removeAttribute('data-selected');
+      cell.removeAttribute('data-extra');
+    }
+    cells[a].dataset.selected='';
+    cells[b].dataset.selected='';
+    if(extra)cells[extra.cell].dataset.extra='';
+    const flag=[a,b].some(i=>colors[i]==='4')?' · ★ Near-white square':'';
+    summary.textContent=`${coord(a)} → ${left} · ${coord(b)} → ${right}${flag}`+
+      (extra?` · Extra ${extra.symbol} (FAED ${extra.position}) → ${coord(extra.cell)}, ${colors[extra.cell]==='2'?'blue':'yellow'} marker`:'');
+  }
+  function choose(n){
+    show(n);
+    window.openai?.setWidgetState?.({modelContent:{dbbiPosition:n},privateContent:{pair:n}})?.catch(()=>{});
+  }
+  select.addEventListener('change',()=>choose(Number(select.value)));
+  show(window.openai?.widgetState?.privateContent?.pair);
+  window.addEventListener('openai:set_globals',e=>show(e.detail?.globals?.widgetState?.privateContent?.pair));
+})();
+</script>
+</div>

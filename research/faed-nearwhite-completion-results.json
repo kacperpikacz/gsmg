@@ -1,0 +1,270 @@
+{
+  "status": "no-verified-result",
+  "hypothesis": "195 source symbols plus the original near-white zero form a 14x14 matrix.",
+  "source_symbols": 195,
+  "matrices": [
+    {
+      "origin": 0,
+      "route": "rows",
+      "missing_cell1": [
+        8,
+        5
+      ],
+      "sum": 387,
+      "row_sums": [
+        43,
+        61,
+        60,
+        43,
+        49,
+        57,
+        22,
+        7,
+        6,
+        7,
+        9,
+        8,
+        7,
+        8
+      ],
+      "column_sums": [
+        30,
+        28,
+        15,
+        26,
+        17,
+        29,
+        28,
+        35,
+        26,
+        30,
+        26,
+        31,
+        39,
+        27
+      ]
+    },
+    {
+      "origin": 0,
+      "route": "original-spiral",
+      "missing_cell1": [
+        8,
+        5
+      ],
+      "sum": 387,
+      "row_sums": [
+        50,
+        30,
+        16,
+        29,
+        21,
+        23,
+        18,
+        21,
+        13,
+        15,
+        17,
+        24,
+        52,
+        58
+      ],
+      "column_sums": [
+        43,
+        48,
+        17,
+        10,
+        19,
+        21,
+        17,
+        18,
+        16,
+        15,
+        20,
+        22,
+        65,
+        56
+      ]
+    },
+    {
+      "origin": 1,
+      "route": "rows",
+      "missing_cell1": [
+        8,
+        5
+      ],
+      "sum": 582,
+      "row_sums": [
+        57,
+        75,
+        74,
+        57,
+        63,
+        71,
+        36,
+        20,
+        20,
+        21,
+        23,
+        22,
+        21,
+        22
+      ],
+      "column_sums": [
+        44,
+        42,
+        29,
+        40,
+        30,
+        43,
+        42,
+        49,
+        40,
+        44,
+        40,
+        45,
+        53,
+        41
+      ]
+    },
+    {
+      "origin": 1,
+      "route": "original-spiral",
+      "missing_cell1": [
+        8,
+        5
+      ],
+      "sum": 582,
+      "row_sums": [
+        64,
+        44,
+        30,
+        43,
+        35,
+        37,
+        32,
+        34,
+        27,
+        29,
+        31,
+        38,
+        66,
+        72
+      ],
+      "column_sums": [
+        57,
+        62,
+        31,
+        24,
+        32,
+        35,
+        31,
+        32,
+        30,
+        29,
+        34,
+        36,
+        79,
+        70
+      ]
+    }
+  ],
+  "sum_keys": 32,
+  "streams": 542,
+  "materials": 6082,
+  "direct_decoding_counts": {
+    "byte_outputs_generated": 4742,
+    "distinct_byte_outputs": 4742
+  },
+  "direct_reviews": [],
+  "matches": [],
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 6082,
+        "decryptions": 72984,
+        "valid_padding": 296,
+        "padding_1": 296
+      },
+      "elapsed_seconds": 0.534,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "salphaseion": {
+      "counts": {
+        "candidate_materials": 6082,
+        "decryptions": 72984,
+        "valid_padding": 266,
+        "padding_1": 264,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 0.524,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic": {
+      "counts": {
+        "candidate_materials": 6082,
+        "decryptions": 72984,
+        "valid_padding": 313,
+        "padding_1": 311,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 0.432,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "limitations": [
+    "Combining the instruction bits with DBBI is a hypothesis; they may instead be a delimiter.",
+    "The single added zero is at the original near-white cell, not an optimized position.",
+    "Only row-major and original spiral fills, A0/A1 values and literal/pair sums are used."
+  ]
+}

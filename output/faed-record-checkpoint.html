@@ -1,0 +1,233 @@
+<div id="faed-record-checkpoint">
+  <style>
+    #faed-record-checkpoint {
+      --gap: calc(var(--font-size-base) * .55);
+      display: grid;
+      gap: calc(var(--font-size-base) * 1.2);
+      color: var(--foreground);
+    }
+    #faed-record-checkpoint section { display: grid; gap: var(--gap); min-width: 0; }
+    #faed-record-checkpoint .record-control {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--gap);
+    }
+    #faed-record-checkpoint select { width: auto; max-width: 100%; }
+    #faed-record-checkpoint .positions {
+      display: grid;
+      grid-template-columns: repeat(13, minmax(0, 1fr));
+      gap: calc(var(--font-size-base) * .16);
+    }
+    #faed-record-checkpoint .position {
+      display: grid;
+      place-items: center;
+      background: var(--muted);
+      color: var(--muted-foreground);
+      min-height: calc(var(--font-size-base) * 1.65);
+    }
+    #faed-record-checkpoint .position.is-prime,
+    #faed-record-checkpoint .is-extra {
+      background: var(--accent);
+      color: var(--accent-foreground);
+    }
+    #faed-record-checkpoint .is-current {
+      outline: 2px solid var(--foreground);
+      outline-offset: -2px;
+    }
+    #faed-record-checkpoint .symbols {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: calc(var(--font-size-base) * .22);
+      max-width: 480px;
+    }
+    #faed-record-checkpoint .symbol {
+      display: grid;
+      place-items: center;
+      gap: .2em;
+      padding: .3em 0;
+      background: var(--muted);
+    }
+    #faed-record-checkpoint .symbol.is-extra { margin-inline-start: .3em; }
+    #faed-record-checkpoint .record-calculation {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--gap);
+    }
+    #faed-record-checkpoint .marker-groups {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+      gap: var(--gap);
+    }
+    #faed-record-checkpoint .marker-group {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: calc(var(--font-size-base) * .15);
+    }
+    #faed-record-checkpoint .marker {
+      display: grid;
+      text-align: center;
+      gap: .14em;
+    }
+    #faed-record-checkpoint .marker > span { padding-block: .16em; }
+    #faed-record-checkpoint .b-chip {
+      background: color-mix(in srgb, var(--blue) 30%, var(--background));
+      color: var(--foreground);
+    }
+    #faed-record-checkpoint .y-chip {
+      background: color-mix(in srgb, var(--yellow) 35%, var(--background));
+      color: var(--foreground);
+    }
+    #faed-record-checkpoint .legend { display: flex; flex-wrap: wrap; gap: var(--gap); }
+    #faed-record-checkpoint .legend > span,
+    #faed-record-checkpoint .record-calculation > span { padding: .12em .35em; }
+  </style>
+
+  <section aria-labelledby="faed-boundaries-title">
+    <h3 id="faed-boundaries-title">FAED record boundaries</h3>
+    <p class="text-small text-muted">91 DBBI positions · 67 six-symbol records · 24 seven-symbol records</p>
+    <div class="record-control">
+      <label for="faed-record-select">DBBI position</label>
+      <select class="form-control" id="faed-record-select"></select>
+      <p id="faed-record-location" class="tabular-nums" aria-live="polite"></p>
+    </div>
+    <div class="positions text-small tabular-nums" role="group" aria-label="All 91 DBBI positions" id="faed-record-positions"></div>
+    <div class="legend text-small">
+      <span class="position">6 symbols</span>
+      <span class="position is-prime">7 symbols at a prime position</span>
+    </div>
+  </section>
+  <section aria-labelledby="faed-symbols-title">
+    <h3 id="faed-symbols-title">Selected record</h3>
+    <div class="symbols tabular-nums" role="group" aria-label="FAED letters and their positions" id="faed-record-symbols"></div>
+    <div id="faed-record-calculation" class="record-calculation" aria-live="polite"></div>
+  </section>
+  <section aria-labelledby="faed-match-title">
+    <h3 id="faed-match-title">Recovered colors and original image colors</h3>
+    <p class="text-small text-muted">Spiral markers 1–24 · read the prime records backward</p>
+    <div class="marker-groups text-small tabular-nums" id="faed-record-markers" role="group" aria-label="The recovered color sequence above the original image color sequence"></div>
+    <div class="legend text-small">
+      <span class="text-muted">Each column shows the marker number, residual, recovered color, and original color.</span>
+      <span class="b-chip">Blue · a b e h i</span>
+      <span class="y-chip">Yellow · c d f g</span>
+    </div>
+  </section>
+  <script>
+    (() => {
+      const root = document.getElementById('faed-record-checkpoint');
+      const {dbbi, faed, original, primes} = {"dbbi":"dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe","faed":"faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic","original":"BBBBYBBBYYBBBBYBBYYBYYBY","primes":[2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89]};
+      const byId = id => root.querySelector('#' + id);
+      const select = byId('faed-record-select');
+      const positionGrid = byId('faed-record-positions');
+      const location = byId('faed-record-location');
+      const symbols = byId('faed-record-symbols');
+      const calculation = byId('faed-record-calculation');
+      const markerGrid = byId('faed-record-markers');
+      const primeSet = new Set(primes);
+      const number = letter => letter.charCodeAt(0) - 97;
+      const residue = n => (n + 9) % 9;
+      const hue = color => color === 'B' ? 'Blue' : 'Yellow';
+      const chipClass = color => color.toLowerCase() + '-chip';
+      const blueResidues = new Set('abehi');
+
+      function node(tag, content, className = '') {
+        const el = document.createElement(tag);
+        el.textContent = content;
+        el.className = className;
+        return el;
+      }
+
+      let offset = 0;
+      const records = Array.from(dbbi, (key, index) => {
+        const position = index + 1;
+        const prime = primeSet.has(position);
+        const length = prime ? 7 : 6;
+        const record = {position, prime, key, start: offset + 1, end: offset + length,
+          letters: faed.slice(offset, offset + length)};
+        if (prime) {
+          record.extra = record.letters[6];
+          record.value = residue(number(record.extra) - number(key));
+          record.residual = String.fromCharCode(97 + record.value);
+          record.color = blueResidues.has(record.residual) ? 'B' : 'Y';
+        }
+        offset += length;
+        return record;
+      });
+      const primeRecords = records.filter(record => record.prime).reverse();
+      const positions = new Map();
+      const marked = new Map();
+
+      for (const record of records) {
+        const option = node('option', String(record.position));
+        option.value = String(record.position);
+        select.append(option);
+        const cell = node('span', record.position, record.prime ? 'position is-prime' : 'position');
+        cell.setAttribute('aria-label', 'DBBI position ' + record.position + ', ' + record.letters.length + ' FAED symbols');
+        positionGrid.append(cell);
+        positions.set(record.position, cell);
+      }
+
+      for (let offset = 0; offset < primeRecords.length; offset += 12) {
+        const group = node('div', '', 'marker-group');
+        for (const [i, record] of primeRecords.slice(offset, offset + 12).entries()) {
+          const marker = offset + i;
+          record.marker = marker + 1;
+          const markerColumn = node('div', '', 'marker');
+          markerColumn.setAttribute('aria-label', 'Marker ' + record.marker + ', DBBI position ' + record.position +
+            ', residual ' + record.residual + ', recovered ' + hue(record.color) + ', original ' + hue(original[marker]));
+          markerColumn.append(node('span', record.marker, 'text-muted'), node('span', record.residual),
+            node('span', record.color, chipClass(record.color)), node('span', original[marker], chipClass(original[marker])));
+          group.append(markerColumn);
+          marked.set(record.position, markerColumn);
+        }
+        markerGrid.append(group);
+      }
+
+      let active;
+      function showRecord(position) {
+        const record = records[position - 1];
+        if (!record) return;
+        if (active) {
+          positions.get(active).classList.remove('is-current');
+          marked.get(active)?.classList.remove('is-current');
+        }
+        positions.get(position).classList.add('is-current');
+        marked.get(position)?.classList.add('is-current');
+        active = position;
+        select.value = String(position);
+        location.textContent = 'DBBI ' + record.key + ' = ' + number(record.key) + ' · FAED ' + record.start + '–' + record.end;
+        symbols.replaceChildren(...Array.from(record.letters, (letter, i) => {
+          const box = node('div', '', i === 6 ? 'symbol is-extra' : 'symbol');
+          box.append(node('span', letter), node('span', record.start + i, 'text-small'));
+          return box;
+        }));
+        if (record.prime) {
+          calculation.replaceChildren(
+            node('span', 'Extra ' + record.extra + ' (' + number(record.extra) + ') − DBBI ' + record.key +
+              ' (' + number(record.key) + ') ≡ ' + record.residual + ' (' + record.value + ') mod 9'),
+            node('span', 'Marker ' + record.marker + ' · ' + hue(record.color), chipClass(record.color)));
+        } else {
+          calculation.replaceChildren(node('span', 'Six regular symbols', 'text-muted'));
+        }
+      }
+
+      function restore(state) {
+        showRecord(Number(state?.privateContent?.position) || 83);
+      }
+
+      select.addEventListener('change', () => {
+        const position = Number(select.value);
+        showRecord(position);
+        window.openai?.setWidgetState?.({
+          modelContent: {dbbiPosition: position},
+          privateContent: {position},
+        })?.catch(() => {});
+      });
+      window.addEventListener('openai:set_globals', event => {
+        if (event.detail?.globals?.widgetState) restore(event.detail.globals.widgetState);
+      });
+      restore(window.openai?.widgetState);
+    })();
+  </script>
+</div>

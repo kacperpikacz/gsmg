@@ -1,0 +1,73 @@
+{
+  "profiles": {
+    "raw_DBBI": {
+      "length": 91,
+      "counts": {
+        "a": 3,
+        "b": 25,
+        "c": 8,
+        "d": 4,
+        "e": 18,
+        "f": 10,
+        "g": 10,
+        "h": 8,
+        "i": 5
+      },
+      "IC": 0.1509157509157509,
+      "entropy_bits_per_symbol": 2.8818809627846607,
+      "sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+    },
+    "remainder60": {
+      "length": 60,
+      "counts": {
+        "a": 3,
+        "b": 2,
+        "c": 8,
+        "d": 4,
+        "e": 10,
+        "f": 10,
+        "g": 10,
+        "h": 8,
+        "i": 5
+      },
+      "IC": 0.1192090395480226,
+      "entropy_bits_per_symbol": 3.006517748554833,
+      "sha256": "21cbfa185f92492652ec5c40ba29b2f29f65804f8bd285c0de7685a2aad53109"
+    },
+    "FAED": {
+      "length": 570,
+      "counts": {
+        "a": 54,
+        "b": 49,
+        "c": 52,
+        "d": 49,
+        "e": 69,
+        "f": 57,
+        "g": 107,
+        "h": 58,
+        "i": 75
+      },
+      "IC": 0.11808960009866494,
+      "entropy_bits_per_symbol": 3.120339967722189,
+      "sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+    }
+  },
+  "uniform_nine_symbol_IC": 0.1111111111111111,
+  "uniform_nine_symbol_entropy": 3.169925001442312,
+  "raw_symbols_consumed_by_prime_controls": {
+    "b": 23,
+    "e": 8
+  },
+  "limits": [
+    "The83-character parsing and near-white interpretation remain hypotheses.",
+    "IC and entropy describe distributions, not cipher identities or proof of shared encoding.",
+    "The60-character sample is short; its histogram was selected by a data-dependent parsing rule.",
+    "English26-letter IC reference values are not the appropriate uniform baseline for these9-symbol streams."
+  ],
+  "sources": [
+    "https://www.cryptogram.org/resources/downloads/AutomatedCryptogramSolving.V4.Appendices.pdf",
+    "https://sites.google.com/site/bionspot/cipher-id-tests",
+    "https://www.cryptool.org/download/ct2/WS-2018_(Automated)-Cryptanalysis-of-Classical-Ciphers-with-CrypTool-2.pdf",
+    "https://web.mit.edu/zoz/Public/stuckathomepuzzlehunt.pdf"
+  ]
+}

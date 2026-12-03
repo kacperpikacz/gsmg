@@ -1,0 +1,74 @@
+{
+  "status": "no-accepted-decoding",
+  "hypothesis": "Simple zero-padding-free model: 570 homophonic symbols encode 114 characters.",
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "counts": {
+    "surjective_ternary_assignments": 18150,
+    "binary_assignments": 510,
+    "complete_bacon_decodes": 1045,
+    "byte_outputs_generated": 2090,
+    "distinct_byte_outputs": 2048
+  },
+  "reviews": [],
+  "prefix_hits": [],
+  "top_ranked": [
+    {
+      "label": "bacon/(0, 0, 1, 0, 1, 0, 0, 1, 0)/reverse-digits=True/alphabet=ABCDEFGHIJKLMNOPQRSTUVWXYZ .,-?!/reverse-text=True",
+      "bytes": 114,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.9298245614035088,
+      "quadgram_mean_log10": -7.044151494744011,
+      "ranking_score": -7.044151494744011,
+      "preview": "USEQANTBMQADUAEH ABQID.UARBCATMEWARAUE,IWECZU A,OAFRYUXLEKIDQTABGUIJAICILAY.OIACBKADV I,ZCASIDARKAAIDEXCLAEAAUTBGE",
+      "hex": "55534551414e54424d514144554145482041425149442e554152424341544d455741524155452c495745435a5520412c4f4146525955584c454b4944515441424755494a414943494c41592e4f494143424b41445620492c5a434153494441524b414149444558434c414541415554424745"
+    },
+    {
+      "label": "bacon/(0, 0, 1, 0, 1, 0, 0, 1, 0)/reverse-digits=False/alphabet=ABCDEFGHIJKLMNOPQRSTUVWXYZ .,-?!/reverse-text=False",
+      "bytes": 114,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.9298245614035088,
+      "quadgram_mean_log10": -7.08020046151829,
+      "ranking_score": -7.08020046151829,
+      "preview": "EMQZFAAEA I-EYCAAKRAYCJAITHCLVYAKQIACO.DA CICASCFMQAZBYCKE -FDRUAOHALFTIENCHEFARANEGZAIQRAF.YCBQAL,EAFYABGQZWABEJF",
+      "hex": "454d515a464141454120492d45594341414b524159434a41495448434c5659414b514941434f2e444120434943415343464d51415a4259434b45202d46445255414f48414c465449454e434845464152414e45475a4149515241462e59434251414c2c45414659414247515a574142454a46"
+    },
+    {
+      "label": "bacon/(0, 0, 1, 0, 1, 0, 0, 1, 0)/reverse-digits=True/alphabet=ABCDEFGHIJKLMNOPQRSTUVWXYZ .,-?!/reverse-text=False",
+      "bytes": 114,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.9298245614035088,
+      "quadgram_mean_log10": -7.090667949836285,
+      "ranking_score": -7.090667949836285,
+      "preview": "EGBTUAAEALCXEDIAAKRADISACZ,I VDAKBCAIO.YALICIAJIUGBATQDIKELXUYRFAO,A UZCEWI,EUARAWEMTACBRAU.DIQBA HEAUDAQMBTNAQESU",
+      "hex": "4547425455414145414c435845444941414b524144495341435a2c49205644414b424341494f2e59414c494349414a4955474241545144494b454c5855595246414f2c4120555a434557492c455541524157454d544143425241552e444951424120484541554441514d42544e4151455355"
+    },
+    {
+      "label": "bacon/(1, 0, 0, 1, 0, 0, 0, 0, 1)/reverse-digits=False/alphabet=ABCDEFGHIJKLMNOPQRSTUVWXYZ .,-?!/reverse-text=False",
+      "bytes": 114,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.9385964912280702,
+      "quadgram_mean_log10": -7.118693413510338,
+      "ranking_score": -7.118693413510338,
+      "preview": "KCGAYZC NAHCKEANKRAQBEETHEAEQADHBCTBMBA,BEAUN AFACEQAKFVE.ECQMGLXBIIEQIACANYISAOUASJGQBMI KEFNQDEACCYKCOIZMAI KLS ",
+      "hex": "4b434741595a43204e4148434b45414e4b524151424545544845414551414448424354424d42412c424541554e20414641434551414b4656452e4543514d474c584249494551494143414e594953414f5541534a4751424d49204b45464e514445414343594b434f495a4d4149204b4c5320"
+    },
+    {
+      "label": "bacon/(0, 0, 1, 1, 1, 0, 0, 0, 0)/reverse-digits=True/alphabet=ABCDEFGHIJKLMNOPQRSTUVWXYZ .,-?!/reverse-text=True",
+      "bytes": 114,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.9385964912280702,
+      "quadgram_mean_log10": -7.123599604813946,
+      "ranking_score": -7.123599604813946,
+      "preview": "QBAYABRDEQAB?AMG ABAST.SIRFAAR,NWAEAFGFAAECJUQAWSYARYBEBMIYWYQABGU,IAIGIPAY.MIADBKETFDIQ,KAWIDARKAAIDACGDAMATWQFOM",
+      "hex": "5142415941425244455141423f414d472041424153542e534952464141522c4e57414541464746414145434a5551415753594152594245424d4959575951414247552c49414947495041592e4d494144424b4554464449512c4b4157494441524b4141494441434744414d41545751464f4d"
+    }
+  ],
+  "top_printable_ternary": [],
+  "positive_control": "Independent ASCII message -> five ternary digits -> three homophones per digit -> exact message",
+  "limitations": [
+    "Every source character is used; no leading/trailing symbols dropped or padding inserted.",
+    "Five-trit model requires whole plaintext to be printable ASCII.",
+    "Binary models cover three stated Bacon alphabets; readable fragments alone do not validate a decode."
+  ],
+  "elapsed_seconds": 0.186
+}

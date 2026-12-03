@@ -1,0 +1,71 @@
+{
+  "status": "unsolved",
+  "materials": 97920,
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 97920,
+        "decryptions": 1175040,
+        "valid_padding": 4625,
+        "padding_1": 4604,
+        "padding_2": 21
+      },
+      "elapsed_seconds": 8.197,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "secondary": {
+      "counts": {
+        "candidate_materials": 97920,
+        "decryptions": 1175040,
+        "valid_padding": 4568,
+        "padding_1": 4549,
+        "padding_2": 19
+      },
+      "elapsed_seconds": 8.197,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "direct_matches": [],
+  "targets": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": "prize",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": "halving",
+    "1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9": "open-checkpoint"
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": []
+}

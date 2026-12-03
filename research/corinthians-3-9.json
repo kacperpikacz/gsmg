@@ -1,0 +1,181 @@
+{
+  "status": "retracted-ambiguous-post-selected-output",
+  "finding": "Retracted: the ASCII-looking row sums depend on selecting one ambiguous constrained parse and are treated as coincidence, not a puzzle decode.",
+  "source_reading": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+  "matrix_rows": [
+    [
+      4,
+      0,
+      0,
+      9,
+      0,
+      6,
+      0,
+      8,
+      3,
+      3,
+      0,
+      7,
+      0,
+      9
+    ],
+    [
+      8,
+      1,
+      0,
+      5,
+      0,
+      5,
+      9,
+      8,
+      0,
+      7,
+      7,
+      5,
+      7,
+      5
+    ],
+    [
+      0,
+      2,
+      0,
+      7,
+      5,
+      8,
+      8,
+      5,
+      0,
+      8,
+      8,
+      6,
+      0,
+      1
+    ],
+    [
+      0,
+      6,
+      4,
+      8,
+      0,
+      6,
+      6,
+      3,
+      4,
+      2,
+      0,
+      6,
+      3,
+      3
+    ],
+    [
+      3,
+      7,
+      0,
+      6,
+      0,
+      5,
+      7,
+      7,
+      5,
+      3,
+      0,
+      4,
+      3,
+      9
+    ],
+    [
+      0,
+      6,
+      0,
+      6,
+      6,
+      7,
+      9,
+      7,
+      0,
+      5,
+      5,
+      1,
+      0,
+      5
+    ]
+  ],
+  "row_sums": [
+    49,
+    67,
+    58,
+    51,
+    59,
+    57
+  ],
+  "ascii": "1C:3;9",
+  "interpretation": "Rejected; do not use as an instruction, password, or key source.",
+  "external_reference": "https://www.biblegateway.com/verse/en/1%20Corinthians%203%3A9",
+  "targets": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": "prize",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": "halving",
+    "1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9": "open-checkpoint"
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "checkpoint_controls": [
+    {
+      "name": "flower",
+      "construction": "sha256",
+      "address": "1AD2wfwXukZ1kUAy848hTQQ72aSBZPB75r"
+    },
+    {
+      "name": "causality",
+      "construction": "sha256",
+      "address": "1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ"
+    },
+    {
+      "name": "seven-parts",
+      "construction": "sha256",
+      "address": "1M5ypvDbp124ZtKPbg3GJg1JqNs1x7TPoN"
+    },
+    {
+      "name": "phase32-answer",
+      "construction": "sha256",
+      "address": "1K23RS1y2fnuZRkhw5nUpFr5Jk5WN11Zeq"
+    },
+    {
+      "name": "digit-riddle",
+      "construction": "sha256",
+      "address": "18CchrjA3Uzfrzy4DFqao9ric6YfK4hjdc"
+    },
+    {
+      "name": "prize-address-text",
+      "construction": "sha256",
+      "address": "1GyT5WrLYpwFkuiVoPDJZa1Q6jtjbjuBff"
+    },
+    {
+      "name": "url",
+      "construction": "raw-left-zero-padded",
+      "address": "148XH2YBmLr4oAJXQcG84FpNYoBmqnVPHQ"
+    },
+    {
+      "name": "url-bit-reversed",
+      "construction": "raw-left-zero-padded",
+      "address": "13HGhjkmKUkP8sk9k63BLmhkxRjy7uK4Rp"
+    }
+  ],
+  "counts": {
+    "distinct_materials": 131,
+    "address_comparisons": 262,
+    "decryptions": 1572,
+    "valid_padding": 5
+  },
+  "direct_matches": [],
+  "review_candidates": [],
+  "elapsed_seconds": 0.086,
+  "limitations": [
+    "The exact Bible translation intended by the author is not established.",
+    "Candidate testing covers common English renderings and clue phrases, not every translation.",
+    "A thematic verse match is strong intermediate evidence but not the final private key."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "model": "Standard Morbit: one-to-one mapping of nine ciphertext symbols to all nine Morse digraphs",
+  "status": "structurally-impossible-in-source-order",
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "doubled_symbol_witnesses_start1": {
+    "a": 36,
+    "b": 93,
+    "c": 418,
+    "d": 26,
+    "e": 7,
+    "f": 117,
+    "g": 5,
+    "h": 16,
+    "i": 222
+  },
+  "proof": "One ciphertext symbol must represent xx. Every possible symbol has an interior doubled occurrence, which would produce xxxx. Standard Morse letter/word separators contain at most two x characters.",
+  "primary_reference": "https://www.cryptogram.org/downloads/aca.info/ciphers/Morbit.pdf",
+  "limitations": [
+    "Applies to standard Morbit in source or reversed order; not a transposed Morbit stream or a nonstandard separator grammar."
+  ]
+}

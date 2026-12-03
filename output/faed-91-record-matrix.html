@@ -1,0 +1,88 @@
+<section id="faed-record-matrix">
+  <style>
+    #faed-record-matrix { display: grid; gap: calc(var(--font-size-base) * .75); }
+    #faed-record-matrix .matrix { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 3px; }
+    #faed-record-matrix .record { display: grid; place-items: center; min-width: 0; aspect-ratio: 1.2; background: var(--muted); }
+    #faed-record-matrix .prime { background: color-mix(in srgb, var(--viz-series-1) 24%, var(--background)); }
+    #faed-record-matrix .selected { outline: 2px solid var(--foreground); outline-offset: -2px; font-weight: 500; }
+    #faed-record-matrix .inspect { display: flex; align-items: center; gap: .5em; }
+    #faed-record-matrix .inspect select { width: auto; }
+    #faed-record-matrix .readout { display: grid; gap: .36em; }
+    #faed-record-matrix .extra { color: var(--foreground); background: var(--accent); padding: .1em .28em; }
+  </style>
+  <h2>FAED’s 91 proposed records</h2>
+  <div class="matrix text-small tabular-nums" role="img" data-matrix aria-label="Seven rows of thirteen records in source order. Prime-numbered records have a seventh symbol."></div>
+  <div class="text-small text-muted">Tinted cells have seven symbols. The others have six.</div>
+  <div class="inspect">
+    <label for="faed-record-number">Inspect record</label>
+    <select id="faed-record-number" class="form-select"></select>
+  </div>
+  <div class="readout tabular-nums" aria-live="polite">
+    <div><span data-position></span> · <span data-range></span></div>
+    <div><code data-regular></code> <code class="extra" data-extra></code></div>
+    <div class="text-small text-muted" data-key></div>
+  </div>
+  <details>
+    <summary>Row and column sums</summary>
+    <div class="text-small text-muted">Six regular symbols per cell, using a = 1 through i = 9</div>
+    <div class="text-small tabular-nums">Rows · <span data-row-sums></span></div>
+    <div class="text-small tabular-nums">Columns · <span data-col-sums></span></div>
+  </details>
+</section>
+<script>
+  (() => {
+    const root = document.getElementById("faed-record-matrix");
+    const dbbi = "dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe";
+    const faed = "faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic";
+    function isPrime(n) {
+      if (n < 2) return false;
+      for (let d = 2; d * d <= n; d++) if (n % d === 0) return false;
+      return true;
+    }
+    let offset = 0;
+    const records = Array.from(dbbi, (key, i) => {
+      const n = i + 1;
+      const start = offset + 1;
+      const regular = faed.slice(offset, offset + 6);
+      const extra = isPrime(n) ? faed[offset + 6] : "";
+      offset += 6 + extra.length;
+      const sum = Array.from(regular).reduce((a, c) => a + c.charCodeAt(0) - 96, 0);
+      return { n, key, start, end: offset, regular, extra, sum };
+    });
+    const select = root.querySelector("select");
+    const matrix = root.querySelector("[data-matrix]");
+    const rowSums = Array(7).fill(0);
+    const colSums = Array(13).fill(0);
+    const cells = records.map(record => {
+      const i = record.n - 1;
+      const cell = document.createElement("span");
+      cell.className = "record" + (record.extra ? " prime" : "");
+      cell.textContent = record.n;
+      matrix.append(cell);
+      const choice = document.createElement("option");
+      choice.value = record.n;
+      choice.textContent = record.n;
+      select.append(choice);
+      rowSums[Math.floor(i / 13)] += record.sum;
+      colSums[i % 13] += record.sum;
+      return cell;
+    });
+    root.querySelector("[data-row-sums]").textContent = rowSums.join(" · ");
+    root.querySelector("[data-col-sums]").textContent = colSums.join(" · ");
+    function showRecord(n) {
+      const record = records[n - 1];
+      cells.forEach((cell, i) => cell.classList.toggle("selected", i === n - 1));
+      root.querySelector("[data-position]").textContent = "Row " + (Math.floor((n - 1) / 13) + 1) + ", column " + ((n - 1) % 13 + 1);
+      root.querySelector("[data-range]").textContent = "FAED symbols " + record.start + "–" + record.end;
+      root.querySelector("[data-regular]").textContent = record.regular;
+      const extra = root.querySelector("[data-extra]");
+      extra.hidden = !record.extra;
+      extra.textContent = record.extra;
+      root.querySelector("[data-key]").textContent = "DBBI symbol " + record.key + " · " +
+        (record.extra ? "extra symbol at " + record.end + " · " : "") + "six-symbol sum " + record.sum;
+    }
+    select.value = "7";
+    select.addEventListener("change", () => showRecord(Number(select.value)));
+    showRecord(7);
+  })();
+</script>

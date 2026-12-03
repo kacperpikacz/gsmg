@@ -1,0 +1,204 @@
+{
+  "source_png_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "ref_verified_thresholds": [
+    64,
+    127,
+    191
+  ],
+  "preview_source": "https://www.shutterstock.com/image-vector/pixelated-bunny-8-bit-pixel-art-541878964",
+  "origin_tile_rc0": [
+    30,
+    30
+  ],
+  "tested_placements": 25520,
+  "best_mismatches": 7,
+  "second_best_mismatches": 33,
+  "visible_stroke_pixels": 8325,
+  "visible_stroke_tiles": 37,
+  "stock_predicted_visible": 34,
+  "stock_strokes_indistinguishable_on_black": 16,
+  "overlap": 32,
+  "earlier_crop_excluded_tiles_xy_pixels": [
+    [
+      675,
+      540
+    ],
+    [
+      675,
+      555
+    ],
+    [
+      675,
+      570
+    ],
+    [
+      675,
+      585
+    ]
+  ],
+  "additions_tile_rc0": [
+    [
+      36,
+      44
+    ],
+    [
+      36,
+      45
+    ],
+    [
+      38,
+      44
+    ],
+    [
+      39,
+      40
+    ],
+    [
+      39,
+      41
+    ]
+  ],
+  "removals_tile_rc0": [
+    [
+      37,
+      44
+    ],
+    [
+      39,
+      44
+    ]
+  ],
+  "best_single_upward_rectangle_errors": 2,
+  "tail_only_errors": 2,
+  "tail_and_two_tile_foot_errors": 0,
+  "diff_bounds_rc0": [
+    36,
+    39,
+    40,
+    45
+  ],
+  "difference_cells": [
+    {
+      "cell1": [
+        8,
+        10
+      ],
+      "spiral1": 173,
+      "zero_rank1": 80,
+      "DBBI": "f",
+      "FAED": "hegfia",
+      "changes": 1,
+      "tap": "h"
+    },
+    {
+      "cell1": [
+        8,
+        9
+      ],
+      "spiral1": 188,
+      "zero_rank1": 88,
+      "DBBI": "e",
+      "FAED": "gbeiic",
+      "changes": 6,
+      "tap": "c"
+    }
+  ],
+  "all_horizontal_zero_pairs": 40,
+  "horizontal_FE": [
+    [
+      80,
+      88
+    ]
+  ],
+  "vertical_FE": [
+    [
+      78,
+      87
+    ]
+  ],
+  "tapped_digits": "83",
+  "DBBI_shifts_recovering_FE": [
+    0,
+    54,
+    69,
+    89
+  ],
+  "FAED_shifts_recovering_either_parse_length": {
+    "0": "hc",
+    "47": "hd",
+    "61": "hd",
+    "75": "hc",
+    "77": "hd"
+  },
+  "fixed_pair_FE_shuffle_numerators_denominators": {
+    "84/ordinary-after-offset-0": [
+      110,
+      3660
+    ],
+    "84/ordinary-after-offset-69": [
+      12,
+      210
+    ],
+    "84/ordinary-after-offset-78": [
+      6,
+      72
+    ],
+    "83/ordinary-after-offset-0": [
+      100,
+      3540
+    ],
+    "83/ordinary-after-offset-69": [
+      9,
+      182
+    ],
+    "83/ordinary-after-offset-78": [
+      4,
+      56
+    ]
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 159,
+      "decryptions": 1908,
+      "valid_padding": 8,
+      "padding_1": 8
+    },
+    "elapsed_seconds": 0.027,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_matches": [],
+  "difference_mask_row_major": "000011000010000010110010"
+}

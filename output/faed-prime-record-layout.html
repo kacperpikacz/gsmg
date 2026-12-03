@@ -1,0 +1,94 @@
+<div id="faed-prime-layout">
+  <style>
+    #faed-prime-layout {
+      display: grid;
+      gap: calc(var(--font-size-base) * .7);
+    }
+    #faed-prime-layout .record-stream {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(calc(var(--font-size-base) * 4.1), 1fr));
+      column-gap: calc(var(--font-size-base) * .16);
+      row-gap: calc(var(--font-size-base) * .44);
+    }
+    #faed-prime-layout .record {
+      display: grid;
+      justify-content: start;
+      gap: .2em;
+      border-inline-start: 1px solid var(--border);
+      padding-inline-start: .26em;
+      min-width: 0;
+    }
+    #faed-prime-layout .record code {
+      white-space: nowrap;
+      color: var(--foreground);
+    }
+    #faed-prime-layout .extra {
+      background: color-mix(in srgb, var(--blue) 28%, var(--background));
+      color: var(--foreground);
+      font-weight: 500;
+    }
+    #faed-prime-layout .tail {
+      text-decoration: underline 2px var(--orange);
+      text-underline-offset: .26em;
+    }
+    #faed-prime-layout .record-label {
+      color: var(--muted-foreground);
+    }
+    #faed-prime-layout .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: calc(var(--font-size-base) * .75);
+    }
+    #faed-prime-layout .legend code {
+      padding-inline: .2em;
+    }
+  </style>
+
+  <h3>FAED in proposed DBBI record order</h3>
+  <p class="text-small text-muted">570 symbols · 67 records of 6 · 24 prime records of 7</p>
+  <div class="legend text-small" aria-label="Legend">
+    <span><code class="extra">x</code> Seventh symbol</span>
+    <span><code class="tail">x</code> Contiguous tail · positions 547–570</span>
+    <span>Numbers are DBBI positions</span>
+  </div>
+  <div id="faed-prime-stream" class="record-stream text-small tabular-nums" role="list" aria-label="FAED split into variable-length records"></div>
+
+  <script>
+    (() => {
+      const root = document.getElementById('faed-prime-layout');
+      const grid = root.querySelector('#faed-prime-stream');
+      const {faed, primes} = {"faed": "faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic", "primes": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89]};
+      const primeSet = new Set(primes);
+      const tailStart = faed.length - primes.length;
+      let offset = 0;
+
+      for (let position = 1; offset < faed.length; position++) {
+        const width = primeSet.has(position) ? 7 : 6;
+        const record = document.createElement('div');
+        const range = (offset + 1) + '–' + (offset + width);
+        const letters = faed.slice(offset, offset + width);
+        record.className = 'record';
+        record.setAttribute('role', 'listitem');
+        const description = 'DBBI ' + position + ' · FAED ' + range + ' · ' + letters +
+          (width === 7 ? ' · seventh symbol ' + letters[6] : '');
+        record.setAttribute('aria-label', description);
+        record.setAttribute('data-tooltip', description);
+        const label = document.createElement('span');
+        label.textContent = position;
+        label.className = 'record-label';
+        const text = document.createElement('code');
+        for (const [i, letter] of Array.from(letters).entries()) {
+          const symbol = document.createElement('span');
+          symbol.textContent = letter;
+          if (i === 6) symbol.classList.add('extra');
+          if (offset + i >= tailStart) symbol.classList.add('tail');
+          text.append(symbol);
+        }
+        record.append(label,text);
+        grid.append(record);
+        offset += width;
+      }
+    })();
+  </script>
+</div>

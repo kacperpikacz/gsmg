@@ -1,0 +1,58 @@
+{
+  "per_case_distinct": {
+    "zero/reverseFalse": 2896,
+    "zero/reverseTrue": 7216,
+    "one/reverseFalse": 5094,
+    "one/reverseTrue": 6538,
+    "wrap/reverseFalse": 1386,
+    "wrap/reverseTrue": 2216
+  },
+  "allowed": "ASCII letters, digits, space, dash, slash, underscore",
+  "distinct": 25320,
+  "planted_word_recovered": true,
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "search": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 25320,
+      "decryptions": 303840,
+      "valid_padding": 1220,
+      "padding_1": 1219,
+      "padding_2": 1
+    },
+    "elapsed_seconds": 3.682,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": []
+}

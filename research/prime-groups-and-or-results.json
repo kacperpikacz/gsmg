@@ -1,0 +1,31 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test literal AND/OR operations between the Architect's 16/7 groups.",
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "distinct_direct_keys": 405,
+  "direct_address_matches": [],
+  "tests": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 810,
+      "decryptions": 9720,
+      "valid_padding": 40,
+      "padding_1": 40
+    },
+    "elapsed_seconds": 0.215,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "limitations": [
+    "AND/OR is clue-driven; input serialization and hashing remain hypotheses.",
+    "Only source and reverse orders are tested, as supported by the WOR finding.",
+    "Valid padding alone is rejected."
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "profiles": {
+    "raw91/rows": [
+      55,
+      65,
+      68,
+      60,
+      49,
+      63,
+      62
+    ],
+    "raw91/columns": [
+      69,
+      58,
+      49,
+      59,
+      53,
+      74,
+      60
+    ],
+    "parsed84/rows": [
+      55,
+      65,
+      68,
+      60,
+      47,
+      65,
+      62
+    ],
+    "parsed84/columns": [
+      64,
+      52,
+      42,
+      77,
+      58,
+      56,
+      73
+    ]
+  },
+  "fixed_7_group_matches_allowing_cyclic_offsets": {
+    "raw91/rows": [],
+    "raw91/columns": [],
+    "parsed84/rows": [],
+    "parsed84/columns": []
+  },
+  "variable_partitions": {
+    "raw91/rows": [
+      {
+        "row_order": [
+          4,
+          5,
+          7,
+          2,
+          6,
+          1,
+          3
+        ],
+        "cuts": [
+          14,
+          24,
+          35,
+          49,
+          61,
+          70,
+          84
+        ],
+        "lengths": [
+          14,
+          10,
+          11,
+          14,
+          12,
+          9,
+          14
+        ]
+      },
+      {
+        "row_order": [
+          4,
+          7,
+          5,
+          2,
+          6,
+          1,
+          3
+        ],
+        "cuts": [
+          14,
+          27,
+          35,
+          49,
+          61,
+          70,
+          84
+        ],
+        "lengths": [
+          14,
+          13,
+          8,
+          14,
+          12,
+          9,
+          14
+        ]
+      },
+      {
+        "row_order": [
+          7,
+          4,
+          5,
+          2,
+          6,
+          1,
+          3
+        ],
+        "cuts": [
+          15,
+          27,
+          35,
+          49,
+          61,
+          70,
+          84
+        ],
+        "lengths": [
+          15,
+          12,
+          8,
+          14,
+          12,
+          9,
+          14
+        ]
+      }
+    ],
+    "raw91/columns": [],
+    "parsed84/rows": [],
+    "parsed84/columns": []
+  },
+  "raw_null_shuffles": 10000,
+  "null_any": 1340,
+  "null_at_least_observed": 322,
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "search": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 132,
+      "decryptions": 1584,
+      "valid_padding": 8,
+      "padding_1": 8
+    },
+    "elapsed_seconds": 0.022,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": []
+}

@@ -1,0 +1,323 @@
+{
+  "original_commit": "868457d",
+  "committed": {
+    "words": 344,
+    "prefix": 262,
+    "suffix": 81,
+    "word254": "prime",
+    "slot21": "be",
+    "groups": [
+      [
+        "actual",
+        "away",
+        "control",
+        "denial",
+        "just",
+        "measure",
+        "one",
+        "puzzle",
+        "since"
+      ],
+      [
+        "above",
+        "also",
+        "build",
+        "expect",
+        "help",
+        "human",
+        "key",
+        "never",
+        "process",
+        "result",
+        "right",
+        "task",
+        "tell",
+        "three",
+        "time",
+        "what"
+      ]
+    ]
+  },
+  "current": {
+    "words": 334,
+    "prefix": 256,
+    "suffix": 77,
+    "word254": "be",
+    "slot21": "be",
+    "groups": [
+      [
+        "actual",
+        "control",
+        "denial",
+        "just",
+        "measure",
+        "one",
+        "puzzle"
+      ],
+      [
+        "above",
+        "also",
+        "build",
+        "expect",
+        "help",
+        "human",
+        "key",
+        "never",
+        "process",
+        "result",
+        "right",
+        "task",
+        "tell",
+        "three",
+        "time",
+        "what"
+      ]
+    ]
+  },
+  "changes": [
+    {
+      "committed": [
+        "since",
+        "rest"
+      ],
+      "current": [
+        "sincerest"
+      ]
+    },
+    {
+      "committed": [
+        "other",
+        "wise"
+      ],
+      "current": [
+        "otherwise"
+      ]
+    },
+    {
+      "committed": [
+        "in",
+        "exorably"
+      ],
+      "current": [
+        "inexorably"
+      ]
+    },
+    {
+      "committed": [
+        "away"
+      ],
+      "current": [
+        "a",
+        "way"
+      ]
+    },
+    {
+      "committed": [
+        "life",
+        "time"
+      ],
+      "current": [
+        "lifetime"
+      ]
+    },
+    {
+      "committed": [
+        "worth",
+        "less"
+      ],
+      "current": [
+        "worthless"
+      ]
+    },
+    {
+      "committed": [
+        "rest",
+        "less"
+      ],
+      "current": [
+        "restless"
+      ]
+    },
+    {
+      "committed": [
+        "hope",
+        "fully"
+      ],
+      "current": [
+        "hopefully"
+      ]
+    },
+    {
+      "committed": [
+        "six",
+        "teen"
+      ],
+      "current": [
+        "sixteen"
+      ]
+    },
+    {
+      "committed": [
+        "will",
+        "power"
+      ],
+      "current": [
+        "willpower"
+      ]
+    },
+    {
+      "committed": [
+        "never",
+        "the",
+        "less"
+      ],
+      "current": [
+        "nevertheless"
+      ]
+    }
+  ],
+  "variants": 2048,
+  "split_histogram": {
+    "(9, 16)": 512,
+    "(8, 16)": 1024,
+    "(7, 16)": 512
+  },
+  "condition_counts": {
+    "7_and_16": 512,
+    "be_at_254": 64,
+    "prefix256": 64,
+    "suffix77": 256,
+    "slot21_is_be": 2048
+  },
+  "all_conditions": [
+    [
+      "sincerest",
+      "otherwise",
+      "inexorably",
+      "a way",
+      "lifetime",
+      "worthless",
+      "restless",
+      "hopefully",
+      "sixteen",
+      "willpower",
+      "nevertheless"
+    ]
+  ],
+  "single_reversions": [
+    {
+      "reverted": "since rest",
+      "prefix": 257,
+      "groups": [
+        8,
+        16
+      ],
+      "word254": "will",
+      "added_selected_words": [
+        "since"
+      ]
+    },
+    {
+      "reverted": "other wise",
+      "prefix": 257,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "will",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "in exorably",
+      "prefix": 257,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "will",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "away",
+      "prefix": 255,
+      "groups": [
+        8,
+        16
+      ],
+      "word254": "required",
+      "added_selected_words": [
+        "away"
+      ]
+    },
+    {
+      "reverted": "life time",
+      "prefix": 257,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "will",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "worth less",
+      "prefix": 257,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "will",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "rest less",
+      "prefix": 257,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "will",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "hope fully",
+      "prefix": 257,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "will",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "six teen",
+      "prefix": 256,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "be",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "will power",
+      "prefix": 256,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "be",
+      "added_selected_words": []
+    },
+    {
+      "reverted": "never the less",
+      "prefix": 256,
+      "groups": [
+        7,
+        16
+      ],
+      "word254": "be",
+      "added_selected_words": []
+    }
+  ]
+}

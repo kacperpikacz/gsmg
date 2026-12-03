@@ -1,0 +1,80 @@
+{
+  "status": "unsolved",
+  "hypothesis": "Test spiral-then-SHA256 and SHA256-then-spiral as the final command.",
+  "canonical_spiral_then_hash": [
+    {
+      "label": "spiral-then-hash/architect-prefix/fill-rows/r0/spiral/joined",
+      "input_preview": "yourofhaveremainsmeasurequitecompletetakeofpleasepricesyoullmostiofthecodeyouhopefullycarryreinsertingtheprimebasicsafterwhichyouwillberequiredtooffunctiontimet",
+      "sha256hex": "2b1e169e01edb16ca5e2e907db815979fcee6c18c1befac05337967283a6f58b"
+    },
+    {
+      "label": "spiral-then-hash/architect-prefix/fill-rows/r0/spiral/spaced",
+      "input_preview": "your of have remains measure quite complete take of please prices youll most i of the code you hopefully carry reinserting the prime basics after which you will",
+      "sha256hex": "cd44536d60743051f3deae0aab9aa6982c7de59a05f8cee50ffd2b2057cfddc6"
+    },
+    {
+      "label": "spiral-then-hash/architect-prefix/fill-rows/r0/spiral/lines",
+      "input_preview": "your\nof\nhave\nremains\nmeasure\nquite\ncomplete\ntake\nof\nplease\nprices\nyoull\nmost\ni\nof\nthe\ncode\nyou\nhopefully\ncarry\nreinserting\nthe\nprime\nbasics\nafter\nwhich\nyou\nwill",
+      "sha256hex": "de64c7115040bb7bffb6fc8ab8191a8ebc3a9d8875b9a0406493c29803854c93"
+    }
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "original-image-spiral-URL"
+  ],
+  "checkpoint_controls": [
+    {
+      "name": "flower",
+      "construction": "sha256",
+      "address": "1AD2wfwXukZ1kUAy848hTQQ72aSBZPB75r"
+    },
+    {
+      "name": "causality",
+      "construction": "sha256",
+      "address": "1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ"
+    },
+    {
+      "name": "seven-parts",
+      "construction": "sha256",
+      "address": "1M5ypvDbp124ZtKPbg3GJg1JqNs1x7TPoN"
+    },
+    {
+      "name": "phase32-answer",
+      "construction": "sha256",
+      "address": "1K23RS1y2fnuZRkhw5nUpFr5Jk5WN11Zeq"
+    },
+    {
+      "name": "digit-riddle",
+      "construction": "sha256",
+      "address": "18CchrjA3Uzfrzy4DFqao9ric6YfK4hjdc"
+    },
+    {
+      "name": "prize-address-text",
+      "construction": "sha256",
+      "address": "1GyT5WrLYpwFkuiVoPDJZa1Q6jtjbjuBff"
+    },
+    {
+      "name": "url",
+      "construction": "raw-left-zero-padded",
+      "address": "148XH2YBmLr4oAJXQcG84FpNYoBmqnVPHQ"
+    },
+    {
+      "name": "url-bit-reversed",
+      "construction": "raw-left-zero-padded",
+      "address": "13HGhjkmKUkP8sk9k63BLmhkxRjy7uK4Rp"
+    }
+  ],
+  "matches": [],
+  "direct_reviews": [],
+  "limitations": [
+    "First hint meaning spiral is an interpretation, not authenticated by this experiment.",
+    "Canonical reading is row-filled grid, top-left downward spiral, then SHA256 hex.",
+    "Hash-then-spiral is a second interpretation of last command.",
+    "Mirrors, rotations, inverse fills, raw/binary passwords and alternative IVs are controls.",
+    "Some candidates overlap earlier experiments; no global novelty count is claimed."
+  ],
+  "scope": "Independent Architect spiral constructions and validation controls; aggregate search metrics are omitted."
+}

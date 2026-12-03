@@ -1,0 +1,18 @@
+{
+  "word_count": 23,
+  "origin_assignments": 8388608,
+  "decimal_offset_capacity": {
+    "threshold": 6,
+    "minimum_large_digits": 32,
+    "pre_choice_words_long_enough": 21,
+    "post_choice_words_long_enough": 27
+  },
+  "tests": 72,
+  "histogram_survivors": [],
+  "conventional_lengths": {
+    "zero": 77,
+    "one": 77,
+    "selected_prime": 77
+  },
+  "scope": "Concatenated numerals, with arbitrary word order and a zero/one origin chosen independently per word. Target alphabet A=0 or A=1; a histogram match alone is insufficient."
+}

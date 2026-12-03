@@ -1,0 +1,78 @@
+{
+  "rule": "Read prime-position B/Y tokens, name colors in increasing count order, append primes.",
+  "parse_count": 4,
+  "readings": [
+    {
+      "parse_length": 84,
+      "prime_markers": "BBBBYBBBYYBBBBBBBYYBBYB",
+      "counts": {
+        "B": 17,
+        "Y": 6
+      },
+      "output": "yellowblueprimes"
+    },
+    {
+      "parse_length": 83,
+      "prime_markers": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "output": "yellowblueprimes"
+    },
+    {
+      "parse_length": 84,
+      "prime_markers": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "output": "yellowblueprimes"
+    },
+    {
+      "parse_length": 83,
+      "prime_markers": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "counts": {
+        "B": 15,
+        "Y": 8
+      },
+      "output": "yellowblueprimes"
+    }
+  ],
+  "all_readings_match": true,
+  "direct_contiguous_digit_checks": {
+    "A1Z26": {
+      "digits": "255121215232122151618913519",
+      "forward_substring": false,
+      "reverse_substring": false
+    },
+    "ASCII integer in decimal": {
+      "digits": "161363208564062747188122896626944402803",
+      "forward_substring": false,
+      "reverse_substring": false
+    },
+    "base-36 numeral in decimal": {
+      "digits": "7606171460904065567465716",
+      "forward_substring": false,
+      "reverse_substring": false
+    }
+  },
+  "image_control": {
+    "markers": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "counts": {
+      "B": 15,
+      "Y": 9
+    },
+    "output": "yellowblueprimes"
+  },
+  "address_checks": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "result": "No candidate private key derived by the clue-label rule."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "result": "No candidate private key derived by the clue-label rule."
+    }
+  }
+}

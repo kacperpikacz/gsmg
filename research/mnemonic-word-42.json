@@ -1,0 +1,97 @@
+{
+  "order_count": 3092,
+  "trials": {
+    "ahead": 74208,
+    "aim": 74208
+  },
+  "checksum_valid": {
+    "aim": 300,
+    "ahead": 270
+  },
+  "passphrases": [
+    "",
+    "42",
+    "Rc6"
+  ],
+  "paths": [
+    [],
+    [
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2147483648,
+      0,
+      0
+    ],
+    [
+      2147483692,
+      2147483648,
+      2147483648,
+      0,
+      0
+    ],
+    [
+      2147483692,
+      2147483648,
+      2147483648,
+      0,
+      41
+    ],
+    [
+      2147483692,
+      2147483648,
+      2147483648,
+      0,
+      42
+    ]
+  ],
+  "address_comparisons": 25080,
+  "address_matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 2280,
+      "decryptions": 27360,
+      "valid_padding": 116,
+      "padding_1": 116
+    },
+    "elapsed_seconds": 0.349,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  }
+}

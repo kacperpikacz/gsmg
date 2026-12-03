@@ -1,0 +1,4619 @@
+{
+  "status": "unsolved",
+  "source_image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "architect_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "segment_counts": {
+    "before": {
+      "total": 256,
+      "bip39": 75,
+      "seven_occurrences": 7,
+      "sixteen_occurrences": 14
+    },
+    "after": {
+      "total": 77,
+      "bip39": 24,
+      "seven_occurrences": 2,
+      "sixteen_occurrences": 6
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "distinct_direct_masks": 1876,
+  "distinct_password_materials": 6340,
+  "counts": {
+    "address_comparisons": 23900
+  },
+  "checksum_valid_phrases": [
+    {
+      "words": [
+        "puzzle",
+        "measure",
+        "control",
+        "right",
+        "puzzle",
+        "key",
+        "what",
+        "what",
+        "just",
+        "help",
+        "just",
+        "denial"
+      ],
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/union/reverse-False"
+    }
+  ],
+  "after_select_bip39_checksum_valid": false,
+  "matches": [],
+  "observations": [
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(0, 0, 0)/bip39",
+      "count": 30,
+      "unique": 23
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 10
+    },
+    {
+      "label": "(450, 450)/rotate-0/rows/color-(255, 255, 255)/bip39",
+      "count": 42,
+      "unique": 32
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 6
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(0, 0, 0)/bip39",
+      "count": 31,
+      "unique": 24
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 12
+    },
+    {
+      "label": "(450, 450)/rotate-0/spiral/color-(255, 255, 255)/bip39",
+      "count": 41,
+      "unique": 33
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 27
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 9
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 28
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 35,
+      "unique": 25
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(450, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 31
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(0, 0, 0)/bip39",
+      "count": 35,
+      "unique": 26
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 255, 255)/union",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 450)/rotate-90/rows/color-(255, 255, 255)/bip39",
+      "count": 38,
+      "unique": 30
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(0, 0, 0)/union",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(0, 0, 0)/bip39",
+      "count": 34,
+      "unique": 26
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 255, 255)/union",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 450)/rotate-90/spiral/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 30
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 26,
+      "unique": 20
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 12
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 49,
+      "unique": 36
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 27,
+      "unique": 23
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 12
+    },
+    {
+      "label": "(450, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 48,
+      "unique": 36
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(0, 0, 0)/sixteen",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 20
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 13
+    },
+    {
+      "label": "(450, 450)/rotate-180/rows/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 38
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 21
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(450, 450)/rotate-180/spiral/color-(255, 255, 255)/bip39",
+      "count": 50,
+      "unique": 38
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/union",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 19
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 7,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/union",
+      "count": 16,
+      "unique": 13
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 49,
+      "unique": 36
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 14,
+      "unique": 12
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 34,
+      "unique": 30
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 41,
+      "unique": 28
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(0, 0, 0)/sixteen",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(0, 0, 0)/union",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(0, 0, 0)/bip39",
+      "count": 27,
+      "unique": 22
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 242, 0)/sixteen",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 255, 255)/union",
+      "count": 15,
+      "unique": 12
+    },
+    {
+      "label": "(450, 450)/rotate-270/rows/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 34
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(0, 0, 0)/union",
+      "count": 12,
+      "unique": 12
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 30
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 255, 255)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-270/spiral/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 27
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/union",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 25
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/union",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 42,
+      "unique": 33
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 21
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 3
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 11
+    },
+    {
+      "label": "(450, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 50,
+      "unique": 35
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 25
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 10
+    },
+    {
+      "label": "(435, 450)/rotate-0/rows/color-(255, 255, 255)/bip39",
+      "count": 39,
+      "unique": 30
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 22
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-0/spiral/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 36
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 34,
+      "unique": 27
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(63, 72, 204)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 7,
+      "unique": 5
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 9
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 38,
+      "unique": 28
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 25
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 10
+    },
+    {
+      "label": "(435, 450)/rotate-0/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 31
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(0, 0, 0)/bip39",
+      "count": 35,
+      "unique": 29
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(63, 72, 204)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-90/rows/color-(255, 255, 255)/bip39",
+      "count": 37,
+      "unique": 27
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 22
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-90/spiral/color-(255, 255, 255)/bip39",
+      "count": 46,
+      "unique": 33
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 22
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 6
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 10
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 35
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 24,
+      "unique": 21
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-90/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 50,
+      "unique": 35
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 21
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-180/rows/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 38
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(0, 0, 0)/sixteen",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 23
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 9
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-180/spiral/color-(255, 255, 255)/bip39",
+      "count": 49,
+      "unique": 32
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 20,
+      "unique": 17
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(63, 72, 204)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 13,
+      "unique": 12
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/union",
+      "count": 19,
+      "unique": 16
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 52,
+      "unique": 37
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 26,
+      "unique": 23
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-180/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 48,
+      "unique": 32
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(0, 0, 0)/sixteen",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(0, 0, 0)/union",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(0, 0, 0)/bip39",
+      "count": 19,
+      "unique": 15
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(63, 72, 204)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 242, 0)/sixteen",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 255, 255)/seven",
+      "count": 7,
+      "unique": 5
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 255, 255)/union",
+      "count": 18,
+      "unique": 15
+    },
+    {
+      "label": "(435, 450)/rotate-270/rows/color-(255, 255, 255)/bip39",
+      "count": 53,
+      "unique": 38
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(0, 0, 0)/union",
+      "count": 12,
+      "unique": 10
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 27
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 255, 255)/union",
+      "count": 9,
+      "unique": 7
+    },
+    {
+      "label": "(435, 450)/rotate-270/spiral/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 28
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/union",
+      "count": 10,
+      "unique": 8
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 32,
+      "unique": 21
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/union",
+      "count": 11,
+      "unique": 11
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 33
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 26,
+      "unique": 22
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 2
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 10,
+      "unique": 10
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 12
+    },
+    {
+      "label": "(435, 450)/rotate-270/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 46,
+      "unique": 34
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 22
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-0/rows/color-(255, 255, 255)/bip39",
+      "count": 46,
+      "unique": 33
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(0, 0, 0)/bip39",
+      "count": 30,
+      "unique": 23
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(450, 435)/rotate-0/spiral/color-(255, 255, 255)/bip39",
+      "count": 45,
+      "unique": 34
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 35,
+      "unique": 28
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 40,
+      "unique": 29
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 32,
+      "unique": 24
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(450, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 43,
+      "unique": 33
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(0, 0, 0)/sixteen",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(0, 0, 0)/union",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 27
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 255, 255)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 255, 255)/union",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(450, 435)/rotate-90/rows/color-(255, 255, 255)/bip39",
+      "count": 42,
+      "unique": 32
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(0, 0, 0)/sixteen",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(0, 0, 0)/bip39",
+      "count": 29,
+      "unique": 23
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 13
+    },
+    {
+      "label": "(450, 435)/rotate-90/spiral/color-(255, 255, 255)/bip39",
+      "count": 46,
+      "unique": 35
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/union",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 29,
+      "unique": 24
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 10,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 12
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 44,
+      "unique": 33
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 29,
+      "unique": 21
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 10,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 45,
+      "unique": 37
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(0, 0, 0)/sixteen",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(0, 0, 0)/union",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 19
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 255, 255)/union",
+      "count": 15,
+      "unique": 13
+    },
+    {
+      "label": "(450, 435)/rotate-180/rows/color-(255, 255, 255)/bip39",
+      "count": 48,
+      "unique": 37
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(0, 0, 0)/bip39",
+      "count": 26,
+      "unique": 21
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 13
+    },
+    {
+      "label": "(450, 435)/rotate-180/spiral/color-(255, 255, 255)/bip39",
+      "count": 49,
+      "unique": 39
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/union",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 22,
+      "unique": 16
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 7,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/union",
+      "count": 15,
+      "unique": 13
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 50,
+      "unique": 39
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 11,
+      "unique": 9
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 34,
+      "unique": 30
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(450, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 38,
+      "unique": 27
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(0, 0, 0)/sixteen",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(0, 0, 0)/bip39",
+      "count": 29,
+      "unique": 26
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 255, 255)/sixteen",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 12
+    },
+    {
+      "label": "(450, 435)/rotate-270/rows/color-(255, 255, 255)/bip39",
+      "count": 46,
+      "unique": 33
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(0, 0, 0)/sixteen",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(0, 0, 0)/union",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 26
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 255, 255)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 255, 255)/union",
+      "count": 10,
+      "unique": 10
+    },
+    {
+      "label": "(450, 435)/rotate-270/spiral/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 32
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/union",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 26
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 41,
+      "unique": 33
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 24
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 12
+    },
+    {
+      "label": "(450, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 48,
+      "unique": 31
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(0, 0, 0)/sixteen",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(0, 0, 0)/union",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(0, 0, 0)/bip39",
+      "count": 24,
+      "unique": 19
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 9
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 255, 255)/union",
+      "count": 16,
+      "unique": 12
+    },
+    {
+      "label": "(435, 435)/rotate-0/rows/color-(255, 255, 255)/bip39",
+      "count": 50,
+      "unique": 35
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(0, 0, 0)/union",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(0, 0, 0)/bip39",
+      "count": 25,
+      "unique": 20
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 255, 255)/seven",
+      "count": 7,
+      "unique": 5
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 9
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 255, 255)/union",
+      "count": 16,
+      "unique": 14
+    },
+    {
+      "label": "(435, 435)/rotate-0/spiral/color-(255, 255, 255)/bip39",
+      "count": 50,
+      "unique": 38
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 31,
+      "unique": 24
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(63, 72, 204)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 43,
+      "unique": 34
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 11,
+      "unique": 11
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 30,
+      "unique": 24
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(435, 435)/rotate-0/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 42,
+      "unique": 33
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(0, 0, 0)/bip39",
+      "count": 31,
+      "unique": 23
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(63, 72, 204)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 5
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 435)/rotate-90/rows/color-(255, 255, 255)/bip39",
+      "count": 43,
+      "unique": 34
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(0, 0, 0)/union",
+      "count": 8,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(0, 0, 0)/bip39",
+      "count": 30,
+      "unique": 25
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 435)/rotate-90/spiral/color-(255, 255, 255)/bip39",
+      "count": 45,
+      "unique": 32
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/union",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 22,
+      "unique": 19
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 5,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 9
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/union",
+      "count": 16,
+      "unique": 12
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 51,
+      "unique": 35
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 8,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 9,
+      "unique": 7
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 27,
+      "unique": 21
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 12,
+      "unique": 10
+    },
+    {
+      "label": "(435, 435)/rotate-90/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 34
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(0, 0, 0)/sixteen",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 21
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 255, 255)/sixteen",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 255, 255)/union",
+      "count": 14,
+      "unique": 12
+    },
+    {
+      "label": "(435, 435)/rotate-180/rows/color-(255, 255, 255)/bip39",
+      "count": 45,
+      "unique": 36
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(0, 0, 0)/union",
+      "count": 10,
+      "unique": 10
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 24
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 255, 255)/seven",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 255, 255)/union",
+      "count": 11,
+      "unique": 9
+    },
+    {
+      "label": "(435, 435)/rotate-180/spiral/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 34
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/union",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 23,
+      "unique": 17
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(63, 72, 204)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 6,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/union",
+      "count": 17,
+      "unique": 14
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 47,
+      "unique": 36
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 10,
+      "unique": 9
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 27,
+      "unique": 24
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 8,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 10,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-180/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 44,
+      "unique": 30
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(0, 0, 0)/seven",
+      "count": 3,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(0, 0, 0)/sixteen",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(0, 0, 0)/union",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(0, 0, 0)/bip39",
+      "count": 28,
+      "unique": 21
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(63, 72, 204)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 255, 255)/sixteen",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 255, 255)/union",
+      "count": 16,
+      "unique": 14
+    },
+    {
+      "label": "(435, 435)/rotate-270/rows/color-(255, 255, 255)/bip39",
+      "count": 45,
+      "unique": 36
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(0, 0, 0)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(0, 0, 0)/sixteen",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(0, 0, 0)/union",
+      "count": 12,
+      "unique": 11
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 28
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(63, 72, 204)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 242, 0)/bip39",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 255, 255)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 255, 255)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-270/spiral/color-(255, 255, 255)/bip39",
+      "count": 42,
+      "unique": 30
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/seven",
+      "count": 5,
+      "unique": 4
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/sixteen",
+      "count": 6,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/union",
+      "count": 11,
+      "unique": 10
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(0, 0, 0)/bip39",
+      "count": 33,
+      "unique": 25
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(63, 72, 204)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(63, 72, 204)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(63, 72, 204)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/sixteen",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 242, 0)/bip39",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/sixteen",
+      "count": 7,
+      "unique": 6
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/union",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/rows/color-(255, 255, 255)/bip39",
+      "count": 38,
+      "unique": 31
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/seven",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/sixteen",
+      "count": 5,
+      "unique": 5
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/union",
+      "count": 7,
+      "unique": 7
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(0, 0, 0)/bip39",
+      "count": 24,
+      "unique": 22
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(63, 72, 204)/seven",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(63, 72, 204)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(63, 72, 204)/union",
+      "count": 1,
+      "unique": 1
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(63, 72, 204)/bip39",
+      "count": 3,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/seven",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/sixteen",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/union",
+      "count": 0,
+      "unique": 0
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 242, 0)/bip39",
+      "count": 2,
+      "unique": 2
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/seven",
+      "count": 4,
+      "unique": 3
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/sixteen",
+      "count": 9,
+      "unique": 8
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/union",
+      "count": 13,
+      "unique": 11
+    },
+    {
+      "label": "(435, 435)/rotate-270/mirror/spiral/color-(255, 255, 255)/bip39",
+      "count": 46,
+      "unique": 34
+    }
+  ],
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 6340,
+        "decryptions": 76080,
+        "valid_padding": 301,
+        "padding_1": 300,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.531,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "embedded": {
+      "counts": {
+        "candidate_materials": 6340,
+        "decryptions": 76080,
+        "valid_padding": 279,
+        "padding_1": 277,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 0.532,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic": {
+      "counts": {
+        "candidate_materials": 6340,
+        "decryptions": 76080,
+        "valid_padding": 285,
+        "padding_1": 284,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.44,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "limitations": [
+    "Four crop origins, eight orientations, two word layouts; a bounded exploratory family.",
+    "Original-image crops include background pixels.",
+    "Only empty mnemonic passphrase and three named BIP32 paths tested.",
+    "No result is accepted on padding or checksum alone."
+  ]
+}

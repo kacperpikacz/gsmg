@@ -1,0 +1,148 @@
+{
+  "poster_target": [
+    42,
+    59
+  ],
+  "shape_models": 360,
+  "matches": [
+    {
+      "parsed_length": 84,
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "width": 12,
+      "ordinary_origin": 1,
+      "B_weight": -1,
+      "Y_weight": 1,
+      "columns": [
+        -45,
+        34,
+        37,
+        37,
+        -73,
+        30,
+        49,
+        38,
+        32,
+        44,
+        -124,
+        42
+      ],
+      "letters": "HILLFEXMGSGQ"
+    }
+  ],
+  "numeric_rules": 72,
+  "total_matches": [
+    {
+      "n": 84,
+      "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "origin": 1,
+      "blue": -1,
+      "yellow": 1
+    }
+  ],
+  "signed_total_by_unseen_three_colors": {
+    "BBB": -52,
+    "BBY": 109,
+    "BYB": 101,
+    "BYY": 262,
+    "YBB": 89,
+    "YBY": 250,
+    "YYB": 242,
+    "YYY": 403
+  },
+  "conditional_shuffle_after_fixing_HILL": [
+    871841,
+    15380937
+  ],
+  "crib_models": [
+    {
+      "modulus": 26,
+      "origin": 0,
+      "determinants": [
+        -32,
+        -12
+      ],
+      "matching_crib_keys": 4,
+      "invertible_crib_keys": 0,
+      "IFIN_crib_keys": 0
+    },
+    {
+      "modulus": 26,
+      "origin": 1,
+      "determinants": [
+        -42,
+        -14
+      ],
+      "matching_crib_keys": 4,
+      "invertible_crib_keys": 2,
+      "IFIN_crib_keys": 1
+    },
+    {
+      "modulus": 25,
+      "origin": 0,
+      "determinants": [
+        -33,
+        -12
+      ],
+      "matching_crib_keys": 1,
+      "invertible_crib_keys": 1,
+      "IFIN_crib_keys": 1
+    },
+    {
+      "modulus": 25,
+      "origin": 1,
+      "determinants": [
+        -43,
+        -14
+      ],
+      "matching_crib_keys": 1,
+      "invertible_crib_keys": 1,
+      "IFIN_crib_keys": 1
+    }
+  ],
+  "published_Hill_output_start": "IFINDONVFRVODTFMDRYQWBLXSFNPTCXLCLZDTTYCYK",
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 1090,
+      "decryptions": 13080,
+      "valid_padding": 72,
+      "padding_1": 71,
+      "padding_2": 1
+    },
+    "elapsed_seconds": 0.162,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ]
+}

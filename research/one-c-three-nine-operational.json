@@ -1,0 +1,126 @@
+{
+  "status": "unsolved",
+  "image_sum_lists": {
+    "rows": [
+      6,
+      10,
+      8,
+      7,
+      6,
+      6,
+      5,
+      4,
+      9,
+      9,
+      7,
+      8,
+      7,
+      9
+    ],
+    "columns": [
+      8,
+      10,
+      8,
+      10,
+      8,
+      7,
+      3,
+      6,
+      7,
+      5,
+      9,
+      6,
+      6,
+      8
+    ]
+  },
+  "interpretation": "1C hex = 28; 3;9 selects positions or inclusive range in the 28-entry sum list",
+  "materials": 6111,
+  "tests": {
+    "primary": {
+      "counts": {
+        "candidate_materials": 6111,
+        "decryptions": 73332,
+        "valid_padding": 264,
+        "padding_1": 263,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.492,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "secondary": {
+      "counts": {
+        "candidate_materials": 6111,
+        "decryptions": 73332,
+        "valid_padding": 316,
+        "padding_1": 316
+      },
+      "elapsed_seconds": 0.525,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic": {
+      "counts": {
+        "candidate_materials": 6111,
+        "decryptions": 73332,
+        "valid_padding": 316,
+        "padding_1": 315,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.409,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "matches": [],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "reviews": []
+}

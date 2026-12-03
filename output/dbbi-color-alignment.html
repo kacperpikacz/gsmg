@@ -1,0 +1,84 @@
+<div id="dbbi-color-alignment">
+<style>
+#dbbi-color-alignment {display:grid;gap:.75rem}
+#dbbi-color-alignment .alignment {display:grid;grid-template-columns:7.5em repeat(8,minmax(0,1fr));gap:2px;text-align:center;align-items:center;max-width:42rem}
+#dbbi-color-alignment .alignment + .alignment {margin-top:.5rem}
+#dbbi-color-alignment .row-label {text-align:left}
+#dbbi-color-alignment .cell {background:var(--muted);text-align:center;border-radius:3px;padding:.12em 0}
+#dbbi-color-alignment .blue {background:color-mix(in srgb,var(--blue) 28%,var(--background))}
+#dbbi-color-alignment .yellow {background:color-mix(in srgb,var(--yellow) 46%,var(--background))}
+#dbbi-color-alignment .removed {text-decoration:line-through;outline:1px dashed currentColor;outline-offset:-1px}
+#dbbi-color-alignment .tokens {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+#dbbi-color-alignment .token {display:grid;gap:1px;text-align:center}
+@media(max-width:480px){#dbbi-color-alignment .alignment {grid-template-columns:6.15em repeat(8,minmax(0,1fr))}#dbbi-color-alignment .tokens {grid-template-columns:repeat(7,minmax(0,1fr))}}
+</style>
+<h3>From the image colors to 84 DBBI letters</h3>
+<div class="viz-row"><span>20 colors already match</span><span>·</span><span>Proposed correction at marker 21</span></div>
+<div data-alignment aria-label="Original markers and proposed correction, aligned by image marker number"></div>
+<div class="viz-row"><span class="cell blue"> 16 blue </span><span class="cell yellow"> 7 yellow </span><span>Architect’s split · 23 prime positions</span></div>
+<h3>How the 91 digits fit</h3>
+<div class="viz-row"><span>84 letter slots</span><span>+</span><span class="cell yellow"> 7 extra digits from the seven <code>25</code> pairs </span><span>= 91 source digits</span></div>
+<div class="viz-row text-small"><span>Letter position above · source digit or pair below</span><span class="cell blue"> B = 2 </span><span class="cell yellow"> Y = 25 </span></div>
+<div class="tokens" aria-label="All 84 DBBI letter positions and their source digits"></div>
+<div data-offsets class="text-small"></div>
+<script>
+(()=>{
+ const root=document.getElementById('dbbi-color-alignment');
+ const original='BBBBYBBBYYBBBBYBBYYBYYBY';
+ const corrected=[...original].map((c,i)=>i===20?'×':i>20?(c==='B'?'Y':'B'):c);
+ const digits='4229262833257298125259825775752522758852886212648256634226333726255775325439262667972555125';
+ const primes=new Set([2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83]);
+ const make=(tag,text,style)=>{
+   const node=document.createElement(tag);
+   node.textContent=text;
+   node.className=style;
+   return node;
+ };
+ const tint=c=>c==='B'?'blue':c==='Y'?'yellow':'';
+ const alignment=root.querySelector('[data-alignment]');
+ for(let start=0;start<24;start+=8){
+   const pack=document.createElement('div');
+   pack.className='alignment';
+   const numbers=Array.from({length:8},(_,i)=>start+i+1);
+   pack.append(make('span','Image marker','row-label text-small'),...numbers.map(n=>make('span',n,'text-small')));
+   for(const [label,colors] of [['Original',original],['Corrected',corrected]]){
+     pack.append(make('span',label,'row-label text-small'));
+     for(const n of numbers){
+       const c=colors[n-1];
+       const cell=make('span',c,'cell '+tint(c)+(n===21&&label==='Original'?' removed':''));
+       if(c==='×') cell.setAttribute('aria-label','Marker 21 omitted');
+       pack.append(cell);
+     }
+   }
+   pack.append(make('span','DBBI prime slot','row-label text-small'));
+   const primeSlots=[...primes];
+   for(const n of numbers){
+     const position=n===21?'—':primeSlots[n-(n>21?2:1)];
+     pack.append(make('span',position,'text-small'));
+   }
+   alignment.append(pack);
+ }
+ const tokens=root.querySelector('.tokens');
+ const colors=corrected.filter(c=>c!=='×');
+ const offsets=[];
+ let offset=0, rank=0, reading='';
+ for(let position=1;position<=84;position++){
+   const color=primes.has(position)?colors[rank++]:'';
+   const width=color==='Y'?2:1;
+   const value=digits.slice(offset,offset+width);
+   if(color==='Y') offsets.push(offset+1);
+   if(color && value!==(color==='Y'?'25':'2')) throw Error('DBBI marker mismatch');
+   const group=make('div','','token');
+   const letter=String.fromCharCode(64+Number(value));
+   reading+=letter;
+   const cell=make('code',value,'cell '+tint(color));
+   cell.setAttribute('data-tooltip',`Letter ${position} is ${letter} · DBBI digit${width===2?'s':''} ${offset+1}${width===2?'–'+(offset+2):''}`);
+   group.append(make('span',position,'text-small'),cell);
+   tokens.append(group);
+   offset+=width;
+ }
+ if(offset!==digits.length || rank!==23 || offsets.length!==7 || reading!=='DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE') throw Error('Unexpected DBBI parse');
+ root.querySelector('[data-offsets]').textContent='The seven 25 pairs start at source digits '+offsets.join(', ')+'.';
+})();
+</script>
+</div>

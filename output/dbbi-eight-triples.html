@@ -1,0 +1,110 @@
+<div id="dbbi-eight-triples">
+  <style>
+    #dbbi-eight-triples {
+      display: grid;
+      gap: calc(var(--font-size-base) * .65);
+    }
+    #dbbi-eight-triples table {
+      width: 100%;
+      table-layout: fixed;
+      border-spacing: calc(var(--font-size-base) * .12);
+    }
+    #dbbi-eight-triples .triple-matrix td,
+    #dbbi-eight-triples .triple-matrix th {
+      padding: 0;
+      height: calc(var(--font-size-base) * 1.9);
+      font-weight: 400;
+      text-align: center;
+    }
+    #dbbi-eight-triples td:not(.triple-prime) {
+      background: var(--muted);
+      color: var(--muted-foreground);
+    }
+    #dbbi-eight-triples .triple-prime {
+      background: color-mix(in srgb, var(--viz-series-1, var(--blue)) 28%, var(--background));
+      color: var(--foreground);
+    }
+    #dbbi-eight-triples .triple-split {
+      background: color-mix(in srgb, var(--viz-series-2, var(--purple)) 28%, var(--background));
+    }
+    #dbbi-eight-triples .triple-label { width: calc(var(--font-size-base) * 1.65); }
+    #dbbi-eight-triples .triple-divider { border-inline-start: 2px dashed var(--foreground); }
+    #dbbi-eight-triples .triple-summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+      column-gap: calc(var(--font-size-base) * .8);
+      row-gap: calc(var(--font-size-base) * .38);
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+    #dbbi-eight-triples .triple-summary li {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: .25em .4em;
+      padding-block: .25em;
+      border-block-end: 1px solid var(--border);
+    }
+    #dbbi-eight-triples .triple-summary .text-small { grid-column: 1 / -1; }
+  </style>
+
+  <h3>Prime positions in the 7 × 13 DBBI grid</h3>
+  <table class="triple-matrix tabular-nums text-small" aria-label="All 91 DBBI positions. Highlighted positions are prime. A dashed divider splits the first row after position 5.">
+    <tbody id="dbbi-triple-grid"></tbody>
+  </table>
+  <h3>Eight groups of three</h3>
+  <ol class="triple-summary tabular-nums" id="dbbi-triple-summary" aria-label="Each triple with its zero-based letter values and total"></ol>
+
+  <script>
+    (() => {
+      const root = document.getElementById('dbbi-eight-triples');
+      const rows = ['dbbibfbhccbeg', 'bihabebeihbeg', 'gegebebbgehhe',
+        'bhhfbabfdhbef', 'fcdbbfcccgbfb', 'eeggecbedcibf', 'bffgigbeeeabe'];
+      const groups = [[2, 3, 5], [7, 11, 13], [17, 19, 23], [29, 31, 37],
+        [41, 43, 47], [53, 59, 61], [67, 71, 73], [79, 83, 89]];
+      const primeSet = new Set(groups.flat());
+      const grid = root.querySelector('#dbbi-triple-grid');
+      const summary = root.querySelector('#dbbi-triple-summary');
+      const raw = rows.join('');
+
+      rows.forEach((row, rowIndex) => {
+        const tr = document.createElement('tr');
+        const heading = document.createElement('th');
+        heading.className = 'triple-label';
+        heading.scope = 'row';
+        heading.textContent = 'R' + (rowIndex + 1);
+        tr.append(heading);
+        Array.from(row).forEach((letter, column) => {
+          const position = rowIndex * 13 + column + 1;
+          const td = document.createElement('td');
+          td.textContent = position;
+          if (primeSet.has(position)) {
+            td.classList.add('triple-prime');
+            if (groups[1].includes(position)) td.classList.add('triple-split');
+            td.setAttribute('aria-label', 'Prime position ' + position + ', letter ' + letter);
+          }
+          if (position === 6) td.classList.add('triple-divider');
+          tr.append(td);
+        });
+        grid.append(tr);
+      });
+
+      groups.forEach((positions, index) => {
+        const values = positions.map(position => raw.charCodeAt(position - 1) - 97);
+        const row = document.createElement('li');
+        const label = document.createElement('span');
+        label.textContent = positions.join(' · ');
+        const total = document.createElement('span');
+        total.textContent = 'Σ ' + values.reduce((a, b) => a + b, 0);
+        const details = document.createElement('span');
+        details.className = 'text-small text-muted';
+        details.textContent = 'R' + (index < 2 ? 1 : index) + '  ·  ' +
+          positions.map(position => raw[position - 1]).join(' ') + '  →  ' +
+          values.join(' + ');
+        row.append(label, total, details);
+        summary.append(row);
+      });
+    })();
+  </script>
+</div>

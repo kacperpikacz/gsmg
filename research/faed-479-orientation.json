@@ -1,0 +1,117 @@
+{
+  "intervals": {
+    "False/carrier/reverse-digits-False": {
+      "byte_length": 199,
+      "low_prefix": "5a9c",
+      "high_prefix": "5ac2",
+      "all_second_bytes_non_ascii": true
+    },
+    "False/carrier/reverse-digits-True": {
+      "byte_length": 199,
+      "low_prefix": "3acf",
+      "high_prefix": "3acf",
+      "all_second_bytes_non_ascii": true
+    },
+    "False/extra/reverse-digits-False": {
+      "byte_length": 38,
+      "low_prefix": "2540",
+      "high_prefix": "2d31",
+      "all_second_bytes_non_ascii": false
+    },
+    "False/extra/reverse-digits-True": {
+      "byte_length": 38,
+      "low_prefix": "099a",
+      "high_prefix": "4236",
+      "all_second_bytes_non_ascii": false
+    },
+    "True/carrier/reverse-digits-False": {
+      "byte_length": 199,
+      "low_prefix": "3ac8",
+      "high_prefix": "3af2",
+      "all_second_bytes_non_ascii": true
+    },
+    "True/carrier/reverse-digits-True": {
+      "byte_length": 199,
+      "low_prefix": "5ab8",
+      "high_prefix": "5ab8",
+      "all_second_bytes_non_ascii": true
+    },
+    "True/extra/reverse-digits-False": {
+      "byte_length": 38,
+      "low_prefix": "459a",
+      "high_prefix": "4e76",
+      "all_second_bytes_non_ascii": false
+    },
+    "True/extra/reverse-digits-True": {
+      "byte_length": 38,
+      "low_prefix": "1552",
+      "high_prefix": "25fc",
+      "all_second_bytes_non_ascii": false
+    }
+  },
+  "unequal_pairs_forward": 83,
+  "decimal_91_leading_byte_bounds": [
+    7,
+    78
+  ],
+  "paired_swap_control": {
+    "observed": [
+      244,
+      21
+    ],
+    "trials": 10000,
+    "as_extreme": [
+      1700,
+      5821
+    ]
+  },
+  "verified_decimal_fields": [
+    "lastwordsbeforearchichoice",
+    "thispassword"
+  ],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 14308,
+      "decryptions": 171696,
+      "valid_padding": 696,
+      "padding_1": 692,
+      "padding_2": 4
+    },
+    "elapsed_seconds": 2.152,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": []
+}

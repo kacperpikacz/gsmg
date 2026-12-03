@@ -1,0 +1,47 @@
+{
+  "source_hashes": {
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "between_blocks": {
+    "convention": "a=0,...,i=8",
+    "DBBI_sum": 331,
+    "DBBI_length": 91,
+    "FAED_length": 570,
+    "identity": "2 * sum(DBBI_A0) = len(DBBI) + len(FAED) + 1 = 662",
+    "equivalent": "sum(DBBI_A0) is the one-based middle position of the 661 raw symbols concatenated without their delimiter",
+    "alphabet_permutation_reference": {
+      "assignments": 362880,
+      "assignments_satisfying_identity": 2220,
+      "fraction": 0.006117724867724867
+    },
+    "iid_uniform9_sum_reference": {
+      "probability_sum331": 0.006618479995170248
+    },
+    "limitations": [
+      "Identity was noticed after inspecting lengths and sums; neither reference fraction is a discovery p-value.",
+      "Reordering either block cannot break this identity: it uses no ordering information.",
+      "Concatenation omits the real 104-bit matrixsumlist delimiter; the combined midpoint is a hypothetical construction.",
+      "Depends on the zero-based alphabet; nearby solved decimal fields use one-based letters and o=0.",
+      "No encoding mechanism or extracted message follows from the equality."
+    ]
+  },
+  "within_FAED": {
+    "first_half_sum_A0": 1201,
+    "second_half_sum_A0": 1308,
+    "difference": 107,
+    "count_g": 107,
+    "identity": "sum(second_half) - sum(first_half) = count(g) = 107",
+    "shift_invariance": "Half-sum difference unchanged by switching A0 to A1 because both halves have285 symbols.",
+    "shuffle_trials": 19999,
+    "exact_signed_difference_count": 52,
+    "absolute_difference_at_least_107_count": 1648,
+    "absolute_difference_at_least_107_empirical_p": 0.08245,
+    "absolute_difference_matches_any_symbol_count_count": 1367,
+    "limitations": [
+      "Selected after inspection, not a preregistered statistic.",
+      "Matching the observed positive difference exactly is a different event from an unusually large imbalance.",
+      "The magnitude test is the appropriate check for whether the half imbalance itself is exceptional."
+    ]
+  }
+}

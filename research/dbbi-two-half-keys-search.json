@@ -1,0 +1,270 @@
+{
+  "status": "no-verified-solution",
+  "hypothesis": "Fixed42|7|42 two-alphabet fractionation tests over complete FAED.",
+  "definitions": [
+    {
+      "selection": "all",
+      "left": "dbifhaegc",
+      "right": "hcbegifda",
+      "right_orientation": "right"
+    },
+    {
+      "selection": "all",
+      "left": "dbifhaegc",
+      "right": "ebaficdgh",
+      "right_orientation": "right180"
+    },
+    {
+      "selection": "prime",
+      "left": "bgeiacdfh",
+      "right": "cebhfadgi",
+      "right_orientation": "right"
+    },
+    {
+      "selection": "prime",
+      "left": "bgeiacdfh",
+      "right": "baefdcghi",
+      "right_orientation": "right180"
+    },
+    {
+      "selection": "nonprime",
+      "left": "difhaegcb",
+      "right": "hbgiedfca",
+      "right_orientation": "right"
+    },
+    {
+      "selection": "nonprime",
+      "left": "difhaegcb",
+      "right": "ebicfghad",
+      "right_orientation": "right180"
+    }
+  ],
+  "distinct_alphabet_pairs": 21,
+  "counts": {
+    "fractionations": 23940
+  },
+  "distinct_streams": 23890,
+  "distinct_password_materials": 334460,
+  "byte_reviews": [],
+  "top_ranked": [
+    {
+      "label": "all/right/left-self-control/decryptTrue/period149/base9-pairs/swap-False/offset-32",
+      "rank": -5.563977603518651,
+      "quadgram_score": -5.563977603518651,
+      "printable_fraction": 1.0,
+      "hex": "556535694b3759333c285c6843614220205b5b5853705c555e314344672a39405d6a32654f353e56496e534e26334637254b39582c4f3d544c66655f6861666a445a4c3f605d2955564c5f4f463d644c2e2a21693238636f3f3a483826235b7041362544382464434e384d4538396966652d4b346e4c63486b5d35485a3e61214f284841573d6a265f3d243f5f362a2b65272a57346e646b49204e66303f3d465e5a3b2b6c385f2b5f2b2b2f5d6c3c695b3a64202c6731462058405355375529662220354f4b59373a36226047664b4a67565d324936515b6752255b5f40246d6b6c66693b215a2b2b43386e2b6e4537433d283044233e4663546d656e54703256302a4a4f55534c534a3b534868455f2a61433e60595e66434d2a3d70",
+      "preview": "Ue5iK7Y3<(\\hCaB  [[XSp\\U^1CDg*9@]j2eO5>VInSN&3F7%K9X,O=TLfe_hafjDZL?`])UVL_OF=dL.*!i28co?:H8&#[pA6%D8$dCN8ME89ife-K4nLcHk]5HZ>a!O(HAW=j&_=$?_6*+e'*W4ndkI Nf0?=F^Z;+l8_+_++/]l<i[:d ,g1F X@SU7U)f\" 5OKY7"
+    },
+    {
+      "label": "nonprime/right/left-to-right/decryptTrue/period165/base9-pairs/swap-False/offset-32",
+      "rank": -5.578108368940353,
+      "quadgram_score": -5.578108368940353,
+      "printable_fraction": 1.0,
+      "hex": "58476a2a264e3d442f5f2322574752416e4e21236b603a563d2f2f54563053222731273f48495c393963485f706a2427414e4e502f6b63453b6f6c41226c69594e236a622b264f2e543b5b54482c61432031296a5b2f6e4e5640633e405b5d373968593c40694d552c3747704d6d34434e3f6f3b4c4f225b34604752452c372b302531375a6c39645b30534b3b69693c4a21415161582e6a304f6061426164672732493a552e65506935324c612164374a4c4a6d3e27402168506c2b404b53235827382621284c395b6e6f276952485a3c5e2a5a3d414b2e5d68544e2a54552c6e54214e265442483043422c5362263226462453465729214d23382e27413d21343939594e632351565c6a5c553f41462e2d6a643a5345496c604c4e57",
+      "preview": "XGj*&N=D/_#\"WGRAnN!#k`:V=//TV0S\"'1'?HI\\99cH_pj$'ANNP/kcE;olA\"liYN#jb+&O.T;[TH,aC 1)j[/nNV@c>@[]79hY<@iMU,7GpMm4CN?o;LO\"[4`GRE,7+0%17Zl9d[0SK;ii<J!AQaX.j0O`aBadg'2I:U.ePi52La!d7JLJm>'@!hPl+@KS#X'8&!(L9"
+    },
+    {
+      "label": "nonprime/right/right-self-control/decryptTrue/period181/base9-pairs/swap-True/offset-32",
+      "rank": -5.581471075002141,
+      "quadgram_score": -5.581471075002141,
+      "printable_fraction": 1.0,
+      "hex": "614d6c3621533e70502946695020416657264e3b2536682b482828275623274539595352324736215462525b4f6b3b386038386a5152316047604d5d454f5c2c266d482c5b534a5827485b4e4d2c5b3741635620534d3e544852323d53245c5e69352449556335433e4e46213e2d675667406f55476a675825666867376a6c292b324b694e476f6954694e605d61225a252a6d523f5f58445538313e6b4365495541662d3b5d2d5b2b295c532a555e445342405e424937332b2a30332a3c345e306235596b302f64503e54395126495e5c2739545353574f2434605e335a533c54484653483a643d552139324644366c662c673b5e26296f5f56655333344c5e514b4b482c426f4863675f242158505d663e695770655970606c526335",
+      "preview": "aMl6!S>pP)FiP AfW&N;%6h+H(('V#'E9YSR2G6!TbR[Ok;8`88jQR1`G`M]EO\\,&mH,[SJX'H[NM,[7AcV SM>THR2=S$\\^i5$IUc5C>NF!>-gVg@oUGjgX%fhg7jl)+2KiNGoiTiN`]a\"Z%*mR?_XDU81>kCeIUAf-;]-[+)\\S*U^DSB@^BI73+*03*<4^0b5Yk0/d"
+    },
+    {
+      "label": "nonprime/right/left-to-right/decryptFalse/period13/base9-pairs/swap-True/offset-32",
+      "rank": -5.58520711610069,
+      "quadgram_score": -5.58520711610069,
+      "printable_fraction": 1.0,
+      "hex": "694427415d374024582a646950654d465d544c252a354d3c6b302a486a492f6e3a276e2b4f56494e33473b6b59243d385032655f3a566e215a282c553c3c3670274a322c5f6062443e3e675c42572e58262f286c604456412a5e2b5c36233f373e2c414d2c3f526b50342865526265643032483e3052252855603868615620282c645a5f455d2b5264596e3b2a552d2a483d4e2c666c2b5b505d4a3e396065452a2d39634161646d3e3748342557556a2426445f624b493460545d2d45315640546469206a5a66302a21225e53375c67506352462f6c5f355e58646b32685d6f23516547456440223d305e492e3054376220443d5e3e333765522637236d3f2f2853576c225e706f4443572444595f46395c5244363b33604c6f612b4c",
+      "preview": "iD'A]7@$X*diPeMF]TL%*5M<k0*HjI/n:'n+OVIN3G;kY$=8P2e_:Vn!Z(,U<<6p'J2,_`bD>>g\\BW.X&/(l`DVA*^+\\6#?7>,AM,?RkP4(eRbed02H>0R%(U`8haV (,dZ_E]+RdYn;*U-*H=N,fl+[P]J>9`eE*-9cAadm>7H4%WUj$&D_bKI4`T]-E1V@Tdi jZf0"
+    },
+    {
+      "label": "prime/right180/left-to-right/decryptTrue/period509/base9-pairs/swap-False/offset-32",
+      "rank": -5.590346658970987,
+      "quadgram_score": -5.590346658970987,
+      "printable_fraction": 1.0,
+      "hex": "62522f6025224c4c605938205a3d2a706e462b43506042594c575a47596923202e362c40344b63492236356b4f4c5322702249545650336f4a5d505d48355e322c542f3b582b2a64464c6a2b3d4d6a35454d6140224031472837392521452635476125464a2746254064213e392561436c45283359624f3558544e6c347022574a26612e666f554925402625634b245d674b2e272e6553264737606a2d5f365225276239365346474d59685322404f22226d213b253551535b2a6f2f53524b542d432f3f3d51392f4549442e334a396831222e612c2846502f6022226d333f424d3f3f624e64652c4954496a476939602b252f6a5329302f512531614e482d63666c342a414052402a4e404e33245b23466664457047273621656c3c22",
+      "preview": "bR/`%\"LL`Y8 Z=*pnF+CP`BYLWZGYi# .6,@4KcI\"65kOLS\"p\"ITVP3oJ]P]H5^2,T/;X+*dFLj+=Mj5EMa@\"@1G(79%!E&5Ga%FJ'F%@d!>9%aClE(3YbO5XTNl4p\"WJ&a.foUI%@&%cK$]gK.'.eS&G7`j-_6R%'b96SFGMYhS\"@O\"\"m!;%5QS[*o/SRKT-C/?=Q9/"
+    },
+    {
+      "label": "prime/right/right-to-left/decryptTrue/period409/base9-pairs/swap-False/offset-32",
+      "rank": -5.594982122716424,
+      "quadgram_score": -5.594982122716424,
+      "printable_fraction": 1.0,
+      "hex": "3a232b3c4f4f56584e225c47516f5d262461672d39634a2244533f4f283f4d5d4f3e3d6f275e535543622322395e5c4f33614f4563275426296e233330273854435c3154684f2e344f4c6a4337423a6f5b663a273b35563b446f5c3b2c30446f3d203b4d314661676b282c394867682d653046663422396f6a5752416f6e4f3c2931705f38245c555f6d444353465924215e3b4455262d5e3b2751225d4e40394d56682d522a5f61646a632d67256d3b4f705d544f6f502d323024585a27562f4b2f44423954485e4b55593d5323316e5d30256a414530483430523f5b6268333b682849393253275448656527653f41396643234b6835465b3f6e21373f69692459556f4b392b613030666f3a702d272827616728255423366357632a",
+      "preview": ":#+<OOVXN\"\\GQo]&$ag-9cJ\"DS?O(?M]O>=o'^SUCb#\"9^\\O3aOEc'T&)n#30'8TC\\1ThO.4OLjC7B:o[f:';5V;Do\\;,0Do= ;M1Fagk(,9Hgh-e0Ff4\"9ojWRAonO<)1p_8$\\U_mDCSFY$!^;DU&-^;'Q\"]N@9MVh-R*_adjc-g%m;Op]TOoP-20$XZ'V/K/DB9TH^"
+    },
+    {
+      "label": "nonprime/right/right-to-left/decryptTrue/period44/base9-pairs/swap-True/offset-32",
+      "rank": -5.596222261586904,
+      "quadgram_score": -5.596222261586904,
+      "printable_fraction": 1.0,
+      "hex": "69572029312c6344306e4a67302a4970552c2c612a5a345f602c6b5b2c225a2f514363523843642a50513a4a63334635286763572e4e5b375f442e592f4f2834602c554026315e2a4b3a5a24676d504b5e63316d4a482e2f376a2354352f3b22694c704b4a574b224745204d2f546a3f6c2668683b53683c43352c6135532c30655d5b35613a4d4e3266526630415d335e424630624042265e58604421626c6f454054406f425159682d303a4b706d2d3d44433a65415b313a2c4a2b2c69433e2c50472f543e3329343e3b5e6c5e475b27605b66305345325e3138265f3f4c474451424f562c535a3e684b635f5163635f4a31284628226650614b57494e674b3049546f283d67696b6f5f394d6923483e2e67466557523e673b42676c",
+      "preview": "iW )1,cD0nJg0*IpU,,a*Z4_`,k[,\"Z/QCcR8Cd*PQ:Jc3F5(gcW.N[7_D.Y/O(4`,U@&1^*K:Z$gmPK^c1mJH./7j#T5/;\"iLpKJWK\"GE M/Tj?l&hh;Sh<C5,a5S,0e][5a:MN2fRf0A]3^BF0b@B&^X`D!bloE@T@oBQYh-0:Kpm-=DC:eA[1:,J+,iC>,PG/T>3)"
+    },
+    {
+      "label": "nonprime/right180/right-self-control/decryptTrue/period327/base9-pairs/swap-False/offset-32",
+      "rank": -5.604209285806239,
+      "quadgram_score": -5.604209285806239,
+      "printable_fraction": 1.0,
+      "hex": "3440453b5d5631695f5c552e3b402b243c59545764275534456227323420394659305661612a424d5d6f64383d455756215d325e2765683c69243d3c463d3f68545731445b56495b4d705b35406858642e4b4f6139406c322d3d4e5d6a2e6940593832542a455d5626584a613a56535e206a694758536140375e3042654354624c313759676036593540703223482b3f3c483248543f574c394166586a3b6f41596958352c29415d654b46483534346151352959316b5b3f6e672f2c525a4b2f254a5b252565262c3722323046422d39575f2a5f634344474a322149253e614148666a266526253b68352350692660616738246a4a636b655244613d23372b303c6f6c60654c6465333738326e225f576c3b675e5a2a3c5a3a4c3f6554",
+      "preview": "4@E;]V1i_\\U.;@+$<YTWd'U4Eb'24 9FY0Vaa*BM]od8=EWV!]2^'eh<i$=<F=?hTW1D[VI[Mp[5@hXd.KOa9@l2-=N]j.i@Y82T*E]V&XJa:VS^ jiGXSa@7^0BeCTbL17Yg`6Y5@p2#H+?<H2HT?WL9AfXj;oAYiX5,)A]eKFH544aQ5)Y1k[?ng/,RZK/%J[%%e&,"
+    },
+    {
+      "label": "nonprime/right/left-to-right/decryptTrue/period360/base9-pairs/swap-False/offset-32",
+      "rank": -5.605356913863479,
+      "quadgram_score": -5.605356913863479,
+      "printable_fraction": 1.0,
+      "hex": "5b486a5753264944572b35225c3f3269454e21353e5d235b6a2f5754295d274d272c2748476d5d2753636c586c6a5153695339285d3f5e6e406f3f6f25434a622123442c6127325f4e3b5b4e3e5e5b4337315f3e21436a536d473a38524d6d48276121543b494e21432b4f475533293a2a3740312e586c4c642831654c414e603d445826696924394e4c6a4e60404f6f6f403849396f506d214c575634655e6b26492b3a2c3627385e29573653474c27215f255e2754364c54614242534b324362692d65626a424256573b21383021352d415326385426696c5c6b4162542c54323849284e40652b366027274828232f6a695a31512c54614d56294b27263f3d2d3037206a63204f3b5963566621562a4b2d6a6d496246496a51316157",
+      "preview": "[HjWS&IDW+5\"\\?2iEN!5>]#[j/WT)]'M','HGm]'SclXljQSiS9(]?^n@o?o%CJb!#D,a'2_N;[N>^[C71_>!CjSmG:8RMmH'a!T;IN!C+OGU3):*7@1.XlLd(1eLAN`=DX&ii$9NLjN`@Ooo@8I9oPm!LWV4e^k&I+:,6'8^)W6SGL'!_%^'T6LTaBBSK2Cbi-ebjBB"
+    },
+    {
+      "label": "nonprime/right180/left-to-right/decryptTrue/period56/base9-pairs/swap-True/offset-32",
+      "rank": -5.605776218524047,
+      "quadgram_score": -5.605776218524047,
+      "printable_fraction": 1.0,
+      "hex": "3f346570473065252a3c39624c4f206a2e682c35374c3528612a2d44652e5b4a3b522f3a6b59404e676f626768406747525a4352233a3f53483b4133603c385b67325569382e4b6c416124294a6d5d2c305365474e2431566b385c47303c233668383a5d673b4a255634653542542255515e3a245e674a4744326f432c4c546c4b68643c394261253a302663236d5559304f55642d37222b4f4a304646355749454b6a632f5f555e383f446062495c2e22373061304032373f616d473563472c304435386844302b532d386a5e6f5a446247255630617043562d6b6b5b54546c4c6f242a6a5a2265655e264126563328692970586e69366b30246e3d273f70404565412f2c4e44605c4f516b305c6b27413655592e33252d2d2b604f2f",
+      "preview": "?4epG0e%*<9bLO j.h,57L5(a*-De.[J;R/:kY@Ngobgh@gGRZCR#:?SH;A3`<8[g2Ui8.KlAa$)Jm],0SeGN$1Vk8\\G0<#6h8:]g;J%V4e5BT\"UQ^:$^gJGD2oC,LTlKhd<9Ba%:0&c#mUY0OUd-7\"+OJ0FF5WIEKjc/_U^8?D`bI\\.\"70a0@27?amG5cG,0D58hD0+"
+    },
+    {
+      "label": "nonprime/right/left-to-right/decryptTrue/period366/base9-pairs/swap-False/offset-32",
+      "rank": -5.605851632022194,
+      "quadgram_score": -5.605851632022194,
+      "printable_fraction": 1.0,
+      "hex": "586b3b30382146445756243260484f3c4a262723436035586d2f5d275f5d3825332c54434368604e21636c616b6a5039422721286543673c6d42434a4d3f412c3851402c5f4e205b4e3b5b2743312e6b205a5b6c537044394470505434256a3f5456394e3d40334e476434473a332e2830373d632e64434c5f3a59606c3c38573b6a61214b693a4e4e6c404e666d254a4b495468543c3a3d2648655b4d5c314839442b282c2838212d5f2f3a273f6b27275b255a3343624b6f4e42256b314a5e6563466e6e615d4026215c2135313c38332653264a705c6c695953595352386d3538495d61286533336c28282a40412c63515a39613264616e26384c40595722344931204f6a5963565c4e56663c59464946636d49683631616039603f",
+      "preview": "Xk;08!FDWV$2`HO<J&'#C`5Xm/]'_]8%3,TCCh`N!clakjP9B'!(eCg<mBCJM?A,8Q@,_N [N;['C1.k Z[lSpD9DpPT4%j?TV9N=@3NGd4G:3.(07=c.dCL_:Y`l<8W;ja!Ki:NNl@Nfm%JKIThT<:=&He[M\\1H9D+(,(8!-_/:'?k''[%Z3CbKoNB%k1J^ecFnna]@"
+    },
+    {
+      "label": "prime/right/left-to-right/decryptTrue/period95/base9-pairs/swap-True/offset-32",
+      "rank": -5.605960388128094,
+      "quadgram_score": -5.605960388128094,
+      "printable_fraction": 1.0,
+      "hex": "265f3f4a214f5a6a3a28562d3a542d5e3e516056273840233f383163534a2248634b2252645a386063445267643d42602968304b3047312e275d49604d353b645c462b556c4025545d64553c245d4a5b46475e39405953382e4d39316f2d4a586834403f295232423c45613621493d424a3d61636524692164583a51222639293b29302e5037535921616f4e506026202d3e5144595542315b702353586b466f6e5b4c22214f2f55474f4f4f6e535855212146203d5a36294143416a6821652c6c2460385140446b6161614e613e664c546b2e612e242b4e3d3b605735673b4c4e2225426d476c704b39402e244c356f64636d68642b32374e35223159622f264969293441366163343d373d3b2d3e48315c385f2a565220643629642e",
+      "preview": "&_?J!OZj:(V-:T-^>Q`V'8@#?81cSJ\"HcK\"RdZ8`cDRgd=B`)h0K0G1.']I`M5;d\\F+Ul@%T]dU<$]J[FG^9@YS8.M91o-JXh4@?)R2B<Ea6!I=BJ=ace$i!dX:Q\"&9);)0.P7SY!aoNP`& ->QDYUB1[p#SXkFon[L\"!O/UGOOOnSXU!!F =Z6)ACAjh!e,l$`8Q@Dk"
+    },
+    {
+      "label": "nonprime/right180/right-to-left/decryptTrue/period266/base9-pairs/swap-False/offset-32",
+      "rank": -5.606314203436503,
+      "quadgram_score": -5.606314203436503,
+      "printable_fraction": 1.0,
+      "hex": "4b396d3346656d525c5f47545c3642372c266525292a285f52572b216634263f2669215a32523821464f36243243642131602628583041355559395e6f5d5b4f60233e3d24616c63656b4865366920364269445d45366d22405a23603f3f705a224b21216b6d22212d2751362565202358423e3c2466325a5f253c583637212f50705f263753633340374333663836654e28385137694c26394e3e2f5a40355a37225e3a285337334659632e3b3d41644367423c3c282e693a4e533c65415c57653e593557202a252e4c542d632124682c5d37705a4670224025365f6b5e26624b26654661285665485e5b605e68566a2e412a413e2c3763337046465721254f3761656060262c5a5c2d3c5f516b5e46544c642d2c3a4d533c3f533f6f",
+      "preview": "K9m3FemR\\_GT\\6B7,&e%)*(_RW+!f4&?&i!Z2R8!FO6$2Cd!1`&(X0A5UY9^o][O`#>=$alcekHe6i 6BiD]E6m\"@Z#`??pZ\"K!!km\"!-'Q6%e #XB><$f2Z_%<X67!/Pp_&7Sc3@7C3f86eN(8Q7iL&9N>/Z@5Z7\"^:(S73FYc.;=AdCgB<<(.i:NS<eA\\We>Y5W *%"
+    },
+    {
+      "label": "prime/right180/left-to-right/decryptTrue/period455/base9-pairs/swap-False/offset-32",
+      "rank": -5.606782587511444,
+      "quadgram_score": -5.606782587511444,
+      "printable_fraction": 1.0,
+      "hex": "624f286925234a28606154485740217066492e383557416a275757235b57252122364640504a5f2b224e346d3431432c65232c3a574f325d4a663e5c4850653647434a3f6a474458462f61463d33595029336b372c5030464b4f392c292a274f2b5b25464c4c2b22506a443754226443602d4b3f6d6b40406d4132683d654669274c642565654247253d28466928455d663147312c5c3a4c463d576d21634e3e47316d413c4125223261564347523e2e255b21324940365562485c26423e4b3a2a3a4b4d50325328212b2422332642604b2b2e5b2e4b2e522f682c2b614e3f4351324e686059445f5f6459304229532b416522483c55386068534f4654533d243b36465725605c64575b3c2f33245c204623214a364b424865216c6563",
+      "preview": "bO(i%#J(`aTHW@!pfI.85WAj'WW#[W%!\"6F@PJ_+\"N4m41C,e#,:WO2]Jf>\\HPe6GCJ?jGDXF/aF=3YP)3k7,P0FKO9,)*'O+[%FLL+\"PjD7T\"dC`-K?mk@@mA2h=eFi'Ld%eeBG%=(Fi(E]f1G1,\\:LF=Wm!cN>G1mA<A%\"2aVCGR>.%[!2I@6UbH\\&B>K:*:KMP2S("
+    },
+    {
+      "label": "nonprime/right180/right-self-control/decryptTrue/period482/base9-pairs/swap-True/offset-32",
+      "rank": -5.60897904156097,
+      "quadgram_score": -5.60897904156097,
+      "printable_fraction": 1.0,
+      "hex": "5b392a5f2261486c3b342e5a27565a306840404a35202b37694220413462615e254326565d453e22653f325b506c46412c61652f62566747456f356b57352967226a6c60346451583d45383d353f585d573f5c5940394c65704d6e643a332d50255b25224c316561505b36564664532e663a6960525b56565b49283b4d47653b4c2d533d476f6e3d61354c253e4857686b69646c65686d69405662535e23675d406c5b2b3c466440635c20494156562664375e63655d3f495857292d2e4d4c6d572f483f59242b485a2251613f6c2e3e692541383d4861396c666161373f216e3c43283843586840254a615b25422f20253f64655a465e6a2a30464c5651373331623a243f5a4f5a4f276c277045302667265859352126655d3d3a6c60",
+      "preview": "[9*_\"aHl;4.Z'VZ0h@@J5 +7iB A4ba^%C&V]E>\"e?2[PlFA,ae/bVgGEo5kW5)g\"jl`4dQX=E8=5?X]W?\\Y@9LepMnd:3-P%[%\"L1eaP[6VFdS.f:i`R[VV[I(;MGe;L-S=Gon=a5L%>HWhkidlehmi@VbS^#g]@l[+<Fd@c\\ IAVV&d7^ce]?IXW)-.MLmW/H?Y$+H"
+    }
+  ],
+  "tests": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 334460,
+        "decryptions": 4013520,
+        "valid_padding": 15816,
+        "padding_1": 15749,
+        "padding_2": 67
+      },
+      "elapsed_seconds": 28.143,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "salphaseion-embedded": {
+      "counts": {
+        "candidate_materials": 334460,
+        "decryptions": 4013520,
+        "valid_padding": 15844,
+        "padding_1": 15775,
+        "padding_2": 69
+      },
+      "elapsed_seconds": 27.958,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 334460,
+        "decryptions": 4013520,
+        "valid_padding": 15701,
+        "padding_1": 15636,
+        "padding_2": 65
+      },
+      "elapsed_seconds": 22.436,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "source_hashes": {
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "limitations": [
+    "42|7|42 is a hypothesis. Axis retained in source but not assigned a fitted control role.",
+    "3x3 fractionation with independently derived input/output alphabets; every period1..570, both operations.",
+    "Right half in row-major or180-degree orientation; stable alphabet deduplication plus canonical completion.",
+    "Whole FAED outputs only; no short prefix used as evidence.",
+    "Raw and SHA256 password variants, AES256CBC with legacy SHA256/MD5 derivation."
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Two-alphabet fractionation inverse on independent nine-symbol fixtures"
+  ],
+  "elapsed_seconds": 115.87
+}

@@ -1,0 +1,75 @@
+{
+  "source_image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "special_cell": [
+    {
+      "row1": 8,
+      "col1": 5,
+      "bit_position1": 164,
+      "rgb": [
+        254,
+        254,
+        254
+      ]
+    }
+  ],
+  "rule": "Keep original B/Y markers and include near-white as an extra B in spiral order; compare full prime-color reading as prefix, retain unused markers.",
+  "marker_sequence25": "BBBBYBBBYYBBBBYBBYYBBYYBY",
+  "matches": [
+    {
+      "length": 83,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "counts": {
+        "B": 15,
+        "Y": 8
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21,
+        23
+      ]
+    }
+  ],
+  "remaining_markers": [
+    {
+      "bit_position1": 184,
+      "type": "B"
+    },
+    {
+      "bit_position1": 192,
+      "type": "Y"
+    }
+  ],
+  "limits": [
+    "Near-white color is verified in the source; interpreting it as B is a hypothesis.",
+    "Remaining two image markers are preserved but not explained.",
+    "No claim that the screenshot specifically refers to this existing marker.",
+    "This is independent reproduction of a previously published lead, not a new discovery or a decryption."
+  ]
+}

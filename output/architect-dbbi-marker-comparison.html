@@ -1,0 +1,70 @@
+<div id="gsmg-architect-dbbi">
+  <section aria-label="The Architect’s selection and the DBBI count">
+    <h2>The Architect’s selection of 23</h2>
+    <div class="split">
+      <div class="blue"><span>16 women</span><span>16 DBBI <code>b</code></span></div>
+      <div class="yellow"><span>7 men</span><span>7 DBBI <code>be</code></span></div>
+    </div>
+  </section>
+  <section aria-label="Poster and DBBI markers in order">
+    <h2>Poster and DBBI marker order</h2>
+    <p class="text-small compare-key">B = blue · Y = yellow · DBBI uses <code>b</code> for B and <code>be</code> for Y in this comparison</p>
+    <div class="blocks"></div>
+    <p class="text-small compare-key"><strong>21</strong> · Off-white poster cell in this byte &nbsp; <strong>24</strong> · Poster only</p>
+  </section>
+</div>
+<style>
+  #gsmg-architect-dbbi { display: grid; gap: calc(var(--font-size-base) * 1.25); }
+  #gsmg-architect-dbbi .split { display: grid; grid-template-columns: 16fr 7fr; gap: 2px; margin-top: calc(var(--font-size-base) * .5); }
+  #gsmg-architect-dbbi .split > div { display: grid; gap: .2em; padding: .55em .65em; }
+  #gsmg-architect-dbbi .split > div:first-child { border-radius: 5px 0 0 5px; }
+  #gsmg-architect-dbbi .split > div:last-child { border-radius: 0 5px 5px 0; }
+  #gsmg-architect-dbbi .blue { background: color-mix(in srgb, var(--blue) 24%, var(--background)); }
+  #gsmg-architect-dbbi .yellow { background: color-mix(in srgb, var(--yellow) 32%, var(--background)); }
+  #gsmg-architect-dbbi .empty { background: var(--muted); color: var(--muted-foreground); }
+  #gsmg-architect-dbbi .blocks { display: flex; flex-wrap: wrap; gap: calc(var(--font-size-base) * .85) calc(var(--font-size-base) * .6); margin-top: calc(var(--font-size-base) * .6); }
+  #gsmg-architect-dbbi table { flex: 1 1 215px; table-layout: fixed; border-spacing: 2px; }
+  #gsmg-architect-dbbi th, #gsmg-architect-dbbi td { padding: .18em 0; text-align: center; font-weight: 400; }
+  #gsmg-architect-dbbi th:first-child { width: 3.7em; text-align: left; }
+  #gsmg-architect-dbbi td { border-radius: 2px; }
+  #gsmg-architect-dbbi .marked { box-shadow: inset 0 0 0 1px var(--foreground); font-weight: 500; }
+  #gsmg-architect-dbbi .compare-key { margin-top: calc(var(--font-size-base) * .3); }
+  #gsmg-architect-dbbi strong { font-weight: 500; }
+</style>
+<script>
+  {
+    const root = document.getElementById('gsmg-architect-dbbi');
+    const poster = 'BBBBYBBBYYBBBBYBBYYBYYBY';
+    const dbbi = 'BBBBYBBBYYBBBBYBBYYBBYB';
+    const blocks = root.querySelector('.blocks');
+    function cell(row, tag, value, scope) {
+      const element = document.createElement(tag);
+      element.textContent = value;
+      if (scope) element.scope = scope;
+      row.append(element);
+      return element;
+    }
+    for (let start = 0; start < poster.length; start += 8) {
+      const table = document.createElement('table');
+      const end = Math.min(start + 8, poster.length);
+      table.setAttribute('aria-label', `Markers ${start + 1} to ${end}`);
+      const header = table.createTHead().insertRow();
+      const body = table.createTBody();
+      const imageRow = body.insertRow();
+      const dbbiRow = body.insertRow();
+      cell(header, 'th', 'Slot', 'col');
+      cell(imageRow, 'th', 'Poster', 'row');
+      cell(dbbiRow, 'th', 'DBBI', 'row');
+      for (let index = start; index < end; index++) {
+        const number = cell(header, 'th', index + 1, 'col');
+        for (const [row, value] of [[imageRow, poster[index]], [dbbiRow, dbbi[index]]]) {
+          const mark = cell(row, 'td', value ?? '—');
+          mark.classList.add(value === 'B' ? 'blue' : value === 'Y' ? 'yellow' : 'empty');
+          if (index === 20 || index === 23) mark.classList.add('marked');
+        }
+        if (index === 20 || index === 23) number.classList.add('marked');
+      }
+      blocks.append(table);
+    }
+  }
+</script>

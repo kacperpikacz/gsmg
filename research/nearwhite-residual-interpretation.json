@@ -1,0 +1,161 @@
+{
+  "image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "grid_palette_counts": {
+    "(255, 255, 255)": 467550,
+    "(0, 0, 0)": 488934,
+    "(63, 72, 204)": 83700,
+    "(255, 242, 0)": 50400,
+    "(254, 254, 254)": 5625
+  },
+  "nearwhite_pixel_count": 5625,
+  "nearwhite_cell_size": 75,
+  "white_xor_nearwhite_per_channel": [
+    1,
+    1,
+    1
+  ],
+  "auxiliary_markers": [
+    {
+      "bit_position1": 8,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 16,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 24,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 32,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 40,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 48,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 56,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 64,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 72,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 80,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 88,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 96,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 104,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 112,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 120,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 128,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 136,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 144,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 152,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 160,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 164,
+      "value": 1,
+      "kind": "gray-outlier residual versus white",
+      "rgb": [
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "bit_position1": 168,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 176,
+      "value": 0,
+      "kind": "yellow"
+    },
+    {
+      "bit_position1": 184,
+      "value": 1,
+      "kind": "blue"
+    },
+    {
+      "bit_position1": 192,
+      "value": 0,
+      "kind": "yellow"
+    }
+  ],
+  "derived_sequence": "BBBBYBBBYYBBBBYBBYYBBYYBY",
+  "matching_parse_length": 83,
+  "interpretation": "Preserve standard blue1/yellow0 markers; interpret the sole grayscale outlier as a one-bit residual relative to nominal white.",
+  "limitations": [
+    "Gray-outlier selection and residual interpretation are a hypothesis; standard LSB methods alone do not dictate inserting a marker.",
+    "The three RGB low bits are copies of one flag across a uniform cell, not three independent messages.",
+    "No new cipher plaintext or AES password follows from this classification."
+  ],
+  "sources": [
+    "https://mig.nist.gov/MFC/Web/Papers/Workshop2021/Keynotes/OpenMFC2021_Newman_mobile-steganography-database.pdf",
+    "https://www.cryptogram.org/downloads/aca.info/ciphers/InterruptedKey.pdf"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "markers": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "primary_key_hex": "424242425942424259594242424259424259594259594259",
+  "final_byte": [
+    "d",
+    "Y",
+    89
+  ],
+  "url_prime_byte_positions": [
+    1,
+    3,
+    4,
+    8,
+    11,
+    13,
+    14,
+    20,
+    23
+  ],
+  "distinct_192_bit_inputs": 30,
+  "address_comparisons": 1080,
+  "address_hits": [],
+  "direct_AES192_trials": 360,
+  "direct_AES192_reviews": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 120,
+      "decryptions": 1440,
+      "valid_padding": 11,
+      "padding_1": 11
+    },
+    "elapsed_seconds": 0.024,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "target": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "status": "Both hypothetical edits match the color mask; they produce different binary messages.",
+  "variants": [
+    {
+      "variant": "flip21-hide24-white",
+      "edits": [
+        {
+          "marker": 21,
+          "row1": 10,
+          "col1": 7,
+          "spiral_bit1": 168,
+          "old": 3,
+          "new": 2
+        },
+        {
+          "marker": 24,
+          "row1": 6,
+          "col1": 7,
+          "spiral_bit1": 192,
+          "old": 3,
+          "new": 0
+        }
+      ],
+      "marker_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "decoded_URL": "gsmg.io/theseedisplaoted",
+      "svg": "output/grid-corrected-flip21-hide24-white.svg"
+    },
+    {
+      "variant": "hide21-invert22to24",
+      "edits": [
+        {
+          "marker": 21,
+          "row1": 10,
+          "col1": 7,
+          "spiral_bit1": 168,
+          "old": 3,
+          "new": 0
+        },
+        {
+          "marker": 22,
+          "row1": 5,
+          "col1": 10,
+          "spiral_bit1": 176,
+          "old": 3,
+          "new": 2
+        },
+        {
+          "marker": 23,
+          "row1": 9,
+          "col1": 6,
+          "spiral_bit1": 184,
+          "old": 2,
+          "new": 3
+        },
+        {
+          "marker": 24,
+          "row1": 6,
+          "col1": 7,
+          "spiral_bit1": 192,
+          "old": 3,
+          "new": 2
+        }
+      ],
+      "marker_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "decoded_URL": "gsmg.io/theseedisplanude",
+      "svg": "output/grid-corrected-hide21-invert22to24.svg"
+    }
+  ],
+  "URL_checks": [
+    {
+      "url": "https://gsmg.io/theseedisplanted",
+      "status": 200,
+      "final_url": "https://gsmg.io/theseedisplanted",
+      "bytes": 832,
+      "sha256": "7cb766d406008a397f8ae32b3a38ca68b42724bb07b3481deb84baad5c725183"
+    },
+    {
+      "url": "https://gsmg.io/theseedisplaoted",
+      "status": 404,
+      "bytes": 9,
+      "sha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788"
+    },
+    {
+      "url": "https://gsmg.io/theseedisplanude",
+      "status": 404,
+      "bytes": 9,
+      "sha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788"
+    }
+  ],
+  "matrixsumlist_followup": {
+    "weightings": [
+      {
+        "variant": "flip21-hide24-white",
+        "scheme": "binary",
+        "row_sums": [
+          6,
+          10,
+          8,
+          7,
+          6,
+          6,
+          5,
+          4,
+          9,
+          10,
+          7,
+          8,
+          7,
+          9
+        ],
+        "column_sums": [
+          8,
+          10,
+          8,
+          10,
+          8,
+          7,
+          4,
+          6,
+          7,
+          5,
+          9,
+          6,
+          6,
+          8
+        ]
+      },
+      {
+        "variant": "flip21-hide24-white",
+        "scheme": "color-codes",
+        "row_sums": [
+          10,
+          12,
+          9,
+          8,
+          10,
+          9,
+          9,
+          12,
+          11,
+          12,
+          10,
+          9,
+          11,
+          11
+        ],
+        "column_sums": [
+          9,
+          12,
+          11,
+          11,
+          13,
+          9,
+          5,
+          10,
+          8,
+          11,
+          14,
+          9,
+          9,
+          12
+        ]
+      },
+      {
+        "variant": "flip21-hide24-white",
+        "scheme": "yellow3-blue97",
+        "row_sums": [
+          105,
+          202,
+          104,
+          103,
+          105,
+          9,
+          104,
+          103,
+          201,
+          202,
+          10,
+          104,
+          106,
+          201
+        ],
+        "column_sums": [
+          104,
+          202,
+          296,
+          106,
+          104,
+          199,
+          100,
+          105,
+          103,
+          11,
+          204,
+          9,
+          9,
+          107
+        ]
+      },
+      {
+        "variant": "flip21-hide24-white",
+        "scheme": "letter-values-B2-Y25",
+        "row_sums": [
+          32,
+          12,
+          9,
+          8,
+          32,
+          31,
+          31,
+          30,
+          11,
+          12,
+          32,
+          9,
+          33,
+          11
+        ],
+        "column_sums": [
+          9,
+          12,
+          11,
+          11,
+          9,
+          9,
+          5,
+          32,
+          8,
+          55,
+          36,
+          31,
+          31,
+          34
+        ]
+      },
+      {
+        "variant": "hide21-invert22to24",
+        "scheme": "binary",
+        "row_sums": [
+          6,
+          10,
+          8,
+          7,
+          7,
+          7,
+          5,
+          4,
+          8,
+          9,
+          7,
+          8,
+          7,
+          9
+        ],
+        "column_sums": [
+          8,
+          10,
+          8,
+          10,
+          8,
+          6,
+          4,
+          6,
+          7,
+          6,
+          9,
+          6,
+          6,
+          8
+        ]
+      },
+      {
+        "variant": "hide21-invert22to24",
+        "scheme": "color-codes",
+        "row_sums": [
+          10,
+          12,
+          9,
+          8,
+          9,
+          11,
+          9,
+          12,
+          12,
+          10,
+          10,
+          9,
+          11,
+          11
+        ],
+        "column_sums": [
+          9,
+          12,
+          11,
+          11,
+          13,
+          10,
+          5,
+          10,
+          8,
+          10,
+          14,
+          9,
+          9,
+          12
+        ]
+      },
+      {
+        "variant": "hide21-invert22to24",
+        "scheme": "yellow3-blue97",
+        "row_sums": [
+          105,
+          202,
+          104,
+          103,
+          199,
+          106,
+          104,
+          103,
+          107,
+          105,
+          10,
+          104,
+          106,
+          201
+        ],
+        "column_sums": [
+          104,
+          202,
+          296,
+          106,
+          104,
+          105,
+          100,
+          105,
+          103,
+          105,
+          204,
+          9,
+          9,
+          107
+        ]
+      },
+      {
+        "variant": "hide21-invert22to24",
+        "scheme": "letter-values-B2-Y25",
+        "row_sums": [
+          32,
+          12,
+          9,
+          8,
+          9,
+          33,
+          31,
+          30,
+          34,
+          10,
+          32,
+          9,
+          33,
+          11
+        ],
+        "column_sums": [
+          9,
+          12,
+          11,
+          11,
+          9,
+          32,
+          5,
+          32,
+          8,
+          32,
+          36,
+          31,
+          31,
+          34
+        ]
+      }
+    ],
+    "candidate_materials": 628,
+    "positive_controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ],
+    "tests": {
+      "primary": {
+        "counts": {
+          "candidate_materials": 628,
+          "decryptions": 7536,
+          "valid_padding": 24,
+          "padding_1": 24
+        },
+        "elapsed_seconds": 0.05,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      },
+      "embedded": {
+        "counts": {
+          "candidate_materials": 628,
+          "decryptions": 7536,
+          "valid_padding": 31,
+          "padding_1": 31
+        },
+        "elapsed_seconds": 0.056,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      },
+      "cosmic": {
+        "counts": {
+          "candidate_materials": 628,
+          "decryptions": 7536,
+          "valid_padding": 13,
+          "padding_1": 13
+        },
+        "elapsed_seconds": 0.043,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      }
+    },
+    "limitations": "Only listed color numberings and direct row/column sum serializations; no arbitrary compound keys."
+  }
+}

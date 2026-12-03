@@ -1,0 +1,75 @@
+{
+  "glyph_source_range": [
+    56,
+    79
+  ],
+  "control_symbols": [
+    [
+      "0x2607",
+      "LIGHTNING"
+    ],
+    [
+      "0x260f",
+      "WHITE TELEPHONE"
+    ],
+    [
+      "0x2617",
+      "BLACK SHOGI PIECE"
+    ],
+    [
+      "0x261f",
+      "WHITE DOWN POINTING INDEX"
+    ],
+    [
+      "0x2627",
+      "CHI RHO"
+    ],
+    [
+      "0x262f",
+      "YIN YANG"
+    ],
+    [
+      "0x2637",
+      "TRIGRAM FOR EARTH"
+    ],
+    [
+      "0x263f",
+      "MERCURY"
+    ]
+  ],
+  "second_target": {
+    "image": {
+      "tested": 276,
+      "hits": []
+    },
+    "secondary": {
+      "tested": 280,
+      "hits": []
+    }
+  },
+  "differing_bit_positions": [
+    19,
+    20,
+    21
+  ],
+  "marker_choices": {
+    "image/one=B": [
+      "010",
+      "BLACK SHOGI PIECE"
+    ],
+    "image/one=Y": [
+      "101",
+      "YIN YANG"
+    ],
+    "secondary/one=B": [
+      "011",
+      "WHITE DOWN POINTING INDEX"
+    ],
+    "secondary/one=Y": [
+      "100",
+      "CHI RHO"
+    ]
+  },
+  "all_three_byte_scalars_fitting": 960,
+  "still_fitting_three_bits": 120
+}

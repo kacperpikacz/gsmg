@@ -1,0 +1,66 @@
+{
+  "status": "unsolved",
+  "scope": "First 91 symbols only; parsed letter matrices, their exact factor dimensions, prime/nonprime zero masks or removal, and row/column sums. No 570-symbol-block analysis.",
+  "source_sha256": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+  "standard_prime_parse_counts": {
+    "0": 0,
+    "1": 4
+  },
+  "length_bound": {
+    "input_digits": 91,
+    "original_colors": {
+      "B": 15,
+      "Y": 9
+    },
+    "24th_prime": 89,
+    "minimum_1based_digits": 98,
+    "minimum_0based_digits": 99,
+    "assumptions": "Every output letter has a nonempty A1Z26 decimal code; B=2 and Y=25 occupy all prime positions. Extra two-digit filler only increases this bound."
+  },
+  "zero_insertion_counts": {
+    "89": 0,
+    "90": 0,
+    "91": 0,
+    "92": 0,
+    "93": 0,
+    "94": 0,
+    "95": 0,
+    "96": 0
+  },
+  "alternative_same_equality": {
+    "rule": "Keep original markers 1 through 23 and invert marker 21.",
+    "result": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "caution": "Equivalent post-hoc relationship; does not explain omitted marker 24 or filler."
+  },
+  "targets": [
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "1NULY7DhzuNvSDtPkFzNo6oRTZQWBqXNE9"
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "matrixsumlist_search": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 19537,
+      "decryptions": 234444,
+      "valid_padding": 921,
+      "padding_1": 917,
+      "padding_2": 4
+    },
+    "elapsed_seconds": 2.517,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "limitations": [
+    "No valid decryption or address match is inferred from structural resemblance.",
+    "Matrix dimensions are an exploratory choice; only the adjacent matrixsumlist label motivates this family.",
+    "No concatenation with unrelated clue guesses, mnemonic search, or transaction is performed."
+  ]
+}

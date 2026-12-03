@@ -1,0 +1,136 @@
+{
+  "status": "unsolved",
+  "seven": [
+    "puzzle",
+    "measure",
+    "control",
+    "just",
+    "denial",
+    "actual",
+    "one"
+  ],
+  "sixteen": [
+    "what",
+    "right",
+    "key",
+    "above",
+    "help",
+    "build",
+    "tell",
+    "never",
+    "task",
+    "expect",
+    "human",
+    "time",
+    "three",
+    "also",
+    "process",
+    "result"
+  ],
+  "seven_xor": {
+    "value": 1689,
+    "origin": 0,
+    "word": "spring"
+  },
+  "sixteen_xor": {
+    "value": 2042,
+    "origin": 1,
+    "word": "you"
+  },
+  "aggregate_controls": [
+    {
+      "group": "seven",
+      "origin": 0,
+      "operation": "xor",
+      "value": 1689,
+      "word_same_origin": "spring"
+    },
+    {
+      "group": "seven",
+      "origin": 0,
+      "operation": "and",
+      "value": 1,
+      "word_same_origin": "ability"
+    },
+    {
+      "group": "seven",
+      "origin": 0,
+      "operation": "or",
+      "value": 2047,
+      "word_same_origin": "zoo"
+    },
+    {
+      "group": "seven",
+      "origin": 0,
+      "operation": "sum",
+      "value": 5579,
+      "word_same_origin": null
+    },
+    {
+      "group": "sixteen",
+      "origin": 1,
+      "operation": "xor",
+      "value": 2042,
+      "word_same_origin": "you"
+    },
+    {
+      "group": "sixteen",
+      "origin": 1,
+      "operation": "and",
+      "value": 1,
+      "word_same_origin": "abandon"
+    },
+    {
+      "group": "sixteen",
+      "origin": 1,
+      "operation": "or",
+      "value": 2047,
+      "word_same_origin": "zone"
+    },
+    {
+      "group": "sixteen",
+      "origin": 1,
+      "operation": "sum",
+      "value": 18362,
+      "word_same_origin": null
+    }
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "aes": {
+    "counts": {
+      "candidate_materials": 76,
+      "decryptions": 912,
+      "valid_padding": 5,
+      "padding_1": 5
+    },
+    "elapsed_seconds": 0.007,
+    "kdf_modes": [
+      "sha256",
+      "md5"
+    ],
+    "cipher_bits": [
+      256
+    ],
+    "password_transforms": [
+      "raw",
+      "sha256-hex",
+      "sha256-HEX",
+      "sha256-bytes",
+      "double-sha256-bytes-hex",
+      "double-sha256-text-hex"
+    ],
+    "review_candidates": []
+  },
+  "address_matches": [],
+  "limitations": [
+    "XOR itself remains a hypothesis, even though the output label YOU matches anomalous puzzle wording.",
+    "A spring can mean a source, but that semantic link is an interpretation after seeing the output.",
+    "Dictionary word outputs are guaranteed whenever aggregate values fit the dictionary range.",
+    "Reversed combined labels and repeated hashes are controls, not decoded instructions."
+  ]
+}

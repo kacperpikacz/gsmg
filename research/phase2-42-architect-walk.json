@@ -1,0 +1,1398 @@
+{
+  "assumptions": {
+    "H": -42,
+    "S": 32,
+    "B": -16,
+    "Q": 82,
+    "X,Y": "axis labels"
+  },
+  "word_boundary_sensitivity": [
+    {
+      "merges": [
+        false,
+        false,
+        false
+      ],
+      "words": 334,
+      "select": 257,
+      "following": 77,
+      "word181": "last",
+      "mirror_start": [
+        "the",
+        "last",
+        "task"
+      ]
+    },
+    {
+      "merges": [
+        false,
+        false,
+        true
+      ],
+      "words": 333,
+      "select": 257,
+      "following": 76,
+      "word181": "last",
+      "mirror_start": [
+        "last",
+        "task",
+        "i"
+      ]
+    },
+    {
+      "merges": [
+        false,
+        true,
+        false
+      ],
+      "words": 333,
+      "select": 257,
+      "following": 76,
+      "word181": "last",
+      "mirror_start": [
+        "last",
+        "task",
+        "i"
+      ]
+    },
+    {
+      "merges": [
+        false,
+        true,
+        true
+      ],
+      "words": 332,
+      "select": 257,
+      "following": 75,
+      "word181": "last",
+      "mirror_start": [
+        "task",
+        "i",
+        "expect"
+      ]
+    },
+    {
+      "merges": [
+        true,
+        false,
+        false
+      ],
+      "words": 333,
+      "select": 256,
+      "following": 77,
+      "word181": "task",
+      "mirror_start": [
+        "the",
+        "last",
+        "task"
+      ]
+    },
+    {
+      "merges": [
+        true,
+        false,
+        true
+      ],
+      "words": 332,
+      "select": 256,
+      "following": 76,
+      "word181": "task",
+      "mirror_start": [
+        "last",
+        "task",
+        "i"
+      ]
+    },
+    {
+      "merges": [
+        true,
+        true,
+        false
+      ],
+      "words": 332,
+      "select": 256,
+      "following": 76,
+      "word181": "task",
+      "mirror_start": [
+        "last",
+        "task",
+        "i"
+      ]
+    },
+    {
+      "merges": [
+        true,
+        true,
+        true
+      ],
+      "words": 331,
+      "select": 256,
+      "following": 75,
+      "word181": "task",
+      "mirror_start": [
+        "task",
+        "i",
+        "expect"
+      ]
+    }
+  ],
+  "last_26_prime_positions": [
+    181,
+    191,
+    193,
+    197,
+    199,
+    211,
+    223,
+    227,
+    229,
+    233,
+    239,
+    241,
+    251,
+    257,
+    263,
+    269,
+    271,
+    277,
+    281,
+    283,
+    293,
+    307,
+    311,
+    313,
+    317,
+    331
+  ],
+  "last_26_prime_words": [
+    "last",
+    "is",
+    "most",
+    "human",
+    "but",
+    "destroyed",
+    "the",
+    "you",
+    "now",
+    "the",
+    "dissemination",
+    "the",
+    "which",
+    "select",
+    "sixteen",
+    "passwords",
+    "find",
+    "that",
+    "might",
+    "required",
+    "a",
+    "will",
+    "will",
+    "result",
+    "of",
+    "one"
+  ],
+  "prime42": 181,
+  "word_at_prime42": "last",
+  "before77_start": [
+    "the",
+    "last",
+    "task",
+    "i",
+    "expect",
+    "you",
+    "to",
+    "say",
+    "bullshit"
+  ],
+  "sums": [
+    -4,
+    81
+  ],
+  "suffix_length": 77,
+  "origin_word": 257,
+  "word_count": 334,
+  "valid_walks": 34,
+  "walks": [
+    {
+      "order": "printed",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        259,
+        291,
+        249,
+        253,
+        253,
+        335,
+        319,
+        334
+      ],
+      "words": [
+        "over",
+        "result",
+        "basics",
+        "will",
+        "will",
+        null,
+        "entireness",
+        "o"
+      ],
+      "within": false
+    },
+    {
+      "order": "printed",
+      "direction": "forward",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        332,
+        300,
+        342,
+        338,
+        338,
+        256,
+        272,
+        257
+      ],
+      "words": [
+        "ciao",
+        "which",
+        null,
+        null,
+        null,
+        "to",
+        "the",
+        "select"
+      ],
+      "within": false
+    },
+    {
+      "order": "printed",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        255,
+        223,
+        265,
+        261,
+        261,
+        179,
+        195,
+        180
+      ],
+      "words": [
+        "required",
+        "the",
+        "and",
+        "three",
+        "three",
+        "finish",
+        "of",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "printed",
+      "direction": "forward",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        254,
+        222,
+        264,
+        260,
+        260,
+        178,
+        194,
+        179
+      ],
+      "words": [
+        "be",
+        "it",
+        "encryptions",
+        "twenty",
+        "twenty",
+        "never",
+        "predictable",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "printed",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        272,
+        256,
+        338,
+        338,
+        342,
+        300,
+        332,
+        334
+      ],
+      "words": [
+        "the",
+        "to",
+        null,
+        null,
+        null,
+        "which",
+        "ciao",
+        "o"
+      ],
+      "within": false
+    },
+    {
+      "order": "printed",
+      "direction": "reverse",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        319,
+        335,
+        253,
+        253,
+        249,
+        291,
+        259,
+        257
+      ],
+      "words": [
+        "entireness",
+        null,
+        "will",
+        "will",
+        "basics",
+        "result",
+        "over",
+        "select"
+      ],
+      "within": false
+    },
+    {
+      "order": "printed",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        242,
+        258,
+        176,
+        176,
+        172,
+        214,
+        182,
+        180
+      ],
+      "words": [
+        "code",
+        "from",
+        "but",
+        "but",
+        "youve",
+        "soul",
+        "task",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "printed",
+      "direction": "reverse",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        241,
+        257,
+        175,
+        175,
+        171,
+        213,
+        181,
+        179
+      ],
+      "words": [
+        "the",
+        "select",
+        "far",
+        "far",
+        "that",
+        "restless",
+        "last",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        257,
+        339,
+        323,
+        338,
+        340,
+        372,
+        330,
+        334
+      ],
+      "words": [
+        "select",
+        null,
+        "good",
+        null,
+        null,
+        null,
+        "the",
+        "o"
+      ],
+      "within": false
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "forward",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        334,
+        252,
+        268,
+        253,
+        251,
+        219,
+        261,
+        257
+      ],
+      "words": [
+        "o",
+        "you",
+        "intertwined",
+        "will",
+        "which",
+        "exceedingly",
+        "three",
+        "select"
+      ],
+      "within": true
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        257,
+        175,
+        191,
+        176,
+        174,
+        142,
+        184,
+        180
+      ],
+      "words": [
+        "select",
+        "far",
+        "is",
+        "but",
+        "this",
+        "in",
+        "expect",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "forward",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        256,
+        174,
+        190,
+        175,
+        173,
+        141,
+        183,
+        179
+      ],
+      "words": [
+        "to",
+        "this",
+        "denial",
+        "far",
+        "come",
+        "accomplish",
+        "i",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        261,
+        219,
+        251,
+        253,
+        268,
+        252,
+        334,
+        334
+      ],
+      "words": [
+        "three",
+        "exceedingly",
+        "which",
+        "will",
+        "intertwined",
+        "you",
+        "o",
+        "o"
+      ],
+      "within": true
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "reverse",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        330,
+        372,
+        340,
+        338,
+        323,
+        339,
+        257,
+        257
+      ],
+      "words": [
+        "the",
+        null,
+        null,
+        null,
+        "good",
+        null,
+        "select",
+        "select"
+      ],
+      "within": false
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        253,
+        295,
+        263,
+        261,
+        246,
+        262,
+        180,
+        180
+      ],
+      "words": [
+        "will",
+        "system",
+        "sixteen",
+        "three",
+        "reinserting",
+        "ciphers",
+        "the",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "axes-swapped",
+      "direction": "reverse",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        252,
+        294,
+        262,
+        260,
+        245,
+        261,
+        179,
+        179
+      ],
+      "words": [
+        "you",
+        "cataclysmic",
+        "ciphers",
+        "twenty",
+        "carry",
+        "three",
+        "finish",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        259,
+        259,
+        291,
+        373,
+        331,
+        315,
+        319,
+        334
+      ],
+      "words": [
+        "over",
+        "over",
+        "result",
+        null,
+        "one",
+        "the",
+        "entireness",
+        "o"
+      ],
+      "within": false
+    },
+    {
+      "order": "paired",
+      "direction": "forward",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        332,
+        332,
+        300,
+        218,
+        260,
+        276,
+        272,
+        257
+      ],
+      "words": [
+        "ciao",
+        "ciao",
+        "which",
+        "become",
+        "twenty",
+        "note",
+        "the",
+        "select"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        255,
+        255,
+        223,
+        141,
+        183,
+        199,
+        195,
+        180
+      ],
+      "words": [
+        "required",
+        "required",
+        "the",
+        "accomplish",
+        "i",
+        "but",
+        "of",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired",
+      "direction": "forward",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        254,
+        254,
+        222,
+        140,
+        182,
+        198,
+        194,
+        179
+      ],
+      "words": [
+        "be",
+        "be",
+        "it",
+        "to",
+        "task",
+        "responses",
+        "predictable",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        272,
+        276,
+        260,
+        218,
+        300,
+        332,
+        332,
+        334
+      ],
+      "words": [
+        "the",
+        "note",
+        "twenty",
+        "become",
+        "which",
+        "ciao",
+        "ciao",
+        "o"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired",
+      "direction": "reverse",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        319,
+        315,
+        331,
+        373,
+        291,
+        259,
+        259,
+        257
+      ],
+      "words": [
+        "entireness",
+        "the",
+        "one",
+        null,
+        "result",
+        "over",
+        "over",
+        "select"
+      ],
+      "within": false
+    },
+    {
+      "order": "paired",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        242,
+        238,
+        254,
+        296,
+        214,
+        182,
+        182,
+        180
+      ],
+      "words": [
+        "code",
+        "temporary",
+        "be",
+        "crash",
+        "soul",
+        "task",
+        "task",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired",
+      "direction": "reverse",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        241,
+        237,
+        253,
+        295,
+        213,
+        181,
+        181,
+        179
+      ],
+      "words": [
+        "the",
+        "a",
+        "will",
+        "system",
+        "restless",
+        "last",
+        "last",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        257,
+        259,
+        341,
+        373,
+        357,
+        315,
+        330,
+        334
+      ],
+      "words": [
+        "select",
+        "over",
+        null,
+        null,
+        null,
+        "the",
+        "the",
+        "o"
+      ],
+      "within": false
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "forward",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        334,
+        332,
+        250,
+        218,
+        234,
+        276,
+        261,
+        257
+      ],
+      "words": [
+        "o",
+        "ciao",
+        "after",
+        "become",
+        "source",
+        "note",
+        "three",
+        "select"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        257,
+        255,
+        173,
+        141,
+        157,
+        199,
+        184,
+        180
+      ],
+      "words": [
+        "select",
+        "required",
+        "come",
+        "accomplish",
+        "by",
+        "but",
+        "expect",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "forward",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        256,
+        254,
+        172,
+        140,
+        156,
+        198,
+        183,
+        179
+      ],
+      "words": [
+        "to",
+        "be",
+        "youve",
+        "to",
+        "lifetime",
+        "responses",
+        "i",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        261,
+        276,
+        234,
+        218,
+        250,
+        332,
+        334,
+        334
+      ],
+      "words": [
+        "three",
+        "note",
+        "source",
+        "become",
+        "after",
+        "ciao",
+        "o",
+        "o"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "reverse",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        330,
+        315,
+        357,
+        373,
+        341,
+        259,
+        257,
+        257
+      ],
+      "words": [
+        "the",
+        "the",
+        null,
+        null,
+        null,
+        "over",
+        "select",
+        "select"
+      ],
+      "within": false
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        253,
+        238,
+        280,
+        296,
+        264,
+        182,
+        180,
+        180
+      ],
+      "words": [
+        "will",
+        "temporary",
+        "forcing",
+        "crash",
+        "encryptions",
+        "task",
+        "the",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "paired-y-first",
+      "direction": "reverse",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        252,
+        237,
+        279,
+        295,
+        263,
+        181,
+        179,
+        179
+      ],
+      "words": [
+        "you",
+        "a",
+        "brute",
+        "system",
+        "sixteen",
+        "last",
+        "finish",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        259,
+        373,
+        315,
+        334
+      ],
+      "words": [
+        "over",
+        null,
+        "the",
+        "o"
+      ],
+      "within": false
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "forward",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        332,
+        218,
+        276,
+        257
+      ],
+      "words": [
+        "ciao",
+        "become",
+        "note",
+        "select"
+      ],
+      "within": true
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        255,
+        141,
+        199,
+        180
+      ],
+      "words": [
+        "required",
+        "accomplish",
+        "but",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "forward",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        254,
+        140,
+        198,
+        179
+      ],
+      "words": [
+        "be",
+        "to",
+        "responses",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        276,
+        218,
+        332,
+        334
+      ],
+      "words": [
+        "note",
+        "become",
+        "ciao",
+        "o"
+      ],
+      "within": true
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "reverse",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        315,
+        373,
+        259,
+        257
+      ],
+      "words": [
+        "the",
+        null,
+        "over",
+        "select"
+      ],
+      "within": false
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        238,
+        296,
+        182,
+        180
+      ],
+      "words": [
+        "temporary",
+        "crash",
+        "task",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "coordinate-sums",
+      "direction": "reverse",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        237,
+        295,
+        181,
+        179
+      ],
+      "words": [
+        "a",
+        "system",
+        "last",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "axis-sums",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        253,
+        334
+      ],
+      "words": [
+        "will",
+        "o"
+      ],
+      "within": true
+    },
+    {
+      "order": "axis-sums",
+      "direction": "forward",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        338,
+        257
+      ],
+      "words": [
+        null,
+        "select"
+      ],
+      "within": false
+    },
+    {
+      "order": "axis-sums",
+      "direction": "forward",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        261,
+        180
+      ],
+      "words": [
+        "three",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "axis-sums",
+      "direction": "forward",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        260,
+        179
+      ],
+      "words": [
+        "twenty",
+        "finish"
+      ],
+      "within": true
+    },
+    {
+      "order": "axis-sums",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": 1,
+      "positions": [
+        338,
+        334
+      ],
+      "words": [
+        null,
+        "o"
+      ],
+      "within": false
+    },
+    {
+      "order": "axis-sums",
+      "direction": "reverse",
+      "start": 334,
+      "step_sign": -1,
+      "positions": [
+        253,
+        257
+      ],
+      "words": [
+        "will",
+        "select"
+      ],
+      "within": true
+    },
+    {
+      "order": "axis-sums",
+      "direction": "reverse",
+      "start": 257,
+      "step_sign": -1,
+      "positions": [
+        176,
+        180
+      ],
+      "words": [
+        "but",
+        "the"
+      ],
+      "within": true
+    },
+    {
+      "order": "axis-sums",
+      "direction": "reverse",
+      "start": 256,
+      "step_sign": -1,
+      "positions": [
+        175,
+        179
+      ],
+      "words": [
+        "far",
+        "finish"
+      ],
+      "within": true
+    }
+  ],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 1227,
+      "decryptions": 14724,
+      "valid_padding": 50,
+      "padding_1": 50
+    },
+    "elapsed_seconds": 0.169,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_hits": []
+}

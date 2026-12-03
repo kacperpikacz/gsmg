@@ -1,0 +1,848 @@
+{
+  "status": "theories tested; no confirmed key or decryption",
+  "original_markers": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "DBBI_markers": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "minimal_difference_rule": "Keep image markers 1-23; invert marker 21 only.",
+  "near_white_anchor": {
+    "grid_row1": 8,
+    "grid_col1": 5,
+    "spiral_bit1": 164,
+    "byte1": 21,
+    "bit_in_byte1": 4,
+    "rgb": "FEFEFE",
+    "caution": "Tile identifies byte 21 but is not its blue/yellow marker. Changing its binary bit changes bit4, not the end-of-byte marker bit."
+  },
+  "mnemonic_theory": {
+    "rule": "23 DBBI colors interleave 16 one-based-prime and 7 zero-based-prime Architect words in speech order. Treat remaining image Y marker as a zero-based-prime missing final word.",
+    "prefix23": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "puzzle",
+      "help",
+      "build",
+      "tell",
+      "measure",
+      "control",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "just",
+      "time",
+      "three",
+      "denial",
+      "actual",
+      "also",
+      "process",
+      "one",
+      "result"
+    ],
+    "checksum_valid_final_words": [
+      {
+        "word": "aspect",
+        "index0": 107,
+        "zero_based_prime": true,
+        "one_based_prime": false
+      },
+      {
+        "word": "cherry",
+        "index0": 315,
+        "zero_based_prime": false,
+        "one_based_prime": false
+      },
+      {
+        "word": "fence",
+        "index0": 680,
+        "zero_based_prime": false,
+        "one_based_prime": false
+      },
+      {
+        "word": "lava",
+        "index0": 1006,
+        "zero_based_prime": false,
+        "one_based_prime": false
+      },
+      {
+        "word": "meadow",
+        "index0": 1101,
+        "zero_based_prime": false,
+        "one_based_prime": false
+      },
+      {
+        "word": "polar",
+        "index0": 1339,
+        "zero_based_prime": false,
+        "one_based_prime": false
+      },
+      {
+        "word": "seed",
+        "index0": 1559,
+        "zero_based_prime": true,
+        "one_based_prime": false
+      },
+      {
+        "word": "upon",
+        "index0": 1911,
+        "zero_based_prime": false,
+        "one_based_prime": false
+      }
+    ],
+    "Y_compatible_final_words": [
+      "aspect",
+      "seed"
+    ],
+    "positive_controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ],
+    "address_comparisons": 1040,
+    "address_matches": [],
+    "payload_tests": {
+      "primary": {
+        "counts": {
+          "candidate_materials": 40,
+          "decryptions": 480,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.005,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      },
+      "embedded": {
+        "counts": {
+          "candidate_materials": 40,
+          "decryptions": 480,
+          "valid_padding": 1,
+          "padding_1": 1
+        },
+        "elapsed_seconds": 0.003,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      },
+      "cosmic": {
+        "counts": {
+          "candidate_materials": 40,
+          "decryptions": 480,
+          "valid_padding": 2,
+          "padding_1": 2
+        },
+        "elapsed_seconds": 0.003,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex",
+          "sha256-HEX",
+          "sha256-bytes",
+          "double-sha256-bytes-hex",
+          "double-sha256-text-hex"
+        ],
+        "review_candidates": []
+      }
+    },
+    "scope": "Empty passphrase; entropy, seed halves, master, phrase SHA256, and 20 external indices in each of three listed legacy derivation families.",
+    "limitations": [
+      "Final Y as a missing-word class is a hypothesis, not an instruction.",
+      "Eight valid endings are guaranteed for every fixed 23-word prefix.",
+      "Two Y-compatible endings remain; seed is thematically attractive but not validated."
+    ]
+  },
+  "twenty_matrix_sums_theory": {
+    "raw_shape": [
+      7,
+      13
+    ],
+    "parsed_shape": [
+      6,
+      14
+    ],
+    "exact_matches": [],
+    "best_matching_positions": 15,
+    "tested": [
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "BBYYBBYYYYBYBBYBBYBY",
+        "matching_positions": 12
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "YYBBYYBBBBYBYYBYYBYB",
+        "matching_positions": 8
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBYBBYBBYBYYYYBBYYBB",
+        "matching_positions": 8
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYBYYBYYBYBBBBYYBBYY",
+        "matching_positions": 12
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYYYYYYYYBYYYYYYYYY",
+        "matching_positions": 7
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBBBBBBBBYBBBBBBBBB",
+        "matching_positions": 13
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "YYYYYYYYYBYYYYYYYYYY",
+        "matching_positions": 5
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "BBBBBBBBBYBBBBBBBBBB",
+        "matching_positions": 15
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYBYBBYBBYBYBBYYBBY",
+        "matching_positions": 6
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBYBYYBYYBYBYYBBYYB",
+        "matching_positions": 14
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBBYYBBYBYBBYBBYBYYY",
+        "matching_positions": 12
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYYBBYYBYBYYBYYBYBBB",
+        "matching_positions": 8
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYBYYYYYYYYYYYYYYYY",
+        "matching_positions": 7
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBYBBBBBBBBBBBBBBBB",
+        "matching_positions": 13
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "YYYYYYYYYYYYYYYYBYYY",
+        "matching_positions": 7
+      },
+      {
+        "source": "raw",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "BBBBBBBBBBBBBBBBYBBB",
+        "matching_positions": 13
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYBBYYBBBBYBYYBYYBYB",
+        "matching_positions": 8
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBYYBBYYYYBYBBYBBYBY",
+        "matching_positions": 12
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "BYBYYBYYBYBBBBYYBBYY",
+        "matching_positions": 12
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "YBYBBYBBYBYYYYBBYYBB",
+        "matching_positions": 8
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYBYYYYBYYBYYYYYBYB",
+        "matching_positions": 7
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBYBBBBYBBYBBBBBYBY",
+        "matching_positions": 13
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "BYBYYYYYBYYBYYYYBYYY",
+        "matching_positions": 9
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "YBYBBBBBYBBYBBBBYBBB",
+        "matching_positions": 11
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "BBBYBYYBYYBYBYYBBYYB",
+        "matching_positions": 14
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "YYYBYBBYBBYBYBBYYBBY",
+        "matching_positions": 6
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "BYYBBYYBYBYYBYYBYBBB",
+        "matching_positions": 8
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "YBBYYBBYBYBBYBBYBYYY",
+        "matching_positions": 12
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YBYYBYYYYYBYBYYYBYYY",
+        "matching_positions": 9
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BYBBYBBBBBYBYBBBYBBB",
+        "matching_positions": 11
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "YYYBYYYBYBYYYYYBYYBY",
+        "matching_positions": 7
+      },
+      {
+        "source": "raw",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "BBBYBBBYBYBBBBBYBBYB",
+        "matching_positions": 13
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYBYBYYYYBBBBYYYYBBY",
+        "matching_positions": 6
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBYBYBBBBYYYYBBBBYYB",
+        "matching_positions": 14
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBBYYYYBBBBYYYYBYBYY",
+        "matching_positions": 8
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYYBBBBYYYYBBBBYBYBB",
+        "matching_positions": 12
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYBYYYYYYBYBBYYYYBBY",
+        "matching_positions": 6
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBYBBBBBBYBYYBBBBYYB",
+        "matching_positions": 14
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBBYYYYBBYBYYYYYYBYY",
+        "matching_positions": 8
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYYBBBBYYBYBBBBBBYBB",
+        "matching_positions": 12
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYBBBBYYYYBBYYYBYBY",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBYYYYBBBBYYBBBYBYB",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBYBYYYBBYYYYBBBBYYY",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYBYBBBYYBBBBYYYYBBB",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYBYBBYYYYBBYYYBYYY",
+        "matching_positions": 12
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBYBYYBBBBYYBBBYBBB",
+        "matching_positions": 8
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "YYYBYYYBBYYYYBBYBYYY",
+        "matching_positions": 8
+      },
+      {
+        "source": "parsed",
+        "subtract": 0,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "BBBYBBBYYBBBBYYBYBBB",
+        "matching_positions": 12
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYBYBYYYYBBBBYYYYBBY",
+        "matching_positions": 6
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBYBYBBBBYYYYBBBBYYB",
+        "matching_positions": 14
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBBYYYYBBBBYYYYBYBYY",
+        "matching_positions": 8
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYYBBBBYYYYBBBBYBYBB",
+        "matching_positions": 12
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYYBYYYYYBBYYYYYBBY",
+        "matching_positions": 5
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBBYBBBBBYYBBBBBYYB",
+        "matching_positions": 15
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBBYYYYYBBYYYYYBYYYY",
+        "matching_positions": 7
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "rows-columns",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYYBBBBBYYBBBBBYBBBB",
+        "matching_positions": 13
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYBBBBYYYYBBYYYBYBY",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBYYYYBBBBYYBBBYBYB",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBYBYYYBBYYYYBBBBYYY",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "odd",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYBYBBBYYBBBBYYYYBBB",
+        "matching_positions": 10
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": false,
+        "markers": "YYYYBBYYYYYBBYYYYYBY",
+        "matching_positions": 7
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": false,
+        "invert": true,
+        "markers": "BBBBYYBBBBBYYBBBBBYB",
+        "matching_positions": 13
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": false,
+        "markers": "YBYYYYYBBYYYYYBBYYYY",
+        "matching_positions": 7
+      },
+      {
+        "source": "parsed",
+        "subtract": 1,
+        "sum_order": "columns-rows",
+        "rule": "prime",
+        "reverse": true,
+        "invert": true,
+        "markers": "BYBBBBBYYBBBBBYYBBBB",
+        "matching_positions": 13
+      }
+    ]
+  },
+  "other_theory": "DBBI may be a control mask rather than a wallet mnemonic; the still-unexplained nonprime letters would then need a reversible decoding.",
+  "limitations": [
+    "The first20 match was found during exploratory work.",
+    "Near-white/flip21 and missing24 interpretations do not establish author intent.",
+    "The all24 literal A1Z26 model remains impossible without insertions or another change."
+  ]
+}

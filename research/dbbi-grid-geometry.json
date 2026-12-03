@@ -1,0 +1,818 @@
+{
+  "raw": "DBBIBFBHCCBEGBIHABEBEIHBEGGEGEBEBBGEHHEBHHFBABFDHBEFFCDBBFCCCGBFBEEGGECBEDCIBFBFFGIGBEEEABE",
+  "raw_counts": {
+    "D": 4,
+    "B": 25,
+    "I": 5,
+    "F": 10,
+    "H": 8,
+    "C": 8,
+    "E": 18,
+    "G": 10,
+    "A": 3
+  },
+  "marker_bridge": {
+    "original": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "transformed": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "matching_parse": {
+      "length": 84,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21
+      ]
+    },
+    "parse_count": 4,
+    "caution": "Prime colors are constrained during parsing; deletion of marker21 and tail inversion are hypotheses."
+  },
+  "geometry": {
+    "raw_length": 91,
+    "triangular_14": 91,
+    "paired_2x2_windows": 91,
+    "raw_7x13": [
+      "DBBIBFBHCCBEG",
+      "BIHABEBEIHBEG",
+      "GEGEBEBBGEHHE",
+      "BHHFBABFDHBEF",
+      "FCDBBFCCCGBFB",
+      "EEGGECBEDCIBF",
+      "BFFGIGBEEEABE"
+    ],
+    "a0_row_sums": [
+      42,
+      52,
+      55,
+      47,
+      36,
+      50,
+      49
+    ],
+    "a0_first52_sum": 196,
+    "perimeter14": 52,
+    "area14": 196,
+    "a1_first52_sum": 248,
+    "a0_total": 331,
+    "word_at_total": "one",
+    "perimeter_prefix_shuffle_exact_count": 322,
+    "perimeter_prefix_shuffle_trials": 10000,
+    "caution": "The 52-symbol/196-sum equality is selected after inspection. Shuffle frequency is descriptive, not a discovery p-value."
+  },
+  "nine_state_window_test": {
+    "encoding": "A=0..I=8; value=3*first_pair_bit_sum+second_pair_bit_sum",
+    "distinct_candidates": 192,
+    "best": [
+      {
+        "label": "rotate-180/vertical-pairs/snake/reverse=False/complement=False",
+        "equal_positions": 21,
+        "text": "FHEDBFGCIHEFGIFHCADBDEHFEEGBEFIHDCIIHEEFEEEEBAADEBAAFHDABEEDBEEEEHFEHFBDBDHFBGEEFGCHEEDCIHE"
+      },
+      {
+        "label": "rotate-270/horizontal-pairs/rows/reverse=False/complement=True",
+        "equal_positions": 20,
+        "text": "EBCEDEIFCBEHDDGDBFIHDEHDBEGHFFHEFEABEHHEBFEEIIFFIHECFEDHHDEEAEIEAABEGECEEBBBBEEABCEGDEEAABC"
+      },
+      {
+        "label": "rotate-270/horizontal-pairs/columns/reverse=True/complement=False",
+        "equal_positions": 20,
+        "text": "GEIGBEFHHEEBHBIHABEFEIHEAHBHEHIDIEGEEEDEFDFEEADBACGFAEAEEEBEBDFGCBEDHEHEFDDFGIHEHBCHEIDECFE"
+      }
+    ],
+    "exact_matches": 0,
+    "shuffle_trials": 2000,
+    "shuffle_max_at_least_observed": 1002,
+    "shuffle_median": 21
+  },
+  "architect_center": {
+    "prefix_words": 256,
+    "outer_ring": 60,
+    "inner_cells": 196,
+    "spiral_word_range1": [
+      61,
+      256
+    ],
+    "nearwhite_word_spiral": {
+      "position1": 224,
+      "word": "function"
+    },
+    "nearwhite_word_rowmajor": {
+      "position1": 134,
+      "word": "us"
+    },
+    "caution": "Centered placement and word fill order are hypotheses; 196=16^2-60 is geometry alone."
+  },
+  "status": "correlations only; no recovered message or key",
+  "scope": "Local source transcription. Window candidates cover eight image symmetries, both pair axes, rows/columns/snake, reverse and digit complement. No arbitrary substitution.",
+  "literal_sum_word_selectors": [
+    {
+      "shape": "raw-7x13",
+      "origin": 0,
+      "axis": "rows",
+      "sums": [
+        42,
+        52,
+        55,
+        47,
+        36,
+        50,
+        49
+      ],
+      "from_start": [
+        "a",
+        "to",
+        "it",
+        "while",
+        "to",
+        "a",
+        "remains"
+      ],
+      "backward_before_select": [
+        "and",
+        "be",
+        "this",
+        "have",
+        "at",
+        "last",
+        "time"
+      ]
+    },
+    {
+      "shape": "raw-7x13",
+      "origin": 0,
+      "axis": "columns",
+      "sums": [
+        21,
+        31,
+        35,
+        30,
+        17,
+        26,
+        8,
+        27,
+        28,
+        32,
+        19,
+        26,
+        31
+      ],
+      "from_start": [
+        "are",
+        "efforts",
+        "unable",
+        "sincerest",
+        "of",
+        "anomaly",
+        "remainder",
+        "which",
+        "despite",
+        "i",
+        "puzzle",
+        "anomaly",
+        "efforts"
+      ],
+      "backward_before_select": [
+        "allowing",
+        "the",
+        "it",
+        "you",
+        "of",
+        "return",
+        "basics",
+        "to",
+        "now",
+        "of",
+        "temporary",
+        "return",
+        "the"
+      ]
+    },
+    {
+      "shape": "raw-7x13",
+      "origin": 1,
+      "axis": "rows",
+      "sums": [
+        55,
+        65,
+        68,
+        60,
+        49,
+        63,
+        62
+      ],
+      "from_start": [
+        "it",
+        "measure",
+        "which",
+        "and",
+        "remains",
+        "beyond",
+        "not"
+      ],
+      "backward_before_select": [
+        "this",
+        "the",
+        "well",
+        "human",
+        "time",
+        "predictable",
+        "of"
+      ]
+    },
+    {
+      "shape": "raw-7x13",
+      "origin": 1,
+      "axis": "columns",
+      "sums": [
+        28,
+        38,
+        42,
+        37,
+        24,
+        33,
+        15,
+        34,
+        35,
+        39,
+        26,
+        33,
+        38
+      ],
+      "from_start": [
+        "despite",
+        "from",
+        "a",
+        "eliminate",
+        "of",
+        "have",
+        "the",
+        "been",
+        "unable",
+        "what",
+        "anomaly",
+        "have",
+        "from"
+      ],
+      "backward_before_select": [
+        "now",
+        "exceedingly",
+        "and",
+        "efficient",
+        "the",
+        "function",
+        "code",
+        "the",
+        "it",
+        "become",
+        "return",
+        "function",
+        "exceedingly"
+      ]
+    },
+    {
+      "shape": "parsed-6x14",
+      "origin": 0,
+      "axis": "rows",
+      "sums": [
+        70,
+        82,
+        75,
+        66,
+        97,
+        74
+      ],
+      "from_start": [
+        "led",
+        "right",
+        "you",
+        "of",
+        "complete",
+        "you"
+      ],
+      "backward_before_select": [
+        "say",
+        "far",
+        "task",
+        "is",
+        "worthless",
+        "i"
+      ]
+    },
+    {
+      "shape": "parsed-6x14",
+      "origin": 0,
+      "axis": "columns",
+      "sums": [
+        38,
+        18,
+        8,
+        35,
+        59,
+        31,
+        35,
+        32,
+        58,
+        22,
+        66,
+        23,
+        13,
+        26
+      ],
+      "from_start": [
+        "from",
+        "this",
+        "remainder",
+        "unable",
+        "unexpected",
+        "efforts",
+        "unable",
+        "i",
+        "not",
+        "the",
+        "of",
+        "eventuality",
+        "inherent",
+        "anomaly"
+      ],
+      "backward_before_select": [
+        "exceedingly",
+        "dissemination",
+        "basics",
+        "it",
+        "responses",
+        "the",
+        "it",
+        "of",
+        "but",
+        "codes",
+        "is",
+        "source",
+        "hopefully",
+        "return"
+      ]
+    },
+    {
+      "shape": "parsed-6x14",
+      "origin": 1,
+      "axis": "rows",
+      "sums": [
+        84,
+        96,
+        89,
+        80,
+        111,
+        88
+      ],
+      "from_start": [
+        "that",
+        "to",
+        "others",
+        "me",
+        "but",
+        "the"
+      ],
+      "backward_before_select": [
+        "come",
+        "prices",
+        "to",
+        "youll",
+        "just",
+        "tell"
+      ]
+    },
+    {
+      "shape": "parsed-6x14",
+      "origin": 1,
+      "axis": "columns",
+      "sums": [
+        44,
+        24,
+        14,
+        41,
+        65,
+        37,
+        41,
+        38,
+        64,
+        28,
+        72,
+        29,
+        19,
+        32
+      ],
+      "from_start": [
+        "of",
+        "of",
+        "to",
+        "otherwise",
+        "measure",
+        "eliminate",
+        "otherwise",
+        "from",
+        "a",
+        "despite",
+        "inexorably",
+        "my",
+        "puzzle",
+        "i"
+      ],
+      "backward_before_select": [
+        "restless",
+        "the",
+        "you",
+        "i",
+        "the",
+        "efficient",
+        "i",
+        "exceedingly",
+        "most",
+        "now",
+        "you",
+        "is",
+        "temporary",
+        "of"
+      ]
+    },
+    {
+      "shape": "parsed-7x12",
+      "origin": 0,
+      "axis": "rows",
+      "sums": [
+        61,
+        71,
+        74,
+        66,
+        35,
+        89,
+        68
+      ],
+      "from_start": [
+        "thus",
+        "you",
+        "you",
+        "of",
+        "unable",
+        "others",
+        "which"
+      ],
+      "backward_before_select": [
+        "all",
+        "to",
+        "i",
+        "is",
+        "it",
+        "to",
+        "well"
+      ]
+    },
+    {
+      "shape": "parsed-7x12",
+      "origin": 0,
+      "axis": "columns",
+      "sums": [
+        41,
+        31,
+        35,
+        30,
+        40,
+        23,
+        54,
+        31,
+        25,
+        37,
+        82,
+        35
+      ],
+      "from_start": [
+        "otherwise",
+        "efforts",
+        "unable",
+        "sincerest",
+        "is",
+        "eventuality",
+        "avoid",
+        "efforts",
+        "an",
+        "eliminate",
+        "right",
+        "unable"
+      ],
+      "backward_before_select": [
+        "i",
+        "the",
+        "it",
+        "you",
+        "have",
+        "source",
+        "will",
+        "the",
+        "to",
+        "efficient",
+        "far",
+        "it"
+      ]
+    },
+    {
+      "shape": "parsed-7x12",
+      "origin": 1,
+      "axis": "rows",
+      "sums": [
+        73,
+        83,
+        86,
+        78,
+        47,
+        101,
+        80
+      ],
+      "from_start": [
+        "here",
+        "interesting",
+        "quicker",
+        "my",
+        "while",
+        "of",
+        "me"
+      ],
+      "backward_before_select": [
+        "expect",
+        "this",
+        "that",
+        "finish",
+        "have",
+        "lifetime",
+        "youll"
+      ]
+    },
+    {
+      "shape": "parsed-7x12",
+      "origin": 1,
+      "axis": "columns",
+      "sums": [
+        48,
+        38,
+        42,
+        37,
+        47,
+        30,
+        61,
+        38,
+        32,
+        44,
+        89,
+        42
+      ],
+      "from_start": [
+        "it",
+        "from",
+        "a",
+        "eliminate",
+        "while",
+        "sincerest",
+        "thus",
+        "from",
+        "i",
+        "of",
+        "others",
+        "a"
+      ],
+      "backward_before_select": [
+        "i",
+        "exceedingly",
+        "and",
+        "efficient",
+        "have",
+        "you",
+        "all",
+        "exceedingly",
+        "of",
+        "restless",
+        "to",
+        "and"
+      ]
+    },
+    {
+      "shape": "parsed-4x21",
+      "origin": 0,
+      "axis": "rows",
+      "sums": [
+        95,
+        132,
+        114,
+        123
+      ],
+      "from_start": [
+        "way",
+        "thats",
+        "this",
+        "hinted"
+      ],
+      "backward_before_select": [
+        "and",
+        "is",
+        "the",
+        "us"
+      ]
+    },
+    {
+      "shape": "parsed-4x21",
+      "origin": 0,
+      "axis": "columns",
+      "sums": [
+        17,
+        34,
+        12,
+        45,
+        32,
+        18,
+        18,
+        34,
+        11,
+        5,
+        36,
+        20,
+        16,
+        25,
+        19,
+        31,
+        13,
+        20,
+        30,
+        10,
+        18
+      ],
+      "from_start": [
+        "of",
+        "been",
+        "equation",
+        "mathematical",
+        "i",
+        "this",
+        "this",
+        "been",
+        "unbalanced",
+        "sum",
+        "to",
+        "you",
+        "programming",
+        "an",
+        "puzzle",
+        "efforts",
+        "inherent",
+        "you",
+        "sincerest",
+        "an",
+        "this"
+      ],
+      "backward_before_select": [
+        "of",
+        "the",
+        "carry",
+        "a",
+        "of",
+        "dissemination",
+        "dissemination",
+        "the",
+        "reinserting",
+        "you",
+        "at",
+        "a",
+        "the",
+        "to",
+        "temporary",
+        "the",
+        "hopefully",
+        "a",
+        "you",
+        "the",
+        "dissemination"
+      ]
+    },
+    {
+      "shape": "parsed-4x21",
+      "origin": 1,
+      "axis": "rows",
+      "sums": [
+        116,
+        153,
+        135,
+        144
+      ],
+      "from_start": [
+        "heart",
+        "just",
+        "guys",
+        "end"
+      ],
+      "backward_before_select": [
+        "accomplish",
+        "take",
+        "above",
+        "take"
+      ]
+    },
+    {
+      "shape": "parsed-4x21",
+      "origin": 1,
+      "axis": "columns",
+      "sums": [
+        21,
+        38,
+        16,
+        49,
+        36,
+        22,
+        22,
+        38,
+        15,
+        9,
+        40,
+        24,
+        20,
+        29,
+        23,
+        35,
+        17,
+        24,
+        34,
+        14,
+        22
+      ],
+      "from_start": [
+        "are",
+        "from",
+        "programming",
+        "remains",
+        "to",
+        "the",
+        "the",
+        "from",
+        "the",
+        "of",
+        "is",
+        "of",
+        "you",
+        "my",
+        "eventuality",
+        "unable",
+        "of",
+        "of",
+        "been",
+        "to",
+        "the"
+      ],
+      "backward_before_select": [
+        "allowing",
+        "exceedingly",
+        "the",
+        "time",
+        "at",
+        "codes",
+        "codes",
+        "exceedingly",
+        "code",
+        "prime",
+        "have",
+        "the",
+        "a",
+        "is",
+        "source",
+        "it",
+        "of",
+        "the",
+        "the",
+        "you",
+        "codes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<section id="faed-marker-21">
+  <style>
+    #faed-marker-21 { display: grid; gap: calc(var(--font-size-base) * .65); }
+    #faed-marker-21 h2 { margin: 0; }
+    #faed-marker-21 .sequence { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; max-width: 570px; }
+    #faed-marker-21 .symbol { display: grid; gap: 4px; text-align: center; }
+    #faed-marker-21 .glyph, #faed-marker-21 .color { padding: .42em 0; border-radius: 4px; }
+    #faed-marker-21 .glyph { background: var(--muted); color: var(--muted-foreground); }
+    #faed-marker-21 .addressed { background: var(--primary); color: var(--primary-foreground); }
+    #faed-marker-21 .extra { background: var(--accent); color: var(--accent-foreground); box-shadow: inset 0 0 0 1px var(--ring); }
+    #faed-marker-21 .flow { padding-block: .2em; color: var(--muted-foreground); display: flex; align-items: center; gap: .6em; }
+    #faed-marker-21 .flow i { flex: none; }
+    #faed-marker-21 .comparison { display: grid; grid-template-columns: minmax(5.1rem, 1.8fr) repeat(6, minmax(0, 1fr)); gap: 4px; align-items: center; max-width: 570px; }
+    #faed-marker-21 .comparison > :not(.row-label) { text-align: center; }
+    #faed-marker-21 .focus-label { font-weight: 500; }
+    #faed-marker-21 .blue { background: color-mix(in srgb, var(--blue) 24%, var(--background)); }
+    #faed-marker-21 .yellow { background: color-mix(in srgb, var(--yellow) 28%, var(--background)); }
+    #faed-marker-21 .focus-color { box-shadow: inset 0 0 0 1px var(--foreground); font-weight: 500; }
+    #faed-marker-21 .omitted { color: var(--muted-foreground); }
+    #faed-marker-21 .key { display: flex; gap: .8em; flex-wrap: wrap; align-items: center; }
+  </style>
+  <h2>FAED symbol 42 and marker 21</h2>
+  <div class="text-small text-muted">Candidate prime-record layout · positions counted from 1</div>
+  <div class="focus-label">Record 7 · fourth prime record in forward order</div>
+  <div class="sequence tabular-nums" aria-label="Record 7 spans positions 40 through 46. Position 42 is i. Position 46 is the extra symbol e.">
+    <div class="symbol"><span class="text-small">40</span><code class="glyph">g</code></div>
+    <div class="symbol"><span class="text-small">41</span><code class="glyph">g</code></div>
+    <div class="symbol"><span class="text-small focus-label">42</span><code class="glyph addressed">i</code></div>
+    <div class="symbol"><span class="text-small">43</span><code class="glyph">a</code></div>
+    <div class="symbol"><span class="text-small">44</span><code class="glyph">f</code></div>
+    <div class="symbol"><span class="text-small">45</span><code class="glyph">a</code></div>
+    <div class="symbol"><span class="text-small focus-label">46</span><code class="glyph extra">e</code></div>
+  </div>
+  <div class="key text-small">
+    <span><strong class="focus-label">42</strong> · third regular symbol</span>
+    <span><strong class="focus-label">46</strong> · extra symbol used for the color</span>
+  </div>
+  <div class="flow">
+    <i data-lucide="arrow-down" aria-hidden="true"></i>
+    <span>Read the 24 prime records in reverse order</span>
+  </div>
+  <div class="comparison tabular-nums" role="img" aria-label="Reverse order places record 7 at marker 21. Markers 19 through 24 come from records 13, 11, 7, 5, 3, and 2. Marker 21 is yellow on the poster and blue in the DBBI reading. DBBI has no marker 24.">
+    <span class="row-label text-small">Marker</span>
+    <span>19</span><span>20</span><span class="focus-label">21</span><span>22</span><span>23</span><span>24</span>
+    <span class="row-label text-small">FAED record</span>
+    <span>13</span><span>11</span><span class="focus-label">7</span><span>5</span><span>3</span><span>2</span>
+    <span class="row-label">Poster</span>
+    <span class="color yellow">Y</span><span class="color blue">B</span><span class="color yellow focus-color">Y</span><span class="color yellow">Y</span><span class="color blue">B</span><span class="color yellow">Y</span>
+    <span class="row-label">DBBI 16/7</span>
+    <span class="color yellow">Y</span><span class="color blue">B</span><span class="color blue focus-color">B</span><span class="color yellow">Y</span><span class="color blue">B</span><span class="omitted">—</span>
+  </div>
+</section>

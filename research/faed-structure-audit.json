@@ -1,0 +1,98 @@
+{
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "shuffles": 999,
+  "statistics": {
+    "lag_identity_high": {
+      "observed": 2.420648510954883,
+      "null_median": 2.4948335521871714,
+      "null_at_least_observed": 561,
+      "empirical_p": 0.562,
+      "bonferroni_p_11_tests": 1
+    },
+    "lag_identity_low": {
+      "observed": 1.989040315005009,
+      "null_median": 2.3446944648531862,
+      "null_at_least_observed": 837,
+      "empirical_p": 0.838,
+      "bonferroni_p_11_tests": 1
+    },
+    "change_point": {
+      "observed": 25.78805755155781,
+      "null_median": 15.134068548562224,
+      "null_at_least_observed": 32,
+      "empirical_p": 0.033,
+      "bonferroni_p_11_tests": 0.363
+    },
+    "max_pair_dependence": {
+      "observed": 89.88866472165252,
+      "null_median": 88.03433624107493,
+      "null_at_least_observed": 409,
+      "empirical_p": 0.41,
+      "bonferroni_p_11_tests": 1
+    },
+    "period_high": {
+      "observed": 1.6671935176621133,
+      "null_median": 2.0407110756728213,
+      "null_at_least_observed": 763,
+      "empirical_p": 0.764,
+      "bonferroni_p_11_tests": 1
+    },
+    "period_low": {
+      "observed": 1.5107573297543562,
+      "null_median": 1.810730744109328,
+      "null_at_least_observed": 768,
+      "empirical_p": 0.769,
+      "bonferroni_p_11_tests": 1
+    },
+    "repeated_trigrams": {
+      "observed": 264,
+      "null_median": 265,
+      "null_at_least_observed": 537,
+      "empirical_p": 0.538,
+      "bonferroni_p_11_tests": 1
+    },
+    "repeated_4grams": {
+      "observed": 40,
+      "null_median": 31,
+      "null_at_least_observed": 102,
+      "empirical_p": 0.103,
+      "bonferroni_p_11_tests": 1
+    },
+    "repeated_5grams": {
+      "observed": 4,
+      "null_median": 3,
+      "null_at_least_observed": 490,
+      "empirical_p": 0.491,
+      "bonferroni_p_11_tests": 1
+    },
+    "sum_variance_high": {
+      "observed": 3.285288963299106,
+      "null_median": 1.2062410266900656,
+      "null_at_least_observed": 50,
+      "empirical_p": 0.051,
+      "bonferroni_p_11_tests": 0.561
+    },
+    "sum_variance_low": {
+      "observed": 0.4003925331249828,
+      "null_median": 1.0507343064522365,
+      "null_at_least_observed": 918,
+      "empirical_p": 0.919,
+      "bonferroni_p_11_tests": 1
+    }
+  },
+  "argmax_details": {
+    "lag_high": 22,
+    "lag_low": 19,
+    "change_point": 525,
+    "dependence_lag": 38,
+    "period_high": 37,
+    "period_low": 17,
+    "sum_width_high": 190,
+    "sum_width_low": 3
+  },
+  "limitations": [
+    "All lags/cuts/periods listed in code repeated in every shuffle.",
+    "Null preserves exact symbol histogram but destroys order; significance would indicate ordering, not decipherment.",
+    "Bonferroni correction covers these 11 statistics only, not earlier investigations or later follow-ups."
+  ]
+}

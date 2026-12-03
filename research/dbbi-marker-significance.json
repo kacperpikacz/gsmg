@@ -1,0 +1,360 @@
+{
+  "status": "completed fixed-model controls; author intent not estimated",
+  "source_sha256": "baada508a1913cf2dc19eb508dd43aa768af149ab0854bfda264a720910c6f61",
+  "target": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "target_counts": {
+    "B": 15,
+    "Y": 9
+  },
+  "observed_complete_parse_count": 4,
+  "observed_best_prefix": 20,
+  "original_parses": [
+    {
+      "length": 84,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYB",
+      "counts": {
+        "B": 17,
+        "Y": 6
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEAE",
+      "matching_image_prefix_length": 14,
+      "image_disagreements_1based": [
+        15,
+        21
+      ]
+    },
+    {
+      "length": 83,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEA",
+      "matching_image_prefix_length": 14,
+      "image_disagreements_1based": [
+        15,
+        21,
+        23
+      ]
+    },
+    {
+      "length": 84,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21
+      ]
+    },
+    {
+      "length": 83,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "counts": {
+        "B": 15,
+        "Y": 8
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21,
+        23
+      ]
+    }
+  ],
+  "positive_controls": [
+    "DP agrees with independent enumerating parser on original DBBI",
+    "Planted 91-digit input gives a complete 23-marker prefix match",
+    "DP agrees with independent parser on 1000 shuffled inputs"
+  ],
+  "digit_shuffle": {
+    "trials": 1000000,
+    "seed": 2026102602,
+    "preserves": "exact 91-digit histogram",
+    "valid_parse_trials": 0,
+    "best_prefix_histogram": {
+      "-1": 1000000
+    },
+    "prefix_at_least_observed": 0,
+    "monte_carlo_plus_one_p": 9.99999000001e-07,
+    "zero_hit_95pct_upper_bound": 2.9957277863923437e-06
+  },
+  "fixed_DBBI_random_image_order": {
+    "preserves": "four actual DBBI parses and the image marker totals (15 B, 9 Y)",
+    "selection": "best prefix over every valid DBBI parse; no edits",
+    "exact_prefix_tail_probabilities": {
+      "1": {
+        "favorable_orders": 817190,
+        "total_orders": 1307504,
+        "probability": 0.625,
+        "distinct_parse_prefixes": 1
+      },
+      "2": {
+        "favorable_orders": 497420,
+        "total_orders": 1307504,
+        "probability": 0.3804347826086957,
+        "distinct_parse_prefixes": 1
+      },
+      "3": {
+        "favorable_orders": 293930,
+        "total_orders": 1307504,
+        "probability": 0.22480237154150198,
+        "distinct_parse_prefixes": 1
+      },
+      "4": {
+        "favorable_orders": 167960,
+        "total_orders": 1307504,
+        "probability": 0.12845849802371542,
+        "distinct_parse_prefixes": 1
+      },
+      "5": {
+        "favorable_orders": 75582,
+        "total_orders": 1307504,
+        "probability": 0.057806324110671936,
+        "distinct_parse_prefixes": 1
+      },
+      "6": {
+        "favorable_orders": 43758,
+        "total_orders": 1307504,
+        "probability": 0.03346681922196797,
+        "distinct_parse_prefixes": 1
+      },
+      "7": {
+        "favorable_orders": 24310,
+        "total_orders": 1307504,
+        "probability": 0.018592677345537757,
+        "distinct_parse_prefixes": 1
+      },
+      "8": {
+        "favorable_orders": 12870,
+        "total_orders": 1307504,
+        "probability": 0.009843182124108224,
+        "distinct_parse_prefixes": 1
+      },
+      "9": {
+        "favorable_orders": 6435,
+        "total_orders": 1307504,
+        "probability": 0.004921591062054112,
+        "distinct_parse_prefixes": 1
+      },
+      "10": {
+        "favorable_orders": 3003,
+        "total_orders": 1307504,
+        "probability": 0.0022967424956252523,
+        "distinct_parse_prefixes": 1
+      },
+      "11": {
+        "favorable_orders": 1716,
+        "total_orders": 1307504,
+        "probability": 0.00131242428321443,
+        "distinct_parse_prefixes": 1
+      },
+      "12": {
+        "favorable_orders": 924,
+        "total_orders": 1307504,
+        "probability": 0.0007066899986539238,
+        "distinct_parse_prefixes": 1
+      },
+      "13": {
+        "favorable_orders": 462,
+        "total_orders": 1307504,
+        "probability": 0.0003533449993269619,
+        "distinct_parse_prefixes": 1
+      },
+      "14": {
+        "favorable_orders": 210,
+        "total_orders": 1307504,
+        "probability": 0.00016061136333043723,
+        "distinct_parse_prefixes": 1
+      },
+      "15": {
+        "favorable_orders": 210,
+        "total_orders": 1307504,
+        "probability": 0.00016061136333043723,
+        "distinct_parse_prefixes": 2
+      },
+      "16": {
+        "favorable_orders": 84,
+        "total_orders": 1307504,
+        "probability": 6.424454533217489e-05,
+        "distinct_parse_prefixes": 2
+      },
+      "17": {
+        "favorable_orders": 28,
+        "total_orders": 1307504,
+        "probability": 2.1414848444058298e-05,
+        "distinct_parse_prefixes": 2
+      },
+      "18": {
+        "favorable_orders": 21,
+        "total_orders": 1307504,
+        "probability": 1.6061136333043722e-05,
+        "distinct_parse_prefixes": 2
+      },
+      "19": {
+        "favorable_orders": 15,
+        "total_orders": 1307504,
+        "probability": 1.1472240237888374e-05,
+        "distinct_parse_prefixes": 2
+      },
+      "20": {
+        "favorable_orders": 5,
+        "total_orders": 1307504,
+        "probability": 3.824080079296124e-06,
+        "distinct_parse_prefixes": 2
+      },
+      "21": {
+        "favorable_orders": 1,
+        "total_orders": 1307504,
+        "probability": 7.648160158592249e-07,
+        "distinct_parse_prefixes": 2
+      },
+      "22": {
+        "favorable_orders": 1,
+        "total_orders": 1307504,
+        "probability": 7.648160158592249e-07,
+        "distinct_parse_prefixes": 2
+      },
+      "23": {
+        "favorable_orders": 1,
+        "total_orders": 1307504,
+        "probability": 7.648160158592249e-07,
+        "distinct_parse_prefixes": 4
+      },
+      "24": {
+        "favorable_orders": 0,
+        "total_orders": 1307504,
+        "probability": 0.0,
+        "distinct_parse_prefixes": 0
+      }
+    },
+    "observed_threshold": {
+      "favorable_orders": 5,
+      "total_orders": 1307504,
+      "probability": 3.824080079296124e-06,
+      "distinct_parse_prefixes": 2
+    }
+  },
+  "elapsed_seconds": 39.6,
+  "limits": [
+    "Models and target were chosen during exploratory work; neither result is a global discovery p-value.",
+    "A random digit shuffle is not a model of every plausible alternative cipher construction.",
+    "Random image orders ignore other constraints of the URL-encoding grid.",
+    "Long prefix agreement does not validate the unmatched suffix or the omit-and-invert rule.",
+    "No probability of author intent is inferred."
+  ],
+  "independent_exact_check": {
+    "method": "Enumerated all combinations of nine yellow positions among 24 marker positions; compared the first 20 markers against all distinct actual DBBI parse prefixes.",
+    "orders_enumerated": 1307504,
+    "matching_orders": 5,
+    "agrees_with_combinatorial_calculation": true
+  }
+}

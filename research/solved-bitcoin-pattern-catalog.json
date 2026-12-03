@@ -1,0 +1,169 @@
+{
+  "as_of": "2026-11-15",
+  "scope": "Non-exhaustive source-led survey. Seventeen reviewed solution methods, plus five explicitly qualified records/families. Not all Bitcoin puzzles ever made.",
+  "records": [
+    {
+      "name": "Torched H34R7S / 1FLAMEN6",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Visual flame attributes form bits; a ribbon-derived repeating XOR mask recovers ASCII and a WIF.",
+      "source": "https://github.com/ynohtna92/1FLAMEN6/blob/master/puzzle_decoder.py",
+      "gsmg_lesson": "Separate data attributes, control/key attributes, and traversal."
+    },
+    {
+      "name": "Jameson Lopp treasure hunt (2014)",
+      "evidence_status": "method-reviewed",
+      "solution_method": "QR leads to image metadata, then Sudoku; SHA256 of its ordered solution unlocks ZIP; contrast reveals a nearly transparent private key.",
+      "source": "https://blog.lopp.net/a-puzzling-bitcoin-treasure-hunt/",
+      "gsmg_lesson": "Audit original file structure; distinguish exact input serialization and hash output used as password."
+    },
+    {
+      "name": "Zden Level 1",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Rectangle widths map to ASCII characters of a Base58 WIF.",
+      "source": "https://crypto.haluska.sk/crypto1solver.png",
+      "gsmg_lesson": "Measure repeated glyphs and check expected output format."
+    },
+    {
+      "name": "Zden Level 2",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Seven radial bits encode each ASCII character; a central bit controls reversal of angular bit orientation.",
+      "source": "https://crypto.haluska.sk/crypto2solver.png",
+      "gsmg_lesson": "Color/shape may control reading instead of directly encoding a letter."
+    },
+    {
+      "name": "Zden Level 3",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Thirty-two blocks each encode eight bits using nested black/white shapes; combine to a 32-byte key.",
+      "source": "https://crypto.haluska.sk/crypto3solver.png",
+      "gsmg_lesson": "Respect per-symbol framing and verify the derived address."
+    },
+    {
+      "name": "Zden Level 5, corrected version",
+      "evidence_status": "method-reviewed-and-key-address-reproduced",
+      "solution_method": "Transform rectangle widths/heights and border thicknesses with the diagram-derived formula, round transformed areas, sum consecutive pairs as key bytes.",
+      "source": "https://echo.ls/zden-level-5/",
+      "gsmg_lesson": "Measure first; use explicitly hinted arithmetic and retain exact corrected source."
+    },
+    {
+      "name": "Zden Nethemba / DefCon 24",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Each glyph encodes a byte through circle size, color, fill, and arrow attributes; correct key start is shifted.",
+      "source": "https://crypto.haluska.sk/crypto_nethemba_solver.png",
+      "gsmg_lesson": "Independent visual attributes may carry different bit positions; solve small mapping ambiguity."
+    },
+    {
+      "name": "Zden XM17",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Base58 alphabet indices are six-bit sets on a hexagon; bit orientation rotates between characters.",
+      "source": "https://crypto.haluska.sk/cryptoxm17solver.png",
+      "gsmg_lesson": "Test stateful traversal rather than arbitrary global reversals."
+    },
+    {
+      "name": "Zden SFX",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Reverse unequal black/white pixel stretching to recover printed WIF characters; restore the omitted leading 5.",
+      "source": "https://crypto.haluska.sk/cryptoSFX_solver.png",
+      "gsmg_lesson": "Recover the generating transform and distinguish fixed format prefix from missing data."
+    },
+    {
+      "name": "Zden 1BiTCoiN White Paper",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Reconstruct line geometry from the whitepaper; isolate hidden continuation, decode signed offsets, then index cumulatively into the exact carrier text to extract WIF.",
+      "source": "https://jtobcat.medium.com/solving-zdens-1bitcoin-white-paper-puzzle-6ffa4963e1a2",
+      "gsmg_lesson": "Reconstruct a known carrier and investigate unexplained residuals."
+    },
+    {
+      "name": "MonteCrypto",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Solve 24 numbered word riddles, use a specified pi digit segment to constrain order, search remaining permutations against encrypted wallet.dat.",
+      "source": "https://buer.haus/2018/04/24/montecrypto-argss-write-up/",
+      "gsmg_lesson": "A 24-word answer can be an ordinary wallet password; it need not be BIP39."
+    },
+    {
+      "name": "Pascal Boyart Liberty mural (2019)",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Color bands and UV inscriptions yield a French BIP39 seed through binary, Caesar, Base64, and AES; use the actual French words.",
+      "source": "https://www.pboy-art.com/single-post/2019/01/13/Solution-de-l%C3%A9nigme-de-la-fresque-La-Libert%C3%A9-guidant-le-peuple-2019",
+      "gsmg_lesson": "Different layers can have different encodings; translated seed words are not interchangeable."
+    },
+    {
+      "name": "Phemex Challenge, September 2020",
+      "evidence_status": "method-reviewed-and-order-control-reproduced",
+      "solution_method": "Twelve explicit seed-word puzzles across media; octal-to-hex conversion gives the final ordering 52b6830a1479.",
+      "source": "https://phemex.com/announcements/the-phemex-challenge-bitcoin-puzzle-solved",
+      "gsmg_lesson": "Selection and ordering are separate problems; music, book indices, Baudot and acrostics were explicitly cued."
+    },
+    {
+      "name": "Alistair Milne giveaway / John Cantrell (2020)",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Eight known ordered BIP39 words leave four missing words; GPU enumeration with wallet derivation recovers the funded address.",
+      "source": "https://medium.com/@johncantrell97/how-i-checked-over-1-trillion-mnemonics-in-30-hours-to-win-a-bitcoin-635fe051a752",
+      "gsmg_lesson": "Brute force becomes useful only after exact word positions and derivation constraints are known."
+    },
+    {
+      "name": "Ginux CipherCard halving puzzle (2024)",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Use provided plaintext/ciphertext and card placements to infer substitution directions; recover words and their ordering labels, then the second multisig seed.",
+      "source": "https://bitcointalk.org/index.php?topic=5493466.msg63977605",
+      "gsmg_lesson": "Known examples constrain an encoding; position labels can be carried separately from words."
+    },
+    {
+      "name": "Retrendo Bitcointainment System",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Changed colors in the images use RGB values of the form #aabbcc; concatenate shorthand hex digits in image order for the key.",
+      "source": "https://www.reddit.com/r/Bitcoin/comments/umlve1/",
+      "gsmg_lesson": "Inspect exact color values and compare with the original carrier, rather than assign thematic meanings."
+    },
+    {
+      "name": "310 BTC Challenge: 0.1 BTC subpuzzle",
+      "evidence_status": "method-reviewed",
+      "solution_method": "Interpret the bottom grid as hex; subtract repeating date 20181002 as hex digits; the first row becomes repeated 310, and the remaining twelve integers index the BIP39 wordlist to form the seed.",
+      "source": "https://crypto-stepbystep.com/the-bitcoin-challenge-solution-to-0-1-btc",
+      "gsmg_lesson": "A date can be a numeric cipher key, but it should explain a complete structured output."
+    },
+    {
+      "name": "Zden Level 4",
+      "evidence_status": "author-reports-solved; linked-method-unavailable-this-run",
+      "solution_method": "Author links winner mmorsl walkthrough; original Steemit page blocked during this run. No algorithm adopted from secondary summaries.",
+      "source": "https://crypto.haluska.sk/",
+      "gsmg_lesson": "Do not invent missing mechanisms from a solved-status label."
+    },
+    {
+      "name": "Zden Demobit 2018",
+      "evidence_status": "author-reports-solved; method-not-established-this-run",
+      "solution_method": "Author reports a 51-day solve and links old announcements. Detailed encoding not established here.",
+      "source": "https://crypto.haluska.sk/",
+      "gsmg_lesson": "A depleted or reported-solved puzzle does not itself reveal the method."
+    },
+    {
+      "name": "Coin Artist Dark Wallet ARG (2014)",
+      "evidence_status": "reported-solved; full-method-not-reviewed",
+      "solution_method": "Contemporary account reports a 32-page walkthrough of a multi-stage ARG; full walkthrough not inspected here.",
+      "source": "https://bitcoinmagazine.com/culture/coin-artists-latest-dark-wallet-puzzle-32-page-solution",
+      "gsmg_lesson": "Not counted among reviewed solution methods."
+    },
+    {
+      "name": "Phemex Satoshi-Maze (2020)",
+      "evidence_status": "author-disclosed-ending; not-treated-as-independent-solve",
+      "solution_method": "Launch confirmed; secondary reconstruction describes the disclosed recipe. Primary ending not recovered in this run, so no technical inference is based on it.",
+      "source": "https://phemex.com/announcements/try-to-solve-our-2-btc-puzzle",
+      "gsmg_lesson": "Keep author-disclosed answers separate from independently solved examples."
+    },
+    {
+      "name": "Bitcoin Puzzle Transaction family",
+      "evidence_status": "partially-solved-family",
+      "solution_method": "Many small-range private scalars have public solutions; this family tests restricted key search rather than hiding an image cipher. Not an enumeration of every solved output.",
+      "source": "https://bitcointalk.org/index.php?topic=1306983.0",
+      "gsmg_lesson": "No basis to transfer small-key bounds to GSMG without a specific clue."
+    }
+  ],
+  "verification": "Author/solver publications and six original creator solution diagrams inspected; three historical computational controls reproduced in the associated GSMG audit. Payout transactions were not independently audited for every entry.",
+  "excluded_from_positive_examples": [
+    "Unsolved hunts",
+    "ETH/LTC/XMR/DCR puzzles, except as discovery leads",
+    "Unverified GSMG AES plaintext claims",
+    "Allusion-only or payout-only claims with no recovered mechanism"
+  ],
+  "transfer_test_script": "scripts/audit_solved_puzzle_patterns.py",
+  "transfer_test_results": "research/solved-puzzle-pattern-tests.json"
+}

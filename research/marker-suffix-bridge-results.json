@@ -1,0 +1,302 @@
+{
+  "status": "no-verified-solution",
+  "hypothesis": "Explicit 24 suffix words -> near-white repair -> 23 marker/group bridge.",
+  "suffix24": [
+    "over",
+    "twenty",
+    "three",
+    "seven",
+    "find",
+    "actual",
+    "private",
+    "key",
+    "note",
+    "that",
+    "also",
+    "this",
+    "process",
+    "will",
+    "result",
+    "system",
+    "crash",
+    "will",
+    "live",
+    "will",
+    "result",
+    "good",
+    "hope",
+    "one"
+  ],
+  "partitions": [
+    {
+      "tail_order": "forward",
+      "repair": "omit21-invert-tail",
+      "omitted": "result",
+      "B16": [
+        "over",
+        "twenty",
+        "three",
+        "seven",
+        "actual",
+        "private",
+        "key",
+        "also",
+        "this",
+        "process",
+        "will",
+        "system",
+        "crash",
+        "will",
+        "good",
+        "one"
+      ],
+      "Y7": [
+        "find",
+        "note",
+        "that",
+        "result",
+        "will",
+        "live",
+        "hope"
+      ]
+    },
+    {
+      "tail_order": "forward",
+      "repair": "flip21-omit24",
+      "omitted": "one",
+      "B16": [
+        "over",
+        "twenty",
+        "three",
+        "seven",
+        "actual",
+        "private",
+        "key",
+        "also",
+        "this",
+        "process",
+        "will",
+        "system",
+        "crash",
+        "will",
+        "result",
+        "hope"
+      ],
+      "Y7": [
+        "find",
+        "note",
+        "that",
+        "result",
+        "will",
+        "live",
+        "good"
+      ]
+    },
+    {
+      "tail_order": "reverse",
+      "repair": "omit21-invert-tail",
+      "omitted": "seven",
+      "B16": [
+        "one",
+        "hope",
+        "good",
+        "result",
+        "live",
+        "will",
+        "crash",
+        "will",
+        "process",
+        "this",
+        "also",
+        "note",
+        "key",
+        "find",
+        "three",
+        "over"
+      ],
+      "Y7": [
+        "will",
+        "system",
+        "result",
+        "that",
+        "private",
+        "actual",
+        "twenty"
+      ]
+    },
+    {
+      "tail_order": "reverse",
+      "repair": "flip21-omit24",
+      "omitted": "over",
+      "B16": [
+        "one",
+        "hope",
+        "good",
+        "result",
+        "live",
+        "will",
+        "crash",
+        "will",
+        "process",
+        "this",
+        "also",
+        "note",
+        "key",
+        "find",
+        "seven",
+        "twenty"
+      ],
+      "Y7": [
+        "will",
+        "system",
+        "result",
+        "that",
+        "private",
+        "actual",
+        "three"
+      ]
+    }
+  ],
+  "materials": 20710,
+  "mnemonics": [
+    {
+      "label": "forward/omit21-invert-tail/Y=dictionary/B=speech/full24/extra=one/key-minus",
+      "phrase": "fossil solid october desk proof habit increase gospel occur fold miss wool pill inhale script airport push mom blossom around title elbow dose brush",
+      "entropy": "5bf9d6641dfac4d05cab2698cb52377eaa4ce770682caeb1d860061e2e8e5060"
+    },
+    {
+      "label": "forward/omit21-invert-tail/Y=dictionary/B=dictionary/full24/extra=just/subtract",
+      "phrase": "output token select inner fatigue obey detect abandon guard pitch inch crystal video door dinosaur yard father image trend boss dinosaur lion salon path",
+      "entropy": "9d7c7f0d3a353d2fcf18006754b1c91aaf3c82cf9ff653ae2ba00d13e7046fa5"
+    },
+    {
+      "label": "forward/omit21-invert-tail/Y=reverse-dictionary/B=dictionary/mixed-prime/add/restore-omitted",
+      "phrase": "ozone verb year bench airport host borrow vintage course hawk organ midnight gloom relax couple road bacon culture rare sword result egg icon nest",
+      "entropy": "9e9e53fb8a8058dc0687a1314d3a71c636376a0c4dd71146b2c86e2b7c8d9c14"
+    },
+    {
+      "label": "forward/flip21-omit24/Y=dictionary/B=reverse-dictionary/index0/key-minus/restore-omitted",
+      "phrase": "fossil warm abandon boss proof swamp attitude differ occur fold picture reform soldier inhale script mixture bulb mom blossom cargo exhibit enhance nasty one",
+      "entropy": "5bfee4000d1ac5b643a9ee98cb52915a2ce8e7706c721df1d8601154f89524cc"
+    },
+    {
+      "label": "reverse/omit21-invert-tail/Y=dictionary/B=dictionary/index0/key-minus/restore-omitted",
+      "phrase": "grass okay ride obtain amazing trick inhale element famous live okay abandon strike raw office electric gospel tell oak media seven access sense fossil",
+      "entropy": "65f33ee5cc407dd0dcea3d52b05667800d716526623b64dbda5f453c4a02b0f2"
+    },
+    {
+      "label": "reverse/omit21-invert-tail/Y=reverse-dictionary/B=speech/full24/extra=seven/key-minus",
+      "phrase": "game erase between emotion record trick cargo property sadness split okay crater hurdle guide office entry grow monster clutch radar abandon skin blind boring",
+      "entropy": "5f298c56a46b3dd0c8ad63bdfa46679946f8cf26625d6711e8b25850019505f0"
+    },
+    {
+      "label": "reverse/flip21-omit24/Y=speech/B=speech/full24/extra=just/key-minus",
+      "phrase": "game erase between emotion record trick cargo property pudding jeans okay crater hurdle guide office entry grow monster abandon radar tragic rifle smile swear",
+      "entropy": "5f298c56a46b3dd0c8ad63ad2ef6679946f8cf26625d6711e800585e6f73732e"
+    },
+    {
+      "label": "reverse/flip21-omit24/Y=dictionary/B=dictionary/mixed-prime/subtract/restore-omitted",
+      "phrase": "old gravity educate guess weapon bleak middle reunion pulp latin gravity zoo cigar estate grief review open candy hair intact time cram vanish over",
+      "entropy": "9a0cc11a33bf842f2315c2ad6fad987ff28e9ad9a5c49b2429a13ace24647c54"
+    }
+  ],
+  "counts": {
+    "address_comparisons": 57822,
+    "mnemonic_address_comparisons": 240
+  },
+  "matches": [],
+  "tests": {
+    "primary-final": {
+      "counts": {
+        "candidate_materials": 20710,
+        "decryptions": 248520,
+        "valid_padding": 972,
+        "padding_1": 968,
+        "padding_2": 4
+      },
+      "elapsed_seconds": 1.79,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "salphaseion": {
+      "counts": {
+        "candidate_materials": 20710,
+        "decryptions": 248520,
+        "valid_padding": 943,
+        "padding_1": 938,
+        "padding_2": 5
+      },
+      "elapsed_seconds": 1.714,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "cosmic": {
+      "counts": {
+        "candidate_materials": 20710,
+        "decryptions": 248520,
+        "valid_padding": 1014,
+        "padding_1": 1011,
+        "padding_2": 3
+      },
+      "elapsed_seconds": 1.39,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "BIP32 published vector 1: master, hardened child, nonhardened grandchild"
+  ],
+  "elapsed_seconds": 11.255,
+  "limitations": [
+    "Marker-to-word correspondence and inversion of 11-bit values are explicit hypotheses.",
+    "Only source/dictionary group orders and reversals; no arbitrary permutations.",
+    "Address derivation covers the listed five paths and three passphrases only.",
+    "Checksum and short AES padding successes are not solutions."
+  ]
+}

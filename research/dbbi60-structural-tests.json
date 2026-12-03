@@ -1,0 +1,279 @@
+{
+  "shuffles": 999,
+  "ordering_tests": {
+    "raw91": {
+      "largest_bigram_count": {
+        "observed": 10,
+        "empirical_p": 0.074,
+        "bonferroni_p_this_run": 1
+      },
+      "largest_trigram_count": {
+        "observed": 3,
+        "empirical_p": 0.792,
+        "bonferroni_p_this_run": 1
+      },
+      "negative_bigram_entropy": {
+        "observed": -5.086258724507254,
+        "empirical_p": 0.039,
+        "bonferroni_p_this_run": 0.585
+      },
+      "best_lag_family": {
+        "lag": 7,
+        "matches": 20,
+        "z": 2.390757010765188,
+        "empirical_p": 0.422,
+        "bonferroni_p_this_run": 1
+      }
+    },
+    "remainder60": {
+      "largest_bigram_count": {
+        "observed": 5,
+        "empirical_p": 0.084,
+        "bonferroni_p_this_run": 1
+      },
+      "largest_trigram_count": {
+        "observed": 2,
+        "empirical_p": 0.926,
+        "bonferroni_p_this_run": 1
+      },
+      "negative_bigram_entropy": {
+        "observed": -5.117907193789574,
+        "empirical_p": 0.254,
+        "bonferroni_p_this_run": 1
+      },
+      "best_lag_family": {
+        "lag": 5,
+        "matches": 13,
+        "z": 2.7063966512141273,
+        "empirical_p": 0.202,
+        "bonferroni_p_this_run": 1
+      }
+    },
+    "FAED570": {
+      "largest_bigram_count": {
+        "observed": 28,
+        "empirical_p": 0.026,
+        "bonferroni_p_this_run": 0.38999999999999996
+      },
+      "largest_trigram_count": {
+        "observed": 6,
+        "empirical_p": 0.565,
+        "bonferroni_p_this_run": 1
+      },
+      "negative_bigram_entropy": {
+        "observed": -6.14597236738036,
+        "empirical_p": 0.235,
+        "bonferroni_p_this_run": 1
+      },
+      "best_lag_family": {
+        "lag": 22,
+        "matches": 83,
+        "z": 2.413396832639641,
+        "empirical_p": 0.598,
+        "bonferroni_p_this_run": 1
+      }
+    }
+  },
+  "key_relation": {
+    "models": 120,
+    "details": {
+      "subsequence_header_reversed": true,
+      "periodic_MI": {
+        "key": "remainder60",
+        "reverse": false,
+        "phase0": 3,
+        "MI_bits_per_symbol": 0.13602975707316162,
+        "key_values": [
+          7,
+          2,
+          2,
+          6,
+          8,
+          7,
+          0,
+          4,
+          4,
+          8,
+          7,
+          6,
+          6,
+          4,
+          6,
+          4,
+          1,
+          6,
+          4,
+          7,
+          7,
+          4,
+          7,
+          7,
+          5,
+          0,
+          5,
+          3,
+          7,
+          5,
+          5,
+          2,
+          3,
+          1,
+          5,
+          2,
+          2,
+          2,
+          6,
+          5,
+          4,
+          6,
+          6,
+          4,
+          2,
+          3,
+          2,
+          8,
+          5,
+          5,
+          5,
+          6,
+          8,
+          6,
+          4,
+          4,
+          0,
+          3,
+          8,
+          5
+        ]
+      },
+      "mod9_residue_entropy": {
+        "key": "remainder60",
+        "reverse": true,
+        "phase0": 9,
+        "operation": "add",
+        "residue_counts": [
+          33,
+          91,
+          74,
+          68,
+          68,
+          59,
+          60,
+          64,
+          53
+        ],
+        "key_values": [
+          8,
+          2,
+          3,
+          2,
+          4,
+          6,
+          6,
+          4,
+          5,
+          6,
+          2,
+          2,
+          2,
+          5,
+          1,
+          3,
+          2,
+          5,
+          5,
+          7,
+          3,
+          5,
+          0,
+          5,
+          7,
+          7,
+          4,
+          7,
+          7,
+          4,
+          6,
+          1,
+          4,
+          6,
+          4,
+          6,
+          6,
+          7,
+          8,
+          4,
+          4,
+          0,
+          7,
+          8,
+          6,
+          2,
+          2,
+          7,
+          5,
+          8,
+          3,
+          0,
+          4,
+          4,
+          6,
+          8,
+          6,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "tests": {
+      "longest_common_subsequence": {
+        "observed": 60,
+        "empirical_p": 0.917,
+        "bonferroni_p_this_run": 1
+      },
+      "max_periodic_MI_G2": {
+        "observed": 107.48905254976853,
+        "empirical_p": 0.161,
+        "bonferroni_p_this_run": 1
+      },
+      "negative_min_mod9_residue_entropy": {
+        "observed": -3.1282602609745465,
+        "empirical_p": 0.08,
+        "bonferroni_p_this_run": 1
+      }
+    }
+  },
+  "sources": {
+    "raw91": "dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe",
+    "remainder60": "difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifffgigeea",
+    "FAED570": "faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic"
+  },
+  "checkerboard_crib_tests": {
+    "escape_sets": 36,
+    "complete_tokenizations": 29,
+    "cribs": [
+      "lastwordsbeforearchichoice",
+      "ourfirsthintisyourlastcommand",
+      "followthewhiterabbit",
+      "theprivatekeysbelongtohalfandbetterhalf",
+      "itsinfrontofyoureyes"
+    ],
+    "hits": [],
+    "reverse_hits": []
+  },
+  "family_count": 15,
+  "surviving_statistical_signals": [],
+  "positive_controls": [
+    "Variable-length checkerboard planted crib recovered",
+    "Planted nonlinear repeated-key dependency reaches full mutual information"
+  ],
+  "limitations": [
+    "Correction covers only this declared run, not all prior puzzle exploration.",
+    "Histogram shuffles test ordering beyond letter counts; removing prime controls is already a selected hypothesis.",
+    "Uniform9-symbol, not English26-letter, is the relevant alphabet baseline.",
+    "Checkerboard cribs test a bijective25-token substitution with two escape symbols; no match does not reject other plaintexts or cipher families.",
+    "No AES password sweep is justified by a null structural result."
+  ],
+  "elapsed_seconds": 2.696
+}

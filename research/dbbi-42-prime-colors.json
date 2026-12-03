@@ -1,0 +1,490 @@
+{
+  "status": "exploratory correlations only; no recovered plaintext",
+  "source_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "rows": [
+    "dbbibfbhccbeg",
+    "bihabebeihbeg",
+    "gegebebbgehhe",
+    "bhhfbabfdhbef",
+    "fcdbbfcccgbfb",
+    "eeggecbedcibf",
+    "bffgigbeeeabe"
+  ],
+  "numbering": "1-based row-major, both halves restarted at 1",
+  "local_primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41
+  ],
+  "half_results": {
+    "left": {
+      "text": "dbbibfbihabegegebebhhfbafcdbbfeeggecbffgig",
+      "prime_selected": "bbbbbgbbbbebi",
+      "selected_sum_a0": 28,
+      "selected_sum_a1": 41,
+      "total_b": 11,
+      "selected_b": 10
+    },
+    "right": {
+      "text": "hccbegeihbegbgehhefdhbefccgbfbedcibfeeeabe",
+      "prime_selected": "cceeebhfefeeb",
+      "selected_sum_a0": 47,
+      "selected_sum_a1": 60,
+      "total_b": 8,
+      "selected_b": 2
+    },
+    "right_mirrored": {
+      "text": "gebcchgebhieehhegbfebhdfbfbgccfbicdeebaeee",
+      "prime_selected": "ebcgiegfdcfee",
+      "selected_sum_a0": 54,
+      "selected_sum_a1": 67,
+      "total_b": 8,
+      "selected_b": 1
+    }
+  },
+  "left_prime_overlap_with_existing_parse": [
+    {
+      "local_prime1": 2,
+      "raw_position1": 2,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 2,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 3,
+      "raw_position1": 3,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 3,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 5,
+      "raw_position1": 5,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 5,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 7,
+      "raw_position1": 14,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 13,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 11,
+      "raw_position1": 18,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 17,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 13,
+      "raw_position1": 27,
+      "symbol": "g",
+      "token": {
+        "parsed_position1": 25,
+        "letter": "G",
+        "prime": false
+      }
+    },
+    {
+      "local_prime1": 17,
+      "raw_position1": 31,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 29,
+        "letter": "Y",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 19,
+      "raw_position1": 40,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 37,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 23,
+      "raw_position1": 44,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 41,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 29,
+      "raw_position1": 57,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 53,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 31,
+      "raw_position1": 66,
+      "symbol": "e",
+      "token": {
+        "parsed_position1": 61,
+        "letter": "Y",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 37,
+      "raw_position1": 79,
+      "symbol": "b",
+      "token": {
+        "parsed_position1": 73,
+        "letter": "B",
+        "prime": true
+      }
+    },
+    {
+      "local_prime1": 41,
+      "raw_position1": 83,
+      "symbol": "i",
+      "token": {
+        "parsed_position1": 77,
+        "letter": "I",
+        "prime": false
+      }
+    }
+  ],
+  "global_prime_marker_assignment": [
+    {
+      "rank1": 1,
+      "raw_position1": 2,
+      "row1": 1,
+      "column1": 2,
+      "region": "left",
+      "color": "B",
+      "symbol": "b",
+      "value_a0": 1
+    },
+    {
+      "rank1": 2,
+      "raw_position1": 3,
+      "row1": 1,
+      "column1": 3,
+      "region": "left",
+      "color": "B",
+      "symbol": "b",
+      "value_a0": 1
+    },
+    {
+      "rank1": 3,
+      "raw_position1": 5,
+      "row1": 1,
+      "column1": 5,
+      "region": "left",
+      "color": "B",
+      "symbol": "b",
+      "value_a0": 1
+    },
+    {
+      "rank1": 4,
+      "raw_position1": 7,
+      "row1": 1,
+      "column1": 7,
+      "region": "axis",
+      "color": "B",
+      "symbol": "b",
+      "value_a0": 1
+    },
+    {
+      "rank1": 5,
+      "raw_position1": 11,
+      "row1": 1,
+      "column1": 11,
+      "region": "right",
+      "color": "Y",
+      "symbol": "b",
+      "value_a0": 1
+    },
+    {
+      "rank1": 6,
+      "raw_position1": 13,
+      "row1": 1,
+      "column1": 13,
+      "region": "right",
+      "color": "B",
+      "symbol": "g",
+      "value_a0": 6
+    },
+    {
+      "rank1": 7,
+      "raw_position1": 17,
+      "row1": 2,
+      "column1": 4,
+      "region": "left",
+      "color": "B",
+      "symbol": "a",
+      "value_a0": 0
+    },
+    {
+      "rank1": 8,
+      "raw_position1": 19,
+      "row1": 2,
+      "column1": 6,
+      "region": "left",
+      "color": "B",
+      "symbol": "e",
+      "value_a0": 4
+    },
+    {
+      "rank1": 9,
+      "raw_position1": 23,
+      "row1": 2,
+      "column1": 10,
+      "region": "right",
+      "color": "Y",
+      "symbol": "h",
+      "value_a0": 7
+    },
+    {
+      "rank1": 10,
+      "raw_position1": 29,
+      "row1": 3,
+      "column1": 3,
+      "region": "left",
+      "color": "Y",
+      "symbol": "g",
+      "value_a0": 6
+    },
+    {
+      "rank1": 11,
+      "raw_position1": 31,
+      "row1": 3,
+      "column1": 5,
+      "region": "left",
+      "color": "B",
+      "symbol": "b",
+      "value_a0": 1
+    },
+    {
+      "rank1": 12,
+      "raw_position1": 37,
+      "row1": 3,
+      "column1": 11,
+      "region": "right",
+      "color": "B",
+      "symbol": "h",
+      "value_a0": 7
+    },
+    {
+      "rank1": 13,
+      "raw_position1": 41,
+      "row1": 4,
+      "column1": 2,
+      "region": "left",
+      "color": "B",
+      "symbol": "h",
+      "value_a0": 7
+    },
+    {
+      "rank1": 14,
+      "raw_position1": 43,
+      "row1": 4,
+      "column1": 4,
+      "region": "left",
+      "color": "B",
+      "symbol": "f",
+      "value_a0": 5
+    },
+    {
+      "rank1": 15,
+      "raw_position1": 47,
+      "row1": 4,
+      "column1": 8,
+      "region": "right",
+      "color": "Y",
+      "symbol": "f",
+      "value_a0": 5
+    },
+    {
+      "rank1": 16,
+      "raw_position1": 53,
+      "row1": 5,
+      "column1": 1,
+      "region": "left",
+      "color": "B",
+      "symbol": "f",
+      "value_a0": 5
+    },
+    {
+      "rank1": 17,
+      "raw_position1": 59,
+      "row1": 5,
+      "column1": 7,
+      "region": "axis",
+      "color": "B",
+      "symbol": "c",
+      "value_a0": 2
+    },
+    {
+      "rank1": 18,
+      "raw_position1": 61,
+      "row1": 5,
+      "column1": 9,
+      "region": "right",
+      "color": "Y",
+      "symbol": "c",
+      "value_a0": 2
+    },
+    {
+      "rank1": 19,
+      "raw_position1": 67,
+      "row1": 6,
+      "column1": 2,
+      "region": "left",
+      "color": "Y",
+      "symbol": "e",
+      "value_a0": 4
+    },
+    {
+      "rank1": 20,
+      "raw_position1": 71,
+      "row1": 6,
+      "column1": 6,
+      "region": "left",
+      "color": "B",
+      "symbol": "c",
+      "value_a0": 2
+    },
+    {
+      "rank1": 21,
+      "raw_position1": 73,
+      "row1": 6,
+      "column1": 8,
+      "region": "right",
+      "color": "Y",
+      "symbol": "e",
+      "value_a0": 4
+    },
+    {
+      "rank1": 22,
+      "raw_position1": 79,
+      "row1": 7,
+      "column1": 1,
+      "region": "left",
+      "color": "Y",
+      "symbol": "b",
+      "value_a0": 1
+    },
+    {
+      "rank1": 23,
+      "raw_position1": 83,
+      "row1": 7,
+      "column1": 5,
+      "region": "left",
+      "color": "B",
+      "symbol": "i",
+      "value_a0": 8
+    },
+    {
+      "rank1": 24,
+      "raw_position1": 89,
+      "row1": 7,
+      "column1": 11,
+      "region": "right",
+      "color": "Y",
+      "symbol": "a",
+      "value_a0": 0
+    }
+  ],
+  "marker_mask": [
+    ".BB.B.B...Y.B",
+    "...B.B...Y...",
+    "..Y.B.....B..",
+    ".B.B...Y.....",
+    "B.....B.Y....",
+    ".Y...B.Y.....",
+    "Y...B.....Y.."
+  ],
+  "region_colors": {
+    "left": {
+      "B": {
+        "count": 11,
+        "text": "bbbaebhffci",
+        "value_sum_a0": 35
+      },
+      "Y": {
+        "count": 3,
+        "text": "geb",
+        "value_sum_a0": 11
+      }
+    },
+    "axis": {
+      "B": {
+        "count": 2,
+        "text": "bc",
+        "value_sum_a0": 3
+      },
+      "Y": {
+        "count": 0,
+        "text": "",
+        "value_sum_a0": 0
+      }
+    },
+    "right": {
+      "B": {
+        "count": 2,
+        "text": "gh",
+        "value_sum_a0": 13
+      },
+      "Y": {
+        "count": 6,
+        "text": "bhfcea",
+        "value_sum_a0": 19
+      }
+    }
+  },
+  "color_shuffle_baseline": {
+    "observed_score": 17,
+    "scored_positions": 22,
+    "fixed_counts": "15 B, 9 Y; axis excluded from score",
+    "one_orientation_tail": 0.01663627797696986,
+    "either_orientation_tail": 0.01816743964072003
+  },
+  "limitations": [
+    "The global mapping assigns image markers to raw DBBI prime positions; it is a new hypothesis, distinct from the 23-prime A1Z26 parsing.",
+    "Left-half B enrichment overlaps the already-known constrained prime parsing; it is not independent evidence.",
+    "The shuffle baseline conditions on this selected shape and statistic, and does not correct for prior exploration.",
+    "No color-group value sum equals42 under A0 or A1 numbering.",
+    "No recognizable message follows from these selections alone."
+  ]
+}

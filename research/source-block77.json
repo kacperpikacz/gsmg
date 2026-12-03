@@ -1,0 +1,86 @@
+{
+  "unique_matching_python_codecs": [
+    "cp273"
+  ],
+  "closest": {
+    "cp037": 88,
+    "cp1140": 88,
+    "cp273": 0,
+    "cp500": 88
+  },
+  "whole_block_groups": {
+    "84": [
+      [
+        50,
+        69,
+        1232,
+        1248
+      ]
+    ],
+    "83": [
+      [
+        50,
+        69,
+        1232,
+        1248
+      ]
+    ]
+  },
+  "word_1based": 273,
+  "byte_offset": 1232,
+  "block_index": 77,
+  "ciphertext": "ekhzrxiqsxyvqjdg",
+  "stored_hex": "c12cc73acaccd1c9cbcc60cec9f6c0c5",
+  "passage_offset_in_phase32": 447,
+  "offset_in_phase32": 1679,
+  "offset_within_outer_aes_block": 15,
+  "differences": {
+    "106/204": 48,
+    "99/186": 40
+  },
+  "local_difference": {
+    "offset": 1245,
+    "plaintext": "k",
+    "cipher_byte": 106,
+    "word_at_cipher_byte": "private"
+  },
+  "aes": {
+    "answer_materials": 708,
+    "decryptions": 11328
+  },
+  "reviews": [],
+  "raw_decryptions": 18728,
+  "direct_reviews": [],
+  "address_matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb",
+    "Native and Python agree on all operations and padding counts for synthetic controls",
+    "Four independently CLI-encrypted plaintexts recovered with both password forms and KDF digests"
+  ]
+}

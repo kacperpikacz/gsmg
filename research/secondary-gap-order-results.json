@@ -1,0 +1,2010 @@
+{
+  "status": "no-verified-result",
+  "hypothesis": "Bounded test: do nonprime runs order the Architect's two word streams?\n\nNo parsing, ordering, or gap metric in this experiment is a recovered instruction.\nKeep every candidate reading and record ties rather than invent tie breakers.\n",
+  "groups": {
+    "zero-based-prime": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ],
+    "one-based-prime": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ]
+  },
+  "source_sha256": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+  "parse_readings": [
+    {
+      "length": 84,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYB",
+      "counts": {
+        "B": 17,
+        "Y": 6
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEAE",
+      "matching_image_prefix_length": 14,
+      "image_disagreements_1based": [
+        15,
+        21
+      ]
+    },
+    {
+      "length": 83,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHEFFCDZCCCGFEGGECDCIFFFGIGEEA",
+      "matching_image_prefix_length": 14,
+      "image_disagreements_1based": [
+        15,
+        21,
+        23
+      ]
+    },
+    {
+      "length": 84,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEAE",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21
+      ]
+    },
+    {
+      "length": 83,
+      "text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+      "prime_positions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "counts": {
+        "B": 15,
+        "Y": 8
+      },
+      "nonprime_text": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA",
+      "matching_image_prefix_length": 20,
+      "image_disagreements_1based": [
+        21,
+        23
+      ]
+    }
+  ],
+  "gap_audit": [
+    {
+      "parse": 1,
+      "side": "before",
+      "metric": "length",
+      "gaps": [
+        "D",
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "EFFCD",
+        "ZCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA"
+      ],
+      "keys": [
+        1,
+        0,
+        1,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        5,
+        1,
+        5,
+        3,
+        1,
+        3,
+        5,
+        5,
+        1,
+        5,
+        3,
+        1,
+        5,
+        3
+      ],
+      "ties": {
+        "B": {
+          "1": 8,
+          "3": 4,
+          "5": 3
+        },
+        "Y": {
+          "3": 3,
+          "5": 3
+        }
+      }
+    },
+    {
+      "parse": 1,
+      "side": "before",
+      "metric": "a1z26-sum",
+      "gaps": [
+        "D",
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "EFFCD",
+        "ZCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA"
+      ],
+      "keys": [
+        4,
+        0,
+        9,
+        6,
+        14,
+        7,
+        18,
+        5,
+        22,
+        31,
+        2,
+        33,
+        22,
+        1,
+        18,
+        24,
+        42,
+        6,
+        27,
+        16,
+        6,
+        35,
+        11
+      ],
+      "ties": {
+        "B": {
+          "6": 2,
+          "18": 2
+        },
+        "Y": {}
+      }
+    },
+    {
+      "parse": 1,
+      "side": "after",
+      "metric": "length",
+      "gaps": [
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "EFFCD",
+        "ZCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA",
+        ""
+      ],
+      "keys": [
+        0,
+        1,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        5,
+        1,
+        5,
+        3,
+        1,
+        3,
+        5,
+        5,
+        1,
+        5,
+        3,
+        1,
+        5,
+        3,
+        0
+      ],
+      "ties": {
+        "B": {
+          "1": 6,
+          "3": 5,
+          "5": 4
+        },
+        "Y": {
+          "1": 2,
+          "5": 2,
+          "3": 2
+        }
+      }
+    },
+    {
+      "parse": 1,
+      "side": "after",
+      "metric": "a1z26-sum",
+      "gaps": [
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "EFFCD",
+        "ZCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA",
+        ""
+      ],
+      "keys": [
+        0,
+        9,
+        6,
+        14,
+        7,
+        18,
+        5,
+        22,
+        31,
+        2,
+        33,
+        22,
+        1,
+        18,
+        24,
+        42,
+        6,
+        27,
+        16,
+        6,
+        35,
+        11,
+        0
+      ],
+      "ties": {
+        "B": {
+          "6": 3,
+          "18": 2,
+          "22": 2
+        },
+        "Y": {}
+      }
+    },
+    {
+      "parse": 2,
+      "side": "before",
+      "metric": "length",
+      "gaps": [
+        "D",
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "FFCDB",
+        "FCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA"
+      ],
+      "keys": [
+        1,
+        0,
+        1,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        5,
+        1,
+        5,
+        3,
+        1,
+        3,
+        5,
+        5,
+        1,
+        5,
+        3,
+        1,
+        5,
+        3
+      ],
+      "ties": {
+        "B": {
+          "1": 8,
+          "3": 4,
+          "5": 3
+        },
+        "Y": {
+          "3": 3,
+          "5": 3
+        }
+      }
+    },
+    {
+      "parse": 2,
+      "side": "before",
+      "metric": "a1z26-sum",
+      "gaps": [
+        "D",
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "FFCDB",
+        "FCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA"
+      ],
+      "keys": [
+        4,
+        0,
+        9,
+        6,
+        14,
+        7,
+        18,
+        5,
+        22,
+        31,
+        2,
+        33,
+        22,
+        1,
+        18,
+        21,
+        22,
+        6,
+        27,
+        16,
+        6,
+        35,
+        11
+      ],
+      "ties": {
+        "B": {
+          "6": 2,
+          "22": 2
+        },
+        "Y": {}
+      }
+    },
+    {
+      "parse": 2,
+      "side": "after",
+      "metric": "length",
+      "gaps": [
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "FFCDB",
+        "FCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA",
+        "E"
+      ],
+      "keys": [
+        0,
+        1,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        5,
+        1,
+        5,
+        3,
+        1,
+        3,
+        5,
+        5,
+        1,
+        5,
+        3,
+        1,
+        5,
+        3,
+        1
+      ],
+      "ties": {
+        "B": {
+          "1": 7,
+          "3": 5,
+          "5": 3
+        },
+        "Y": {
+          "1": 2,
+          "5": 3,
+          "3": 2
+        }
+      }
+    },
+    {
+      "parse": 2,
+      "side": "after",
+      "metric": "a1z26-sum",
+      "gaps": [
+        "",
+        "I",
+        "F",
+        "HCC",
+        "G",
+        "IHA",
+        "E",
+        "EIH",
+        "GGEGE",
+        "B",
+        "GEHHE",
+        "HHF",
+        "A",
+        "FDH",
+        "FFCDB",
+        "FCCCG",
+        "F",
+        "EGGEC",
+        "DCI",
+        "F",
+        "FFGIG",
+        "EEA",
+        "E"
+      ],
+      "keys": [
+        0,
+        9,
+        6,
+        14,
+        7,
+        18,
+        5,
+        22,
+        31,
+        2,
+        33,
+        22,
+        1,
+        18,
+        21,
+        22,
+        6,
+        27,
+        16,
+        6,
+        35,
+        11,
+        5
+      ],
+      "ties": {
+        "B": {
+          "6": 3,
+          "18": 2,
+          "5": 2,
+          "22": 3
+        },
+        "Y": {}
+      }
+    }
+  ],
+  "token_audit": [
+    {
+      "parse": 0,
+      "length": 84,
+      "colors": "BBBBYBBBYYBBBBBBBYYBBYB",
+      "counts": {
+        "B": 17,
+        "Y": 6
+      },
+      "two_digit_tokens": [
+        {
+          "output_position1": 11,
+          "source_positions1": [
+            11,
+            12
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 23,
+          "source_positions1": [
+            24,
+            25
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 29,
+          "source_positions1": [
+            31,
+            32
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 54,
+          "source_positions1": [
+            57,
+            58
+          ],
+          "token": "26",
+          "letter": "Z",
+          "prime_position": false
+        },
+        {
+          "output_position1": 61,
+          "source_positions1": [
+            65,
+            66
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 67,
+          "source_positions1": [
+            72,
+            73
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 79,
+          "source_positions1": [
+            85,
+            86
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        }
+      ],
+      "only_25_merges": false,
+      "matches_16_7": false
+    },
+    {
+      "parse": 1,
+      "length": 83,
+      "colors": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "two_digit_tokens": [
+        {
+          "output_position1": 11,
+          "source_positions1": [
+            11,
+            12
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 23,
+          "source_positions1": [
+            24,
+            25
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 29,
+          "source_positions1": [
+            31,
+            32
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 54,
+          "source_positions1": [
+            57,
+            58
+          ],
+          "token": "26",
+          "letter": "Z",
+          "prime_position": false
+        },
+        {
+          "output_position1": 61,
+          "source_positions1": [
+            65,
+            66
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 67,
+          "source_positions1": [
+            72,
+            73
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 79,
+          "source_positions1": [
+            85,
+            86
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 83,
+          "source_positions1": [
+            90,
+            91
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        }
+      ],
+      "only_25_merges": false,
+      "matches_16_7": true
+    },
+    {
+      "parse": 2,
+      "length": 84,
+      "colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "counts": {
+        "B": 16,
+        "Y": 7
+      },
+      "two_digit_tokens": [
+        {
+          "output_position1": 11,
+          "source_positions1": [
+            11,
+            12
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 23,
+          "source_positions1": [
+            24,
+            25
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 29,
+          "source_positions1": [
+            31,
+            32
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 47,
+          "source_positions1": [
+            50,
+            51
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 61,
+          "source_positions1": [
+            65,
+            66
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 67,
+          "source_positions1": [
+            72,
+            73
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 79,
+          "source_positions1": [
+            85,
+            86
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        }
+      ],
+      "only_25_merges": true,
+      "matches_16_7": true
+    },
+    {
+      "parse": 3,
+      "length": 83,
+      "colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "counts": {
+        "B": 15,
+        "Y": 8
+      },
+      "two_digit_tokens": [
+        {
+          "output_position1": 11,
+          "source_positions1": [
+            11,
+            12
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 23,
+          "source_positions1": [
+            24,
+            25
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 29,
+          "source_positions1": [
+            31,
+            32
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 47,
+          "source_positions1": [
+            50,
+            51
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 61,
+          "source_positions1": [
+            65,
+            66
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 67,
+          "source_positions1": [
+            72,
+            73
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 79,
+          "source_positions1": [
+            85,
+            86
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        },
+        {
+          "output_position1": 83,
+          "source_positions1": [
+            90,
+            91
+          ],
+          "token": "25",
+          "letter": "Y",
+          "prime_position": true
+        }
+      ],
+      "only_25_merges": true,
+      "matches_16_7": false
+    }
+  ],
+  "restricted_color_model": {
+    "rule": "Allow single digits 1..9 and token 25 only; every prime output position is B or Y.",
+    "eligible_parses": [
+      2,
+      3
+    ],
+    "eligible_with_architect_16_7": [
+      2
+    ],
+    "caution": "The restriction on nonprime tokens is a hypothesis, not an established instruction."
+  },
+  "orders": [
+    {
+      "label": "parse-1/before/length/descending-False/inverse-False",
+      "words": [
+        "right",
+        "what",
+        "key",
+        "above",
+        "measure",
+        "help",
+        "expect",
+        "build",
+        "control",
+        "denial",
+        "tell",
+        "also",
+        "human",
+        "never",
+        "time",
+        "process",
+        "result",
+        "puzzle",
+        "actual",
+        "three",
+        "task",
+        "one",
+        "just"
+      ]
+    },
+    {
+      "label": "parse-1/before/length/descending-False/inverse-True",
+      "words": [
+        "right",
+        "what",
+        "key",
+        "above",
+        "just",
+        "help",
+        "tell",
+        "never",
+        "puzzle",
+        "measure",
+        "human",
+        "result",
+        "build",
+        "expect",
+        "time",
+        "process",
+        "task",
+        "one",
+        "control",
+        "three",
+        "also",
+        "denial",
+        "actual"
+      ]
+    },
+    {
+      "label": "parse-1/before/length/descending-True/inverse-False",
+      "words": [
+        "never",
+        "result",
+        "task",
+        "expect",
+        "just",
+        "human",
+        "above",
+        "time",
+        "denial",
+        "puzzle",
+        "three",
+        "what",
+        "help",
+        "also",
+        "build",
+        "right",
+        "key",
+        "one",
+        "measure",
+        "tell",
+        "process",
+        "control",
+        "actual"
+      ]
+    },
+    {
+      "label": "parse-1/before/length/descending-True/inverse-True",
+      "words": [
+        "task",
+        "three",
+        "also",
+        "build",
+        "control",
+        "expect",
+        "time",
+        "process",
+        "denial",
+        "actual",
+        "what",
+        "key",
+        "above",
+        "help",
+        "tell",
+        "never",
+        "human",
+        "puzzle",
+        "measure",
+        "result",
+        "right",
+        "one",
+        "just"
+      ]
+    },
+    {
+      "label": "parse-1/before/a1z26-sum/descending-False/inverse-False",
+      "words": [
+        "above",
+        "what",
+        "task",
+        "build",
+        "control",
+        "never",
+        "human",
+        "help",
+        "just",
+        "actual",
+        "key",
+        "process",
+        "three",
+        "right",
+        "time",
+        "also",
+        "result",
+        "puzzle",
+        "denial",
+        "expect",
+        "tell",
+        "one",
+        "measure"
+      ]
+    },
+    {
+      "label": "parse-1/before/a1z26-sum/descending-False/inverse-True",
+      "words": [
+        "right",
+        "human",
+        "never",
+        "what",
+        "just",
+        "tell",
+        "above",
+        "result",
+        "one",
+        "puzzle",
+        "help",
+        "key",
+        "process",
+        "build",
+        "time",
+        "expect",
+        "three",
+        "measure",
+        "denial",
+        "task",
+        "also",
+        "control",
+        "actual"
+      ]
+    },
+    {
+      "label": "parse-1/before/a1z26-sum/descending-True/inverse-False",
+      "words": [
+        "three",
+        "result",
+        "never",
+        "expect",
+        "denial",
+        "task",
+        "help",
+        "time",
+        "just",
+        "measure",
+        "also",
+        "right",
+        "above",
+        "process",
+        "build",
+        "key",
+        "what",
+        "one",
+        "control",
+        "tell",
+        "human",
+        "puzzle",
+        "actual"
+      ]
+    },
+    {
+      "label": "parse-1/before/a1z26-sum/descending-True/inverse-True",
+      "words": [
+        "also",
+        "task",
+        "three",
+        "expect",
+        "actual",
+        "build",
+        "time",
+        "process",
+        "control",
+        "denial",
+        "key",
+        "help",
+        "above",
+        "result",
+        "tell",
+        "what",
+        "never",
+        "measure",
+        "puzzle",
+        "human",
+        "right",
+        "one",
+        "just"
+      ]
+    },
+    {
+      "label": "parse-1/after/length/descending-False/inverse-False",
+      "words": [
+        "what",
+        "right",
+        "key",
+        "never",
+        "measure",
+        "task",
+        "above",
+        "expect",
+        "actual",
+        "control",
+        "three",
+        "human",
+        "help",
+        "time",
+        "also",
+        "process",
+        "build",
+        "one",
+        "just",
+        "tell",
+        "result",
+        "denial",
+        "puzzle"
+      ]
+    },
+    {
+      "label": "parse-1/after/length/descending-False/inverse-True",
+      "words": [
+        "what",
+        "right",
+        "key",
+        "build",
+        "one",
+        "expect",
+        "also",
+        "process",
+        "puzzle",
+        "control",
+        "above",
+        "help",
+        "tell",
+        "task",
+        "human",
+        "never",
+        "time",
+        "denial",
+        "actual",
+        "three",
+        "result",
+        "measure",
+        "just"
+      ]
+    },
+    {
+      "label": "parse-1/after/length/descending-True/inverse-False",
+      "words": [
+        "result",
+        "expect",
+        "human",
+        "help",
+        "denial",
+        "build",
+        "time",
+        "tell",
+        "puzzle",
+        "actual",
+        "what",
+        "never",
+        "three",
+        "task",
+        "right",
+        "key",
+        "also",
+        "measure",
+        "control",
+        "process",
+        "above",
+        "just",
+        "one"
+      ]
+    },
+    {
+      "label": "parse-1/after/length/descending-True/inverse-True",
+      "words": [
+        "never",
+        "time",
+        "three",
+        "result",
+        "measure",
+        "above",
+        "help",
+        "tell",
+        "just",
+        "denial",
+        "task",
+        "human",
+        "right",
+        "key",
+        "build",
+        "expect",
+        "also",
+        "actual",
+        "puzzle",
+        "process",
+        "what",
+        "control",
+        "one"
+      ]
+    },
+    {
+      "label": "parse-1/after/a1z26-sum/descending-False/inverse-False",
+      "words": [
+        "what",
+        "tell",
+        "above",
+        "never",
+        "control",
+        "task",
+        "key",
+        "human",
+        "one",
+        "measure",
+        "also",
+        "time",
+        "right",
+        "expect",
+        "three",
+        "result",
+        "help",
+        "actual",
+        "denial",
+        "build",
+        "process",
+        "just",
+        "puzzle"
+      ]
+    },
+    {
+      "label": "parse-1/after/a1z26-sum/descending-False/inverse-True",
+      "words": [
+        "what",
+        "expect",
+        "build",
+        "key",
+        "one",
+        "also",
+        "process",
+        "right",
+        "control",
+        "puzzle",
+        "above",
+        "help",
+        "human",
+        "tell",
+        "task",
+        "time",
+        "never",
+        "actual",
+        "denial",
+        "result",
+        "three",
+        "just",
+        "measure"
+      ]
+    },
+    {
+      "label": "parse-1/after/a1z26-sum/descending-True/inverse-False",
+      "words": [
+        "result",
+        "expect",
+        "human",
+        "task",
+        "denial",
+        "tell",
+        "also",
+        "help",
+        "puzzle",
+        "actual",
+        "key",
+        "build",
+        "process",
+        "never",
+        "above",
+        "what",
+        "time",
+        "measure",
+        "control",
+        "three",
+        "right",
+        "just",
+        "one"
+      ]
+    },
+    {
+      "label": "parse-1/after/a1z26-sum/descending-True/inverse-True",
+      "words": [
+        "three",
+        "result",
+        "never",
+        "time",
+        "measure",
+        "tell",
+        "task",
+        "help",
+        "just",
+        "denial",
+        "human",
+        "above",
+        "right",
+        "key",
+        "also",
+        "process",
+        "build",
+        "actual",
+        "puzzle",
+        "expect",
+        "what",
+        "control",
+        "one"
+      ]
+    },
+    {
+      "label": "parse-2/before/length/descending-False/inverse-False",
+      "words": [
+        "right",
+        "what",
+        "key",
+        "above",
+        "measure",
+        "help",
+        "expect",
+        "build",
+        "control",
+        "denial",
+        "tell",
+        "also",
+        "human",
+        "never",
+        "just",
+        "process",
+        "result",
+        "puzzle",
+        "actual",
+        "time",
+        "task",
+        "one",
+        "three"
+      ]
+    },
+    {
+      "label": "parse-2/before/length/descending-False/inverse-True",
+      "words": [
+        "right",
+        "what",
+        "key",
+        "above",
+        "denial",
+        "help",
+        "tell",
+        "never",
+        "puzzle",
+        "measure",
+        "human",
+        "process",
+        "build",
+        "expect",
+        "just",
+        "also",
+        "result",
+        "control",
+        "actual",
+        "task",
+        "time",
+        "one",
+        "three"
+      ]
+    },
+    {
+      "label": "parse-2/before/length/descending-True/inverse-False",
+      "words": [
+        "never",
+        "result",
+        "task",
+        "expect",
+        "just",
+        "human",
+        "above",
+        "time",
+        "denial",
+        "puzzle",
+        "three",
+        "what",
+        "help",
+        "also",
+        "actual",
+        "right",
+        "key",
+        "one",
+        "measure",
+        "build",
+        "process",
+        "control",
+        "tell"
+      ]
+    },
+    {
+      "label": "parse-2/before/length/descending-True/inverse-True",
+      "words": [
+        "task",
+        "time",
+        "three",
+        "build",
+        "control",
+        "expect",
+        "also",
+        "result",
+        "actual",
+        "one",
+        "what",
+        "key",
+        "above",
+        "help",
+        "puzzle",
+        "tell",
+        "never",
+        "measure",
+        "just",
+        "human",
+        "process",
+        "denial",
+        "right"
+      ]
+    },
+    {
+      "label": "parse-2/before/a1z26-sum/descending-False/inverse-False",
+      "words": [
+        "above",
+        "what",
+        "task",
+        "build",
+        "measure",
+        "never",
+        "time",
+        "help",
+        "just",
+        "actual",
+        "key",
+        "result",
+        "also",
+        "right",
+        "control",
+        "three",
+        "process",
+        "puzzle",
+        "denial",
+        "human",
+        "tell",
+        "one",
+        "expect"
+      ]
+    },
+    {
+      "label": "parse-2/before/a1z26-sum/descending-False/inverse-True",
+      "words": [
+        "right",
+        "human",
+        "never",
+        "what",
+        "denial",
+        "tell",
+        "above",
+        "process",
+        "puzzle",
+        "just",
+        "help",
+        "key",
+        "result",
+        "also",
+        "measure",
+        "build",
+        "time",
+        "actual",
+        "control",
+        "expect",
+        "three",
+        "one",
+        "task"
+      ]
+    },
+    {
+      "label": "parse-2/before/a1z26-sum/descending-True/inverse-False",
+      "words": [
+        "three",
+        "result",
+        "never",
+        "expect",
+        "actual",
+        "task",
+        "help",
+        "time",
+        "just",
+        "measure",
+        "also",
+        "what",
+        "right",
+        "process",
+        "denial",
+        "above",
+        "key",
+        "one",
+        "control",
+        "build",
+        "human",
+        "puzzle",
+        "tell"
+      ]
+    },
+    {
+      "label": "parse-2/before/a1z26-sum/descending-True/inverse-True",
+      "words": [
+        "task",
+        "expect",
+        "three",
+        "time",
+        "one",
+        "build",
+        "also",
+        "result",
+        "control",
+        "actual",
+        "key",
+        "help",
+        "above",
+        "process",
+        "measure",
+        "tell",
+        "what",
+        "just",
+        "puzzle",
+        "never",
+        "human",
+        "denial",
+        "right"
+      ]
+    },
+    {
+      "label": "parse-2/after/length/descending-False/inverse-False",
+      "words": [
+        "what",
+        "right",
+        "key",
+        "task",
+        "puzzle",
+        "expect",
+        "above",
+        "human",
+        "denial",
+        "measure",
+        "also",
+        "time",
+        "help",
+        "three",
+        "actual",
+        "process",
+        "build",
+        "one",
+        "control",
+        "tell",
+        "result",
+        "just",
+        "never"
+      ]
+    },
+    {
+      "label": "parse-2/after/length/descending-False/inverse-True",
+      "words": [
+        "what",
+        "right",
+        "key",
+        "build",
+        "puzzle",
+        "expect",
+        "three",
+        "also",
+        "control",
+        "actual",
+        "result",
+        "above",
+        "help",
+        "tell",
+        "one",
+        "task",
+        "human",
+        "measure",
+        "just",
+        "never",
+        "time",
+        "denial",
+        "process"
+      ]
+    },
+    {
+      "label": "parse-2/after/length/descending-True/inverse-False",
+      "words": [
+        "result",
+        "task",
+        "expect",
+        "above",
+        "actual",
+        "help",
+        "human",
+        "build",
+        "puzzle",
+        "one",
+        "what",
+        "tell",
+        "time",
+        "never",
+        "measure",
+        "right",
+        "three",
+        "control",
+        "just",
+        "also",
+        "key",
+        "denial",
+        "process"
+      ]
+    },
+    {
+      "label": "parse-2/after/length/descending-True/inverse-True",
+      "words": [
+        "never",
+        "time",
+        "process",
+        "above",
+        "measure",
+        "help",
+        "tell",
+        "task",
+        "just",
+        "denial",
+        "human",
+        "right",
+        "key",
+        "build",
+        "actual",
+        "expect",
+        "three",
+        "one",
+        "puzzle",
+        "also",
+        "result",
+        "control",
+        "what"
+      ]
+    },
+    {
+      "label": "parse-2/after/a1z26-sum/descending-False/inverse-False",
+      "words": [
+        "what",
+        "never",
+        "help",
+        "task",
+        "measure",
+        "expect",
+        "key",
+        "time",
+        "one",
+        "puzzle",
+        "process",
+        "three",
+        "right",
+        "human",
+        "denial",
+        "also",
+        "build",
+        "actual",
+        "just",
+        "tell",
+        "result",
+        "control",
+        "above"
+      ]
+    },
+    {
+      "label": "parse-2/after/a1z26-sum/descending-False/inverse-True",
+      "words": [
+        "what",
+        "expect",
+        "build",
+        "result",
+        "control",
+        "key",
+        "three",
+        "also",
+        "puzzle",
+        "one",
+        "right",
+        "above",
+        "help",
+        "human",
+        "actual",
+        "tell",
+        "task",
+        "just",
+        "denial",
+        "time",
+        "never",
+        "measure",
+        "process"
+      ]
+    },
+    {
+      "label": "parse-2/after/a1z26-sum/descending-True/inverse-False",
+      "words": [
+        "result",
+        "task",
+        "expect",
+        "never",
+        "actual",
+        "build",
+        "three",
+        "key",
+        "puzzle",
+        "one",
+        "right",
+        "above",
+        "process",
+        "tell",
+        "control",
+        "help",
+        "human",
+        "measure",
+        "just",
+        "time",
+        "what",
+        "denial",
+        "also"
+      ]
+    },
+    {
+      "label": "parse-2/after/a1z26-sum/descending-True/inverse-True",
+      "words": [
+        "process",
+        "never",
+        "tell",
+        "task",
+        "measure",
+        "time",
+        "help",
+        "human",
+        "denial",
+        "just",
+        "above",
+        "right",
+        "key",
+        "three",
+        "actual",
+        "also",
+        "build",
+        "one",
+        "puzzle",
+        "result",
+        "expect",
+        "control",
+        "what"
+      ]
+    }
+  ],
+  "distinct_orders": 32,
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "hand-calculated-gap-boundaries",
+    "hand-calculated-rank-permutations"
+  ],
+  "search": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 192,
+      "decryptions": 2304,
+      "valid_padding": 7,
+      "padding_1": 7
+    },
+    "elapsed_seconds": 0.023,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "direct_sha256_address_matches": [],
+  "direct_sha256_address_comparisons": 384,
+  "limitations": [
+    "B/Y at prime positions is imposed by the conditional parser.",
+    "Run boundaries, metrics, stable tie handling and rank directions are hypotheses.",
+    "No new mnemonic completion, arbitrary group permutation or padding is introduced.",
+    "This excludes only the documented gap-rank constructions.",
+    "No readable fragment, mnemonic wordhood or AES padding alone is validation."
+  ]
+}

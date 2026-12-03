@@ -1,0 +1,520 @@
+{
+  "source_sha256": {
+    "DBBI": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "shuffles": 1999,
+  "key_models": 262,
+  "tests": {
+    "longest_common_subsequence": {
+      "observed": 86,
+      "null_median": 85,
+      "at_least_observed": 926,
+      "empirical_p": 0.4635,
+      "bonferroni_p_8_combined_families": 1
+    },
+    "max_periodic_MI_G2": {
+      "observed": 102.1146909061672,
+      "null_median": 102.85364182581179,
+      "at_least_observed": 1084,
+      "empirical_p": 0.5425,
+      "bonferroni_p_8_combined_families": 1
+    },
+    "negative_min_mod9_residue_entropy": {
+      "observed": -3.123544506082404,
+      "null_median": -3.129358527453186,
+      "at_least_observed": 327,
+      "empirical_p": 0.164,
+      "bonferroni_p_8_combined_families": 1
+    }
+  },
+  "winning_models": {
+    "subsequence_header_reversed": true,
+    "periodic_MI": {
+      "key": "raw-91",
+      "reverse": true,
+      "phase0": 58,
+      "MI_bits_per_symbol": 0.1292283843616112,
+      "key_values": [
+        1,
+        4,
+        1,
+        4,
+        6,
+        4,
+        6,
+        6,
+        4,
+        1,
+        7,
+        8,
+        4,
+        1,
+        4,
+        1,
+        0,
+        7,
+        8,
+        1,
+        6,
+        4,
+        1,
+        2,
+        2,
+        7,
+        1,
+        5,
+        1,
+        8,
+        1,
+        1,
+        3,
+        4,
+        1,
+        0,
+        4,
+        4,
+        4,
+        1,
+        6,
+        8,
+        6,
+        5,
+        5,
+        1,
+        5,
+        1,
+        8,
+        2,
+        3,
+        4,
+        1,
+        2,
+        4,
+        6,
+        6,
+        4,
+        4,
+        1,
+        5,
+        1,
+        6,
+        2,
+        2,
+        2,
+        5,
+        1,
+        1,
+        3,
+        2,
+        5,
+        5,
+        4,
+        1,
+        7,
+        3,
+        5,
+        1,
+        0,
+        1,
+        5,
+        7,
+        7,
+        1,
+        4,
+        7,
+        7,
+        4,
+        6,
+        1
+      ]
+    },
+    "mod9_residue_entropy": {
+      "key": "width7-column-sums",
+      "reverse": true,
+      "phase0": 2,
+      "operation": "subtract",
+      "residue_counts": [
+        51,
+        46,
+        74,
+        50,
+        98,
+        62,
+        76,
+        46,
+        67
+      ],
+      "key_values": [
+        40,
+        46,
+        36,
+        45,
+        56,
+        47,
+        61
+      ]
+    }
+  },
+  "subsequence_witness": {
+    "text": "ebaeeebgigffbfbicdebceggeebfgcccfbbdcfebhdfbabfhhbehhegbbebegeggebhebebahibgbcchbbibbd",
+    "positions1": [
+      [
+        1,
+        25
+      ],
+      [
+        2,
+        32
+      ],
+      [
+        3,
+        45
+      ],
+      [
+        4,
+        46
+      ],
+      [
+        5,
+        57
+      ],
+      [
+        6,
+        67
+      ],
+      [
+        7,
+        71
+      ],
+      [
+        8,
+        76
+      ],
+      [
+        9,
+        82
+      ],
+      [
+        10,
+        97
+      ],
+      [
+        11,
+        98
+      ],
+      [
+        12,
+        106
+      ],
+      [
+        13,
+        107
+      ],
+      [
+        14,
+        111
+      ],
+      [
+        15,
+        114
+      ],
+      [
+        16,
+        123
+      ],
+      [
+        17,
+        135
+      ],
+      [
+        18,
+        141
+      ],
+      [
+        19,
+        142
+      ],
+      [
+        20,
+        143
+      ],
+      [
+        21,
+        151
+      ],
+      [
+        22,
+        162
+      ],
+      [
+        23,
+        177
+      ],
+      [
+        24,
+        181
+      ],
+      [
+        25,
+        195
+      ],
+      [
+        26,
+        200
+      ],
+      [
+        27,
+        203
+      ],
+      [
+        28,
+        230
+      ],
+      [
+        30,
+        233
+      ],
+      [
+        31,
+        234
+      ],
+      [
+        32,
+        239
+      ],
+      [
+        33,
+        245
+      ],
+      [
+        34,
+        263
+      ],
+      [
+        35,
+        264
+      ],
+      [
+        36,
+        281
+      ],
+      [
+        37,
+        289
+      ],
+      [
+        38,
+        298
+      ],
+      [
+        39,
+        304
+      ],
+      [
+        41,
+        310
+      ],
+      [
+        42,
+        312
+      ],
+      [
+        43,
+        329
+      ],
+      [
+        44,
+        330
+      ],
+      [
+        45,
+        331
+      ],
+      [
+        46,
+        336
+      ],
+      [
+        47,
+        337
+      ],
+      [
+        48,
+        341
+      ],
+      [
+        49,
+        366
+      ],
+      [
+        50,
+        368
+      ],
+      [
+        51,
+        370
+      ],
+      [
+        52,
+        371
+      ],
+      [
+        53,
+        383
+      ],
+      [
+        54,
+        396
+      ],
+      [
+        55,
+        400
+      ],
+      [
+        56,
+        421
+      ],
+      [
+        57,
+        434
+      ],
+      [
+        58,
+        439
+      ],
+      [
+        59,
+        440
+      ],
+      [
+        60,
+        441
+      ],
+      [
+        61,
+        444
+      ],
+      [
+        62,
+        445
+      ],
+      [
+        63,
+        450
+      ],
+      [
+        64,
+        461
+      ],
+      [
+        65,
+        472
+      ],
+      [
+        66,
+        473
+      ],
+      [
+        67,
+        476
+      ],
+      [
+        68,
+        488
+      ],
+      [
+        69,
+        491
+      ],
+      [
+        71,
+        493
+      ],
+      [
+        72,
+        497
+      ],
+      [
+        73,
+        498
+      ],
+      [
+        74,
+        505
+      ],
+      [
+        75,
+        522
+      ],
+      [
+        76,
+        529
+      ],
+      [
+        77,
+        533
+      ],
+      [
+        78,
+        535
+      ],
+      [
+        79,
+        538
+      ],
+      [
+        81,
+        539
+      ],
+      [
+        82,
+        540
+      ],
+      [
+        83,
+        541
+      ],
+      [
+        84,
+        544
+      ],
+      [
+        85,
+        550
+      ],
+      [
+        87,
+        551
+      ],
+      [
+        88,
+        552
+      ],
+      [
+        89,
+        553
+      ],
+      [
+        90,
+        556
+      ],
+      [
+        91,
+        561
+      ]
+    ]
+  },
+  "controls": [
+    "Bit-parallel LCS agrees with independent dynamic programming",
+    "Planted complete DBBI subsequence recovered",
+    "Planted nonlinear bijection reaches full marginal entropy as MI",
+    "Planted repeated-key modulo9 model recovers zero-entropy plaintext"
+  ],
+  "limitations": [
+    "All 262 repeated keys, phases, reversals and both residue signs repeated per shuffle.",
+    "P-values corrected over the five tests in dbbi_faed_correlations.py plus these three tests.",
+    "Correction does not cover earlier exploratory work.",
+    "Modulo9 arithmetic and using DBBI sums as a key remain hypotheses."
+  ]
+}

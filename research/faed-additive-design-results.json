@@ -1,0 +1,91 @@
+{
+  "status": "no-accepted-decoding",
+  "hypothesis": "Designer model: FAED stores additive shares; DBBI orders the share matrix.",
+  "source_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "DBBI_keys": 20,
+  "ordered_streams": 43,
+  "widths": [
+    2,
+    3,
+    5,
+    6,
+    10,
+    15,
+    19,
+    30,
+    38,
+    57,
+    95,
+    114,
+    190,
+    285
+  ],
+  "counts": {
+    "distinct_sum_vectors": 4608,
+    "byte_outputs_generated": 26136,
+    "distinct_byte_outputs": 21903
+  },
+  "reviews": [],
+  "top_ranked": [
+    {
+      "label": "A1/width-7/column-row-sums/grouped=True/decrypt=True/A0/width38/column-sums/reverseTrue/sum-as-byte",
+      "bytes": 38,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.631578947368421,
+      "quadgram_mean_log10": -6.3722127127479,
+      "ranking_score": -6.445896923274216,
+      "preview": "E7EH5IEA@D5ME8K@IECEL@E>D;?DIIA:9E6H:H",
+      "hex": "45374548354945414044354d45384b40494543454c40453e443b3f444949413a394536483a48"
+    },
+    {
+      "label": "A0/width-7/column-row-sums/grouped=True/decrypt=True/A0/width38/column-sums/reverseTrue/sum-as-byte",
+      "bytes": 38,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.5526315789473685,
+      "quadgram_mean_log10": -6.080204113877565,
+      "ranking_score": -6.4696777980880915,
+      "preview": "E@EI5SEE@A5JE>KNINC7L?E>D;?OIBA99@6=:5",
+      "hex": "45404549355345454041354a453e4b4e494e43374c3f453e443b3f4f494241393940363d3a35"
+    },
+    {
+      "label": "A0/width-13/row-column-sums/grouped=False/decrypt=False/A0/width15/row-sums/reverseFalse/sum-as-byte",
+      "bytes": 38,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.6052631578947368,
+      "quadgram_mean_log10": -6.424278854856871,
+      "ranking_score": -6.6032262232779235,
+      "preview": "*H<HEDD6IAD7FE@@=IPD8<8C9H5EA?:UF@ENGQ",
+      "hex": "2a483c484544443649414437464540403d495044383c384339483545413f3a554640454e4751"
+    },
+    {
+      "label": "A1/width-7/column-row-sums/grouped=True/decrypt=True/A0/width38/column-sums/reverseFalse/sum-as-byte",
+      "bytes": 38,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.631578947368421,
+      "quadgram_mean_log10": -6.531799333162028,
+      "ranking_score": -6.605483543688344,
+      "preview": "H:H6E9:AIID?;D>E@LECEI@K8EM5D@AEI5HE7E",
+      "hex": "483a483645393a414949443f3b443e45404c45434549404b38454d3544404145493548453745"
+    },
+    {
+      "label": "A1/width-7/row-column-sums/grouped=False/decrypt=True/A0/width15/row-sums/reverseTrue/sum-as-byte",
+      "bytes": 38,
+      "printable_fraction": 1.0,
+      "letter_fraction": 0.631578947368421,
+      "quadgram_mean_log10": -6.651201773407179,
+      "ranking_score": -6.724885983933495,
+      "preview": "?MA6PKP9;DADAGI@=L;1DBECN.07FCFP9;@EAR",
+      "hex": "3f4d4136504b50393b444144414749403d4c3b31444245434e2e303746434650393b40454152"
+    }
+  ],
+  "positive_controls": [
+    "Two nonzero decimal shares per plaintext digit, modulo10, exact integer->bytes recovery",
+    "Nineteen A1..I9 additive shares per ASCII character plus DBBI Myszkowski transposition, exact recovery"
+  ],
+  "limitations": [
+    "Only literal or DBBI column-ordered exact-factor matrices; no irregular unknown groups.",
+    "Modulo26 sum letters are ranked as a separate model, not treated as plaintext by construction.",
+    "No proof of author intent; the cipher can be designed this way but the tested models do not decode FAED."
+  ],
+  "elapsed_seconds": 0.593
+}

@@ -1,0 +1,335 @@
+{
+  "target_blob": "U2FsdGVkX1+0Wl49gnWTyiimluu7V3+vl7st0gUt9sWDzNLxDmlPMsDSiuW2a46zgKlIi8aaqY5gpJPPEzW1n9n3/26qs4zstWtPKF8Zs/BTNN4IiEh4qu18mdC0NAv4",
+  "target_blob_sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9",
+  "addresses": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe"
+  ],
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "word_segmentation": "src/primary-path/phase3/assets/architect_word_message.txt",
+  "prime_bip39_tokens": [
+    {
+      "position": 2,
+      "word": "life",
+      "bip39_index0": 1034
+    },
+    {
+      "position": 19,
+      "word": "puzzle",
+      "bip39_index0": 1399
+    },
+    {
+      "position": 43,
+      "word": "wise",
+      "bip39_index0": 2019
+    },
+    {
+      "position": 53,
+      "word": "burden",
+      "bip39_index0": 244
+    },
+    {
+      "position": 67,
+      "word": "measure",
+      "bip39_index0": 1103
+    },
+    {
+      "position": 73,
+      "word": "you",
+      "bip39_index0": 2041
+    },
+    {
+      "position": 97,
+      "word": "away",
+      "bip39_index0": 131
+    },
+    {
+      "position": 109,
+      "word": "key",
+      "bip39_index0": 976
+    },
+    {
+      "position": 149,
+      "word": "help",
+      "bip39_index0": 856
+    },
+    {
+      "position": 151,
+      "word": "build",
+      "bip39_index0": 238
+    },
+    {
+      "position": 163,
+      "word": "worth",
+      "bip39_index0": 2031
+    },
+    {
+      "position": 173,
+      "word": "tell",
+      "bip39_index0": 1782
+    },
+    {
+      "position": 191,
+      "word": "say",
+      "bip39_index0": 1535
+    },
+    {
+      "position": 223,
+      "word": "become",
+      "bip39_index0": 159
+    },
+    {
+      "position": 239,
+      "word": "source",
+      "bip39_index0": 1664
+    },
+    {
+      "position": 251,
+      "word": "carry",
+      "bip39_index0": 279
+    },
+    {
+      "position": 263,
+      "word": "select",
+      "bip39_index0": 1562
+    },
+    {
+      "position": 269,
+      "word": "six",
+      "bip39_index0": 1614
+    },
+    {
+      "position": 281,
+      "word": "private",
+      "bip39_index0": 1369
+    },
+    {
+      "position": 283,
+      "word": "note",
+      "bip39_index0": 1205
+    },
+    {
+      "position": 307,
+      "word": "power",
+      "bip39_index0": 1354
+    },
+    {
+      "position": 317,
+      "word": "live",
+      "bip39_index0": 1045
+    },
+    {
+      "position": 331,
+      "word": "good",
+      "bip39_index0": 803
+    }
+  ],
+  "suites": {
+    "clues": {
+      "counts": {
+        "candidate_materials": 16645,
+        "decryptions": 199740,
+        "valid_padding": 804,
+        "padding_1": 798,
+        "padding_2": 6
+      },
+      "elapsed_seconds": 1.449,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "splits": {
+      "counts": {
+        "candidate_materials": 490314,
+        "decryptions": 1961256,
+        "valid_padding": 7902,
+        "padding_1": 7869,
+        "padding_2": 33
+      },
+      "elapsed_seconds": 14.671,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    },
+    "advanced": {
+      "counts": {
+        "candidate_materials": 58587,
+        "decryptions": 703044,
+        "valid_padding": 2756,
+        "padding_1": 2747,
+        "padding_2": 9
+      },
+      "elapsed_seconds": 5.253,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "segmentation": {
+      "counts": {
+        "candidate_materials": 41972,
+        "decryptions": 503664,
+        "valid_padding": 1993,
+        "padding_1": 1985,
+        "padding_2": 8
+      },
+      "elapsed_seconds": 3.754,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "kdf": {
+      "counts": {
+        "candidate_materials": 35,
+        "decryptions": 4410,
+        "valid_padding": 16,
+        "padding_1": 16
+      },
+      "elapsed_seconds": 12.879,
+      "kdf_modes": [
+        "sha256",
+        "md5",
+        "sha1",
+        "sha512",
+        "pbkdf2-1000",
+        "pbkdf2-10000",
+        "pbkdf2-100000"
+      ],
+      "cipher_bits": [
+        128,
+        192,
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex",
+        "sha256-HEX",
+        "sha256-bytes",
+        "double-sha256-bytes-hex",
+        "double-sha256-text-hex"
+      ],
+      "review_candidates": []
+    },
+    "hash-rounds": {
+      "counts": {
+        "candidate_materials": 1206,
+        "decryptions": 2412,
+        "valid_padding": 6,
+        "padding_1": 6
+      },
+      "elapsed_seconds": 0.016,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw"
+      ],
+      "review_candidates": []
+    },
+    "simple": {
+      "counts": {
+        "candidate_materials": 352215,
+        "decryptions": 1408860,
+        "valid_padding": 5491,
+        "padding_1": 5463,
+        "padding_2": 28
+      },
+      "elapsed_seconds": 10.086,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": []
+    }
+  },
+  "total_decryption_attempts": 4783386,
+  "total_valid_padding": 18968,
+  "verified_address_matches": 0,
+  "review_candidate_count": 0,
+  "conclusion": "No convincing decryption or prize-address match in these bounded searches.",
+  "limitations": [
+    "Attempt counts can overlap across suites and password transformations; they are not a count of globally distinct passwords.",
+    "The 7/16 split suite preserves the original 23-token order; it does not permute every possible subset.",
+    "BIP39 and word boundaries are hypotheses, not established author intent.",
+    "The 23-token count is close to the expectation of 21.94 from a randomly chosen set of 68 positions in the 344-word transcription with 111 BIP39 tokens.",
+    "PKCS#7 padding alone is not evidence of a solution. Only 1- and 2-byte padding matches occurred.",
+    "Main-wallet address verification covers raw key pairs at offsets 0 and 32, standalone hexadecimal keys, and WIF candidates, with compressed and uncompressed P2PKH addresses.",
+    "Other binary encodings, different encryption algorithms, different candidate derivations, and a different word segmentation remain possible."
+  ],
+  "source_sha256": {
+    "src/phase32_search.py": "3ed75096f836af295fc65e9202142e63ba5046fb6a3819f601aac9062f9d5284",
+    "src/primary-path/phase3/assets/architect_word_message.txt": "dbbc4ba4f7bc5a3c002a60815e404ace8cade2a2fd85d1d6e69df4b60ad4c48b",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "src/primary-path/phase0/puzzle.png": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "src/assets/bip39-english.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda"
+  },
+  "requested_sha256_rounds": {
+    "input": "lifepuzzlewiseburdenmeasureyouawaykeyhelpbuildworthtellsaybecomesourcecarryselectsixprivatenotepowerlivegood",
+    "round_1": "c7e06b54c50abbb01bba0543c7a5042a7291a3895baf2daa9c8a51ffc0e5c8a1",
+    "round_7_binary_chain": "1dba1e4482724e4f7629bfa31320d505af6a8276c6121b062dab7be0dae78da3",
+    "round_7_hex_text_chain": "f2373db8ce81b9fb4e573d0fc6fb097fb8204dcb3104a12b2532a080fb89c782",
+    "outcome": "All three hexadecimal passwords fail AES-256-CBC padding with both legacy SHA-256 and MD5 EVP_BytesToKey."
+  }
+}

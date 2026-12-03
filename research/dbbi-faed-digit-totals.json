@@ -1,0 +1,107 @@
+{
+  "dbbi_sum": 422,
+  "faed_sum": 3079,
+  "quotient": 7,
+  "remainder": 125,
+  "left_endpoint": 422,
+  "right_endpoint": 125,
+  "exact_84_symbol_windows_1based": [
+    1,
+    18,
+    107,
+    111,
+    119
+  ],
+  "dbbi_rotations_preserving_both_endpoints": [
+    0
+  ],
+  "thresholds": [
+    {
+      "position": 84,
+      "symbol": 1,
+      "overshoot": 0
+    },
+    {
+      "position": 169,
+      "symbol": 9,
+      "overshoot": 6
+    },
+    {
+      "position": 247,
+      "symbol": 5,
+      "overshoot": 0
+    },
+    {
+      "position": 319,
+      "symbol": 9,
+      "overshoot": 4
+    },
+    {
+      "position": 392,
+      "symbol": 7,
+      "overshoot": 3
+    },
+    {
+      "position": 468,
+      "symbol": 1,
+      "overshoot": 0
+    },
+    {
+      "position": 547,
+      "symbol": 9,
+      "overshoot": 6
+    }
+  ],
+  "dbbi_half_sums": [
+    215,
+    207
+  ],
+  "faed_first84_half_sums": [
+    205,
+    217
+  ],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "aes-128-cbc",
+    "aes-192-cbc",
+    "aes-256-cbc",
+    "aes-128-ecb",
+    "aes-192-ecb",
+    "aes-256-ecb",
+    "camellia-128-cbc",
+    "camellia-192-cbc",
+    "camellia-256-cbc",
+    "aria-128-cbc",
+    "aria-192-cbc",
+    "aria-256-cbc",
+    "des-ede3-cbc",
+    "des-ede-cbc",
+    "bf-cbc",
+    "cast5-cbc",
+    "idea-cbc",
+    "seed-cbc",
+    "rc2-cbc",
+    "sm4-cbc",
+    "aes-256-ctr",
+    "aes-256-cfb",
+    "aes-256-ofb"
+  ],
+  "gates": {
+    "mode": "branches",
+    "counts": {
+      "candidate_materials": 266,
+      "decryptions": 3192,
+      "valid_padding": 7,
+      "padding_1": 7
+    },
+    "elapsed_seconds": 0.033,
+    "ciphers": [
+      "aes-256-cbc"
+    ],
+    "review_candidates": []
+  },
+  "address_matches": []
+}

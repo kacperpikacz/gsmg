@@ -1,0 +1,80 @@
+{
+  "status": "no independent matching texture found",
+  "compared_screenshots": [
+    {
+      "name": "bitaddress-2013",
+      "source_page": "https://e-ducat.fr/2013-11-30-generer-votre-adresse-bitcoin-et-se-souvenir-de-la-cle/",
+      "sample_origin": [
+        42,
+        464
+      ],
+      "finder_size": 28,
+      "nonbinary_pixels": 456,
+      "palette": {
+        "(0, 0, 0)": 259,
+        "(1, 1, 1)": 86,
+        "(15, 15, 15)": 4,
+        "(11, 11, 11)": 81,
+        "(2, 2, 2)": 3,
+        "(4, 4, 4)": 3,
+        "(6, 6, 6)": 80,
+        "(5, 5, 5)": 2,
+        "(9, 9, 9)": 2,
+        "(241, 241, 241)": 2,
+        "(248, 248, 248)": 4,
+        "(249, 249, 249)": 54,
+        "(244, 244, 244)": 55,
+        "(254, 254, 254)": 59,
+        "(255, 255, 255)": 69,
+        "(253, 253, 253)": 3,
+        "(246, 246, 246)": 2,
+        "(245, 245, 245)": 2,
+        "(251, 251, 251)": 3,
+        "(18, 18, 18)": 1,
+        "(7, 7, 7)": 5,
+        "(250, 250, 250)": 2,
+        "(10, 10, 10)": 2,
+        "(237, 237, 237)": 1
+      },
+      "matches_gsmg_texture": false,
+      "finder_patterns_pixel_identical": false,
+      "nonbinary_pixels_outside_finders": 9634,
+      "pixels_checked_outside_finders": 15072
+    },
+    {
+      "name": "bitcoin-generator-2017",
+      "source_page": "https://github.com/sakukurata/Bitcoin-Adress-Generator",
+      "sample_origin": [
+        48,
+        802
+      ],
+      "finder_size": 35,
+      "nonbinary_pixels": 0,
+      "palette": {
+        "(0, 0, 0)": 825,
+        "(255, 255, 255)": 400
+      },
+      "matches_gsmg_texture": false
+    },
+    {
+      "name": "bitcoin-generator-2018",
+      "source_page": "https://github.com/MrMaxweII/Bitcoin-Address-Generator",
+      "sample_origin": [
+        52,
+        808
+      ],
+      "finder_size": 35,
+      "nonbinary_pixels": 0,
+      "palette": {
+        "(0, 0, 0)": 825,
+        "(255, 255, 255)": 400
+      },
+      "matches_gsmg_texture": false
+    }
+  ],
+  "same_puzzle_discussion": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/52",
+  "limits": [
+    "Three historical screenshots are a small sample, not all QR generators.",
+    "No exact generator attribution established."
+  ]
+}
