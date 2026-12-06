@@ -42,8 +42,7 @@ aside h3 {margin-top:1.2rem}
 .architect-jumps {display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0 1rem}
 .architect-jumps a {padding:.25rem .55rem;border:1px solid var(--line);border-radius:.3rem}
 .architect-jumps a.be-jump {color:var(--yellow);background:#40351f}
-.architect-panels {display:grid;grid-template-columns:minmax(0,1fr);max-width:32rem;gap:1.15rem}
-.architect-panels h3 {margin-bottom:.55rem}
+.architect-lines {max-width:32rem}
 .architect-line {display:grid;grid-template-columns:3rem minmax(0,1fr);align-items:center;
   gap:.35rem;padding:.1rem 0;scroll-margin-top:1rem}
 .architect-key-line .architect-letters {background:transparent;color:var(--blue)}
@@ -52,8 +51,8 @@ aside h3 {margin-top:1.2rem}
 .architect-offset {font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
 .architect-letters {display:grid;grid-template-columns:repeat(15,minmax(0,1fr));min-height:1.24rem;
   font: .85rem/1.3 ui-monospace,monospace;text-align:center;background:#121e29}
-.architect-line.word-block .architect-letters {background:#302817}
-.architect-line.letter-block .architect-letters {background:#162b3c}
+.architect-letters .word-block {background:#302817}
+.architect-letters .letter-block {background:#162b3c}
 .architect-letters .be-highlight,.word.be-highlight {background:#4b3714;color:var(--yellow);font-weight:700}
 .architect-letters .anchor-highlight {color:var(--choice);font-weight:700}
 @media(max-width:720px){.layout{grid-template-columns:1fr}aside{grid-row:1;position:static}}
@@ -71,9 +70,9 @@ aside h3 {margin-top:1.2rem}
 <section class="architect-grid" aria-labelledby="architect-grid-title">
 <h2 id="architect-grid-title">Full speech in 15 columns</h2>
 <p>Beaufort key <code id="architect-beaufort-key">THEMATRIXHASYOU</code></p>
-<p class="muted">Letter offsets start at 0 and skip spaces. Gold marks the standalone word <code>BE</code>. Rows restart at <code>LAST TASK</code> and <code>SELECT</code>.</p>
+<p class="muted">Letter offsets start at 0 and skip spaces. Gold marks the standalone word <code>BE</code>.</p>
 <div class="architect-jumps" data-architect-jumps aria-label="Jump to highlighted words"></div>
-<div class="architect-panels" data-architect-panels></div>
+<div class="architect-lines" data-architect-lines></div>
 </section>
 <div class="layout">
 <div class="speech">
@@ -110,11 +109,10 @@ for (const word of words) {
 function showSpeechGrid() {
   const lastTask = words.findIndex((word, i) => word === 'last' && words[i + 1] === 'task');
   if (lastTask === -1 || lastTask >= cut) return;
-  const panels = document.querySelector('[data-architect-panels]');
+  const grid = document.querySelector('[data-architect-lines]');
   const jumps = document.querySelector('[data-architect-jumps]');
   const letters = words.join('').toUpperCase();
   const start = offsets[lastTask];
-  const choice = offsets[cut];
   const key = document.getElementById('architect-beaufort-key').textContent;
   const width = key.length;
   const highlights = new Map();
@@ -137,65 +135,55 @@ function showSpeechGrid() {
     }
   }
 
-  for (const [label, from, to] of [
-    ['Before LAST TASK', 0, start],
-    ['LAST TASK to SELECT', start, choice],
-    ['SELECT and after', choice, letters.length]
-  ]) {
-    const panel = document.createElement('section');
-    const heading = document.createElement('h3');
-    heading.textContent = label;
-    const keyRow = document.createElement('div');
-    keyRow.className = 'architect-line architect-key-line';
-    const keyLabel = document.createElement('span');
-    keyLabel.className = 'architect-offset';
-    keyLabel.textContent = 'KEY';
-    keyLabel.setAttribute('aria-hidden', 'true');
-    const keyCells = document.createElement('div');
-    keyCells.className = 'architect-letters';
-    const phase = from % width;
-    const alignedKey = key.slice(phase) + key.slice(0, phase);
-    keyCells.setAttribute('role', 'group');
-    keyCells.setAttribute('aria-label', `Beaufort key at letter offset ${from}: ${alignedKey}`);
-    for (const letter of alignedKey) {
+  const keyRow = document.createElement('div');
+  keyRow.className = 'architect-line architect-key-line';
+  const keyLabel = document.createElement('span');
+  keyLabel.className = 'architect-offset';
+  keyLabel.textContent = 'KEY';
+  keyLabel.setAttribute('aria-hidden', 'true');
+  const keyCells = document.createElement('div');
+  keyCells.className = 'architect-letters';
+  keyCells.setAttribute('role', 'group');
+  keyCells.setAttribute('aria-label', `Beaufort key aligned at letter offset 0: ${key}`);
+  for (const letter of key) {
+    const cell = document.createElement('span');
+    cell.textContent = letter;
+    cell.setAttribute('aria-hidden', 'true');
+    keyCells.append(cell);
+  }
+  keyRow.append(keyLabel, keyCells);
+  grid.append(keyRow);
+  const yellowEnd = start + 7 * width;
+  const blueEnd = yellowEnd + 15 * width;
+  for (let offset = 0; offset < letters.length; offset += width) {
+    const line = document.createElement('div');
+    line.className = 'architect-line';
+    line.id = `architect-letters-${offset}`;
+    const position = document.createElement('span');
+    position.className = 'architect-offset';
+    position.textContent = offset;
+    position.setAttribute('aria-hidden', 'true');
+    const cells = document.createElement('div');
+    cells.className = 'architect-letters';
+    const contents = letters.slice(offset, offset + width);
+    cells.setAttribute('role', 'group');
+    cells.setAttribute('aria-label', `Letter offset ${offset}: ${contents}`);
+    for (const [i, letter] of Array.from(contents).entries()) {
+      const absolute = offset + i;
       const cell = document.createElement('span');
       cell.textContent = letter;
+      const highlight = highlights.get(absolute);
+      if (highlight) cell.classList.add(highlight);
+      if (absolute >= start && absolute < blueEnd) {
+        cell.classList.add(absolute < yellowEnd ? 'word-block' : 'letter-block');
+      }
       cell.setAttribute('aria-hidden', 'true');
-      keyCells.append(cell);
+      const link = linksByOffset.get(absolute);
+      if (link) link.href = '#' + line.id;
+      cells.append(cell);
     }
-    keyRow.append(keyLabel, keyCells);
-    panel.append(heading, keyRow);
-    for (let offset = from; offset < to; offset += width) {
-      const line = document.createElement('div');
-      line.className = 'architect-line';
-      line.id = `architect-letters-${offset}`;
-      if (from === start) {
-        const row = (offset - start) / width;
-        if (row < 22) line.classList.add(row < 7 ? 'word-block' : 'letter-block');
-      }
-      const position = document.createElement('span');
-      position.className = 'architect-offset';
-      position.textContent = offset;
-      position.setAttribute('aria-hidden', 'true');
-      const cells = document.createElement('div');
-      cells.className = 'architect-letters';
-      const contents = letters.slice(offset, Math.min(to, offset + width));
-      cells.setAttribute('role', 'group');
-      cells.setAttribute('aria-label', `Letter offset ${offset}: ${contents}`);
-      for (const [i, letter] of Array.from(contents).entries()) {
-        const absolute = offset + i;
-        const cell = document.createElement('span');
-        cell.textContent = letter;
-        cell.className = highlights.get(absolute) ?? '';
-        cell.setAttribute('aria-hidden', 'true');
-        const link = linksByOffset.get(absolute);
-        if (link) link.href = '#' + line.id;
-        cells.append(cell);
-      }
-      line.append(position, cells);
-      panel.append(line);
-    }
-    panels.append(panel);
+    line.append(position, cells);
+    grid.append(line);
   }
 }
 showSpeechGrid();
