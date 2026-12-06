@@ -2,7 +2,7 @@
   "scope": "Seek a complete recreation of all 61 ordinary DBBI letters with five deterministic generators. Test seeds from 0 to 1,048,575 plus named puzzle dimensions, dated author messages and 32-bit ends of SHA-256 digests of the listed original sources. For dated messages also test nearby whole UTC seconds, low 32 bits of epoch milliseconds at whole seconds, and all milliseconds within five seconds of the saved time. For each sequence test generating only ordinary letters, generating all 84 decoded slots, or generating all 91 original glyphs before overwriting marker slots. This is a bounded generator test, not a reconstruction of browser Math.random.",
   "sources": [
     "src/secondary-path/phase.html",
-    "research/sowut_messages.json",
+    "research/author-telegram/sowut_messages.json",
     "src/primary-path/phase0/puzzle.png",
     "src/primary-path/phase3/assets/architect_word_message.txt"
   ],

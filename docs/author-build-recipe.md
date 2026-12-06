@@ -268,11 +268,11 @@ Two labels already occur in SalPhaseIon. Another explicitly connects primes with
 
 This is how I would make two paths feel related: an object encountered on one route becomes necessary or informative on the other. But the exact dependency remains unresolved. The labels might name successive operations or answers that need combining; the available evidence does not yet choose between those interpretations.
 
-An earlier message also mentions primes and characters being “zeroed out.” That wording does not yet specify whether zeroing means replacement, masking, or removal. Nor does it identify a word-count convention. The chosen interpretation has to explain the actual material and produce something verifiable. [Local 2021 hint](/Users/kacperpikacz/Developer/Websites/gsmg/research/sowut_messages.json:2475)
+An earlier message also mentions primes and characters being “zeroed out.” That wording does not yet specify whether zeroing means replacement, masking, or removal. Nor does it identify a word-count convention. The chosen interpretation has to explain the actual material and produce something verifiable. [Local 2021 hint](/Users/kacperpikacz/Developer/Websites/gsmg/research/author-telegram/sowut_messages.json:5142)
 
 The author also later describes reaching “ying yang” as a checkpoint after which completion should be quick. I therefore keep open the possibility that this is something the solver must recognize after another successful step.
 
-[Local binary hint and date](/Users/kacperpikacz/Developer/Websites/gsmg/research/sowut_messages.json:2139), [later checkpoint message](/Users/kacperpikacz/Developer/Websites/gsmg/research/sowut_messages.json:363)
+[Local binary hint and date](/Users/kacperpikacz/Developer/Websites/gsmg/research/author-telegram/sowut_messages.json:4584), [later checkpoint message](/Users/kacperpikacz/Developer/Websites/gsmg/research/author-telegram/sowut_messages.json:4042)
 
 ## 16. Hypothetical reveal: where I could have hidden the halving key
 
@@ -317,7 +317,7 @@ No original password, two-key payload, or right to claim the halving balance has
 
 I draft the content in the order the solver will experience it. Then I package it from the end backward: encrypt each completed stage and place its ciphertext in the preceding one.
 
-I keep a private answer sheet containing every literal password fragment, case rule, space, byte encoding and salt. I test the entire route with those exact values. The real author's admitted `giveit`/`givetit` mistake is a useful reminder that a mistyped construction can look like an impossibly difficult clue. [Local correction record](/Users/kacperpikacz/Developer/Websites/gsmg/research/sowut_messages.json:4599)
+I keep a private answer sheet containing every literal password fragment, case rule, space, byte encoding and salt. I test the entire route with those exact values. The real author's admitted `giveit`/`givetit` mistake is a useful reminder that a mistyped construction can look like an impossibly difficult clue. [Local correction record](/Users/kacperpikacz/Developer/Websites/gsmg/research/author-telegram/sowut_messages.json:6843)
 
 For this reconstruction, three solved encrypted layers have been re-encrypted byte-for-byte using their original salts. The Beaufort/EBCDIC and checkerboard transformations also round-trip, and the known SalPhaseIon wrapper can be rebuilt while preserving its unresolved blocks.
 

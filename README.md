@@ -56,6 +56,7 @@ the creator’s message archive, and research on the Architect and SalPhaseIon.
 
 ## Research records
 
+- [SoWut Telegram export](research/author-telegram/sowut_messages.json), [attachments](research/author-telegram/sowut_images/), and [snapshot comparison](research/author-telegram/sowut-export-comparison.json)
 - [Author-design audit](research/author-design-audit.json)
 - [Original rabbit image comparison](research/original-rabbit-residual.json)
 - [Phase 3.2 and secondary-branch follow-up](research/phase32-followup-results.json)

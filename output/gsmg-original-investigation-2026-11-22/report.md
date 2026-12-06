@@ -24,7 +24,7 @@ yielded independently verifiable plaintext. I found no verified
   stream of entry 8446 gives `yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyang`
   followed by instructions about the password. The original secondary page
   separately yields `matrixsumlist`, `lastwordsbeforearchichoice`,
-  `thispassword`, and `enter`. [Creator archive](/Users/kacperpikacz/Developer/Websites/gsmg/research/sowut_messages.json) · [Archived secondary page](/Users/kacperpikacz/Developer/Websites/gsmg/src/secondary-path/phase.html)
+  `thispassword`, and `enter`. [Creator archive](/Users/kacperpikacz/Developer/Websites/gsmg/research/author-telegram/sowut_messages.json) · [Archived secondary page](/Users/kacperpikacz/Developer/Websites/gsmg/src/secondary-path/phase.html)
 - Three known decryptions, both public-key encodings, eight published
   checkpoint preimages, the BIP32 test vector, and all 36 repository tests
   passed.
