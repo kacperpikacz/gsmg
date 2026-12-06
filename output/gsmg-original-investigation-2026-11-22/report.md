@@ -15,8 +15,8 @@ yielded independently verifiable plaintext. I found no verified
   `gsmg.io/theseedisplanted`. The near-white cell is spiral bit 164 in byte 21.
   [Original PNG](/Users/kacperpikacz/Developer/Websites/gsmg/src/primary-path/phase0/puzzle.png)
 - Every letter of the natural Architect transcription matches the decrypted
-  continuous text. There are 256 words before `select` and 77 after, including
-  exactly 24 BIP39 occurrences after it. The separate 23-distinct-word
+  continuous text. There are exactly 24 BIP39 occurrences after `select`.
+  The separate 23-distinct-word
   extraction uses dictionary-index primality and was kept as a separate
   hypothesis. [Architect transcription](/Users/kacperpikacz/Developer/Websites/gsmg/src/primary-path/phase3/assets/architect_word_message.txt)
 - Archive entry 1710 confirms “Yellow has a number and so does Blue.”
@@ -47,7 +47,7 @@ the review criteria.
 | Backward lookups before `select` | 491 | 18,220 | 99,264 |
 | Prime masks and zeroing on the 11-bit indices | 104 | 3,554 | 17,600 |
 | Prime-sum matrix taps and exact source offsets | 938 | 36,054 | 194,176 |
-| Bifid source-pair rules and Architect XOR masks | 6,646 | 79,736 | 425,280 |
+| Bifid source-pair rules and XOR checks | 6,646 | 79,736 | 425,280 |
 | Omitted I/O symbols and the near-white position | 94 | 3,608 | 13,760 |
 | Marker-selected password text | 4 | 608 | 2,272 |
 | **Total** | **8,897** | **165,424** | **878,992** |
@@ -73,14 +73,12 @@ the review criteria.
   ending `SHAKMODEST`. Re-encoding reproduces all 570 original symbols.
   The sole Z at offset 97 fixes the remaining source ranges
   `[49:285]` and `[334:570]`, with original offsets intact. Removing
-  even-channel I/O leaves 256 positions. In the five tested direct
-  Architect alignments, the smallest conditional permutation p-value
-  was 0.178. After Z, the published row effect reproduced for the joint
+  even-channel I/O leaves 256 positions. After Z, the published row effect reproduced for the joint
   source-column pairs (conditional permutation p ≈ 0.001). The separate
   source-column marginals gave p ≈ 0.135 and 0.238 under the same shuffles.
   These local diagnostics favor studying the joint order of the paired
-  source spans. The tested direct Architect alignments and the rule
-  using each original marker to select one source half failed to validate.
+  source spans. The rule using each original marker to select one source half failed
+  to validate.
   [Earlier published Bifid order experiment](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/REPORT.md)
 
 The unresolved step is a position-dependent rule for placing or reinserting

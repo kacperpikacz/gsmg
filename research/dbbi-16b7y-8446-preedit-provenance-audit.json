@@ -1,0 +1,150 @@
+{
+  "sources": [
+    "research/sowut_messages.json",
+    "research/dbbi-16b7y-author-eye-line-audit.json"
+  ],
+  "scope": "Verify the full message 8446 and the original timing of its wording about the reader\u2019s eyes. Extract all 1,288 bits from the public pinned screenshot from the August 2023 repository snapshot using digit-width classification and two black thresholds. Independently compare the August transcription and February chat messages to the current archived message. Distinguish the creator\u2019s nonverbal reply to the decoded text from an explicit confirmation of a rabbit or grid rule.",
+  "screenshot": {
+    "url": "https://raw.githubusercontent.com/Naddiseo/gsmgio-5btc-puzzle/f6468725bad55d41b0545d5f60a2bd0044b11736/hints/2023-02-23.png",
+    "sha256": "5dddf73995c45497facb034e3d38d2bbbe3642603b15fce22e118d34209c0197",
+    "dimensions": [
+      551,
+      760
+    ],
+    "thresholds_verified": [
+      120,
+      150
+    ],
+    "digits_per_row": [
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      40,
+      8
+    ],
+    "bits_exact_match": 1288
+  },
+  "pre_edit_snapshot": {
+    "commit": "f6468725bad55d41b0545d5f60a2bd0044b11736",
+    "commit_url": "https://github.com/Naddiseo/gsmgio-5btc-puzzle/commit/f6468725bad55d41b0545d5f60a2bd0044b11736",
+    "author_utc": "2023-08-19T06:26:51Z",
+    "commit_utc": "2023-08-24T22:30:36Z",
+    "readme_url": "https://raw.githubusercontent.com/Naddiseo/gsmgio-5btc-puzzle/f6468725bad55d41b0545d5f60a2bd0044b11736/README.md",
+    "readme_transcription_exact_after_removing_spacing": true
+  },
+  "archive_comparisons": {
+    "wide": {
+      "url": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+      "archived_message": {
+        "id": 8446,
+        "posted_utc": "2023-02-23T23:20:03+00:00",
+        "edited_utc": "2023-12-02T22:47:40+00:00"
+      },
+      "immediate_unedited_eye_excerpt": {
+        "id": 8447,
+        "posted_utc": "2023-02-24T04:27:32+00:00",
+        "edited_utc": null
+      },
+      "unedited_full_decode": {
+        "id": 8448,
+        "posted_utc": "2023-02-25T03:58:12+00:00",
+        "edited_utc": null
+      },
+      "first_party_rabbit_post_with_no_reply_link": {
+        "id": 8472,
+        "posted_utc": "2023-03-03T09:47:19+00:00",
+        "edited_utc": null
+      },
+      "first_party_pointing_reply_to_decoded_text": {
+        "id": 8483,
+        "posted_utc": "2023-04-08T02:53:03+00:00",
+        "edited_utc": "2026-02-16T17:24:25+00:00",
+        "parent_id": 8448,
+        "reply_is_pointing_and_shrugging": true,
+        "explicitly_confirms_physical_rabbit_or_password": false
+      },
+      "elapsed_seconds_to_excerpt_and_decode": [
+        18449,
+        103089
+      ],
+      "at_least_one_reaction_at_logged_edit_second": false
+    },
+    "second": {
+      "url": "https://github.com/AppleLamps/puzle/blob/main/transcripts/puzzle-telegram-transcript.json",
+      "archived_message": {
+        "id": 8446,
+        "posted_utc": "2023-02-23T23:20:03+00:00",
+        "edited_utc": "2023-12-02T22:47:40+00:00"
+      },
+      "immediate_unedited_eye_excerpt": {
+        "id": 8447,
+        "posted_utc": "2023-02-24T04:27:32+00:00",
+        "edited_utc": null
+      },
+      "unedited_full_decode": {
+        "id": 8448,
+        "posted_utc": "2023-02-25T03:58:12+00:00",
+        "edited_utc": null
+      },
+      "first_party_rabbit_post_with_no_reply_link": {
+        "id": 8472,
+        "posted_utc": "2023-03-03T09:47:19+00:00",
+        "edited_utc": null
+      },
+      "first_party_pointing_reply_to_decoded_text": {
+        "id": 8483,
+        "posted_utc": "2023-04-08T02:53:03+00:00",
+        "edited_utc": "2026-02-16T17:24:25+00:00",
+        "parent_id": 8448,
+        "reply_is_pointing_and_shrugging": true,
+        "explicitly_confirms_physical_rabbit_or_password": false
+      },
+      "elapsed_seconds_to_excerpt_and_decode": [
+        18449,
+        103089
+      ],
+      "at_least_one_reaction_at_logged_edit_second": false
+    }
+  },
+  "limitations": "The archive shows the wording belongs to the original public hint and the creator acknowledged a full decoding nonverbally. It does not show the author explicitly assigning the phrase to the poster or the rabbit, nor does it establish what the password is.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks the provenance of a message and produces no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks the provenance of a message and produces no private-key candidates."
+    }
+  }
+}

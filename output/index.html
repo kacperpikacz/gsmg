@@ -66,6 +66,10 @@ dd {margin:0;font-variant-numeric:tabular-nums}
 <section class="links" aria-labelledby="research-title">
 <h2 id="research-title">Research pages</h2>
 <article>
+<h3><a href="homepage-2026-12-06.html">The QR code in the new GSMG homepage</a></h3>
+<p>Decode the 6 December animation and inspect the signature and the wallet it identifies.</p>
+</article>
+<article>
 <h3><a href="creator-telegram.html">Creator’s Telegram archive</a></h3>
 <p>Search the saved messages from SoWut and browse the highlighted puzzle hints.</p>
 </article>
@@ -74,12 +78,16 @@ dd {margin:0;font-variant-numeric:tabular-nums}
 <p>Inspect the transcript, the choice boundary, and the proposed 23-word interleave.</p>
 </article>
 <article>
-<h3><a href="salphaseion.html">SalPhaseIon source stream</a></h3>
-<p>Explore confirmed decodings, the DBBI candidate, and the unresolved FAED block and ciphertexts.</p>
+<h3><a href="architect-poem-grid.html">The Architect’s Other Door</a></h3>
+<p>Follow the original grid’s colored markers through a new poem and compare the same reading with the original transcript.</p>
 </article>
 <article>
-<h3><a href="dbbi.html">DBBI and the Architect’s selection</a></h3>
-<p>Explore the proposed pairing of 16 blue and 7 yellow markers with the Architect’s 16 women and 7 men.</p>
+<h3><a href="salphaseion.html">SalPhaseIon source stream</a></h3>
+<p>Explore confirmed decodings, the DBBI segment, and the unresolved FAED block and ciphertexts.</p>
+</article>
+<article>
+<h3><a href="dbbi.html">DBBI</a></h3>
+<p>Inspect the 16 blue and 7 yellow DBBI markers and compare them with the poster.</p>
 </article>
 <article>
 <h3><a href="dbbi-marker-pairing.html">Image markers and DBBI</a></h3>
@@ -87,24 +95,10 @@ dd {margin:0;font-variant-numeric:tabular-nums}
 </article>
 </section>
 </main>
+<script src="original-grid.js"></script>
 <script>
-const rows = [
-  '00110200101103', '11210011102011', '11011102001001', '01102000011101',
-  '02100011030110', '10011030103011', '10021100010300', '21104000001030',
-  '00011201111102', '11211130110001', '11010003011011', '11110010201100',
-  '02011101030110', '01201101102011'
-];
-const size = rows.length;
-const spiral = [];
-const index = (row, column) => row * size + column;
-for (let first = 0, last = size - 1; first < last; first++, last--) {
-  for (let row = first; row < last; row++) spiral.push(index(row, first));
-  for (let col = first; col < last; col++) spiral.push(index(last, col));
-  for (let row = last; row > first; row--) spiral.push(index(row, last));
-  for (let col = last; col > first; col--) spiral.push(index(first, col));
-}
+const {rows, size, spiral, index, kinds} = gsmgGrid;
 const positions = new Map(spiral.map((cell, offset) => [cell, offset]));
-const kinds = ['white', 'black', 'blue', 'yellow', 'near-white'];
 const colorCounts = Array(kinds.length).fill(0);
 for (const kind of rows.join('')) colorCounts[Number(kind)]++;
 for (const [kind, name] of kinds.entries()) {

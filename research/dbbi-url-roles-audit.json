@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "scope": "The URL host and path are independent literal 7/16 operands. Contrast treating the slash as separator with retaining the slash and dropping the terminal d.",
+  "cases": {
+    "84": {
+      "host_operand": "gsmg.io",
+      "path_operand": "theseedisplanted",
+      "removed_url_character_number": 8,
+      "removed_url_character": "/",
+      "actual_DBBI_schedule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "stable_interleaving_result": "thesgeedsmisplgan.iteod",
+      "interleaved_ASCII_matches_DBBI": 9,
+      "same_original_order_parity_matches_DBBI": 13,
+      "same_original_order_with_byte21_flipped_matches_DBBI": 14,
+      "inverse_DBBI_partition_recovers_exact_url_operands": false,
+      "inverse_DBBI_partition": {
+        "B": "gsmgiotseedspntd",
+        "Y": ".heilae"
+      }
+    },
+    "83": {
+      "host_operand": "gsmg.io/",
+      "path_operand": "theseedisplante",
+      "removed_url_character_number": 24,
+      "removed_url_character": "d",
+      "actual_DBBI_schedule": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "stable_interleaving_result": "thesgeedsmisplgan.iteo/",
+      "interleaved_ASCII_matches_DBBI": 9,
+      "same_original_order_parity_matches_DBBI": 21,
+      "same_original_order_with_byte21_flipped_matches_DBBI": 22,
+      "inverse_DBBI_partition_recovers_exact_url_operands": false,
+      "inverse_DBBI_partition": {
+        "B": "gsmgio/eseeisan",
+        "Y": ".thdplte"
+      }
+    }
+  },
+  "terminal_byte": {
+    "character": "d",
+    "ASCII": 100,
+    "alphabet_position_A1": 4,
+    "non_URL_bits": "0000",
+    "nearwhite_one_based_position_within_its_byte": 4,
+    "standard_checksum_results_on_first_23_ASCII_bytes": {
+      "sum_mod256": 37,
+      "twos_complement_of_sum": 219,
+      "byte_xor": 111,
+      "CRC8_SMBUS": 15,
+      "CRC8_SAE_J1850": 21,
+      "CRC8_MAXIM_DOW": 34
+    },
+    "matching_checksum_types": [],
+    "scope": "The final d has alphabetical index four, matching both the padding-bit count and the position of the off-white bit within its byte. These comparisons were chosen after looking at the source. It remains an ordinary character of the solved URL unless a downstream rule validates a numerical role."
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Decode original PNG URL and verify CRC-8 fixtures."
+  ],
+  "candidate_count": 15,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 30,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 30,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_checks": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 15,
+        "decryptions": 60,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 15,
+        "decryptions": 60,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 15,
+        "decryptions": 60
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  }
+}

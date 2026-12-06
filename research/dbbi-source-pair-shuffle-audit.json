@@ -1,0 +1,174 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-blind-source-intersection-audit.json"
+  ],
+  "scope": "Keep the eight geometrically admissible native-polarity poster masks fixed. Each shuffle of FAED repeats the full declared search for its complement at boundary 23, without choosing a target by color count. The ternary family tests 18 fixed alphabets and 432 layouts. The second family allows an arbitrary common binary glyph map in every layout.",
+  "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "trials_per_shuffle": 5000,
+  "actual_finding_mask_as_bits": {
+    "modeled": 1,
+    "arbitrary": 65
+  },
+  "actual_pair_array_index": 0,
+  "paired_target_candidates": [
+    {
+      "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "faed": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "has_16_7_vs_15_8": true
+    },
+    {
+      "poster": "BBBBYBBBYBBBBBBBBYYBYYB",
+      "faed": "BBBBYBBBYBBBBBBBBYYBYYY",
+      "has_16_7_vs_15_8": false
+    },
+    {
+      "poster": "YBYYBBBBBYBBBBBYBBBYBBB",
+      "faed": "YBYYBBBBBYBBBBBYBBBYBBY",
+      "has_16_7_vs_15_8": false
+    },
+    {
+      "poster": "YBBYBYBBBYBBBBYBBBBYBBB",
+      "faed": "YBBYBYBBBYBBBBYBBBBYBBY",
+      "has_16_7_vs_15_8": false
+    },
+    {
+      "poster": "BYBBBBBBBYBBBYBBBBYBYYY",
+      "faed": "BYBBBBBBBYBBBYBBBBYBYYB",
+      "has_16_7_vs_15_8": false
+    },
+    {
+      "poster": "BYBBBBBBYBBBBYBBBYBBBYY",
+      "faed": "BYBBBBBBYBBBBYBBBYBBBYB",
+      "has_16_7_vs_15_8": false
+    },
+    {
+      "poster": "BBYBBYYBBBBBBBYBBBBBBBY",
+      "faed": "BBYBBYYBBBBBBBYBBBBBBBB",
+      "has_16_7_vs_15_8": false
+    },
+    {
+      "poster": "BYBYBYYBBBYBBBYYBBBBBBY",
+      "faed": "BYBYBYYBBBYBBBYYBBBBBBB",
+      "has_16_7_vs_15_8": false
+    }
+  ],
+  "result": {
+    "all_glyphs": {
+      "modeled": {
+        "anyPair": 409,
+        "expectedColorCounts": 8,
+        "actualPair": 8,
+        "exactlyOne": 404,
+        "byTarget": [
+          8,
+          7,
+          9,
+          5,
+          12,
+          40,
+          328,
+          5
+        ]
+      },
+      "arbitrary": {
+        "anyPair": 4286,
+        "expectedColorCounts": 129,
+        "actualPair": 129,
+        "exactlyOne": 2412,
+        "byTarget": [
+          129,
+          213,
+          224,
+          232,
+          499,
+          1375,
+          3712,
+          184
+        ]
+      }
+    },
+    "columns_separately": {
+      "modeled": {
+        "anyPair": 396,
+        "expectedColorCounts": 4,
+        "actualPair": 4,
+        "exactlyOne": 387,
+        "byTarget": [
+          4,
+          4,
+          9,
+          7,
+          16,
+          51,
+          310,
+          4
+        ]
+      },
+      "arbitrary": {
+        "anyPair": 4319,
+        "expectedColorCounts": 159,
+        "actualPair": 159,
+        "exactlyOne": 2447,
+        "byTarget": [
+          159,
+          198,
+          206,
+          202,
+          560,
+          1383,
+          3713,
+          201
+        ]
+      }
+    },
+    "complete_records": {
+      "modeled": {
+        "anyPair": 453,
+        "expectedColorCounts": 8,
+        "actualPair": 8,
+        "exactlyOne": 445,
+        "byTarget": [
+          8,
+          3,
+          9,
+          6,
+          5,
+          45,
+          376,
+          9
+        ]
+      },
+      "arbitrary": {
+        "anyPair": 4360,
+        "expectedColorCounts": 158,
+        "actualPair": 158,
+        "exactlyOne": 2447,
+        "byTarget": [
+          158,
+          230,
+          213,
+          191,
+          509,
+          1428,
+          3761,
+          180
+        ]
+      }
+    }
+  },
+  "limits": "These are controls for declared searches and fixed real poster geometries after the observed clues were used to derive the rules, not a discovery probability for any possible explanation.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts matching source masks. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts matching source masks. No private scalar was derived."
+    }
+  }
+}

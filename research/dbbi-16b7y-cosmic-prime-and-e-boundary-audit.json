@@ -1,0 +1,3609 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Use the 23 one-based prime coordinates and the one terminal E of the 84-letter DBBI format as the 24 Cosmic Duality block indices, counting the original OpenSSL header as one source block. Apply the poster rule between successive selected 16-byte blocks. Test native endpoint taps and every right-bit column, plus both bit positions freely and a two-input truth table. Include all cyclic layouts and both block-read directions as controls. Exact native matches and a fixed set of original and wrap-four block layouts are tested as material for subsequent cryptographic gates. All floating phase choices are explanatory controls, not assumed author instructions.",
+  "selected_positions_one_based": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    84
+  ],
+  "raw_cosmic_packet_block_count": 84,
+  "native_case": {
+    "phase": 0,
+    "reverse_source": false,
+    "reverse_selected_sequence": false,
+    "native_bit_rule_matches": 14,
+    "best_with_all_right_bit_columns": 17,
+    "best_with_both_bits_and_truth_table_free": 21,
+    "bit_pairs_with_any_exact_truth_table": 0,
+    "some_exact_OR_coordinates": []
+  },
+  "prescribed_wrap_four_case": {
+    "phase": 4,
+    "reverse_source": false,
+    "reverse_selected_sequence": false,
+    "native_bit_rule_matches": 13,
+    "best_with_all_right_bit_columns": 17,
+    "best_with_both_bits_and_truth_table_free": 22,
+    "bit_pairs_with_any_exact_truth_table": 0,
+    "some_exact_OR_coordinates": []
+  },
+  "summary": {
+    "best_original_flagged_bit_model_anywhere": 18,
+    "best_any_right_bit_column": 21,
+    "cases_with_exact_fixed_poster_rule": 0,
+    "cases_with_exact_OR_under_free_right_column": 0,
+    "cases_with_any_exact_unrestricted_two_bit_rule": 11
+  },
+  "shuffled_controls_with_right_column_free_for_the_native_layout": {
+    "16": 338,
+    "17": 593,
+    "18": 920,
+    "19": 436,
+    "20": 106,
+    "21": 7
+  },
+  "all_cases": [
+    {
+      "phase": 0,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 0,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 0,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 0,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 1,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 1,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 1,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 1,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 2,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 2,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 2,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 2,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 3,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 3,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 3,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 3,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 4,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 4,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 8,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 4,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 4,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 5,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 5,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 5,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 5,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 6,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 6,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 6,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 6,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 7,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 7,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 21,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 7,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 7,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 8,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 8,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 8,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 8,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 9,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 9,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 9,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 9,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 10,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 10,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 10,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 10,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 11,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 11,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 11,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 11,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 12,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 12,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 12,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 12,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 13,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 13,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 13,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 13,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 14,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 14,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 14,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 14,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 15,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 15,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 15,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 15,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 16,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 16,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 16,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 16,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 17,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 17,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 17,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 17,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 18,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 18,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 18,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 18,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 19,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 15,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 19,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 19,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 19,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 20,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 20,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 20,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 20,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 21,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 21,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 21,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 21,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 22,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 22,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 22,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 22,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 23,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 23,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 23,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 23,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 24,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 24,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 24,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 24,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 25,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 25,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 25,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 25,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 26,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 26,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 26,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": [
+        [
+          53,
+          30
+        ]
+      ]
+    },
+    {
+      "phase": 26,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 27,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 27,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 27,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 27,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 28,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 28,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 28,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 28,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 29,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 29,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 29,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 29,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 30,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 30,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 30,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 30,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 31,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 31,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 31,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 31,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 32,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 32,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 32,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 32,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 33,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 33,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 33,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 10,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 33,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 34,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 34,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 34,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 34,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 35,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 35,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 35,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 35,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 21,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 36,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 36,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 36,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 36,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 37,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 37,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 37,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 37,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 38,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 38,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 38,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 38,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 39,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 39,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 39,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 39,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 40,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 40,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 40,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 40,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 41,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 41,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 41,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 41,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 42,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 42,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 42,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 42,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 15,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 43,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 43,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 43,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 43,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 44,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 44,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 44,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 44,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 45,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 45,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 45,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 45,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 46,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 46,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 10,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 46,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 46,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 47,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 47,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 47,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 47,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 48,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 48,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 48,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 48,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 49,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 49,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 21,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 49,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 49,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 50,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 50,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 50,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 50,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 51,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 51,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 51,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 51,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 52,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 52,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 52,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 52,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 53,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 53,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 15,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 53,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 53,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 54,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 54,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 54,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 54,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 55,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 55,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 55,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 55,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 56,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 56,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 56,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 56,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 57,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 57,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 57,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 57,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 58,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": [
+        [
+          57,
+          67
+        ]
+      ]
+    },
+    {
+      "phase": 58,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 58,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 58,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 59,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 59,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 59,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 2,
+      "some_exact_OR_coordinates": [
+        [
+          2,
+          90
+        ]
+      ]
+    },
+    {
+      "phase": 59,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 60,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 60,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 60,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 60,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 61,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 61,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 61,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 61,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 15,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 62,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 62,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 62,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 62,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 63,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 63,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 63,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 63,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 64,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 64,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 64,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 64,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 65,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 65,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 65,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 65,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 66,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 66,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 66,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 66,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 67,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 67,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 67,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 67,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 68,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 68,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 68,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 68,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 69,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 69,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 69,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 69,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 70,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 70,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 70,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 70,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 71,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 71,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 11,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 71,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 71,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 72,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 72,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 72,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 72,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 73,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 73,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 73,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 73,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 74,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 74,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 74,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 12,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 74,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 75,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 75,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 75,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 75,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 76,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 76,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 76,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 76,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 77,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 77,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": [
+        [
+          112,
+          37
+        ]
+      ]
+    },
+    {
+      "phase": 77,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 77,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 78,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 78,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 78,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 78,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 79,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 79,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 79,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 16,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 79,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 20,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 80,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 80,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 80,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 80,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 81,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 18,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 81,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 81,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 23,
+      "bit_pairs_with_any_exact_truth_table": 1,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 81,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 82,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 82,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 13,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 82,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 19,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 82,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 15,
+      "best_with_all_right_bit_columns": 15,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 83,
+      "reverse_source": false,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 14,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 21,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 83,
+      "reverse_source": false,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 17,
+      "best_with_all_right_bit_columns": 18,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 83,
+      "reverse_source": true,
+      "reverse_selected_sequence": false,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    },
+    {
+      "phase": 83,
+      "reverse_source": true,
+      "reverse_selected_sequence": true,
+      "native_bit_rule_matches": 16,
+      "best_with_all_right_bit_columns": 17,
+      "best_with_both_bits_and_truth_table_free": 22,
+      "bit_pairs_with_any_exact_truth_table": 0,
+      "some_exact_OR_coordinates": []
+    }
+  ],
+  "materials": 20,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 40,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 40,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 20,
+        "decryptions": 80,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 20,
+        "decryptions": 80
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 20,
+        "decryptions": 80
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "unrestricted_rules_exact_equal_count_null": {
+    "mask_population": 245157,
+    "observed_mask_exact_alignment_count": 11,
+    "same_or_more_exact_alignments": 188145,
+    "with_at_least_one_exact_alignment": 245154,
+    "histogram_number_of_exact_alignments": {
+      "0": 3,
+      "1": 12,
+      "2": 32,
+      "3": 160,
+      "4": 521,
+      "5": 1476,
+      "6": 3183,
+      "7": 6138,
+      "8": 10267,
+      "9": 15114,
+      "10": 20106,
+      "11": 24206,
+      "12": 26365,
+      "13": 26400,
+      "14": 25498,
+      "15": 22226,
+      "16": 18407,
+      "17": 14412,
+      "18": 10555,
+      "19": 7508,
+      "20": 4902,
+      "21": 3136,
+      "22": 2047,
+      "23": 1170,
+      "24": 638,
+      "25": 328,
+      "26": 189,
+      "27": 88,
+      "28": 37,
+      "29": 18,
+      "30": 10,
+      "31": 2,
+      "32": 3
+    }
+  }
+}

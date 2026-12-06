@@ -1,0 +1,210 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Freeze the 24 prime-numbered records of six glyphs. Compare the first or last 22 records as one canonically padded 16-byte Base64 block. Test either direction, all common A-I classifiers (including 18 described ternary flags), and all 6! column permutations. Last four unused sextet bits must be zero. Separately record whether the two reserved records also project identically. Compare exact blocks to authenticated original envelopes.",
+  "original_envelope_blocks_compared": 548,
+  "original_openSSL_headers_compared": 6,
+  "canonical_recipes_by_flag_family": {
+    "arbitrary": 133200,
+    "predefined": 5040
+  },
+  "canonical_recipes_also_repeating_the_omitted_sextets": {
+    "arbitrary": 7440
+  },
+  "distinct_binary_blocks_by_family": {
+    "predefined": 5040,
+    "arbitrary": 127441
+  },
+  "exact_original_block_matches": [],
+  "nearest_predefined_project_to_original_header": {
+    "recipe": [
+      false,
+      "end2",
+      56,
+      [
+        0,
+        1,
+        4,
+        3,
+        5,
+        2
+      ]
+    ],
+    "number_of_unmatched_bits": 46,
+    "matching_known_header": [
+      [
+        "salphaseion-inner",
+        0
+      ]
+    ]
+  },
+  "native_flag_and_lane_order": {
+    "reversed=False/end2": {
+      "direct_flag_last_four_padding_bits_are_zero": true,
+      "direct_flag_omitted_symbols_agree": false,
+      "direct_flag_base64": "6Sw7JK2gABNyAyCngCIiEQ=="
+    },
+    "reversed=False/start2": {
+      "direct_flag_last_four_padding_bits_are_zero": false,
+      "direct_flag_omitted_symbols_agree": false,
+      "direct_flag_base64": "w7JK2gABNyAyCngCIiEQAO=="
+    },
+    "reversed=True/end2": {
+      "direct_flag_last_four_padding_bits_are_zero": true,
+      "direct_flag_omitted_symbols_agree": false,
+      "direct_flag_base64": "OAQEiICgnCyAyNBAg2KJ7w=="
+    },
+    "reversed=True/start2": {
+      "direct_flag_last_four_padding_bits_are_zero": false,
+      "direct_flag_omitted_symbols_agree": false,
+      "direct_flag_base64": "QEiICgnCyAyNBAg2KJ7wS6=="
+    }
+  },
+  "predefined_scalar_candidate_count": 20160,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 40320,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 40320,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 5040,
+        "decryptions": 20160,
+        "valid_padding": 79,
+        "padding_1": 79
+      },
+      "elapsed_seconds": 0.138,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 316,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 316,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 5040,
+        "decryptions": 20160,
+        "valid_padding": 81,
+        "padding_1": 81
+      },
+      "elapsed_seconds": 0.137,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 324,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 324,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 5040,
+        "decryptions": 20160,
+        "valid_padding": 69,
+        "padding_1": 69
+      },
+      "elapsed_seconds": 0.107,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "paired_forward_and_reverse_canonical_blocks": {
+    "rule": "Same alphabet and six-lane order must give two canonically padded 16-byte blocks, one from the first 22 in each direction. Concatenate both ways into a direct 32-byte key. Direct AES-CBC tests use zero and XOR-of-the-two-blocks IVs.",
+    "block_pairs": 432,
+    "direct_AES_256_attempts": {
+      "phase32-final": 1728,
+      "salphaseion-inner": 1728,
+      "cosmic-duality": 1728
+    },
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 1776,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 1776,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "verified_or_readable_decryptions": []
+  }
+}

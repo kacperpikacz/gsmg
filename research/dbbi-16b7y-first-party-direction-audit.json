@@ -1,0 +1,96 @@
+{
+  "sources": [
+    "research/sowut_messages.json",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Inspect the entire saved 410-message creator export for literal directional or byte-neighbor terminology, and compare the color-number naming conventions suggested by the original January 2020 clue with the exact native 16B/7Y stream. This audit does not use third-party public solving claims.",
+  "creator_messages_scanned": 410,
+  "keyword_census": [
+    {
+      "message_id": 39217,
+      "terms": [
+        "left"
+      ],
+      "reply_to_message": null,
+      "reply_message_in_creator_export": null
+    },
+    {
+      "message_id": 2017,
+      "terms": [
+        "direction"
+      ],
+      "reply_to_message": 2016,
+      "reply_message_in_creator_export": false
+    },
+    {
+      "message_id": 2002,
+      "terms": [
+        "right"
+      ],
+      "reply_to_message": 1987,
+      "reply_message_in_creator_export": false
+    },
+    {
+      "message_id": 1465,
+      "terms": [
+        "right"
+      ],
+      "reply_to_message": null,
+      "reply_message_in_creator_export": null
+    }
+  ],
+  "related_first_party_context": {
+    "1710": "The creator assigns numbers to both yellow and blue and points back to the first puzzle piece.",
+    "2017": "Mentions direction in a reply. The parent message is not present in the creator-only archive, and the reply provides no actual direction.",
+    "8000": "Confirms a role for prime numbers, an additional door and zeroing characters.",
+    "8446": "Contains the binary-encoded terms yellowblueprimes, matrixsumlist and yinyang without a literal neighboring-byte or left/right instruction."
+  },
+  "color_number_convention_tests": {
+    "initial-letter-A1Z26": {
+      "values": {
+        "B": 2,
+        "Y": 25
+      },
+      "raw_digit_length": 91,
+      "identical_to_original": true
+    },
+    "initial-letter-A0Z25": {
+      "values": {
+        "B": 1,
+        "Y": 24
+      },
+      "raw_digit_length": 91,
+      "identical_to_original": false
+    },
+    "letter-count": {
+      "values": {
+        "B": 4,
+        "Y": 6
+      },
+      "raw_digit_length": 84,
+      "identical_to_original": false
+    },
+    "sum-of-letter-A1Z26-values": {
+      "values": {
+        "B": 40,
+        "Y": 92
+      },
+      "raw_digit_length": 107,
+      "identical_to_original": false
+    }
+  },
+  "limits": "The archive is creator-only and may be incomplete. Missing replies or other private material cannot be interpreted as contrary evidence. The exact A1Z26 match confirms the representation, not an instruction to choose one of the two known geometric rules.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is direct creator-text provenance and a glyph-format calculation. No candidate private scalar is derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is direct creator-text provenance and a glyph-format calculation. No candidate private scalar is derived."
+    }
+  }
+}

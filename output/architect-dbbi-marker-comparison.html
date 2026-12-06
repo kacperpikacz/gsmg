@@ -1,11 +1,4 @@
 <div id="gsmg-architect-dbbi">
-  <section aria-label="The Architect’s selection and the DBBI count">
-    <h2>The Architect’s selection of 23</h2>
-    <div class="split">
-      <div class="blue"><span>16 women</span><span>16 DBBI <code>b</code></span></div>
-      <div class="yellow"><span>7 men</span><span>7 DBBI <code>be</code></span></div>
-    </div>
-  </section>
   <section aria-label="Poster and DBBI markers in order">
     <h2>Poster and DBBI marker order</h2>
     <p class="text-small compare-key">B = blue · Y = yellow · DBBI uses <code>b</code> for B and <code>be</code> for Y in this comparison</p>
@@ -15,10 +8,6 @@
 </div>
 <style>
   #gsmg-architect-dbbi { display: grid; gap: calc(var(--font-size-base) * 1.25); }
-  #gsmg-architect-dbbi .split { display: grid; grid-template-columns: 16fr 7fr; gap: 2px; margin-top: calc(var(--font-size-base) * .5); }
-  #gsmg-architect-dbbi .split > div { display: grid; gap: .2em; padding: .55em .65em; }
-  #gsmg-architect-dbbi .split > div:first-child { border-radius: 5px 0 0 5px; }
-  #gsmg-architect-dbbi .split > div:last-child { border-radius: 0 5px 5px 0; }
   #gsmg-architect-dbbi .blue { background: color-mix(in srgb, var(--blue) 24%, var(--background)); }
   #gsmg-architect-dbbi .yellow { background: color-mix(in srgb, var(--yellow) 32%, var(--background)); }
   #gsmg-architect-dbbi .empty { background: var(--muted); color: var(--muted-foreground); }

@@ -69,23 +69,6 @@
         "valid_padding": 2399
       }
     },
-    "architect-256-matrix-results": {
-      "file": "research/architect-256-matrix-results.json",
-      "sha256": "540c01f318137f6795be2dd884f1aa0fda3cbeac74765535f1df5bbc318488a6",
-      "status": "unsolved",
-      "counts": {
-        "distinct_32_byte_values": 1280,
-        "address_comparisons": 2560,
-        "final_blob_decryptions": 12800,
-        "valid_padding": 51,
-        "padding_1": 51
-      }
-    },
-    "architect-256-sums-results": {
-      "file": "research/architect-256-sums-results.json",
-      "sha256": "038ced277538e3e50576780914deae65813460ff8584104678e6cfa29b5a20d1",
-      "status": "unsolved"
-    },
     "checkpoint-candidate-results": {
       "file": "research/checkpoint-candidate-results.json",
       "sha256": "c7015b5aa34a626bc20981957513fb8fa7fbfaa2d115241815e59ed8037a8d16",
@@ -111,6 +94,25 @@
       },
       "distinct_direct_masks": 1876,
       "distinct_password_materials": 6340
+    },
+    "legacy-binary-matrix-check": {
+      "file": "research/retired-experiment-verification.json",
+      "status": "unsolved",
+      "counts": {
+        "distinct_32_byte_values": 1280,
+        "address_comparisons": 2560,
+        "final_blob_decryptions": 12800,
+        "valid_padding": 51,
+        "padding_1": 51
+      },
+      "archive_record": "legacy-binary-matrix-check",
+      "original_record_sha256": "540c01f318137f6795be2dd884f1aa0fda3cbeac74765535f1df5bbc318488a6"
+    },
+    "legacy-matrix-sum-check": {
+      "file": "research/retired-experiment-verification.json",
+      "status": "unsolved",
+      "archive_record": "legacy-matrix-sum-check",
+      "original_record_sha256": "038ced277538e3e50576780914deae65813460ff8584104678e6cfa29b5a20d1"
     }
   },
   "conclusions": {

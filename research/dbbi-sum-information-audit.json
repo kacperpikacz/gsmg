@@ -1,0 +1,164 @@
+{
+  "sources": [
+    "('vertical', 'reflected-pairs')",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-yellow-row-expansion-audit.json",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Freeze original ordinary values, prime slot positions and the gray-derived cyclic starting phase. Put one Y in each wrapped row, with all other primes B. A Y contributes its extra raw digit 5. For the signed test only, each B contributes minus its original prime position and Y plus that position.",
+  "schedules_tested": 3888,
+  "unsigned_row_summary": {
+    "distinct_lists": 1,
+    "actual": [
+      58,
+      69,
+      68,
+      51,
+      58,
+      60,
+      58
+    ]
+  },
+  "unsigned_column_summary": {
+    "distinct_ordered_lists": 3424,
+    "actual": [
+      24,
+      33,
+      15,
+      34,
+      35,
+      39,
+      26,
+      33,
+      38,
+      28,
+      38,
+      42,
+      37
+    ],
+    "matches_to_actual_in_order": 1,
+    "matches_to_actual_in_any_order": 1
+  },
+  "signed_row_summary": {
+    "distinct_lists": 3888,
+    "actual": [
+      31,
+      45,
+      18,
+      3,
+      -4,
+      -28,
+      36
+    ]
+  },
+  "signed_total_summary": {
+    "actual": 101,
+    "matches_to_actual": 188,
+    "distinct_totals": 68
+  },
+  "poster_omission_controls": [
+    {
+      "omitted": 18,
+      "result": "BBBBYBBBYYBBBBYBBYBBYBY",
+      "signed_total": 121
+    },
+    {
+      "omitted": 19,
+      "result": "BBBBYBBBYYBBBBYBBYBBYBY",
+      "signed_total": 121
+    },
+    {
+      "omitted": 22,
+      "result": "BBBBYBBBYYBBBBYBBYYBBBY",
+      "signed_total": 109
+    },
+    {
+      "omitted": 24,
+      "result": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "signed_total": 101
+    }
+  ],
+  "independent_adjacent_instruction_zero_counts": [
+    2,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    3
+  ],
+  "width_increase_column_deltas": [
+    0,
+    3,
+    0,
+    -4,
+    3,
+    -5,
+    6,
+    -9,
+    13,
+    -10,
+    -4,
+    5,
+    37
+  ],
+  "schedules_matching_instruction_zero_counts": [],
+  "poster_7_line_pair_sums": {
+    "('horizontal', 'neighbor-pairs')": [
+      16,
+      15,
+      12,
+      9,
+      18,
+      15,
+      16
+    ],
+    "('horizontal', 'reflected-pairs')": [
+      15,
+      17,
+      16,
+      14,
+      15,
+      15,
+      9
+    ],
+    "('vertical', 'neighbor-pairs')": [
+      18,
+      18,
+      15,
+      9,
+      12,
+      15,
+      14
+    ],
+    "('vertical', 'reflected-pairs')": [
+      16,
+      16,
+      14,
+      19,
+      13,
+      14,
+      9
+    ]
+  },
+  "schedules_matching_poster_7_line_pair_sums": {},
+  "interpretation_limit": "Distinct column sums can distinguish the expected schedule if those sums are already known. The observed sums are computed from DBBI, so this does not independently establish a password or the intended matrixsumlist operation.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The test measures which schedule is identifiable from a set of sums, not a key derivation."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The test measures which schedule is identifiable from a set of sums, not a key derivation."
+    }
+  }
+}

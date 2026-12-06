@@ -1,0 +1,64 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Compare the adjacent-byte rule on the 192 URL bits with a less restricted physical four-step look-ahead on the whole 196-cell spiral. Try every possible value of the four trailing cells while preserving all payload bits and the observed original geometry.",
+  "native_trailing_bits": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "actual_URL_full_groups": 24,
+  "actual_URL_group_width": 8,
+  "actual_DBBl_boundaries": 23,
+  "retained_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "unrestricted_four_step_look_ahead_sequence": "BBBBYBBBYYBBBBYBBYYBBYBY",
+  "last_valid_boundary": [
+    {
+      "spiral_position_one_based": 184,
+      "row_one_based": 9,
+      "col_one_based": 6,
+      "tile": "2"
+    },
+    {
+      "spiral_position_one_based": 188,
+      "row_one_based": 8,
+      "col_one_based": 9,
+      "tile": "0"
+    }
+  ],
+  "hypothetical_padding_boundary": [
+    {
+      "spiral_position_one_based": 192,
+      "row_one_based": 6,
+      "col_one_based": 7,
+      "tile": "3"
+    },
+    {
+      "spiral_position_one_based": 196,
+      "row_one_based": 7,
+      "col_one_based": 8,
+      "tile": "0"
+    }
+  ],
+  "possible_extra_colors_varying_only_the_four_unused_bits": {
+    "Y": 8,
+    "B": 8
+  },
+  "interpretation": "All 23 encoded colors are independent of bits 193 through 196. A rule using only relative cell offset, without checking that a full right byte exists, generates a 24th color from padding. The original source has no complete 25th URL byte.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This checks byte framing and does not derive a private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This checks byte framing and does not derive a private scalar."
+    }
+  }
+}

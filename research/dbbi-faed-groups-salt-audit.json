@@ -1,0 +1,459 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "The seven yellow gaps shared by 83 and 84 cut the reconstructed 24 prime-numbered FAED records into eight pieces. Reduce each piece to one byte after taking a declared per-record sum, including the flag lanes and the leftover lanes. Tests compare against the six authentic OpenSSL salts and the exact binary header. The second test exhausts all seven-cut partitions with unchanged native A0 whole-record sums and one of two group reducers.",
+  "common_yellow_cut_positions": [
+    5,
+    9,
+    10,
+    15,
+    18,
+    19,
+    22
+  ],
+  "group_lengths": [
+    5,
+    4,
+    1,
+    5,
+    3,
+    1,
+    3,
+    2
+  ],
+  "reference_bytes": {
+    "Salted__": "53616c7465645f5f",
+    "phase2": "06286612d43ed7ed",
+    "phase3": "9fbc451d13d071f4",
+    "phase32": "eefc4c5befc1656a",
+    "phase32-final": "b45a5e3d827593ca",
+    "salphaseion-inner": "3ab585348552415d",
+    "cosmic-duality": "2d3f6fe06dc950e6"
+  },
+  "fixed_partitions": {
+    "seven-common-yellow-gaps": [
+      0,
+      5,
+      9,
+      10,
+      15,
+      18,
+      19,
+      22,
+      24
+    ],
+    "omit-terminal-singleton-in-83-letter-reading": [
+      0,
+      5,
+      9,
+      10,
+      15,
+      18,
+      19,
+      22,
+      23
+    ]
+  },
+  "fixed_partition_recipes": {
+    "('seven-common-yellow-gaps', False, 'all', 'A0', 'sum')": "7a801c934113492a",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A0', 'sum')": "7a801c9341134912",
+    "('seven-common-yellow-gaps', False, 'all', 'A0', 'XOR')": "1c0e1c111d13170a",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A0', 'XOR')": "1c0e1c111d131712",
+    "('seven-common-yellow-gaps', False, 'all', 'A0', 'first')": "151b1c2019131d12",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A0', 'first')": "151b1c2019131d12",
+    "('seven-common-yellow-gaps', False, 'all', 'A0', 'last')": "1d291c1a12131b18",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A0', 'last')": "1d291c1a12131b12",
+    "('seven-common-yellow-gaps', False, 'all', 'A1', 'sum')": "989822b153195b36",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A1', 'sum')": "989822b153195b18",
+    "('seven-common-yellow-gaps', False, 'all', 'A1', 'XOR')": "2a0a22171b191506",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A1', 'XOR')": "2a0a22171b191518",
+    "('seven-common-yellow-gaps', False, 'all', 'A1', 'first')": "1b2122261f192318",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A1', 'first')": "1b2122261f192318",
+    "('seven-common-yellow-gaps', False, 'all', 'A1', 'last')": "232f22201819211e",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'A1', 'last')": "232f222018192118",
+    "('seven-common-yellow-gaps', False, 'all', 'low', 'sum')": "231707240e071009",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'low', 'sum')": "231707240e071006",
+    "('seven-common-yellow-gaps', False, 'all', 'low', 'XOR')": "070f070c00070e05",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'low', 'XOR')": "070f070c00070e06",
+    "('seven-common-yellow-gaps', False, 'all', 'low', 'first')": "0606070504070806",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'low', 'first')": "0606070504070806",
+    "('seven-common-yellow-gaps', False, 'all', 'low', 'last')": "0808070503070303",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'low', 'last')": "0808070503070306",
+    "('seven-common-yellow-gaps', False, 'all', 'high', 'sum')": "1d2307251104130b",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'high', 'sum')": "1d23072511041304",
+    "('seven-common-yellow-gaps', False, 'all', 'high', 'XOR')": "0f0d070b07040b03",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'high', 'XOR')": "0f0d070b07040b04",
+    "('seven-common-yellow-gaps', False, 'all', 'high', 'first')": "0507070907040704",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'high', 'first')": "0507070907040704",
+    "('seven-common-yellow-gaps', False, 'all', 'high', 'last')": "070b070705040807",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'high', 'last')": "070b070705040804",
+    "('seven-common-yellow-gaps', False, 'all', 'flag', 'sum')": "0f07010a06010403",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'flag', 'sum')": "0f07010a06010400",
+    "('seven-common-yellow-gaps', False, 'all', 'flag', 'XOR')": "0307010204010203",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'flag', 'XOR')": "0307010204010200",
+    "('seven-common-yellow-gaps', False, 'all', 'flag', 'first')": "0402010304010200",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'flag', 'first')": "0402010304010200",
+    "('seven-common-yellow-gaps', False, 'all', 'flag', 'last')": "0200010101010103",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'all', 'flag', 'last')": "0200010101010100",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A0', 'sum')": "21390a2f2205180b",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A0', 'sum')": "21390a2f22051808",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A0', 'XOR')": "031d0a030a050e0b",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A0', 'XOR')": "031d0a030a050e08",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A0', 'first')": "050e0a0c0a050c08",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A0', 'first')": "050e0a0c0a050c08",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A0', 'last')": "0b100a060c050703",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A0', 'last')": "0b100a060c050708",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A1', 'sum')": "2b410c3928071e0f",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A1', 'sum')": "2b410c3928071e0a",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A1', 'XOR')": "051d0c0d0c07000f",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A1', 'XOR')": "051d0c0d0c07000a",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A1', 'first')": "07100c0e0c070e0a",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A1', 'first')": "07100c0e0c070e0a",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'A1', 'last')": "0d120c080e070905",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'A1', 'last')": "0d120c080e07090a",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'low', 'sum')": "0909040804020602",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'low', 'sum')": "0909040804020602",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'low', 'XOR')": "0105040402020002",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'low', 'XOR')": "0105040402020002",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'low', 'first')": "0202040001020302",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'low', 'first')": "0202040001020302",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'low', 'last')": "0204040000020100",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'low', 'last')": "0204040000020102",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'high', 'sum')": "0810020d0a010603",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'high', 'sum')": "0810020d0a010602",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'high', 'XOR')": "0000020504010003",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'high', 'XOR')": "0000020504010002",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'high', 'first')": "0104020403010302",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'high', 'first')": "0104020403010302",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'high', 'last')": "0304020204010201",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'high', 'last')": "0304020204010202",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'flag', 'sum')": "0703000402000200",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'flag', 'sum')": "0703000402000200",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'flag', 'XOR')": "0303000000000000",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'flag', 'XOR')": "0303000000000000",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'flag', 'first')": "0200000001000100",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'flag', 'first')": "0200000001000100",
+    "('seven-common-yellow-gaps', False, 'flag-lanes', 'flag', 'last')": "0000000000000100",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'flag-lanes', 'flag', 'last')": "0000000000000100",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A0', 'sum')": "594712641f0e311f",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A0', 'sum')": "594712641f0e310a",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A0', 'XOR')": "09091202030e091f",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A0', 'XOR')": "09091202030e090a",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A0', 'first')": "100d12140f0e110a",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A0', 'first')": "100d12140f0e110a",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A0', 'last')": "12191214060e1415",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A0', 'last')": "12191214060e140a",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A1', 'sum')": "6d5716782b123d27",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A1', 'sum')": "6d5716782b123d0e",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A1', 'XOR')": "1d09163617121d17",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A1', 'XOR')": "1d09163617121d0e",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A1', 'first')": "141116181312150e",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A1', 'first')": "141116181312150e",
+    "('seven-common-yellow-gaps', False, 'remaining', 'A1', 'last')": "161d16180a121819",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'A1', 'last')": "161d16180a12180e",
+    "('seven-common-yellow-gaps', False, 'remaining', 'low', 'sum')": "1a0e031c0a050a07",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'low', 'sum')": "1a0e031c0a050a04",
+    "('seven-common-yellow-gaps', False, 'remaining', 'low', 'XOR')": "0406030804050407",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'low', 'XOR')": "0406030804050404",
+    "('seven-common-yellow-gaps', False, 'remaining', 'low', 'first')": "0404030503050504",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'low', 'first')": "0404030503050504",
+    "('seven-common-yellow-gaps', False, 'remaining', 'low', 'last')": "0604030503050203",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'low', 'last')": "0604030503050204",
+    "('seven-common-yellow-gaps', False, 'remaining', 'high', 'sum')": "1513051807030d08",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'high', 'sum')": "1513051807030d02",
+    "('seven-common-yellow-gaps', False, 'remaining', 'high', 'XOR')": "0305050007030104",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'high', 'XOR')": "0305050007030102",
+    "('seven-common-yellow-gaps', False, 'remaining', 'high', 'first')": "0403050504030402",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'high', 'first')": "0403050504030402",
+    "('seven-common-yellow-gaps', False, 'remaining', 'high', 'last')": "0407050501030606",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'high', 'last')": "0407050501030602",
+    "('seven-common-yellow-gaps', False, 'remaining', 'flag', 'sum')": "0804010604010203",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'flag', 'sum')": "0804010604010200",
+    "('seven-common-yellow-gaps', False, 'remaining', 'flag', 'XOR')": "0200010202010003",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'flag', 'XOR')": "0200010202010000",
+    "('seven-common-yellow-gaps', False, 'remaining', 'flag', 'first')": "0202010303010100",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'flag', 'first')": "0202010303010100",
+    "('seven-common-yellow-gaps', False, 'remaining', 'flag', 'last')": "0200010101010003",
+    "('omit-terminal-singleton-in-83-letter-reading', False, 'remaining', 'flag', 'last')": "0200010101010000",
+    "('seven-common-yellow-gaps', True, 'all', 'A0', 'sum')": "73541a95651b4b2f",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A0', 'sum')": "73541a95651b4b1a",
+    "('seven-common-yellow-gaps', True, 'all', 'A0', 'XOR')": "1d0e1a17151b130f",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A0', 'XOR')": "1d0e1a17151b131a",
+    "('seven-common-yellow-gaps', True, 'all', 'A0', 'first')": "18131a13291b1d1a",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A0', 'first')": "18131a13291b1d1a",
+    "('seven-common-yellow-gaps', True, 'all', 'A0', 'last')": "1d191a1c1c1b1e15",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A0', 'last')": "1d191a1c1c1b1e1a",
+    "('seven-common-yellow-gaps', True, 'all', 'A1', 'sum')": "916c20b377215d3b",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A1', 'sum')": "916c20b377215d20",
+    "('seven-common-yellow-gaps', True, 'all', 'A1', 'XOR')": "130220152b21113b",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A1', 'XOR')": "130220152b211120",
+    "('seven-common-yellow-gaps', True, 'all', 'A1', 'first')": "1e1920192f212320",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A1', 'first')": "1e1920192f212320",
+    "('seven-common-yellow-gaps', True, 'all', 'A1', 'last')": "231f20222221241b",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'A1', 'last')": "231f202222212420",
+    "('seven-common-yellow-gaps', True, 'all', 'low', 'sum')": "191505261106150e",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'low', 'sum')": "1915052611061508",
+    "('seven-common-yellow-gaps', True, 'all', 'low', 'XOR')": "0b07050e0906090e",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'low', 'XOR')": "0b07050e09060908",
+    "('seven-common-yellow-gaps', True, 'all', 'low', 'first')": "0307050708060808",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'low', 'first')": "0307050708060808",
+    "('seven-common-yellow-gaps', True, 'all', 'low', 'last')": "0804050704060606",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'low', 'last')": "0804050704060608",
+    "('seven-common-yellow-gaps', True, 'all', 'high', 'sum')": "1e1507251c07120b",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'high', 'sum')": "1e1507251c071206",
+    "('seven-common-yellow-gaps', True, 'all', 'high', 'XOR')": "0803070b0a070c03",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'high', 'XOR')": "0803070b0a070c06",
+    "('seven-common-yellow-gaps', True, 'all', 'high', 'first')": "070407040b070706",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'high', 'first')": "070407040b070706",
+    "('seven-common-yellow-gaps', True, 'all', 'high', 'last')": "0707070708070805",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'high', 'last')": "0707070708070806",
+    "('seven-common-yellow-gaps', True, 'all', 'flag', 'sum')": "0707010a05020906",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'flag', 'sum')": "0707010a05020902",
+    "('seven-common-yellow-gaps', True, 'all', 'flag', 'XOR')": "0105010205020506",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'flag', 'XOR')": "0105010205020502",
+    "('seven-common-yellow-gaps', True, 'all', 'flag', 'first')": "0301010300020202",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'flag', 'first')": "0301010300020202",
+    "('seven-common-yellow-gaps', True, 'all', 'flag', 'last')": "0204010104020204",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'all', 'flag', 'last')": "0204010104020202",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A0', 'sum')": "232706332b0e1809",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A0', 'sum')": "232706332b0e1804",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A0', 'XOR')": "050f060f130e0201",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A0', 'XOR')": "050f060f130e0204",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A0', 'first')": "0305060b100e0b04",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A0', 'first')": "0305060b100e0b04",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A0', 'last')": "0c0a060a0e0e0b05",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A0', 'last')": "0c0a060a0e0e0b04",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A1', 'sum')": "2d2f083d31101e0d",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A1', 'sum')": "2d2f083d31101e06",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A1', 'XOR')": "0f0b08090d100401",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A1', 'XOR')": "0f0b08090d100406",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A1', 'first')": "0507080d12100d06",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A1', 'first')": "0507080d12100d06",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'A1', 'last')": "0e0c080c10100d07",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'A1', 'last')": "0e0c080c10100d06",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'low', 'sum')": "0806000c07020603",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'low', 'sum')": "0806000c07020601",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'low', 'XOR')": "0200000007020203",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'low', 'XOR')": "0200000007020201",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'low', 'first')": "0002000204020201",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'low', 'first')": "0002000204020201",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'low', 'last')": "0301000402020202",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'low', 'last')": "0301000402020201",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'high', 'sum')": "090b020d0c040602",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'high', 'sum')": "090b020d0c040601",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'high', 'XOR')": "0305020504040000",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'high', 'XOR')": "0305020504040001",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'high', 'first')": "0101020304040301",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'high', 'first')": "0101020304040301",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'high', 'last')": "0303020204040301",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'high', 'last')": "0303020204040301",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'flag', 'sum')": "0202000403000403",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'flag', 'sum')": "0202000403000401",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'flag', 'XOR')": "0000000003000003",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'flag', 'XOR')": "0000000003000001",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'flag', 'first')": "0000000200000001",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'flag', 'first')": "0000000200000001",
+    "('seven-common-yellow-gaps', True, 'flag-lanes', 'flag', 'last')": "0101000002000202",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'flag-lanes', 'flag', 'last')": "0101000002000201",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A0', 'sum')": "502d14623a0d3326",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A0', 'sum')": "502d14623a0d3316",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A0', 'XOR')": "160d1404040d0f06",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A0', 'XOR')": "160d1404040d0f16",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A0', 'first')": "150e1408190d1216",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A0', 'first')": "150e1408190d1216",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A0', 'last')": "110f14120e0d1310",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A0', 'last')": "110f14120e0d1316",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A1', 'sum')": "643d187646113f2e",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A1', 'sum')": "643d187646113f1a",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A1', 'XOR')": "0a0518381811130e",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A1', 'XOR')": "0a0518381811131a",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A1', 'first')": "1912180c1d11161a",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A1', 'first')": "1912180c1d11161a",
+    "('seven-common-yellow-gaps', True, 'remaining', 'A1', 'last')": "1513181612111714",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'A1', 'last')": "151318161211171a",
+    "('seven-common-yellow-gaps', True, 'remaining', 'low', 'sum')": "110f051a0a040f0b",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'low', 'sum')": "110f051a0a040f07",
+    "('seven-common-yellow-gaps', True, 'remaining', 'low', 'XOR')": "0301050e02040703",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'low', 'XOR')": "0301050e02040707",
+    "('seven-common-yellow-gaps', True, 'remaining', 'low', 'first')": "0305050504040607",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'low', 'first')": "0305050504040607",
+    "('seven-common-yellow-gaps', True, 'remaining', 'low', 'last')": "0503050302040404",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'low', 'last')": "0503050302040407",
+    "('seven-common-yellow-gaps', True, 'remaining', 'high', 'sum')": "150a051810030c09",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'high', 'sum')": "150a051810030c05",
+    "('seven-common-yellow-gaps', True, 'remaining', 'high', 'XOR')": "0504050006030201",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'high', 'XOR')": "0504050006030205",
+    "('seven-common-yellow-gaps', True, 'remaining', 'high', 'first')": "0603050107030405",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'high', 'first')": "0603050107030405",
+    "('seven-common-yellow-gaps', True, 'remaining', 'high', 'last')": "0404050504030504",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'high', 'last')": "0404050504030505",
+    "('seven-common-yellow-gaps', True, 'remaining', 'flag', 'sum')": "0505010602020503",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'flag', 'sum')": "0505010602020501",
+    "('seven-common-yellow-gaps', True, 'remaining', 'flag', 'XOR')": "0303010202020103",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'flag', 'XOR')": "0303010202020101",
+    "('seven-common-yellow-gaps', True, 'remaining', 'flag', 'first')": "0301010100020201",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'flag', 'first')": "0301010100020201",
+    "('seven-common-yellow-gaps', True, 'remaining', 'flag', 'last')": "0103010102020002",
+    "('omit-terminal-singleton-in-83-letter-reading', True, 'remaining', 'flag', 'last')": "0103010102020001"
+  },
+  "fixed_literal_matches": [],
+  "native_partition_hypotheses_tested_per_model": 245157,
+  "exhaustive_partition_checks": {
+    "sum": {
+      "exact": [],
+      "best_match": 4,
+      "best_example": {
+        "target": "phase3",
+        "cut_positions": [
+          1,
+          8,
+          10,
+          13,
+          14,
+          15,
+          20
+        ],
+        "derived": "15bc4566131a7156"
+      }
+    },
+    "XOR": {
+      "exact": [],
+      "best_match": 2,
+      "best_example": {
+        "target": "phase2",
+        "cut_positions": [
+          1,
+          2,
+          5,
+          10,
+          11,
+          17,
+          18
+        ],
+        "derived": "151a1312203e120e"
+      }
+    }
+  },
+  "fixed_partition_hashed_candidates": 204,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 408,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 408,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 204,
+        "decryptions": 816,
+        "valid_padding": 3,
+        "padding_1": 3
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 204,
+        "decryptions": 816,
+        "valid_padding": 3,
+        "padding_1": 3
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 204,
+        "decryptions": 816
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

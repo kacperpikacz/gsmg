@@ -1,0 +1,165 @@
+{
+  "scope": "Examine the poster\u2019s actual PNG compression filters after validating every chunk CRC and decompressing and reconstructing the RGBA bytes. Independently predict each row filter using the existing minimum-residual rule, measure how the exact 91 Sub rows divide between the grid, divider and footer, and retest after controlled pixel replacements and crops. This distinguishes a serialization count from a separate 91-glyph channel.",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/png-encoding-channels.json"
+  ],
+  "png_chunk_types": [
+    "IHDR",
+    "sRGB",
+    "gAMA",
+    "pHYs",
+    "IDAT",
+    "IEND"
+  ],
+  "bytes_after_IEND": 0,
+  "extra_compressed_bytes": 0,
+  "alpha_values": {
+    "255": 1630688
+  },
+  "exact_predicted_filters": 1556,
+  "filters_by_region": {
+    "grid": {
+      "1": 14,
+      "2": 1033
+    },
+    "red_divider": {
+      "1": 1,
+      "2": 14
+    },
+    "footer": {
+      "1": 76,
+      "2": 417,
+      "0": 1
+    }
+  },
+  "sub_rows_zero_based": [
+    0,
+    75,
+    150,
+    225,
+    300,
+    375,
+    450,
+    525,
+    600,
+    675,
+    750,
+    825,
+    900,
+    975,
+    1047,
+    1062,
+    1065,
+    1067,
+    1112,
+    1115,
+    1118,
+    1121,
+    1124,
+    1127,
+    1130,
+    1133,
+    1136,
+    1139,
+    1142,
+    1145,
+    1148,
+    1151,
+    1154,
+    1157,
+    1160,
+    1163,
+    1166,
+    1169,
+    1171,
+    1172,
+    1204,
+    1205,
+    1208,
+    1211,
+    1214,
+    1217,
+    1220,
+    1223,
+    1226,
+    1229,
+    1232,
+    1235,
+    1238,
+    1241,
+    1244,
+    1247,
+    1250,
+    1253,
+    1289,
+    1297,
+    1301,
+    1325,
+    1329,
+    1331,
+    1338,
+    1345,
+    1352,
+    1359,
+    1366,
+    1373,
+    1380,
+    1387,
+    1394,
+    1396,
+    1420,
+    1427,
+    1429,
+    1436,
+    1443,
+    1450,
+    1457,
+    1464,
+    1471,
+    1479,
+    1483,
+    1485,
+    1507,
+    1511,
+    1513,
+    1520,
+    1553
+  ],
+  "controlled_modifications": {
+    "flag_whitened": {
+      "rows": 1556,
+      "sub_rows": 91,
+      "changed_filters_in_retained_rows": []
+    },
+    "white_divider": {
+      "rows": 1556,
+      "sub_rows": 90,
+      "changed_filters_in_retained_rows": [
+        1062
+      ]
+    },
+    "crop_to_visible_grid": {
+      "rows": 1047,
+      "sub_rows": 14,
+      "changed_filters_in_retained_rows": []
+    },
+    "crop_just_below_divider": {
+      "rows": 1062,
+      "sub_rows": 15,
+      "changed_filters_in_retained_rows": []
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests image-format structure and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests image-format structure and derives no private key candidates."
+    }
+  }
+}

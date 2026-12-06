@@ -1,0 +1,166 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-group-width-sweep-audit.json"
+  ],
+  "scope": "Set width from one to eight and partition the whole 196-cell raster into as many complete groups as fit, leaving the trailing remainder. For each distinct route, use the fixed native bit palette, the last bit of the left group OR the right group bit at the gray tile’s within-group offset, then test every contiguous window of 23 boundaries. Neither the placement of painted cells, the first boundary, nor 24 total groups is required. Record separately whether an exact window spans all groups and if its span covers the gray tile.",
+  "totals": {
+    "scan_windows": 3264576,
+    "whole_stream_windows": 9408,
+    "windows_containing_flag": 840960
+  },
+  "report": {
+    "1": {
+      "windows": 1627584,
+      "exact": 0,
+      "exact_full": 0,
+      "exact_containing_gray": 0,
+      "exact_rows": []
+    },
+    "2": {
+      "windows": 705600,
+      "exact": 0,
+      "exact_full": 0,
+      "exact_containing_gray": 0,
+      "exact_rows": []
+    },
+    "3": {
+      "windows": 395136,
+      "exact": 0,
+      "exact_full": 0,
+      "exact_containing_gray": 0,
+      "exact_rows": []
+    },
+    "4": {
+      "windows": 244608,
+      "exact": 0,
+      "exact_full": 0,
+      "exact_containing_gray": 0,
+      "exact_rows": []
+    },
+    "5": {
+      "windows": 150528,
+      "exact": 0,
+      "exact_full": 0,
+      "exact_containing_gray": 0,
+      "exact_rows": []
+    },
+    "6": {
+      "windows": 84672,
+      "exact": 0,
+      "exact_full": 0,
+      "exact_containing_gray": 0,
+      "exact_rows": []
+    },
+    "7": {
+      "windows": 47040,
+      "exact": 0,
+      "exact_full": 0,
+      "exact_containing_gray": 0,
+      "exact_rows": []
+    },
+    "8": {
+      "windows": 9408,
+      "exact": 1,
+      "exact_full": 1,
+      "exact_containing_gray": 1,
+      "exact_rows": [
+        {
+          "route_family": "spiral",
+          "symmetry": 0,
+          "reversed": false,
+          "offset": 0,
+          "groups_available": 24,
+          "first_group": 1,
+          "last_group": 24,
+          "contains_flag": true,
+          "first_cell": [
+            1,
+            1
+          ],
+          "last_cell": [
+            6,
+            7
+          ],
+          "painted_group_ends": 24,
+          "tail_at_end_of_route": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "spatial": {
+    "left": {
+      "windows": 3339840,
+      "matches_by_width": {
+        "8": {
+          "window_count": 2,
+          "full_stream": 0,
+          "all_window_ends_painted": 2,
+          "first_two_examples": [
+            {
+              "kind": "spiral",
+              "symmetry": 0,
+              "reversed": false,
+              "offset": 0,
+              "first_group": 1,
+              "last_group": 23,
+              "available": 24
+            },
+            {
+              "kind": "spiral",
+              "symmetry": 0,
+              "reversed": false,
+              "offset": 188,
+              "first_group": 2,
+              "last_group": 24,
+              "available": 24
+            }
+          ]
+        }
+      }
+    },
+    "right": {
+      "windows": 3339840,
+      "matches_by_width": {}
+    },
+    "up": {
+      "windows": 3339840,
+      "matches_by_width": {}
+    },
+    "down": {
+      "windows": 3339840,
+      "matches_by_width": {}
+    }
+  },
+  "spatial_scope": "Run all four fixed orthogonal OR rules on every complete group endpoint. Test every 23-result window, including the last endpoint and treating off-grid neighbors as white. No additional terminal condition.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The audit only compares marker sequences."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The audit only compares marker sequences."
+    }
+  }
+}

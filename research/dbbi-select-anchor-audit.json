@@ -1,0 +1,104 @@
+{
+  "sources": [
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "research/architect-historical-spacing.json",
+    "research/nearwhite-flip-audit-2026-12-05.json"
+  ],
+  "hypothesis": "Align the final poster marker to the choice word, one raw transcript word per marker.",
+  "alignments": {
+    "current": {
+      "ends_at_select": {
+        "21": {
+          "word": "be",
+          "position": 254
+        },
+        "22": {
+          "word": "required",
+          "position": 255
+        },
+        "23": {
+          "word": "to",
+          "position": 256
+        },
+        "24": {
+          "word": "select",
+          "position": 257
+        }
+      },
+      "ends_immediately_before_select": {
+        "21": {
+          "word": "will",
+          "position": 253
+        },
+        "22": {
+          "word": "be",
+          "position": 254
+        },
+        "23": {
+          "word": "required",
+          "position": 255
+        },
+        "24": {
+          "word": "to",
+          "position": 256
+        }
+      }
+    },
+    "documented_earlier_spacing_reconstruction": {
+      "ends_at_select": {
+        "21": {
+          "word": "be",
+          "position": 260
+        },
+        "22": {
+          "word": "required",
+          "position": 261
+        },
+        "23": {
+          "word": "to",
+          "position": 262
+        },
+        "24": {
+          "word": "select",
+          "position": 263
+        }
+      },
+      "ends_immediately_before_select": {
+        "21": {
+          "word": "will",
+          "position": 259
+        },
+        "22": {
+          "word": "be",
+          "position": 260
+        },
+        "23": {
+          "word": "required",
+          "position": 261
+        },
+        "24": {
+          "word": "to",
+          "position": 262
+        }
+      }
+    }
+  },
+  "select_bip39": {
+    "index": 1562,
+    "position": 1563,
+    "index_is_prime": false,
+    "position_is_prime": false
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This alignment yields a text boundary but supplies no candidate scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This alignment yields a text boundary but supplies no candidate scalar."
+    }
+  }
+}

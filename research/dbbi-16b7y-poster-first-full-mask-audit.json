@@ -1,0 +1,1449 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "research/dbbi-16b7y-rabbit-eye-ray-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "With the gray shade normalized to white, generate the byte-column and concentric ring OR masks for all nominal white cells. Choose agreeing models on the measured row of the rabbit eye, with the 16/7 counts obtained from the independently decrypted Architect wording. Derive and freeze the full 23-color sequence before opening the stored DBBI reading for comparison. Controls compare individual rules, no eye condition or no count condition, and all eight possible single yellow-to-blue changes preserving the original color totals after the last yellow is set aside. The rules themselves were discovered using this puzzle, so this is not a double-blind authorship proof.",
+  "nominal_white_tiles_tested": 86,
+  "candidate_filters": {
+    "byte rule and totals": {
+      "whole board": {
+        "anchor_count": 19,
+        "distinct_masks": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "anchor_positions": [
+          [
+            4,
+            1
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      },
+      "both sides of eye row": {
+        "anchor_count": 2,
+        "distinct_masks": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "anchor_positions": [
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    "ring rule and totals": {
+      "whole board": {
+        "anchor_count": 51,
+        "distinct_masks": [
+          "BBBBBBBBYYBBBBYBBYYBYYB",
+          "BBBBYBBBYYBBBBBBBYYBYYB",
+          "BBBBYBBBYYBBBBYBBYYBBYB",
+          "BBBBYBBBYYBBBBYBBYYBYBB"
+        ],
+        "anchor_positions": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            6,
+            8
+          ]
+        ]
+      },
+      "both sides of eye row": {
+        "anchor_count": 6,
+        "distinct_masks": [
+          "BBBBBBBBYYBBBBYBBYYBYYB",
+          "BBBBYBBBYYBBBBBBBYYBYYB",
+          "BBBBYBBBYYBBBBYBBYYBBYB",
+          "BBBBYBBBYYBBBBYBBYYBYBB"
+        ],
+        "anchor_positions": [
+          [
+            8,
+            14
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    "joint rule agreement": {
+      "whole board": {
+        "anchor_count": 3,
+        "distinct_masks": [
+          "BBBBYBBBYYBBBBYBBYYBBYB",
+          "BBBBYBBBYYBBBBYBBYYBYYB"
+        ],
+        "anchor_positions": [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      "both sides of eye row": {
+        "anchor_count": 1,
+        "distinct_masks": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "anchor_positions": [
+          [
+            8,
+            5
+          ]
+        ]
+      }
+    },
+    "joint rule and totals": {
+      "whole board": {
+        "anchor_count": 2,
+        "distinct_masks": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "anchor_positions": [
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "both sides of eye row": {
+        "anchor_count": 1,
+        "distinct_masks": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "anchor_positions": [
+          [
+            8,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  "precomparison_full_predictions": [
+    {
+      "spiral_bit_1_based": 164,
+      "row_column_1_based": [
+        8,
+        5
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    }
+  ],
+  "one_flip_control": {
+    "5": {
+      "mask": "BBBBBBBBYYBBBBYBBYYBYYB",
+      "occurs_in_measured_eye_row_joint_candidates": 0,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 0
+    },
+    "9": {
+      "mask": "BBBBYBBBBYBBBBYBBYYBYYB",
+      "occurs_in_measured_eye_row_joint_candidates": 0,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 0
+    },
+    "10": {
+      "mask": "BBBBYBBBYBBBBBYBBYYBYYB",
+      "occurs_in_measured_eye_row_joint_candidates": 0,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 0
+    },
+    "15": {
+      "mask": "BBBBYBBBYYBBBBBBBYYBYYB",
+      "occurs_in_measured_eye_row_joint_candidates": 0,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 0
+    },
+    "18": {
+      "mask": "BBBBYBBBYYBBBBYBBBYBYYB",
+      "occurs_in_measured_eye_row_joint_candidates": 0,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 0
+    },
+    "19": {
+      "mask": "BBBBYBBBYYBBBBYBBYBBYYB",
+      "occurs_in_measured_eye_row_joint_candidates": 0,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 0
+    },
+    "21": {
+      "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "occurs_in_measured_eye_row_joint_candidates": 1,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 2
+    },
+    "22": {
+      "mask": "BBBBYBBBYYBBBBYBBYYBYBB",
+      "occurs_in_measured_eye_row_joint_candidates": 0,
+      "number_of_exact_joint_agreements_across_nominal_white_tiles": 0
+    }
+  },
+  "all_white_candidates_and_their_masks": [
+    {
+      "spiral_bit_1_based": 1,
+      "row_column_1_based": [
+        1,
+        1
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 4,
+      "row_column_1_based": [
+        4,
+        1
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 5,
+      "row_column_1_based": [
+        5,
+        1
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 9,
+      "row_column_1_based": [
+        9,
+        1
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 13,
+      "row_column_1_based": [
+        13,
+        1
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 14,
+      "row_column_1_based": [
+        14,
+        1
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 17,
+      "row_column_1_based": [
+        14,
+        4
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 20,
+      "row_column_1_based": [
+        14,
+        7
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 23,
+      "row_column_1_based": [
+        14,
+        10
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 25,
+      "row_column_1_based": [
+        14,
+        12
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 28,
+      "row_column_1_based": [
+        13,
+        14
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 29,
+      "row_column_1_based": [
+        12,
+        14
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 33,
+      "row_column_1_based": [
+        8,
+        14
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 34,
+      "row_column_1_based": [
+        7,
+        14
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 1,
+      "byte_rule": "BBBBBBBBBBBBBBBBBBBBBBB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 36,
+      "row_column_1_based": [
+        5,
+        14
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 41,
+      "row_column_1_based": [
+        1,
+        13
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 44,
+      "row_column_1_based": [
+        1,
+        10
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 46,
+      "row_column_1_based": [
+        1,
+        8
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 47,
+      "row_column_1_based": [
+        1,
+        7
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 49,
+      "row_column_1_based": [
+        1,
+        5
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 52,
+      "row_column_1_based": [
+        1,
+        2
+      ],
+      "nominal_ring_from_zero": 0,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBBBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 57,
+      "row_column_1_based": [
+        6,
+        2
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 58,
+      "row_column_1_based": [
+        7,
+        2
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 1,
+      "byte_rule": "BBBBBBBBBBBBBBBBBBBBBBB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 60,
+      "row_column_1_based": [
+        9,
+        2
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 65,
+      "row_column_1_based": [
+        13,
+        3
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 69,
+      "row_column_1_based": [
+        13,
+        7
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 71,
+      "row_column_1_based": [
+        13,
+        9
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 73,
+      "row_column_1_based": [
+        13,
+        11
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 76,
+      "row_column_1_based": [
+        12,
+        13
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 78,
+      "row_column_1_based": [
+        10,
+        13
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 79,
+      "row_column_1_based": [
+        9,
+        13
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 81,
+      "row_column_1_based": [
+        7,
+        13
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 84,
+      "row_column_1_based": [
+        4,
+        13
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 85,
+      "row_column_1_based": [
+        3,
+        13
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 87,
+      "row_column_1_based": [
+        2,
+        12
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 89,
+      "row_column_1_based": [
+        2,
+        10
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 93,
+      "row_column_1_based": [
+        2,
+        6
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 94,
+      "row_column_1_based": [
+        2,
+        5
+      ],
+      "nominal_ring_from_zero": 1,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBYBBBBBBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 97,
+      "row_column_1_based": [
+        3,
+        3
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 100,
+      "row_column_1_based": [
+        6,
+        3
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 101,
+      "row_column_1_based": [
+        7,
+        3
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 103,
+      "row_column_1_based": [
+        9,
+        3
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 105,
+      "row_column_1_based": [
+        11,
+        3
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 108,
+      "row_column_1_based": [
+        12,
+        5
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 109,
+      "row_column_1_based": [
+        12,
+        6
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 111,
+      "row_column_1_based": [
+        12,
+        8
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 113,
+      "row_column_1_based": [
+        12,
+        10
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 116,
+      "row_column_1_based": [
+        11,
+        12
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 117,
+      "row_column_1_based": [
+        10,
+        12
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 119,
+      "row_column_1_based": [
+        8,
+        12
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 121,
+      "row_column_1_based": [
+        6,
+        12
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 124,
+      "row_column_1_based": [
+        3,
+        12
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 126,
+      "row_column_1_based": [
+        3,
+        10
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 127,
+      "row_column_1_based": [
+        3,
+        9
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 129,
+      "row_column_1_based": [
+        3,
+        7
+      ],
+      "nominal_ring_from_zero": 2,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBBBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 133,
+      "row_column_1_based": [
+        4,
+        4
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 134,
+      "row_column_1_based": [
+        5,
+        4
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 137,
+      "row_column_1_based": [
+        8,
+        4
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 141,
+      "row_column_1_based": [
+        11,
+        5
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 142,
+      "row_column_1_based": [
+        11,
+        6
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 143,
+      "row_column_1_based": [
+        11,
+        7
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 145,
+      "row_column_1_based": [
+        11,
+        9
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 148,
+      "row_column_1_based": [
+        10,
+        11
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 151,
+      "row_column_1_based": [
+        7,
+        11
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 153,
+      "row_column_1_based": [
+        5,
+        11
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 156,
+      "row_column_1_based": [
+        4,
+        9
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 157,
+      "row_column_1_based": [
+        4,
+        8
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 158,
+      "row_column_1_based": [
+        4,
+        7
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 5,
+      "byte_rule": "BBBBYBBBYBBBBBYBBBYBBBB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 159,
+      "row_column_1_based": [
+        4,
+        6
+      ],
+      "nominal_ring_from_zero": 3,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBBBBYYB"
+    },
+    {
+      "spiral_bit_1_based": 161,
+      "row_column_1_based": [
+        5,
+        5
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "spiral_bit_1_based": 164,
+      "row_column_1_based": [
+        8,
+        5
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "spiral_bit_1_based": 169,
+      "row_column_1_based": [
+        10,
+        8
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "spiral_bit_1_based": 173,
+      "row_column_1_based": [
+        8,
+        10
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "spiral_bit_1_based": 175,
+      "row_column_1_based": [
+        6,
+        10
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "spiral_bit_1_based": 177,
+      "row_column_1_based": [
+        5,
+        9
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "spiral_bit_1_based": 180,
+      "row_column_1_based": [
+        5,
+        6
+      ],
+      "nominal_ring_from_zero": 4,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "spiral_bit_1_based": 181,
+      "row_column_1_based": [
+        6,
+        6
+      ],
+      "nominal_ring_from_zero": 5,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYBB"
+    },
+    {
+      "spiral_bit_1_based": 183,
+      "row_column_1_based": [
+        8,
+        6
+      ],
+      "nominal_ring_from_zero": 5,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYBB"
+    },
+    {
+      "spiral_bit_1_based": 185,
+      "row_column_1_based": [
+        9,
+        7
+      ],
+      "nominal_ring_from_zero": 5,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYBB"
+    },
+    {
+      "spiral_bit_1_based": 188,
+      "row_column_1_based": [
+        8,
+        9
+      ],
+      "nominal_ring_from_zero": 5,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYBB"
+    },
+    {
+      "spiral_bit_1_based": 189,
+      "row_column_1_based": [
+        7,
+        9
+      ],
+      "nominal_ring_from_zero": 5,
+      "bit_column_from_zero": 4,
+      "byte_rule": "BBBBBBBBBYBBBBBBBBYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYBB"
+    },
+    {
+      "spiral_bit_1_based": 191,
+      "row_column_1_based": [
+        6,
+        8
+      ],
+      "nominal_ring_from_zero": 5,
+      "bit_column_from_zero": 6,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYBB"
+    },
+    {
+      "spiral_bit_1_based": 193,
+      "row_column_1_based": [
+        7,
+        7
+      ],
+      "nominal_ring_from_zero": 6,
+      "bit_column_from_zero": 0,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBYYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 194,
+      "row_column_1_based": [
+        8,
+        7
+      ],
+      "nominal_ring_from_zero": 6,
+      "bit_column_from_zero": 1,
+      "byte_rule": "BBBBBBBBBBBBBBBBBBBBBBB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 195,
+      "row_column_1_based": [
+        8,
+        8
+      ],
+      "nominal_ring_from_zero": 6,
+      "bit_column_from_zero": 2,
+      "byte_rule": "BBBBBBBBBBBBBBBBBBBBBBB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYYB"
+    },
+    {
+      "spiral_bit_1_based": 196,
+      "row_column_1_based": [
+        7,
+        8
+      ],
+      "nominal_ring_from_zero": 6,
+      "bit_column_from_zero": 3,
+      "byte_rule": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ring_rule": "BBBBYBBBYYBBBBYBBYYBYYB"
+    }
+  ],
+  "DBBI_exactly_predicted": true,
+  "original_shade_location_exactly_predicted": true,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers palette output from the public poster and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers palette output from the public poster and does not derive private keys."
+    }
+  }
+}

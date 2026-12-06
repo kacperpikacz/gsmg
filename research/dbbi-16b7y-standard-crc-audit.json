@@ -1,0 +1,104 @@
+{
+  "scope": "Compare original DBBI bits to catalogued CRC-24 and CRC-32 values over the verified URL and natural subfields. Check output byte and bit directions, complements, all contiguous 23-bit slices and omitting one position from any 24-bit segment. Known check vectors validate every implementation. Separately test a four-case bit perturbation of the exact poster OR rule: its parity demonstrates why it cannot be the same function as a fixed affine CRC, even though a checksum might still agree at a single input by coincidence.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "https://reveng.sourceforge.io/crc-catalogue/all.htm",
+    "https://www.rfc-editor.org/rfc/rfc9580.html"
+  ],
+  "CRC_models": {
+    "CRC-24/FLEXRAY-A": {
+      "native_crc_hex": "0xa8c0b5",
+      "distinct_23bit_projections": 2524,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 20
+    },
+    "CRC-24/FLEXRAY-B": {
+      "native_crc_hex": "0xfe7dd9",
+      "distinct_23bit_projections": 2342,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 20
+    },
+    "CRC-24/INTERLAKEN": {
+      "native_crc_hex": "0xa44ec3",
+      "distinct_23bit_projections": 2116,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 20
+    },
+    "CRC-24/LTE-A": {
+      "native_crc_hex": "0xcbe46c",
+      "distinct_23bit_projections": 2176,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 20
+    },
+    "CRC-24/LTE-B": {
+      "native_crc_hex": "0x1fe6b3",
+      "distinct_23bit_projections": 2032,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 19
+    },
+    "CRC-24/OPENPGP": {
+      "native_crc_hex": "0x712ae8",
+      "distinct_23bit_projections": 2284,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 19
+    },
+    "CRC-24/OS-9": {
+      "native_crc_hex": "0x1c3776",
+      "distinct_23bit_projections": 2396,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 18
+    },
+    "CRC-32/ISO-HDLC": {
+      "native_crc_hex": "0x30793496",
+      "distinct_23bit_projections": 20192,
+      "exact_23bit_match": false,
+      "matches_at_24_bits": [],
+      "best_23bit_score": 20
+    }
+  },
+  "distinct_23bit_candidates_across_models": 36014,
+  "full_23_bit_fits": 0,
+  "best_23_bit_fit": 20,
+  "boundary21_four_case_OR_table": [
+    {
+      "changed_left_end": false,
+      "changed_right_tap": false,
+      "boundary21_output": 1
+    },
+    {
+      "changed_left_end": false,
+      "changed_right_tap": true,
+      "boundary21_output": 0
+    },
+    {
+      "changed_left_end": true,
+      "changed_right_tap": false,
+      "boundary21_output": 1
+    },
+    {
+      "changed_left_end": true,
+      "changed_right_tap": true,
+      "boundary21_output": 1
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests standard checksums and generates no candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests standard checksums and generates no candidate private keys."
+    }
+  }
+}

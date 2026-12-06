@@ -1,0 +1,4327 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-faed-half-triples-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "symbols": 570,
+  "poster_zero_records": 95,
+  "URL_zero_records": 91,
+  "model": "One byte per zero cell via one of its two three-glyph groups. Permit an injective map of the nine glyphs into the chosen base, independent fixed ordering within the left and right triples, and any half choice for each record.",
+  "proof": "The leading digit alone bounds any legal unsigned byte. For base 9 at most four source symbols can start a byte, or two if printable ASCII is required. Exhaust all sets of viable leading symbols and find the maximum number of records with at least one viable half.",
+  "summary": {
+    "base9-byte": {
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 85,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 82,
+      "upper_bound_with_matrixsumlist_selector_first_91": 61,
+      "max_ordinary_83": 58,
+      "max_ordinary_84": 58
+    },
+    "base10-byte": {
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 74,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 71,
+      "upper_bound_with_matrixsumlist_selector_first_91": 51,
+      "max_ordinary_83": 52,
+      "max_ordinary_84": 52
+    },
+    "base9-printable-ASCII": {
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 61,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 60,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "max_ordinary_83": 41,
+      "max_ordinary_84": 42
+    },
+    "base10-printable-ASCII": {
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 61,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 60,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "max_ordinary_83": 41,
+      "max_ordinary_84": 42
+    }
+  },
+  "tests": [
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 81,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 55,
+        "83": 54
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 67,
+      "upper_bound_with_matrixsumlist_selector_first_91": 46,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 49,
+        "83": 48
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 56,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 54,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 56,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 54,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 82,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 73,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 69,
+      "upper_bound_with_matrixsumlist_selector_first_91": 47,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 44,
+        "83": 44
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 61,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 57,
+      "upper_bound_with_matrixsumlist_selector_first_91": 35,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 61,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 57,
+      "upper_bound_with_matrixsumlist_selector_first_91": 35,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 79,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 48,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 68,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 37,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 25,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 34
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 25,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 34
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 51
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 67,
+      "upper_bound_with_matrixsumlist_selector_first_91": 43,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 54,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 54,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 75,
+      "upper_bound_with_matrixsumlist_selector_first_91": 50,
+      "witness_cover_for_first_91": [
+        "b",
+        "c",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 65,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 64,
+      "upper_bound_with_matrixsumlist_selector_first_91": 39,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 42
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 28,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 28,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 75,
+      "upper_bound_with_matrixsumlist_selector_first_91": 49,
+      "witness_cover_for_first_91": [
+        "a",
+        "b",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 66,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 65,
+      "upper_bound_with_matrixsumlist_selector_first_91": 39,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 29,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 29,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 51,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 68,
+      "upper_bound_with_matrixsumlist_selector_first_91": 41,
+      "witness_cover_for_first_91": [
+        "a",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "a",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "a",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 81,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 56,
+      "witness_cover_for_first_91": [
+        "d",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 71,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 68,
+      "upper_bound_with_matrixsumlist_selector_first_91": 47,
+      "witness_cover_for_first_91": [
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 44,
+        "83": 44
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 58,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 58,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 75,
+      "upper_bound_with_matrixsumlist_selector_first_91": 48,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 50,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 66,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 64,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 43,
+        "83": 43
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 24,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 24,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 81,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 60,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 56,
+        "83": 56
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 68,
+      "upper_bound_with_matrixsumlist_selector_first_91": 51,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 50,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 56,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 41,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 56,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 41,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 82,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 79,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 73,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 71,
+      "upper_bound_with_matrixsumlist_selector_first_91": 48,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 48,
+        "83": 47
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 61,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 60,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 61,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 60,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 79,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 75,
+      "upper_bound_with_matrixsumlist_selector_first_91": 51,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 49,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 68,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 65,
+      "upper_bound_with_matrixsumlist_selector_first_91": 41,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 42
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 56,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 64,
+      "upper_bound_with_matrixsumlist_selector_first_91": 43,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "b",
+        "c",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 65,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 63,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 51,
+      "witness_cover_for_first_91": [
+        "a",
+        "b",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 66,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 63,
+      "upper_bound_with_matrixsumlist_selector_first_91": 39,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 42
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 26,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 26,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 61,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 58,
+        "83": 58
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 67,
+      "upper_bound_with_matrixsumlist_selector_first_91": 50,
+      "witness_cover_for_first_91": [
+        "a",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 35,
+      "witness_cover_for_first_91": [
+        "a",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 40
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 54,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 35,
+      "witness_cover_for_first_91": [
+        "a",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 40
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 81,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 60,
+      "witness_cover_for_first_91": [
+        "d",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 56,
+        "83": 55
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 71,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 68,
+      "upper_bound_with_matrixsumlist_selector_first_91": 49,
+      "witness_cover_for_first_91": [
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 49,
+        "83": 48
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 58,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 56,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 58,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 56,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 73,
+      "upper_bound_with_matrixsumlist_selector_first_91": 52,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 49,
+        "83": 48
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 66,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 64,
+      "upper_bound_with_matrixsumlist_selector_first_91": 41,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 41,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 49,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "two-285-glyph-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 50,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 49,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "a",
+        "c",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 64,
+      "upper_bound_with_matrixsumlist_selector_first_91": 46,
+      "witness_cover_for_first_91": [
+        "a",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 44
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 33
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 33
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 82,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 79,
+      "upper_bound_with_matrixsumlist_selector_first_91": 58,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 73,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 70,
+      "upper_bound_with_matrixsumlist_selector_first_91": 47,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 34
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 34
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 75,
+      "upper_bound_with_matrixsumlist_selector_first_91": 55,
+      "witness_cover_for_first_91": [
+        "a",
+        "b",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 64,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 61,
+      "upper_bound_with_matrixsumlist_selector_first_91": 45,
+      "witness_cover_for_first_91": [
+        "a",
+        "b",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 79,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 75,
+      "upper_bound_with_matrixsumlist_selector_first_91": 53,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 49,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 69,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 65,
+      "upper_bound_with_matrixsumlist_selector_first_91": 41,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 43,
+        "83": 43
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 28,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 28,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "a",
+        "d",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 51
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 65,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 43,
+        "83": 43
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 34
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 34
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 52,
+      "witness_cover_for_first_91": [
+        "a",
+        "f",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 64,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 63,
+      "upper_bound_with_matrixsumlist_selector_first_91": 42,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 43,
+        "83": 42
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 31,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 56,
+        "83": 56
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 48,
+        "83": 48
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 85,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 82,
+      "upper_bound_with_matrixsumlist_selector_first_91": 59,
+      "witness_cover_for_first_91": [
+        "d",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 57,
+        "83": 56
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 74,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 71,
+      "upper_bound_with_matrixsumlist_selector_first_91": 48,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 59,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 56,
+      "upper_bound_with_matrixsumlist_selector_first_91": 35,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 59,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 56,
+      "upper_bound_with_matrixsumlist_selector_first_91": 35,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 82,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 54,
+        "83": 53
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "b",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 47,
+        "83": 46
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 75,
+      "upper_bound_with_matrixsumlist_selector_first_91": 59,
+      "witness_cover_for_first_91": [
+        "a",
+        "c",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 51
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 46,
+      "witness_cover_for_first_91": [
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 44
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 33
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 53,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 34,
+        "83": 33
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 82,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 80,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 56,
+        "83": 55
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 73,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 71,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 50,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 56,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 56,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 40,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "a",
+        "b",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 50,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 64,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 63,
+      "upper_bound_with_matrixsumlist_selector_first_91": 45,
+      "witness_cover_for_first_91": [
+        "a",
+        "b",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 41,
+        "83": 40
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 30,
+        "83": 29
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 30,
+        "83": 29
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 79,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 69,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 43,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 43,
+        "83": 42
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 33,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 33,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 51,
+      "witness_cover_for_first_91": [
+        "a",
+        "d",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 51
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 64,
+      "upper_bound_with_matrixsumlist_selector_first_91": 41,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 77,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 51,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 50,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 64,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 61,
+      "upper_bound_with_matrixsumlist_selector_first_91": 40,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 44,
+      "upper_bound_with_matrixsumlist_selector_first_91": 29,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 44,
+      "upper_bound_with_matrixsumlist_selector_first_91": 29,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 31
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 69,
+      "upper_bound_with_matrixsumlist_selector_first_91": 47,
+      "witness_cover_for_first_91": [
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 46
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 54,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 54,
+      "upper_bound_with_matrixsumlist_selector_first_91": 32,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 85,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 81,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "d",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 57,
+        "83": 56
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 74,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 71,
+      "upper_bound_with_matrixsumlist_selector_first_91": 47,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 59,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 58,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 59,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 58,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 82,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 53
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 70,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 67,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "b",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 46
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "two-three-lane-halves",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 84,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 81,
+      "upper_bound_with_matrixsumlist_selector_first_91": 58,
+      "witness_cover_for_first_91": [
+        "f",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 54,
+        "83": 53
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 73,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 70,
+      "upper_bound_with_matrixsumlist_selector_first_91": 49,
+      "witness_cover_for_first_91": [
+        "f",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 47,
+        "83": 46
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "witness_cover_for_first_91": [
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "witness_cover_for_first_91": [
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 59,
+      "witness_cover_for_first_91": [
+        "d",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 69,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 67,
+      "upper_bound_with_matrixsumlist_selector_first_91": 49,
+      "witness_cover_for_first_91": [
+        "d",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 37,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 68,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 33,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 69,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 67,
+      "upper_bound_with_matrixsumlist_selector_first_91": 46,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 53,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 60,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 51,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 65,
+      "upper_bound_with_matrixsumlist_selector_first_91": 50,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 43,
+        "83": 43
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 33,
+        "83": 33
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 50,
+      "upper_bound_with_matrixsumlist_selector_first_91": 36,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 33,
+        "83": 33
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 76,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 74,
+      "upper_bound_with_matrixsumlist_selector_first_91": 55,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 50,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 63,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 63,
+      "upper_bound_with_matrixsumlist_selector_first_91": 45,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 42,
+        "83": 41
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 32,
+        "83": 32
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 79,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 55,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "f",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 54,
+        "83": 54
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 66,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 65,
+      "upper_bound_with_matrixsumlist_selector_first_91": 43,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 46
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 51,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 51,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 76,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 73,
+      "upper_bound_with_matrixsumlist_selector_first_91": 57,
+      "witness_cover_for_first_91": [
+        "b",
+        "c",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 56,
+        "83": 56
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 64,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 62,
+      "upper_bound_with_matrixsumlist_selector_first_91": 47,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 49,
+        "83": 49
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 49,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 49,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 49,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 49,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 75,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 71,
+      "upper_bound_with_matrixsumlist_selector_first_91": 50,
+      "witness_cover_for_first_91": [
+        "a",
+        "c",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 56,
+        "83": 55
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 63,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 60,
+      "upper_bound_with_matrixsumlist_selector_first_91": 40,
+      "witness_cover_for_first_91": [
+        "c",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 27,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": false,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 46,
+      "upper_bound_with_matrixsumlist_selector_first_91": 27,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 84,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 80,
+      "upper_bound_with_matrixsumlist_selector_first_91": 54,
+      "witness_cover_for_first_91": [
+        "f",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 55,
+        "83": 54
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 73,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 71,
+      "upper_bound_with_matrixsumlist_selector_first_91": 44,
+      "witness_cover_for_first_91": [
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 48,
+        "83": 47
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 57,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 77,
+      "upper_bound_with_matrixsumlist_selector_first_91": 60,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 54,
+        "83": 53
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 69,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 48,
+      "witness_cover_for_first_91": [
+        "b",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 49,
+        "83": 48
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "b",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 52,
+      "upper_bound_with_matrixsumlist_selector_first_91": 34,
+      "witness_cover_for_first_91": [
+        "b",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 39,
+        "83": 39
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 46,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 51
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 68,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 64,
+      "upper_bound_with_matrixsumlist_selector_first_91": 35,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 46,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 49,
+      "upper_bound_with_matrixsumlist_selector_first_91": 24,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 0,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 49,
+      "upper_bound_with_matrixsumlist_selector_first_91": 24,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 80,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 52,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 69,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 68,
+      "upper_bound_with_matrixsumlist_selector_first_91": 40,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 48,
+        "83": 47
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 28,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 55,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 55,
+      "upper_bound_with_matrixsumlist_selector_first_91": 28,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 37
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 78,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 76,
+      "upper_bound_with_matrixsumlist_selector_first_91": 53,
+      "witness_cover_for_first_91": [
+        "e",
+        "f",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 55,
+        "83": 54
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 67,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 65,
+      "upper_bound_with_matrixsumlist_selector_first_91": 42,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 48,
+        "83": 48
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 52,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 31,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 38,
+        "83": 38
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 76,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 72,
+      "upper_bound_with_matrixsumlist_selector_first_91": 48,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 53
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 63,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 60,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 45,
+      "upper_bound_with_matrixsumlist_selector_first_91": 27,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 1,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 48,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 45,
+      "upper_bound_with_matrixsumlist_selector_first_91": 27,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 36
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 79,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 78,
+      "upper_bound_with_matrixsumlist_selector_first_91": 52,
+      "witness_cover_for_first_91": [
+        "c",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 53,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 66,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 66,
+      "upper_bound_with_matrixsumlist_selector_first_91": 42,
+      "witness_cover_for_first_91": [
+        "c",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 44
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 51,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 0,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 51,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 51,
+      "upper_bound_with_matrixsumlist_selector_first_91": 30,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 36,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 76,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 73,
+      "upper_bound_with_matrixsumlist_selector_first_91": 61,
+      "witness_cover_for_first_91": [
+        "b",
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 52,
+        "83": 52
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 64,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 63,
+      "upper_bound_with_matrixsumlist_selector_first_91": 50,
+      "witness_cover_for_first_91": [
+        "e",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 45,
+        "83": 45
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 49,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 1,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 49,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 48,
+      "upper_bound_with_matrixsumlist_selector_first_91": 38,
+      "witness_cover_for_first_91": [
+        "e",
+        "g"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 35,
+        "83": 35
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-byte",
+      "number_of_allowable_leading_symbols": 4,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 75,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 73,
+      "upper_bound_with_matrixsumlist_selector_first_91": 48,
+      "witness_cover_for_first_91": [
+        "a",
+        "e",
+        "h",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 50,
+        "83": 50
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-byte",
+      "number_of_allowable_leading_symbols": 3,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 63,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 61,
+      "upper_bound_with_matrixsumlist_selector_first_91": 37,
+      "witness_cover_for_first_91": [
+        "c",
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 43,
+        "83": 43
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base9-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 45,
+      "upper_bound_with_matrixsumlist_selector_first_91": 26,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 33,
+        "83": 33
+      }
+    },
+    {
+      "record_layout": "six-consecutive-glyphs",
+      "records_reversed": true,
+      "leading_index_left": 2,
+      "leading_index_right": 2,
+      "requested_output": "base10-printable-ASCII",
+      "number_of_allowable_leading_symbols": 2,
+      "upper_bound_even_with_arbitrary_half_selection_all_95": 47,
+      "upper_bound_even_with_arbitrary_half_selection_first_91": 45,
+      "upper_bound_with_matrixsumlist_selector_first_91": 26,
+      "witness_cover_for_first_91": [
+        "g",
+        "i"
+      ],
+      "upper_bound_for_only_ordinary_DBBI_positions": {
+        "84": 33,
+        "83": 33
+      }
+    }
+  ],
+  "controls": [
+    "An independent three-record example checks the maximum-cover routine.",
+    "The raster independently gives 95 zero records, with the last four outside the URL."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The leading-digit bounds exclude the complete fixed-width payload, so no candidate key was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The leading-digit bounds exclude the complete fixed-width payload, so no candidate key was derived."
+    }
+  }
+}

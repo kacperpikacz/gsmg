@@ -1,0 +1,41 @@
+{
+  "source": "src/secondary-path/phase.html",
+  "source_sha256": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+  "binary_instruction": "enter",
+  "each_half_Base64_chars": [
+    64,
+    64
+  ],
+  "each_half_binary_bytes": [
+    48,
+    48
+  ],
+  "each_half_starts_with_OpenSSL_header": [
+    true,
+    false
+  ],
+  "combined_ciphertext_blocks": 5,
+  "same_line_width_on_Cosmic": 64,
+  "left_alone_plaintext_range_PKCS7": [
+    16,
+    31
+  ],
+  "joined_plaintext_range_PKCS7": [
+    64,
+    79
+  ],
+  "control": "Rejoin the literal Base64 segments around enter. The original z is retained as a data character, and the total matches the independent archived whole packet.",
+  "scope": "These are consequences of the standard salted wrapper and mandatory CBC padding. They do not prove why the author chose the line boundary.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Envelope lengths only."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Envelope lengths only."
+    }
+  }
+}

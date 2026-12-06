@@ -1,0 +1,67 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt",
+    "research/dbbi-yellow-row-expansion-audit.json"
+  ],
+  "base_model": "Combine 23 selected word indices (253 bits) with a 16x16 binary frame. Either remove the four physical padding cells and add the FEFEFE flag (253 bits), or retain all 256 cells and complete the words with a three-bit suffix first.",
+  "base_frame_sizes": {
+    "poster_without_central_padding": 192,
+    "ordinary_letters": 60,
+    "FEFEFE_extra_flag": 1
+  },
+  "fixed_layouts_per_size": {
+    "256": 96,
+    "253": 192
+  },
+  "fixed_DBBl_and_poster_control_matches": [],
+  "fixed_DBBl_and_poster_control_key_count": 89856,
+  "fixed_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 179712,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 179712,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "full_stable_sweep": {
+    "scope": "All stable interleavings, standard indices, one fixed 253-bit physical spiral frame with A0-prime ordinary flags, exact XOR, and the low three bits of the marked URL byte.",
+    "selected_three_bit_suffix": 6,
+    "checked_orders": 245157,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": []
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The prime-word sequence and exact original 253-bit border lane round-trip through XOR."
+  ],
+  "independent_word_readout_of_unmixed_frame": {
+    "comparison": "Decode the 253-bit poster frame as 23 groups of 11 bits. Compare exact ordered words and also the unordered multiset to the independently selected Architect groups.",
+    "tested_layouts_and_rotations": 9108,
+    "max_position_agreement": 1,
+    "max_unordered_multiset_overlap": 2,
+    "exact_matches": [],
+    "exact_multiset_matches": []
+  }
+}

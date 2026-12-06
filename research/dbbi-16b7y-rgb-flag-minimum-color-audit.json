@@ -1,0 +1,297 @@
+{
+  "scope": "Find minimal sets of canonical DBBI colors sufficient to select the original URL and the correct hidden near-white location. Use the same poster raster after whitening the flag and preserving the visible byte ends. Compare RGB-restricted placements, neutral gray weights, and a control allowing all positions and bit offsets independently. Also test knowing the 16/7 total already. Enumerate every set at the minimum size using exact coverage of the competing candidates. The candidate families and RGB relationship are conditional assumptions.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-rgb-flag-inverse-audit.json"
+  ],
+  "DBBI_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "results": {
+    "all_eligible_RGB_weights": {
+      "any_color_count": {
+        "input_candidate_count": 21,
+        "identify_flag_and_URL": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 20,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 2,
+          "minimum_sets": [
+            [
+              5,
+              21
+            ]
+          ],
+          "essential_in_every_minimum_set": [
+            5,
+            21
+          ],
+          "minimum_first_consecutive_colors": 21
+        },
+        "identify_URL_only": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 18,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 2,
+          "minimum_sets": [
+            [
+              5,
+              21
+            ]
+          ],
+          "essential_in_every_minimum_set": [
+            5,
+            21
+          ],
+          "minimum_first_consecutive_colors": 21
+        }
+      },
+      "16B_7Y_also_known": {
+        "input_candidate_count": 2,
+        "identify_flag_and_URL": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 1,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 1,
+          "minimum_sets": [
+            [
+              2
+            ],
+            [
+              5
+            ],
+            [
+              10
+            ],
+            [
+              14
+            ],
+            [
+              15
+            ],
+            [
+              23
+            ]
+          ],
+          "essential_in_every_minimum_set": [],
+          "minimum_first_consecutive_colors": 2
+        },
+        "identify_URL_only": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 1,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 1,
+          "minimum_sets": [
+            [
+              2
+            ],
+            [
+              5
+            ],
+            [
+              10
+            ],
+            [
+              14
+            ],
+            [
+              15
+            ],
+            [
+              23
+            ]
+          ],
+          "essential_in_every_minimum_set": [],
+          "minimum_first_consecutive_colors": 2
+        }
+      }
+    },
+    "neutral_grayscale_weights": {
+      "any_color_count": {
+        "input_candidate_count": 11,
+        "identify_flag_and_URL": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 10,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 2,
+          "minimum_sets": [
+            [
+              5,
+              21
+            ],
+            [
+              19,
+              21
+            ]
+          ],
+          "essential_in_every_minimum_set": [
+            21
+          ],
+          "minimum_first_consecutive_colors": 21
+        },
+        "identify_URL_only": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 9,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 2,
+          "minimum_sets": [
+            [
+              5,
+              21
+            ],
+            [
+              19,
+              21
+            ]
+          ],
+          "essential_in_every_minimum_set": [
+            21
+          ],
+          "minimum_first_consecutive_colors": 21
+        }
+      },
+      "16B_7Y_also_known": {
+        "input_candidate_count": 1,
+        "identify_flag_and_URL": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 0,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 0,
+          "minimum_sets": [
+            []
+          ],
+          "essential_in_every_minimum_set": [],
+          "minimum_first_consecutive_colors": 0
+        },
+        "identify_URL_only": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 0,
+          "different_compatible_coordinates": 1,
+          "minimum_observed_colors": 0,
+          "minimum_sets": [
+            []
+          ],
+          "essential_in_every_minimum_set": [],
+          "minimum_first_consecutive_colors": 0
+        }
+      }
+    },
+    "any_flag_position_and_any_right_offset": {
+      "any_color_count": {
+        "input_candidate_count": 666,
+        "identify_flag_and_URL": {
+          "unique_with_full_order": false,
+          "total_counterexamples": 665,
+          "indistinguishable_counterexamples": 17,
+          "example": {
+            "route": {
+              "family": "spiral",
+              "flags": [
+                false,
+                false,
+                false
+              ],
+              "reversed": false,
+              "phase": 0,
+              "reverse_within_bytes": false
+            },
+            "candidate_bit": 4,
+            "coordinate_one_based": [
+              4,
+              1
+            ],
+            "bit_offset_zero_based": 3,
+            "poster_color_sequence_count": {
+              "B": 16,
+              "Y": 7
+            },
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "candidate_is_real_flag_coordinate": false,
+            "exact_DBBI": true,
+            "native_URL": true
+          },
+          "different_compatible_coordinates": 18
+        },
+        "identify_URL_only": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 584,
+          "different_compatible_coordinates": 18,
+          "minimum_observed_colors": 2,
+          "minimum_sets": [
+            [
+              5,
+              21
+            ]
+          ],
+          "essential_in_every_minimum_set": [
+            5,
+            21
+          ],
+          "minimum_first_consecutive_colors": 21
+        }
+      },
+      "16B_7Y_also_known": {
+        "input_candidate_count": 112,
+        "identify_flag_and_URL": {
+          "unique_with_full_order": false,
+          "total_counterexamples": 111,
+          "indistinguishable_counterexamples": 17,
+          "example": {
+            "route": {
+              "family": "spiral",
+              "flags": [
+                false,
+                false,
+                false
+              ],
+              "reversed": false,
+              "phase": 0,
+              "reverse_within_bytes": false
+            },
+            "candidate_bit": 4,
+            "coordinate_one_based": [
+              4,
+              1
+            ],
+            "bit_offset_zero_based": 3,
+            "poster_color_sequence_count": {
+              "B": 16,
+              "Y": 7
+            },
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "candidate_is_real_flag_coordinate": false,
+            "exact_DBBI": true,
+            "native_URL": true
+          },
+          "different_compatible_coordinates": 18
+        },
+        "identify_URL_only": {
+          "unique_with_full_order": true,
+          "total_counterexamples": 94,
+          "different_compatible_coordinates": 18,
+          "minimum_observed_colors": 1,
+          "minimum_sets": [
+            [
+              5
+            ]
+          ],
+          "essential_in_every_minimum_set": [
+            5
+          ],
+          "minimum_first_consecutive_colors": 5
+        }
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit studies minimum color evidence and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit studies minimum color evidence and derives no private key candidates."
+    }
+  }
+}

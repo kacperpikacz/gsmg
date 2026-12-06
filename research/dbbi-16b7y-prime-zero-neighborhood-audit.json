@@ -1,0 +1,102 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-prime-zero-geometric-boundaries-audit.json"
+  ],
+  "scope": "Use the 24 prime-numbered zero sites in the original poster as positions. At every boundary of that series choose a shared signed spiral offset or shared raster displacement from the left and right zero sites. Test the narrow ranges motivated by D=4 and a wider local control. Apply the same two-input Boolean table across all 23 transitions. Check both directions and both edge constants. The lookup uses original pixels, not FAED-derived data. Report exact support over same-count masks as a multiple-fit control.",
+  "prime_zero_site_count": 24,
+  "terminal_spiral_position": 189,
+  "possible_16B7Y_masks": 245157,
+  "union_number_of_supported_16B7Y_masks": 8218,
+  "cases": {
+    "spiral neighbors up to four cells": {
+      "gate_results": {
+        "native OR": {
+          "best": 19,
+          "exact_route_and_tap_count": 0
+        },
+        "arbitrary two-input rule": {
+          "best": 19,
+          "exact_route_and_tap_count": 0
+        }
+      },
+      "distinct_23bit_masks": 1362,
+      "different_same_count_masks": 72,
+      "some_exact_examples": []
+    },
+    "adjacent raster tiles": {
+      "gate_results": {
+        "native OR": {
+          "best": 19,
+          "exact_route_and_tap_count": 0
+        },
+        "arbitrary two-input rule": {
+          "best": 19,
+          "exact_route_and_tap_count": 0
+        }
+      },
+      "distinct_23bit_masks": 4028,
+      "different_same_count_masks": 270,
+      "some_exact_examples": []
+    },
+    "all taps in enclosing byte": {
+      "gate_results": {
+        "native OR": {
+          "best": 19,
+          "exact_route_and_tap_count": 0
+        },
+        "arbitrary two-input rule": {
+          "best": 19,
+          "exact_route_and_tap_count": 0
+        }
+      },
+      "distinct_23bit_masks": 626,
+      "different_same_count_masks": 30,
+      "some_exact_examples": []
+    },
+    "extended local geometry": {
+      "gate_results": {
+        "native OR": {
+          "best": 20,
+          "exact_route_and_tap_count": 0
+        },
+        "arbitrary two-input rule": {
+          "best": 21,
+          "exact_route_and_tap_count": 0
+        }
+      },
+      "distinct_23bit_masks": 127272,
+      "different_same_count_masks": 8026,
+      "some_exact_examples": []
+    },
+    "combine the three simple feature sets": {
+      "gate_results": {
+        "native OR": {
+          "best": 20,
+          "exact_route_and_tap_count": 0
+        },
+        "arbitrary two-input rule": {
+          "best": 21,
+          "exact_route_and_tap_count": 0
+        }
+      },
+      "distinct_23bit_masks": 14152,
+      "different_same_count_masks": 890,
+      "some_exact_examples": []
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests raster bit neighborhoods and generates no private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests raster bit neighborhoods and generates no private keys."
+    }
+  }
+}

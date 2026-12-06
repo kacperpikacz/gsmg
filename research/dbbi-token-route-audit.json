@@ -1,0 +1,195 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt",
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Attach one Architect word to each compatible DBBI token. Read fixed physical token starts or ends on the raw or decoded rectangle or the original poster. Test each position permutation and its inverse. Each reading uses each of the 23 words exactly once.",
+  "word_groups": {
+    "B": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ],
+    "Y": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ]
+  },
+  "distinct_orders": 752,
+  "order_counts": {
+    "already_in_speech_order_stable_sweep": 2,
+    "within_group_order_changed": 750
+  },
+  "per_layout_generated_orders": {
+    "poster-first23-nearwhite-flip/raw-7x13-start/speech": 59,
+    "poster-first23-nearwhite-flip/raw-7x13-start/dictionary": 59,
+    "poster-first23-nearwhite-flip/raw-7x13-end/speech": 59,
+    "poster-first23-nearwhite-flip/raw-7x13-end/dictionary": 59,
+    "poster-first23-nearwhite-flip/decoded-7x12/speech": 51,
+    "poster-first23-nearwhite-flip/decoded-7x12/dictionary": 51,
+    "poster-first23-nearwhite-flip/decoded-6x14/speech": 51,
+    "poster-first23-nearwhite-flip/decoded-6x14/dictionary": 51,
+    "poster-first23-nearwhite-flip/original-poster/speech": 58,
+    "poster-first23-nearwhite-flip/original-poster/dictionary": 58,
+    "other-original-16B7Y/raw-7x13-start/speech": 59,
+    "other-original-16B7Y/raw-7x13-start/dictionary": 59,
+    "other-original-16B7Y/raw-7x13-end/speech": 59,
+    "other-original-16B7Y/raw-7x13-end/dictionary": 59
+  },
+  "distinct_text_forms": 1504,
+  "direct_text_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 3008,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 3008,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "distinct_packed_scalars": 12032,
+  "packed_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 24064,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 24064,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 1504,
+        "decryptions": 6016,
+        "valid_padding": 27,
+        "padding_1": 27
+      },
+      "elapsed_seconds": 0.045,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 108,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 108,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 1504,
+        "decryptions": 6016,
+        "valid_padding": 15,
+        "padding_1": 15
+      },
+      "elapsed_seconds": 0.04,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 60,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 60,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 1504,
+        "decryptions": 6016,
+        "valid_padding": 21,
+        "padding_1": 21
+      },
+      "elapsed_seconds": 0.034,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The rectangular spiral generator reproduces the original poster route at width 14. All route permutations were checked to preserve every marker exactly once."
+  ]
+}

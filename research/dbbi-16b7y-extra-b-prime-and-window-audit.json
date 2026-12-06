@@ -1,0 +1,162 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-extra-ordinary-b-placement-audit.json"
+  ],
+  "scope": "After identifying both ordinary b glyphs, compare their one-based raw positions to the known color count and the first prime that falls after the 84-slot reading. The simultaneous sum and difference was conceived after seeing the pair, so the pair-count control is not a probability of independent discovery. As a follow-on test, use the pair as inclusive indices into the 95 six-glyph FAED records, in either common layout and direction. Compare all tested two-lane logic predicates to 16B/7Y and verify direct and converted materials for both addresses and known original gates.",
+  "two_raw_positions": [
+    33,
+    56
+  ],
+  "difference": 23,
+  "sum": 89,
+  "first_prime_after_decoded_length": 89,
+  "possible_ordinary_pairs": 1830,
+  "constraint_pair_counts": {
+    "gap equals marker count": 30,
+    "sum equals next prime": 19,
+    "both equalities": 1
+  },
+  "FAED_range_inclusive": [
+    33,
+    56
+  ],
+  "FAED_match_scores": {
+    "('six consecutive', False)": {
+      "max_matches": 19,
+      "exact_formulas": []
+    },
+    "('six consecutive', True)": {
+      "max_matches": 19,
+      "exact_formulas": []
+    },
+    "('six parallel', False)": {
+      "max_matches": 19,
+      "exact_formulas": []
+    },
+    "('six parallel', True)": {
+      "max_matches": 18,
+      "exact_formulas": []
+    }
+  },
+  "checked_materials": 36,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 72,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 72,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 36,
+        "decryptions": 144
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 36,
+        "decryptions": 144,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 36,
+        "decryptions": 144,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

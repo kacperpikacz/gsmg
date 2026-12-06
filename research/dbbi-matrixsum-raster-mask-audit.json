@@ -1,0 +1,2324 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "instruction": "matrixsumlist",
+  "instruction_bits": 104,
+  "payload_bits": 91,
+  "poster_zero_count": 91,
+  "scope": "Insert the 91 seven-bit ASCII data bits into the 91 original URL zeros. Try both byte and bit directions, byte and bit-major orders, two zero traversal directions, complement and optional reserved FEFEFE. As a separate census try all 512 uniform glyph mappings on the raw DBBI. Keep the 24 high bits clear for ASCII and preserve every observed OR color.",
+  "yellow_zero_constraints": [
+    40,
+    44,
+    72,
+    76,
+    80,
+    84,
+    120,
+    124,
+    144,
+    148,
+    152,
+    156,
+    176,
+    180
+  ],
+  "ASCII_zero_constraints": [
+    1,
+    9,
+    17,
+    25,
+    33,
+    41,
+    49,
+    57,
+    65,
+    73,
+    81,
+    89,
+    97,
+    105,
+    113,
+    121,
+    129,
+    137,
+    145,
+    153,
+    161,
+    169,
+    177,
+    185
+  ],
+  "mandatory_zero_raw_symbols_for_both": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "g",
+    "h",
+    "i"
+  ],
+  "instruction_routes": {
+    "False/False/byte-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        72,
+        84,
+        120,
+        124,
+        148,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        153,
+        41,
+        169,
+        177,
+        57,
+        185,
+        73,
+        81,
+        89,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 4
+    },
+    "False/False/byte-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        72,
+        84,
+        120,
+        124,
+        148,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        153,
+        41,
+        169,
+        177,
+        57,
+        185,
+        73,
+        81,
+        89,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 5
+    },
+    "False/False/byte-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        44,
+        76,
+        80,
+        144,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        25,
+        33,
+        161,
+        49,
+        65,
+        97,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 13
+    },
+    "False/False/byte-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        44,
+        76,
+        80,
+        144,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        25,
+        33,
+        161,
+        49,
+        65,
+        97,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 13
+    },
+    "False/False/byte-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        44,
+        72,
+        76,
+        80,
+        84,
+        120,
+        124,
+        148,
+        152,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        137,
+        17,
+        33,
+        161,
+        49,
+        177,
+        185,
+        81,
+        97,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "False/False/byte-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        44,
+        72,
+        76,
+        80,
+        84,
+        120,
+        124,
+        148,
+        152,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        137,
+        17,
+        33,
+        161,
+        49,
+        177,
+        185,
+        81,
+        97,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "False/False/byte-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        144,
+        156,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        145,
+        25,
+        153,
+        41,
+        169,
+        57,
+        65,
+        73,
+        89,
+        105,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "False/False/byte-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        144,
+        156,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        145,
+        25,
+        153,
+        41,
+        169,
+        57,
+        65,
+        73,
+        89,
+        105,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "False/False/bit-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        137,
+        17,
+        25,
+        33,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        73,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        19
+      ],
+      "printable_ASCII_count": 6
+    },
+    "False/False/bit-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        137,
+        17,
+        25,
+        33,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        73,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        19
+      ],
+      "printable_ASCII_count": 6
+    },
+    "False/False/bit-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        76,
+        84,
+        120,
+        124,
+        144,
+        148,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        145,
+        153,
+        161,
+        81,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 16
+    },
+    "False/False/bit-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        76,
+        84,
+        120,
+        124,
+        144,
+        148,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        145,
+        153,
+        161,
+        81,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 16
+    },
+    "False/False/bit-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        76,
+        120,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        169,
+        177,
+        57,
+        185,
+        73,
+        89,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "False/False/bit-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        76,
+        120,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        169,
+        177,
+        57,
+        185,
+        73,
+        89,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "False/False/bit-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        84,
+        124
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        25,
+        41,
+        49,
+        65,
+        81,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15
+      ],
+      "printable_ASCII_count": 12
+    },
+    "False/False/bit-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        84,
+        124
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        25,
+        41,
+        49,
+        65,
+        81,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15
+      ],
+      "printable_ASCII_count": 12
+    },
+    "False/True/byte-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        120,
+        124,
+        144,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        81,
+        89,
+        97,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 2
+    },
+    "False/True/byte-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        120,
+        124,
+        144,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        81,
+        89,
+        97,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 2
+    },
+    "False/True/byte-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        84,
+        148,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        25,
+        73,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19
+      ],
+      "printable_ASCII_count": 18
+    },
+    "False/True/byte-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        84,
+        148,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        25,
+        73,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19
+      ],
+      "printable_ASCII_count": 18
+    },
+    "False/True/byte-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        84,
+        144,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        25,
+        153,
+        33,
+        169,
+        49,
+        57,
+        65,
+        73,
+        81,
+        97,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "False/True/byte-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        84,
+        144,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        25,
+        153,
+        33,
+        169,
+        49,
+        57,
+        65,
+        73,
+        81,
+        97,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "False/True/byte-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        76,
+        80,
+        120,
+        124,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        9,
+        137,
+        17,
+        145,
+        161,
+        41,
+        177,
+        185,
+        89,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "False/True/byte-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        76,
+        80,
+        120,
+        124,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        9,
+        137,
+        17,
+        145,
+        161,
+        41,
+        177,
+        185,
+        89,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "False/True/bit-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        84,
+        124,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        17,
+        145,
+        153,
+        161,
+        41,
+        169,
+        177,
+        185,
+        81,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "False/True/bit-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        84,
+        124,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        17,
+        145,
+        153,
+        161,
+        41,
+        169,
+        177,
+        185,
+        81,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "False/True/bit-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        120
+      ],
+      "ASCII_high_bit_violations": [
+        9,
+        137,
+        25,
+        33,
+        49,
+        57,
+        65,
+        73,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        15
+      ],
+      "printable_ASCII_count": 13
+    },
+    "False/True/bit-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        120
+      ],
+      "ASCII_high_bit_violations": [
+        9,
+        137,
+        25,
+        33,
+        49,
+        57,
+        65,
+        73,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        15
+      ],
+      "printable_ASCII_count": 13
+    },
+    "False/True/bit-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        80,
+        84,
+        124,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        25,
+        33,
+        41,
+        49,
+        177,
+        57,
+        185,
+        65,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        10,
+        15,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "False/True/bit-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        80,
+        84,
+        124,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        25,
+        33,
+        41,
+        49,
+        177,
+        57,
+        185,
+        65,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        10,
+        15,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "False/True/bit-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        72,
+        76,
+        120,
+        144,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        153,
+        161,
+        169,
+        73,
+        81,
+        89,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 12
+    },
+    "False/True/bit-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        72,
+        76,
+        120,
+        144,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        153,
+        161,
+        169,
+        73,
+        81,
+        89,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 12
+    },
+    "True/False/byte-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        84,
+        144,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        25,
+        153,
+        33,
+        169,
+        49,
+        57,
+        65,
+        73,
+        81,
+        97,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "True/False/byte-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        84,
+        144,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        25,
+        153,
+        33,
+        169,
+        49,
+        57,
+        65,
+        73,
+        81,
+        97,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "True/False/byte-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        76,
+        80,
+        120,
+        124,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        9,
+        137,
+        17,
+        145,
+        161,
+        41,
+        177,
+        185,
+        89,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "True/False/byte-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        76,
+        80,
+        120,
+        124,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        9,
+        137,
+        17,
+        145,
+        161,
+        41,
+        177,
+        185,
+        89,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "True/False/byte-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        120,
+        124,
+        144,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        81,
+        89,
+        97,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 2
+    },
+    "True/False/byte-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        120,
+        124,
+        144,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        81,
+        89,
+        97,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 2
+    },
+    "True/False/byte-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        84,
+        148,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        25,
+        73,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19
+      ],
+      "printable_ASCII_count": 18
+    },
+    "True/False/byte-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        84,
+        148,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        25,
+        73,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19
+      ],
+      "printable_ASCII_count": 18
+    },
+    "True/False/bit-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        80,
+        84,
+        124,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        25,
+        33,
+        41,
+        49,
+        177,
+        57,
+        185,
+        65,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        10,
+        15,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "True/False/bit-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        80,
+        84,
+        124,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        25,
+        33,
+        41,
+        49,
+        177,
+        57,
+        185,
+        65,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        10,
+        15,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 10
+    },
+    "True/False/bit-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        72,
+        76,
+        120,
+        144,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        153,
+        161,
+        169,
+        73,
+        81,
+        89,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 12
+    },
+    "True/False/bit-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        72,
+        76,
+        120,
+        144,
+        148,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        153,
+        161,
+        169,
+        73,
+        81,
+        89,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 12
+    },
+    "True/False/bit-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        84,
+        124,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        17,
+        145,
+        153,
+        161,
+        41,
+        169,
+        177,
+        185,
+        81,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "True/False/bit-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        72,
+        80,
+        84,
+        124,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        17,
+        145,
+        153,
+        161,
+        41,
+        169,
+        177,
+        185,
+        81,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "True/False/bit-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        120
+      ],
+      "ASCII_high_bit_violations": [
+        9,
+        137,
+        25,
+        33,
+        49,
+        57,
+        65,
+        73,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        15
+      ],
+      "printable_ASCII_count": 13
+    },
+    "True/False/bit-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        76,
+        120
+      ],
+      "ASCII_high_bit_violations": [
+        9,
+        137,
+        25,
+        33,
+        49,
+        57,
+        65,
+        73,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        15
+      ],
+      "printable_ASCII_count": 13
+    },
+    "True/True/byte-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        44,
+        72,
+        76,
+        80,
+        84,
+        120,
+        124,
+        148,
+        152,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        137,
+        17,
+        33,
+        161,
+        49,
+        177,
+        185,
+        81,
+        97,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "True/True/byte-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        44,
+        72,
+        76,
+        80,
+        84,
+        120,
+        124,
+        148,
+        152,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        137,
+        17,
+        33,
+        161,
+        49,
+        177,
+        185,
+        81,
+        97,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "True/True/byte-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        144,
+        156,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        145,
+        25,
+        153,
+        41,
+        169,
+        57,
+        65,
+        73,
+        89,
+        105,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "True/True/byte-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        144,
+        156,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        129,
+        9,
+        145,
+        25,
+        153,
+        41,
+        169,
+        57,
+        65,
+        73,
+        89,
+        105,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 9
+    },
+    "True/True/byte-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        72,
+        84,
+        120,
+        124,
+        148,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        153,
+        41,
+        169,
+        177,
+        57,
+        185,
+        73,
+        81,
+        89,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 4
+    },
+    "True/True/byte-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        72,
+        84,
+        120,
+        124,
+        148,
+        156,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        17,
+        145,
+        153,
+        41,
+        169,
+        177,
+        57,
+        185,
+        73,
+        81,
+        89,
+        113
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 5
+    },
+    "True/True/byte-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        44,
+        76,
+        80,
+        144,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        25,
+        33,
+        161,
+        49,
+        65,
+        97,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 13
+    },
+    "True/True/byte-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        44,
+        76,
+        80,
+        144,
+        152,
+        176
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        25,
+        33,
+        161,
+        49,
+        65,
+        97,
+        105,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 13
+    },
+    "True/True/bit-major/False/False/False": {
+      "yellow_endpoint_violations": [
+        76,
+        120,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        169,
+        177,
+        57,
+        185,
+        73,
+        89,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "True/True/bit-major/False/False/True": {
+      "yellow_endpoint_violations": [
+        76,
+        120,
+        144,
+        148,
+        152,
+        156,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        137,
+        17,
+        145,
+        153,
+        33,
+        161,
+        169,
+        177,
+        57,
+        185,
+        73,
+        89,
+        97
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 8
+    },
+    "True/True/bit-major/False/True/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        84,
+        124
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        25,
+        41,
+        49,
+        65,
+        81,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15
+      ],
+      "printable_ASCII_count": 12
+    },
+    "True/True/bit-major/False/True/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        84,
+        124
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        25,
+        41,
+        49,
+        65,
+        81,
+        105,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        15
+      ],
+      "printable_ASCII_count": 12
+    },
+    "True/True/bit-major/True/False/False": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        137,
+        17,
+        25,
+        33,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        73,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        19
+      ],
+      "printable_ASCII_count": 6
+    },
+    "True/True/bit-major/True/False/True": {
+      "yellow_endpoint_violations": [
+        40,
+        44,
+        72,
+        80,
+        156
+      ],
+      "ASCII_high_bit_violations": [
+        1,
+        9,
+        137,
+        17,
+        25,
+        33,
+        41,
+        169,
+        49,
+        177,
+        57,
+        185,
+        65,
+        73,
+        89,
+        113,
+        121
+      ],
+      "wrong_DBBI_boundaries": [
+        5,
+        9,
+        10,
+        19
+      ],
+      "printable_ASCII_count": 6
+    },
+    "True/True/bit-major/True/True/False": {
+      "yellow_endpoint_violations": [
+        76,
+        84,
+        120,
+        124,
+        144,
+        148,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        145,
+        153,
+        161,
+        81,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 16
+    },
+    "True/True/bit-major/True/True/True": {
+      "yellow_endpoint_violations": [
+        76,
+        84,
+        120,
+        124,
+        144,
+        148,
+        152,
+        176,
+        180
+      ],
+      "ASCII_high_bit_violations": [
+        129,
+        145,
+        153,
+        161,
+        81,
+        97,
+        105
+      ],
+      "wrong_DBBI_boundaries": [
+        9,
+        10,
+        15,
+        18,
+        19,
+        22
+      ],
+      "printable_ASCII_count": 16
+    }
+  },
+  "fixed_binary_maps_by_constraints": {
+    "ASCII=True/colors=True": 2,
+    "ASCII=False/colors=True": 14,
+    "ASCII=False/colors=False": 496
+  },
+  "maps_preserving_both": [
+    0,
+    32
+  ],
+  "direct_hashed_materials": 26,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 52,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 52,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 26,
+        "decryptions": 104
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 26,
+        "decryptions": 104
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 26,
+        "decryptions": 104,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

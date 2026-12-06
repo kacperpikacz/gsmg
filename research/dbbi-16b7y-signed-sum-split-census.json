@@ -1,0 +1,296 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Keep the verified ordinary letter values and the actual prime coordinate set fixed; let the 16 blue and seven yellow assignments vary as a counterfactual. Independently count the poster\u2019s 42 ones at odd spiral positions and 59 at even positions. Inspect the observed result that the last column of an unwrapped 7\u00d712 signed DBBI matrix equals 42. Test all 245,157 schedules and every phase of that layout, with and without the one-yellow-per-row condition and signed total 101. Separately count compatibility with the actual raw serialization, which is not the same as predicting the source from poster counts.",
+  "poster_split": [
+    42,
+    59
+  ],
+  "schedules_tested": 245157,
+  "matching_total101": 1948,
+  "matching_raw_serialization_and_total101": [
+    [
+      11,
+      23,
+      29,
+      47,
+      61,
+      67,
+      79
+    ]
+  ],
+  "phase_results": {
+    "0": {
+      "last_column_indices": [
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84
+      ],
+      "prime_slots_in_last_column": [],
+      "last_col_from_canonical": 42,
+      "schedules_signed_total_101_with_last_column42": 1948,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 15,
+      "one_yellow_per_row_with_total101_and_last_column42": 15,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    },
+    "1": {
+      "last_column_indices": [
+        13,
+        25,
+        37,
+        49,
+        61,
+        73,
+        1
+      ],
+      "prime_slots_in_last_column": [
+        13,
+        37,
+        61,
+        73
+      ],
+      "last_col_from_canonical": -45,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 210,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": true
+    },
+    "2": {
+      "last_column_indices": [
+        14,
+        26,
+        38,
+        50,
+        62,
+        74,
+        2
+      ],
+      "prime_slots_in_last_column": [
+        2
+      ],
+      "last_col_from_canonical": 34,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 210,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": true
+    },
+    "3": {
+      "last_column_indices": [
+        15,
+        27,
+        39,
+        51,
+        63,
+        75,
+        3
+      ],
+      "prime_slots_in_last_column": [
+        3
+      ],
+      "last_col_from_canonical": 37,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 188,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": true
+    },
+    "4": {
+      "last_column_indices": [
+        16,
+        28,
+        40,
+        52,
+        64,
+        76,
+        4
+      ],
+      "prime_slots_in_last_column": [],
+      "last_col_from_canonical": 37,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 188,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": true
+    },
+    "5": {
+      "last_column_indices": [
+        17,
+        29,
+        41,
+        53,
+        65,
+        77,
+        5
+      ],
+      "prime_slots_in_last_column": [
+        17,
+        29,
+        41,
+        53,
+        5
+      ],
+      "last_col_from_canonical": -73,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 30,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    },
+    "6": {
+      "last_column_indices": [
+        18,
+        30,
+        42,
+        54,
+        66,
+        78,
+        6
+      ],
+      "prime_slots_in_last_column": [],
+      "last_col_from_canonical": 30,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 30,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    },
+    "7": {
+      "last_column_indices": [
+        19,
+        31,
+        43,
+        55,
+        67,
+        79,
+        7
+      ],
+      "prime_slots_in_last_column": [
+        19,
+        31,
+        43,
+        67,
+        79,
+        7
+      ],
+      "last_col_from_canonical": 49,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 0,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    },
+    "8": {
+      "last_column_indices": [
+        20,
+        32,
+        44,
+        56,
+        68,
+        80,
+        8
+      ],
+      "prime_slots_in_last_column": [],
+      "last_col_from_canonical": 38,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 0,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    },
+    "9": {
+      "last_column_indices": [
+        21,
+        33,
+        45,
+        57,
+        69,
+        81,
+        9
+      ],
+      "prime_slots_in_last_column": [],
+      "last_col_from_canonical": 32,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 0,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    },
+    "10": {
+      "last_column_indices": [
+        22,
+        34,
+        46,
+        58,
+        70,
+        82,
+        10
+      ],
+      "prime_slots_in_last_column": [],
+      "last_col_from_canonical": 44,
+      "schedules_signed_total_101_with_last_column42": 0,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 0,
+      "one_yellow_per_row_with_total101_and_last_column42": 0,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    },
+    "11": {
+      "last_column_indices": [
+        23,
+        35,
+        47,
+        59,
+        71,
+        83,
+        11
+      ],
+      "prime_slots_in_last_column": [
+        23,
+        47,
+        59,
+        71,
+        83,
+        11
+      ],
+      "last_col_from_canonical": -124,
+      "schedules_signed_total_101_with_last_column42": 12,
+      "schedules_signed_total_101_with_last_column59": 0,
+      "one_yellow_per_row_with_total101": 15,
+      "one_yellow_per_row_with_total101_and_last_column42": 1,
+      "one_yellow_per_row_with_total101_and_last_column59": 0,
+      "canonical_one_yellow_per_row": false
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests independence of count constraints and generates no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests independence of count constraints and generates no private-key candidates."
+    }
+  }
+}

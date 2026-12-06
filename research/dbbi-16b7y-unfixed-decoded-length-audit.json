@@ -1,0 +1,221 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-count-ablation-audit.json",
+    "research/dbbi-16b7y-geometry-plus-raw-codebook-audit.json"
+  ],
+  "scope": "Do not specify a decoded length or a chosen set of rings. Enumerate all 128 ring subsets of the original 14\u00d714 poster. Retain lengths compatible with exactly 23 prime positions in either index origin and the 91 observed glyphs. At each retained length, test all 16 precomparison geometry-derived masks with every ordered pair of distinct A1Z26 codes, both index origins, both digit origins and raw directions. First use the literal decimal representation, then a sensitivity version where a zero embedded in a token such as 10 or 20 is removed. No model assigns a personal intention to a coinciding length.",
+  "raw_length": 91,
+  "raw_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "ring_sizes": [
+    52,
+    44,
+    36,
+    28,
+    20,
+    12,
+    4
+  ],
+  "ring_subsets_tested": 128,
+  "sizes_compatible_with_23_prime_positions": {
+    "0": [
+      84,
+      88
+    ],
+    "1": [
+      84,
+      88
+    ]
+  },
+  "possible_ring_subsets_by_candidate_size": {
+    "88": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        1,
+        3,
+        5,
+        6
+      ],
+      [
+        0,
+        4,
+        5,
+        6
+      ]
+    ],
+    "84": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        0,
+        3,
+        6
+      ]
+    ]
+  },
+  "candidate_masks_count": 16,
+  "grammar_results": {
+    "confirmed_digits_only": {
+      "interpretations_tested": 166400,
+      "surviving_cases": [
+        {
+          "decoded_size": 84,
+          "raw_letter_digit_origin": 1,
+          "raw_order_reversed": false,
+          "prime_origin": 1,
+          "code_values": [
+            2,
+            25
+          ],
+          "geometry_mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "number_of_distinct_decoded_texts_in_case": 1,
+          "first_decoded_example": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+        },
+        {
+          "decoded_size": 84,
+          "raw_letter_digit_origin": 1,
+          "raw_order_reversed": false,
+          "prime_origin": 1,
+          "code_values": [
+            25,
+            2
+          ],
+          "geometry_mask": "YYYYBYYYBBYYYYBYYBBYYBY",
+          "number_of_distinct_decoded_texts_in_case": 1,
+          "first_decoded_example": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+        }
+      ],
+      "survivors_by_size": {
+        "84": 2
+      },
+      "unique_code_assignments": [
+        [
+          2,
+          25
+        ],
+        [
+          25,
+          2
+        ]
+      ]
+    },
+    "allow_removing_a_decimal_zero_from_a_token": {
+      "interpretations_tested": 166400,
+      "surviving_cases": [
+        {
+          "decoded_size": 84,
+          "raw_letter_digit_origin": 1,
+          "raw_order_reversed": false,
+          "prime_origin": 1,
+          "code_values": [
+            2,
+            25
+          ],
+          "geometry_mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "number_of_distinct_decoded_texts_in_case": 32,
+          "first_decoded_example": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+        },
+        {
+          "decoded_size": 84,
+          "raw_letter_digit_origin": 1,
+          "raw_order_reversed": false,
+          "prime_origin": 1,
+          "code_values": [
+            20,
+            25
+          ],
+          "geometry_mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "number_of_distinct_decoded_texts_in_case": 32,
+          "first_decoded_example": "DTTITFTHCCYGTIHATETEIHYGGEGEYBTGEHHETHHFTATFDHYFFCDBTFCCCGTFYEGGECYDCITFTFFGIGYEEATE"
+        },
+        {
+          "decoded_size": 84,
+          "raw_letter_digit_origin": 1,
+          "raw_order_reversed": false,
+          "prime_origin": 1,
+          "code_values": [
+            25,
+            2
+          ],
+          "geometry_mask": "YYYYBYYYBBYYYYBYYBBYYBY",
+          "number_of_distinct_decoded_texts_in_case": 32,
+          "first_decoded_example": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+        },
+        {
+          "decoded_size": 84,
+          "raw_letter_digit_origin": 1,
+          "raw_order_reversed": false,
+          "prime_origin": 1,
+          "code_values": [
+            25,
+            20
+          ],
+          "geometry_mask": "YYYYBYYYBBYYYYBYYBBYYBY",
+          "number_of_distinct_decoded_texts_in_case": 32,
+          "first_decoded_example": "DTTITFTHCCYGTIHATETEIHYGGEGEYBTGEHHETHHFTATFDHYFFCDBTFCCCGTFYEGGECYDCITFTFFGIGYEEATE"
+        }
+      ],
+      "survivors_by_size": {
+        "84": 4
+      },
+      "unique_code_assignments": [
+        [
+          2,
+          25
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          25,
+          20
+        ]
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source parsing hypotheses and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source parsing hypotheses and does not derive private keys."
+    }
+  }
+}

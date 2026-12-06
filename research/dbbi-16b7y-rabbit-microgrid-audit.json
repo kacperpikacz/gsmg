@@ -1,0 +1,605 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-june-2019-image-audit.json",
+    "research/dbbi-rabbit-marker-location-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "source_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "scope": "Measure the independently visible rabbit strokes as uniform 15\u00d715 pixel squares and compare the resulting 14-column stencil to the macro poster. A microcell engraved on an underlying black square is unknown. The tight visible crop has 13 rows; add one row above or below to compare 14\u00d714 projections in all eight dihedral orientations and with either polarity. Score against the full poster and both painted and DBBI marker-index positions. Condition on the stroke count and visibility masks for the random control.",
+  "visible_pitch_pixels": 15,
+  "tight_visible_bounds": {
+    "min_x": 480,
+    "max_x": 689,
+    "min_y": 450,
+    "max_y": 644
+  },
+  "tight_visible_grid": [
+    "0001010000000?",
+    "0010101000000?",
+    "0010101000000?",
+    "0010101000000?",
+    "0100001000000?",
+    "10000001110000",
+    "10010000001011",
+    "10010000000101",
+    "10000000000111",
+    "01100000110001",
+    "000???????????",
+    "001???????????",
+    "001???????????"
+  ],
+  "frames": {
+    "one_extra_row_above": {
+      "small_grid": [
+        "00000000?????0",
+        "0001010000000?",
+        "0010101000000?",
+        "0010101000000?",
+        "0010101000000?",
+        "0100001000000?",
+        "10000001110000",
+        "10010000001011",
+        "10010000000101",
+        "10000000000111",
+        "01100000110001",
+        "000???????????",
+        "001???????????",
+        "001???????????"
+      ],
+      "strokes": 37,
+      "known_cells": 153,
+      "results": [
+        {
+          "dihedral": 0,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 78,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 21,
+              "matches": 10
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 20,
+              "matches": 9
+            }
+          }
+        },
+        {
+          "dihedral": 0,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 75,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 21,
+              "matches": 11
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 20,
+              "matches": 11
+            }
+          }
+        },
+        {
+          "dihedral": 1,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 72,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 20,
+              "matches": 8
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 19,
+              "matches": 8
+            }
+          }
+        },
+        {
+          "dihedral": 1,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 81,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 20,
+              "matches": 12
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 19,
+              "matches": 11
+            }
+          }
+        },
+        {
+          "dihedral": 2,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 79,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 11
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 11
+            }
+          }
+        },
+        {
+          "dihedral": 2,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 74,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 7
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 6
+            }
+          }
+        },
+        {
+          "dihedral": 3,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 66,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 4
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 3
+            }
+          }
+        },
+        {
+          "dihedral": 3,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 87,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 15
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 15
+            }
+          }
+        },
+        {
+          "dihedral": 4,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 84,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 12
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 10
+            }
+          }
+        },
+        {
+          "dihedral": 4,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 69,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 6
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 7
+            }
+          }
+        },
+        {
+          "dihedral": 5,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 73,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 17,
+              "matches": 8
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 16,
+              "matches": 6
+            }
+          }
+        },
+        {
+          "dihedral": 5,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 80,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 17,
+              "matches": 9
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 16,
+              "matches": 10
+            }
+          }
+        },
+        {
+          "dihedral": 6,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 68,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 10
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 8
+            }
+          }
+        },
+        {
+          "dihedral": 6,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 85,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 9
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 10
+            }
+          }
+        },
+        {
+          "dihedral": 7,
+          "polarity_inverted": false,
+          "known_cells": 153,
+          "matches_to_main_grid": 80,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 20,
+              "matches": 10
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 19,
+              "matches": 8
+            }
+          }
+        },
+        {
+          "dihedral": 7,
+          "polarity_inverted": true,
+          "known_cells": 153,
+          "matches_to_main_grid": 73,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 20,
+              "matches": 10
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 19,
+              "matches": 11
+            }
+          }
+        }
+      ]
+    },
+    "one_extra_row_below": {
+      "small_grid": [
+        "0001010000000?",
+        "0010101000000?",
+        "0010101000000?",
+        "0010101000000?",
+        "0100001000000?",
+        "10000001110000",
+        "10010000001011",
+        "10010000000101",
+        "10000000000111",
+        "01100000110001",
+        "000???????????",
+        "001???????????",
+        "001???????????",
+        "000???????????"
+      ],
+      "strokes": 37,
+      "known_cells": 147,
+      "results": [
+        {
+          "dihedral": 0,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 79,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 14
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 12
+            }
+          }
+        },
+        {
+          "dihedral": 0,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 68,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 5
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 6
+            }
+          }
+        },
+        {
+          "dihedral": 1,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 66,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 11
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 9
+            }
+          }
+        },
+        {
+          "dihedral": 1,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 81,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 7
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 8
+            }
+          }
+        },
+        {
+          "dihedral": 2,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 71,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 8
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 8
+            }
+          }
+        },
+        {
+          "dihedral": 2,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 76,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 11
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 10
+            }
+          }
+        },
+        {
+          "dihedral": 3,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 71,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 4
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 2
+            }
+          }
+        },
+        {
+          "dihedral": 3,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 76,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 14
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 15
+            }
+          }
+        },
+        {
+          "dihedral": 4,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 77,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 10
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 9
+            }
+          }
+        },
+        {
+          "dihedral": 4,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 70,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 8
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 8
+            }
+          }
+        },
+        {
+          "dihedral": 5,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 79,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 17,
+              "matches": 8
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 16,
+              "matches": 6
+            }
+          }
+        },
+        {
+          "dihedral": 5,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 68,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 17,
+              "matches": 9
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 16,
+              "matches": 10
+            }
+          }
+        },
+        {
+          "dihedral": 6,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 71,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 11
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 9
+            }
+          }
+        },
+        {
+          "dihedral": 6,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 76,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 19,
+              "matches": 8
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 18,
+              "matches": 9
+            }
+          }
+        },
+        {
+          "dihedral": 7,
+          "polarity_inverted": false,
+          "known_cells": 147,
+          "matches_to_main_grid": 71,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 7
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 5
+            }
+          }
+        },
+        {
+          "dihedral": 7,
+          "polarity_inverted": true,
+          "known_cells": 147,
+          "matches_to_main_grid": 76,
+          "marker_overlaps": {
+            "original painted markers": {
+              "known": 18,
+              "matches": 11
+            },
+            "DBBI boundaries at painted cell": {
+              "known": 17,
+              "matches": 12
+            }
+          }
+        }
+      ]
+    }
+  },
+  "best_grid_agreement_fraction": 0.5686274509803921,
+  "matched_or_better_shuffled_controls": 1289,
+  "shuffled_control_count": 2000,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares two geometric scales and produces no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares two geometric scales and produces no private-key candidates."
+    }
+  }
+}

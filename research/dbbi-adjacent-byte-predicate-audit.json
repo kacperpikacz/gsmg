@@ -1,0 +1,177 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-nearwhite-reflection-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "known_original_URL": "gsmg.io/theseedisplanted",
+  "model_scope": "Each output is a fixed rule on a pair of adjacent bytes in the original URL. The 23 pair boundaries are retained in source order. The exact affine test allows every XOR of bits of the pair and an optional constant, independent of the compact rule enumeration.",
+  "distinct_generated_sequences": 370,
+  "enumerated_rules": 1162,
+  "results": {
+    "DBBI-84": {
+      "maximum_matches_out_of_23": 23,
+      "best": [
+        {
+          "out": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "rule": "lookup",
+          "left_bit_zero_based": 0,
+          "right_bit_zero_based": 4,
+          "boolean_table_00_01_10_11": [
+            0,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "affine_parity": {
+        "rank": 13,
+        "inconsistent": true,
+        "witness_starting_byte_ordinals": [
+          6,
+          9,
+          11,
+          12,
+          13,
+          21
+        ]
+      }
+    },
+    "DBBI-83": {
+      "maximum_matches_out_of_23": 22,
+      "best": [
+        {
+          "out": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "rule": "lookup",
+          "left_bit_zero_based": 0,
+          "right_bit_zero_based": 4,
+          "boolean_table_00_01_10_11": [
+            0,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "affine_parity": {
+        "rank": 13,
+        "inconsistent": true,
+        "witness_starting_byte_ordinals": [
+          6,
+          9,
+          11,
+          12,
+          13,
+          21
+        ]
+      }
+    }
+  },
+  "physical_FEFEFE_bit_zero_based_from_LSB": 4,
+  "actual_next_byte_OR_model": {
+    "0": {
+      "agrees_with_84": false,
+      "matches_out_of_23": 17,
+      "changed_left_byte_indices": [
+        5,
+        10,
+        15,
+        19,
+        22
+      ],
+      "resulting_bytes": "gsmg/io/tieseeeispmanue"
+    },
+    "1": {
+      "agrees_with_84": false,
+      "matches_out_of_23": 22,
+      "changed_left_byte_indices": [],
+      "resulting_bytes": "gsmg.io/theseedisplante"
+    },
+    "2": {
+      "agrees_with_84": false,
+      "matches_out_of_23": 20,
+      "changed_left_byte_indices": [
+        10,
+        18,
+        21,
+        22
+      ],
+      "resulting_bytes": "gsmg.io/tieseedisqlaoue"
+    },
+    "3": {
+      "agrees_with_84": false,
+      "matches_out_of_23": 18,
+      "changed_left_byte_indices": [
+        5,
+        9,
+        15,
+        18
+      ],
+      "resulting_bytes": "gsmg/io/uheseeeisqlante"
+    },
+    "4": {
+      "agrees_with_84": true,
+      "matches_out_of_23": 23,
+      "changed_left_byte_indices": [
+        21
+      ],
+      "resulting_bytes": "gsmg.io/theseedisplaote"
+    },
+    "5": {
+      "agrees_with_84": false,
+      "matches_out_of_23": 16,
+      "changed_left_byte_indices": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        21,
+        22
+      ],
+      "resulting_bytes": "gsmg/io/uieseeeisqmaoue"
+    },
+    "6": {
+      "agrees_with_84": false,
+      "matches_out_of_23": 16,
+      "changed_left_byte_indices": [
+        5,
+        9,
+        10,
+        15,
+        18,
+        19,
+        21,
+        22
+      ],
+      "resulting_bytes": "gsmg/io/uieseeeisqmaoue"
+    },
+    "7": {
+      "agrees_with_84": false,
+      "matches_out_of_23": 22,
+      "changed_left_byte_indices": [],
+      "resulting_bytes": "gsmg.io/theseedisplante"
+    }
+  },
+  "controls_of_held_out_color": {
+    "distinct_outputs_matching_first_20": 2,
+    "distinct_outputs_matching_all_except_21": 2,
+    "distinct_outputs_matching_all_23": 1,
+    "enumerated_rules_matching_all_23": 1,
+    "enumerated_rules_matching_first_20": 17
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "A structural comparison of possible color masks only."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "A structural comparison of possible color masks only."
+    }
+  }
+}

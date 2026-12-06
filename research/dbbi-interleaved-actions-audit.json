@@ -1,0 +1,1027 @@
+{
+  "source_hashes": {
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "src/assets/bip39-english.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda"
+  },
+  "architect_plaintext_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "architect_transcript_matches_decrypted_bytes_without_spacing": true,
+  "literal_phrase": "selectfromovertwentythreecipherssixteenencryptionsandorsevenintertwinedpasswords",
+  "zero_based_plaintext_offset": 1143,
+  "blue_words": [
+    "what",
+    "right",
+    "key",
+    "above",
+    "help",
+    "build",
+    "tell",
+    "never",
+    "task",
+    "expect",
+    "human",
+    "time",
+    "three",
+    "also",
+    "process",
+    "result"
+  ],
+  "yellow_words": [
+    "puzzle",
+    "measure",
+    "control",
+    "just",
+    "denial",
+    "actual",
+    "one"
+  ],
+  "blue_runs_separated_by_yellow": [
+    4,
+    3,
+    0,
+    4,
+    2,
+    0,
+    2,
+    1
+  ],
+  "full_nested_salted_packets": {
+    "minimum_bytes_for_16_layers": 512,
+    "actual_total_bytes": {
+      "phase32-final": 96,
+      "salphaseion-inner": 96,
+      "cosmic-duality": 1344
+    },
+    "format_excluded_by_length": [
+      "phase32-final",
+      "salphaseion-inner"
+    ],
+    "scope": "Each encryption wraps the full previous binary packet with a new 16-byte Salted__ header and uses AES-CBC with PKCS#7 padding.",
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "status": "not-run",
+        "reason": "Packet size test only. Address checks for the separate scheduling experiment are recorded by order."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "status": "not-run",
+        "reason": "Packet size test only. Address checks for the separate scheduling experiment are recorded by order."
+      }
+    }
+  },
+  "interleaved_candidate_definition": "B applies SHA256 with the B word prepended or appended to state. Y prepends, appends or byte-interleaves the Y word with state. The same operations are used for independent order controls.",
+  "baseline_and_role_checks": {
+    "DBBI": {
+      "order": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "candidate_count": 60,
+      "scalar_candidates": 120,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "transcript": {
+      "order": "YBYYBBBYBBBBBBYBBBYBBBY",
+      "candidate_count": 60,
+      "scalar_candidates": 60,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "grouped-blue-first": {
+      "order": "BBBBBBBBBBBBBBBBYYYYYYY",
+      "candidate_count": 60,
+      "scalar_candidates": 60,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "grouped-yellow-first": {
+      "order": "YYYYYYYBBBBBBBBBBBBBBBB",
+      "candidate_count": 60,
+      "scalar_candidates": 120,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.004,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.013,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "DBBI/reversed-with-words": {
+      "order": "BYBBYYBBYBBBBYYBBBYBBBB",
+      "candidate_count": 60,
+      "scalar_candidates": 120,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "transcript/reversed-with-words": {
+      "order": "YBBBYBBBYBBBBBBYBBBYYBY",
+      "candidate_count": 60,
+      "scalar_candidates": 60,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.009,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.004,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "grouped-blue-first/reversed-with-words": {
+      "order": "YYYYYYYBBBBBBBBBBBBBBBB",
+      "candidate_count": 60,
+      "scalar_candidates": 120,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 240,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.005,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "grouped-yellow-first/reversed-with-words": {
+      "order": "BBBBBBBBBBBBBBBBYYYYYYY",
+      "candidate_count": 60,
+      "scalar_candidates": 60,
+      "raw_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "raw_address_matches": [],
+      "AES_checks": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 60,
+            "decryptions": 240
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    }
+  },
+  "positive_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "cosmic_duality_outer_layer": {
+    "distinct_materials": 34,
+    "decryptions": 136,
+    "next_packet_matches": [],
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 0,
+        "matches": 0,
+        "status": "not-run"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 0,
+        "matches": 0,
+        "status": "not-run"
+      }
+    }
+  }
+}

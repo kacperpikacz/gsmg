@@ -1,0 +1,94 @@
+{
+  "source": "research/dbbi-alternating-border-audit.json",
+  "fixed_counts": {
+    "white": 36,
+    "black": 24
+  },
+  "seed": 601516,
+  "shuffle_trials": 10000,
+  "tests": {
+    "cyclic_transitions": {
+      "observed": 24,
+      "null_median": 30,
+      "null_5th_to_95th_percentiles": [
+        24,
+        36
+      ],
+      "null_ge": 9606,
+      "null_le": 1173
+    },
+    "longest_white_run": {
+      "observed": 6,
+      "null_median": 7,
+      "null_5th_to_95th_percentiles": [
+        4,
+        11
+      ],
+      "null_ge": 7510,
+      "null_le": 4967
+    },
+    "longest_black_run": {
+      "observed": 5,
+      "null_median": 4,
+      "null_5th_to_95th_percentiles": [
+        3,
+        6
+      ],
+      "null_ge": 2826,
+      "null_le": 8975
+    },
+    "side_squared_deviation_from_six": {
+      "observed": 10,
+      "null_median": 8,
+      "null_5th_to_95th_percentiles": [
+        2,
+        26
+      ],
+      "null_ge": 4917,
+      "null_le": 6221
+    },
+    "edge_matches_original_orientation": {
+      "observed": 27,
+      "null_median": 27,
+      "null_5th_to_95th_percentiles": [
+        21,
+        33
+      ],
+      "null_ge": 5935,
+      "null_le": 5121
+    },
+    "best_edge_agreement_of_56": {
+      "observed": 31,
+      "null_median": 34,
+      "null_5th_to_95th_percentiles": [
+        31,
+        38
+      ],
+      "null_ge": 9899,
+      "null_le": 521
+    },
+    "best_symmetry_percent": {
+      "observed": 60.0,
+      "null_median": 60.0,
+      "null_5th_to_95th_percentiles": [
+        53.333333,
+        73.333333
+      ],
+      "null_ge": 7321,
+      "null_le": 5516
+    }
+  },
+  "scope": "Every reference border preserves both color counts. Edge agreement skips four corners, uses the verified poster black/blue=1 convention and takes the best of eight geometric orientations and both polarities. Symmetry takes the best of two axis reflections, two diagonal reflections and 180 degree rotation. Runs wrap through the corner where the spiral starts. No candidate private keys were generated.",
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Pattern comparison does not generate candidate scalars."
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Pattern comparison does not generate candidate scalars."
+    }
+  }
+}

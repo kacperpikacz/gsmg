@@ -1,0 +1,32 @@
+{
+  "scope": "Use the 23 prime slots of the 84-letter DBBI reading to designate available masking blocks in the original 84-block Cosmic Duality packet. Modify only ordinary ciphertext blocks, using the previous, next or closest eligible prime block or the XOR of its two neighbors. Try choosing either color or both, a circular scope spanning all payload blocks or only one 12-block row, original or four-position-shifted DBBI labels, and fixed XOR/addition/subtraction. Keep or omit the unchanged prime ciphertext blocks. Use the original salt and literal source passwords or their SHA-256 text under the declared OpenSSL modes. No arbitrary source block replacement or ordering is fitted.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "original_ciphertext_blocks": 83,
+  "distinct_reworked_or_control_packets": 455,
+  "password_forms": 18,
+  "attempts": {
+    "decryptions": 32760,
+    "valid_PKCS7": 110
+  },
+  "review_candidates": [],
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

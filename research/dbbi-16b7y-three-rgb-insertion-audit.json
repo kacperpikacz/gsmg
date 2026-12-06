@@ -1,0 +1,128 @@
+{
+  "scope": "Keep the exact 16B/7Y Architect word order and the three source bits in order. Insert each bit at any of the 256 output positions. Deduplicate identical resulting strings by enumerating the membership automaton, never changing any of the 253 original bits.",
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "total_distinct_evaluated_candidates": 1047401,
+  "deduplication": "Each automaton run emits a unique resulting bitstring. The three source bit patterns differ in number of ones, so different runs cannot emit the same candidate.",
+  "experiments": [
+    {
+      "source_files": [
+        "research/dbbi-purpose-poster-blind-audit.json",
+        "src/secondary-path/phase.html",
+        "src/primary-path/phase0/puzzle.png",
+        "src/primary-path/phase3/assets/architect_word_message.txt",
+        "src/assets/bip39-english.txt"
+      ],
+      "hypothesis": "FEFEFE-rgb-channel-low-bits",
+      "description": "RGB low bits from the native FEFEFE patch",
+      "insertion_bits": "000",
+      "original_word_bits": 253,
+      "BIP39_index_origin": "zero-based",
+      "scope": "Keep the exact 16B/7Y Architect word order and the three source bits in order. Insert each bit at any of the 256 output positions. Deduplicate identical resulting strings by enumerating the membership automaton, never changing any of the 253 original bits.",
+      "positions_before_deduplication": 2763520,
+      "unique_candidates_evaluated": 392084,
+      "asm_word_order_sha256": "efcdc42fd9d9be90248f1e3f5ffc7c0af36d5750dfd0a69388c0eacdfbcc9811",
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 784168,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 784168,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed"
+      ],
+      "seconds": 108.6
+    },
+    {
+      "source_files": [
+        "research/dbbi-purpose-poster-blind-audit.json",
+        "src/secondary-path/phase.html",
+        "src/primary-path/phase0/puzzle.png",
+        "src/primary-path/phase3/assets/architect_word_message.txt",
+        "src/assets/bip39-english.txt"
+      ],
+      "hypothesis": "FEFEFE-vs-white-rgb-channel-low-bits",
+      "description": "RGB difference of FEFEFE against pure white",
+      "insertion_bits": "111",
+      "original_word_bits": 253,
+      "BIP39_index_origin": "zero-based",
+      "scope": "Keep the exact 16B/7Y Architect word order and the three source bits in order. Insert each bit at any of the 256 output positions. Deduplicate identical resulting strings by enumerating the membership automaton, never changing any of the 253 original bits.",
+      "positions_before_deduplication": 2763520,
+      "unique_candidates_evaluated": 317750,
+      "asm_word_order_sha256": "efcdc42fd9d9be90248f1e3f5ffc7c0af36d5750dfd0a69388c0eacdfbcc9811",
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 635500,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 635500,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed"
+      ],
+      "seconds": 88.0
+    },
+    {
+      "source_files": [
+        "research/dbbi-purpose-poster-blind-audit.json",
+        "src/secondary-path/phase.html",
+        "src/primary-path/phase0/puzzle.png",
+        "src/primary-path/phase3/assets/architect_word_message.txt",
+        "src/assets/bip39-english.txt"
+      ],
+      "hypothesis": "marked-byte-low-bits",
+      "description": "Low three bits of the original byte containing FEFEFE",
+      "insertion_bits": "110",
+      "original_word_bits": 253,
+      "BIP39_index_origin": "zero-based",
+      "scope": "Keep the exact 16B/7Y Architect word order and the three source bits in order. Insert each bit at any of the 256 output positions. Deduplicate identical resulting strings by enumerating the membership automaton, never changing any of the 253 original bits.",
+      "positions_before_deduplication": 2763520,
+      "unique_candidates_evaluated": 337567,
+      "asm_word_order_sha256": "efcdc42fd9d9be90248f1e3f5ffc7c0af36d5750dfd0a69388c0eacdfbcc9811",
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 675134,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 675134,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed"
+      ],
+      "seconds": 92.9
+    }
+  ]
+}

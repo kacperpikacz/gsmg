@@ -1,0 +1,156 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Try the original FAED tape, prime glyph sequence and nonprime glyph sequence. For each, take all nonwrapping regular strides in either direction, using consecutive ordinary-letter ordinals or their exact positions in the decoded 84-slot and raw 91-glyph DBBI strings. Compare to the actual 61 ordinary DBBI letters literally and under every fixed bijection of the nine-letter alphabet. Control for the number of literal comparisons by shuffling the target letters 800 times while keeping the route set and observed histogram fixed. Only exact matches would produce key candidates.",
+  "sketch": {
+    "ordinary_letter_count": 61,
+    "DBBI_ordinary": "difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifffgigeeae",
+    "source_lane_lengths": {
+      "all glyphs": 570,
+      "prime glyphs": 104,
+      "non-prime glyphs": 466,
+      "prime at instruction zero": 48,
+      "prime at instruction one": 56
+    },
+    "tested_by_lane": {
+      "all glyphs": {
+        "compressed ordinary positions": 4860,
+        "positions in the 84 decoded slots": 3354,
+        "positions in the 91 raw glyphs": 3060
+      },
+      "prime glyphs": {
+        "compressed ordinary positions": 88,
+        "positions in the 84 decoded slots": 42,
+        "positions in the 91 raw glyphs": 28
+      },
+      "non-prime glyphs": {
+        "compressed ordinary positions": 3164,
+        "positions in the 84 decoded slots": 2170,
+        "positions in the 91 raw glyphs": 1960
+      },
+      "prime at instruction zero": {
+        "compressed ordinary positions": 0,
+        "positions in the 84 decoded slots": 0,
+        "positions in the 91 raw glyphs": 0
+      },
+      "prime at instruction one": {
+        "compressed ordinary positions": 0,
+        "positions in the 84 decoded slots": 0,
+        "positions in the 91 raw glyphs": 0
+      }
+    }
+  },
+  "unique_projection_count": 18725,
+  "best_literal": 20,
+  "best_bijection": 25,
+  "winners": {
+    "bijection": [
+      {
+        "observed_glyphs": "chgiigefgdggiiigeegdigcibahcgfacicfabaceheeghegdffeccfgggbcgg",
+        "example_recipes": [
+          {
+            "lane": "all glyphs",
+            "position_sequence": "compressed ordinary positions",
+            "backwards": true,
+            "start_one_based": 306,
+            "stride": 3
+          }
+        ]
+      },
+      {
+        "observed_glyphs": "ddiciiihbehggdiediafedehgdhagfchadihcggebfigibcgidggaaigieded",
+        "example_recipes": [
+          {
+            "lane": "all glyphs",
+            "position_sequence": "compressed ordinary positions",
+            "backwards": true,
+            "start_one_based": 10,
+            "stride": 7
+          }
+        ]
+      },
+      {
+        "observed_glyphs": "beehcedbdigfcigifdcagfbigicfhcaeceiaiebgbgeeggfgaedgiiciiifhg",
+        "example_recipes": [
+          {
+            "lane": "all glyphs",
+            "position_sequence": "positions in the 91 raw glyphs",
+            "backwards": false,
+            "start_one_based": 143,
+            "stride": 1
+          }
+        ]
+      },
+      {
+        "observed_glyphs": "efffhbieefefiegihgdbggcabfgicdheahghibgfhiabiebgcgfegfhfieacb",
+        "example_recipes": [
+          {
+            "lane": "all glyphs",
+            "position_sequence": "positions in the 91 raw glyphs",
+            "backwards": true,
+            "start_one_based": 40,
+            "stride": 5
+          }
+        ]
+      },
+      {
+        "observed_glyphs": "cdechgggebgfchiigdafcibbicchigacgieadghghbahedaiafegggfebgaai",
+        "example_recipes": [
+          {
+            "lane": "non-prime glyphs",
+            "position_sequence": "positions in the 84 decoded slots",
+            "backwards": true,
+            "start_one_based": 244,
+            "stride": 2
+          }
+        ]
+      }
+    ],
+    "literal": [
+      {
+        "observed_glyphs": "giaagbggfacifahdeghgheehefdacgfcfiacbacciigdgfeaicifcfddgegfi",
+        "example_recipes": [
+          {
+            "lane": "all glyphs",
+            "position_sequence": "positions in the 91 raw glyphs",
+            "backwards": false,
+            "start_one_based": 76,
+            "stride": 2
+          }
+        ]
+      }
+    ]
+  },
+  "literal_null": {
+    "samples": 800,
+    "max_score_histogram": {
+      "17": 24,
+      "18": 251,
+      "19": 332,
+      "20": 141,
+      "21": 40,
+      "22": 8,
+      "23": 3,
+      "24": 1
+    },
+    "at_least_observed": 193
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "No exact regular FAED projection produced a private-key candidate."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "No exact regular FAED projection produced a private-key candidate."
+    }
+  },
+  "controls": [
+    "An independent ROT6 permutation of the native target matches all 61 under the optimized bijection while agreeing at zero positions literally.",
+    "Literal counts were independently recounted in Python for three routes."
+  ]
+}

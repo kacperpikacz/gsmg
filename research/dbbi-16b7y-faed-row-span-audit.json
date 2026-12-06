@@ -1,0 +1,292 @@
+{
+  "scope": "Treat the seven DBBI rows of 13 numeric glyphs as a generator of length-13 vectors over Z/9, plus the weaker mod-3 test. Check whether each FAED prime stream is formed from seven or eight vectors in that row space or one common affine translate. Use local/whole-source zero- and one-based prime indexing, optionally drop the ASCII header-bit positions from length-104 streams, both read directions and 7x13/8x13 fills. For DBBI use both textual phases, both fills and column rotations. No row coefficients are fitted or restricted; span and affine membership test all coefficient choices simultaneously. This is a linear-code hypothesis, not a general FAED decryption bound.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "results": {
+    "3:0:0": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 1,
+      "max_blocks_in_any_coset": 2,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        0,
+        2,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          0,
+          "1"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          true,
+          "1"
+        ]
+      ]
+    },
+    "3:0:1": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 2,
+      "max_blocks_in_any_coset": 2,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        2,
+        2,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          0,
+          "1"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          true,
+          "1"
+        ]
+      ]
+    },
+    "3:1:0": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 2,
+      "max_blocks_in_any_coset": 2,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        2,
+        2,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          0,
+          "1"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          true,
+          "1"
+        ]
+      ]
+    },
+    "3:1:1": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 1,
+      "max_blocks_in_any_coset": 2,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        0,
+        2,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          0,
+          "0"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          true,
+          "1"
+        ]
+      ]
+    },
+    "9:0:0": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 0,
+      "max_blocks_in_any_coset": 1,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        0,
+        1,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          0,
+          "0"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          false,
+          "0"
+        ]
+      ]
+    },
+    "9:0:1": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 0,
+      "max_blocks_in_any_coset": 1,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        0,
+        1,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          0,
+          "0"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          false,
+          "0"
+        ]
+      ]
+    },
+    "9:1:0": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 0,
+      "max_blocks_in_any_coset": 2,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        0,
+        2,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          3,
+          "0"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          false,
+          "1"
+        ]
+      ]
+    },
+    "9:1:1": {
+      "comparisons": 2496,
+      "full_span_matches": 0,
+      "full_affine_matches": 0,
+      "max_blocks_in_span": 0,
+      "max_blocks_in_any_coset": 2,
+      "rank_counts": {
+        "(7, 0)": 2496
+      },
+      "case": [
+        0,
+        2,
+        8,
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          false,
+          3,
+          "0"
+        ],
+        [
+          [
+            "local",
+            0,
+            "all"
+          ],
+          false,
+          "1"
+        ]
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests linear layout arithmetic without deriving private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests linear layout arithmetic without deriving private-key candidates."
+    }
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-05",
+  "puzzle_image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "grid_anchor": {
+    "row": 8,
+    "column": 5,
+    "raster_cell": 103,
+    "spiral_bit": 164,
+    "byte_and_marker": 21,
+    "bit_in_byte": 4,
+    "original_ascii": "n",
+    "flip_marked_position_ascii": "~",
+    "flip_marker_21_ascii": "o",
+    "original_markers": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "pixel_verification": "Dominant interior RGB of all 196 cells in the original PNG; one cell was (254, 254, 254)."
+  },
+  "dbbi": {
+    "first23_original": "BBBBYBBBYYBBBBYBBYYBYYB",
+    "corrected23": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "unmodified_full_parses": {
+      "83": [],
+      "84": []
+    },
+    "corrected_full_parses": {
+      "83": [],
+      "84": [
+        "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+      ]
+    },
+    "single_marker_flips_with_complete_parse": {
+      "21": {
+        "84": [
+          "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+        ]
+      }
+    },
+    "distinct_one_digit_edits_tested": 1541,
+    "one_digit_edits_supporting_unmodified_markers": [
+      {
+        "equivalent_edits": [
+          [
+            "insert",
+            80,
+            "5"
+          ]
+        ],
+        "parses": {
+          "84": [
+            "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFYFFGIGYEEABE"
+          ]
+        }
+      }
+    ],
+    "equivalence": "Flip marker 21 and drop 24, or omit 21 and invert 22\u201324."
+  },
+  "source": "research/dbbi-original-24-markers.json",
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Flip of marked bit 164 recovered both demo target formats from a deliberately damaged key"
+  ],
+  "anchored_source_labels": [
+    "after-select",
+    "last-24-before-select",
+    "word-61/First",
+    "word-61/Last",
+    "word-61/Blue first, yellow last",
+    "word-61/Blue last, yellow first"
+  ],
+  "declared_word_flip_recipes": [
+    "after-select/flip-group-lsb",
+    "after-select/flip-fourth-group-bit",
+    "after-select/complement-group",
+    "after-select/original/blue-one-based",
+    "after-select/flip21-keep24/blue-one-based",
+    "after-select/original/yellow-one-based",
+    "after-select/flip21-keep24/yellow-one-based",
+    "after-select/corrected23-move-21-last/B-one-based",
+    "after-select/corrected23-move-24-last/B-one-based",
+    "after-select/corrected23-move-21-last/Y-one-based",
+    "after-select/corrected23-move-24-last/Y-one-based",
+    "last-24-before-select/flip-group-lsb",
+    "last-24-before-select/flip-fourth-group-bit",
+    "last-24-before-select/complement-group",
+    "last-24-before-select/original/blue-one-based",
+    "last-24-before-select/flip21-keep24/blue-one-based",
+    "last-24-before-select/original/yellow-one-based",
+    "last-24-before-select/flip21-keep24/yellow-one-based",
+    "last-24-before-select/corrected23-move-21-last/B-one-based",
+    "last-24-before-select/corrected23-move-24-last/B-one-based",
+    "last-24-before-select/corrected23-move-21-last/Y-one-based",
+    "last-24-before-select/corrected23-move-24-last/Y-one-based",
+    "word-61/First/flip-group-lsb",
+    "word-61/First/flip-fourth-group-bit",
+    "word-61/First/complement-group",
+    "word-61/First/original/blue-one-based",
+    "word-61/First/flip21-keep24/blue-one-based",
+    "word-61/First/original/yellow-one-based",
+    "word-61/First/flip21-keep24/yellow-one-based",
+    "word-61/First/corrected23-move-21-last/B-one-based",
+    "word-61/First/corrected23-move-24-last/B-one-based",
+    "word-61/First/corrected23-move-21-last/Y-one-based",
+    "word-61/First/corrected23-move-24-last/Y-one-based",
+    "word-61/Last/flip-group-lsb",
+    "word-61/Last/flip-fourth-group-bit",
+    "word-61/Last/complement-group",
+    "word-61/Last/original/blue-one-based",
+    "word-61/Last/flip21-keep24/blue-one-based",
+    "word-61/Last/original/yellow-one-based",
+    "word-61/Last/flip21-keep24/yellow-one-based",
+    "word-61/Last/corrected23-move-21-last/B-one-based",
+    "word-61/Last/corrected23-move-24-last/B-one-based",
+    "word-61/Last/corrected23-move-21-last/Y-one-based",
+    "word-61/Last/corrected23-move-24-last/Y-one-based",
+    "word-61/Blue first, yellow last/flip-group-lsb",
+    "word-61/Blue first, yellow last/flip-fourth-group-bit",
+    "word-61/Blue first, yellow last/complement-group",
+    "word-61/Blue first, yellow last/original/blue-one-based",
+    "word-61/Blue first, yellow last/flip21-keep24/blue-one-based",
+    "word-61/Blue first, yellow last/original/yellow-one-based",
+    "word-61/Blue first, yellow last/flip21-keep24/yellow-one-based",
+    "word-61/Blue first, yellow last/corrected23-move-21-last/B-one-based",
+    "word-61/Blue first, yellow last/corrected23-move-24-last/B-one-based",
+    "word-61/Blue first, yellow last/corrected23-move-21-last/Y-one-based",
+    "word-61/Blue first, yellow last/corrected23-move-24-last/Y-one-based",
+    "word-61/Blue last, yellow first/flip-group-lsb",
+    "word-61/Blue last, yellow first/flip-fourth-group-bit",
+    "word-61/Blue last, yellow first/complement-group",
+    "word-61/Blue last, yellow first/original/blue-one-based",
+    "word-61/Blue last, yellow first/flip21-keep24/blue-one-based",
+    "word-61/Blue last, yellow first/original/yellow-one-based",
+    "word-61/Blue last, yellow first/flip21-keep24/yellow-one-based",
+    "word-61/Blue last, yellow first/corrected23-move-21-last/B-one-based",
+    "word-61/Blue last, yellow first/corrected23-move-24-last/B-one-based",
+    "word-61/Blue last, yellow first/corrected23-move-21-last/Y-one-based",
+    "word-61/Blue last, yellow first/corrected23-move-24-last/Y-one-based"
+  ],
+  "direct": {
+    "scalar-flips": {
+      "candidates": 540,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1080,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1080,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": []
+    },
+    "word-and-marker-flips": {
+      "candidates": 13338,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 26676,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 26676,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": []
+    }
+  },
+  "encrypted": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 834,
+        "decryptions": 3336,
+        "valid_padding": 9,
+        "padding_1": 9
+      },
+      "elapsed_seconds": 0.024,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 36,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 36,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 834,
+        "decryptions": 3336,
+        "valid_padding": 7,
+        "padding_1": 7
+      },
+      "elapsed_seconds": 0.02,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 28,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 28,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 834,
+        "decryptions": 3336,
+        "valid_padding": 18,
+        "padding_1": 18
+      },
+      "elapsed_seconds": 0.019,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "grid_and_dbbi_structure_address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "The visual correspondence alone does not produce a scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "The visual correspondence alone does not produce a scalar."
+    }
+  },
+  "repair_key_check": {
+    "repaired_digits": "42292628332572981252598257757525227588528862126482566342263337262557753254392625667972555125",
+    "parsed_text": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFYFFGIGYEEABE",
+    "matrix_materials": [
+      "original/raw-digits",
+      "original/raw-symbols",
+      "original/parsed-letters",
+      "original/digits/width-7/rows/decimal-spaced",
+      "original/digits/width-7/rows/decimal-compact",
+      "original/digits/width-7/rows/decimal-csv",
+      "original/digits/width-7/rows/raw-bytes",
+      "original/digits/width-7/columns/decimal-spaced",
+      "original/digits/width-7/columns/decimal-compact",
+      "original/digits/width-7/columns/decimal-csv",
+      "original/digits/width-7/columns/raw-bytes",
+      "original/digits/width-7/rows-then-columns/decimal-spaced",
+      "original/digits/width-7/rows-then-columns/decimal-compact",
+      "original/digits/width-7/rows-then-columns/decimal-csv",
+      "original/digits/width-7/rows-then-columns/raw-bytes",
+      "original/digits/width-7/columns-then-rows/decimal-spaced",
+      "original/digits/width-7/columns-then-rows/decimal-compact",
+      "original/digits/width-7/columns-then-rows/decimal-csv",
+      "original/digits/width-7/columns-then-rows/raw-bytes",
+      "original/digits/width-13/rows/decimal-spaced",
+      "original/digits/width-13/rows/decimal-compact",
+      "original/digits/width-13/rows/decimal-csv",
+      "original/digits/width-13/rows/raw-bytes",
+      "original/digits/width-13/columns/decimal-spaced",
+      "original/digits/width-13/columns/decimal-compact",
+      "original/digits/width-13/columns/decimal-csv",
+      "original/digits/width-13/columns/raw-bytes",
+      "original/digits/width-13/rows-then-columns/decimal-spaced",
+      "original/digits/width-13/rows-then-columns/decimal-compact",
+      "original/digits/width-13/rows-then-columns/decimal-csv",
+      "original/digits/width-13/rows-then-columns/raw-bytes",
+      "original/digits/width-13/columns-then-rows/decimal-spaced",
+      "original/digits/width-13/columns-then-rows/decimal-compact",
+      "original/digits/width-13/columns-then-rows/decimal-csv",
+      "original/digits/width-13/columns-then-rows/raw-bytes",
+      "marker21-repaired/raw-digits",
+      "marker21-repaired/raw-symbols",
+      "marker21-repaired/parsed-letters",
+      "marker21-repaired/parsed-lowercase",
+      "marker21-repaired/digits/width-4/rows/decimal-spaced",
+      "marker21-repaired/digits/width-4/rows/decimal-compact",
+      "marker21-repaired/digits/width-4/rows/decimal-csv",
+      "marker21-repaired/digits/width-4/rows/raw-bytes",
+      "marker21-repaired/digits/width-4/rows/forward/23-packed-sums-and-center000",
+      "marker21-repaired/digits/width-4/rows/reverse/23-packed-sums-and-center000",
+      "marker21-repaired/digits/width-4/columns/decimal-spaced",
+      "marker21-repaired/digits/width-4/columns/decimal-compact",
+      "marker21-repaired/digits/width-4/columns/decimal-csv",
+      "marker21-repaired/digits/width-4/columns/raw-bytes",
+      "marker21-repaired/digits/width-4/rows-then-columns/decimal-spaced",
+      "marker21-repaired/digits/width-4/rows-then-columns/decimal-compact",
+      "marker21-repaired/digits/width-4/rows-then-columns/decimal-csv",
+      "marker21-repaired/digits/width-4/rows-then-columns/raw-bytes",
+      "marker21-repaired/digits/width-4/columns-then-rows/decimal-spaced",
+      "marker21-repaired/digits/width-4/columns-then-rows/decimal-compact",
+      "marker21-repaired/digits/width-4/columns-then-rows/decimal-csv",
+      "marker21-repaired/digits/width-4/columns-then-rows/raw-bytes",
+      "marker21-repaired/digits/width-23/rows/decimal-spaced",
+      "marker21-repaired/digits/width-23/rows/decimal-compact",
+      "marker21-repaired/digits/width-23/rows/decimal-csv",
+      "marker21-repaired/digits/width-23/rows/raw-bytes",
+      "marker21-repaired/digits/width-23/columns/decimal-spaced",
+      "marker21-repaired/digits/width-23/columns/decimal-compact",
+      "marker21-repaired/digits/width-23/columns/decimal-csv",
+      "marker21-repaired/digits/width-23/columns/raw-bytes",
+      "marker21-repaired/digits/width-23/columns/forward/23-packed-sums-and-center000",
+      "marker21-repaired/digits/width-23/columns/reverse/23-packed-sums-and-center000",
+      "marker21-repaired/digits/width-23/rows-then-columns/decimal-spaced",
+      "marker21-repaired/digits/width-23/rows-then-columns/decimal-compact",
+      "marker21-repaired/digits/width-23/rows-then-columns/decimal-csv",
+      "marker21-repaired/digits/width-23/rows-then-columns/raw-bytes",
+      "marker21-repaired/digits/width-23/columns-then-rows/decimal-spaced",
+      "marker21-repaired/digits/width-23/columns-then-rows/decimal-compact",
+      "marker21-repaired/digits/width-23/columns-then-rows/decimal-csv",
+      "marker21-repaired/digits/width-23/columns-then-rows/raw-bytes",
+      "marker21-repaired/letters/width-7/rows/decimal-spaced",
+      "marker21-repaired/letters/width-7/rows/decimal-compact",
+      "marker21-repaired/letters/width-7/rows/decimal-csv",
+      "marker21-repaired/letters/width-7/rows/raw-bytes",
+      "marker21-repaired/letters/width-7/columns/decimal-spaced",
+      "marker21-repaired/letters/width-7/columns/decimal-compact",
+      "marker21-repaired/letters/width-7/columns/decimal-csv",
+      "marker21-repaired/letters/width-7/columns/raw-bytes",
+      "marker21-repaired/letters/width-7/rows-then-columns/decimal-spaced",
+      "marker21-repaired/letters/width-7/rows-then-columns/decimal-compact",
+      "marker21-repaired/letters/width-7/rows-then-columns/decimal-csv",
+      "marker21-repaired/letters/width-7/rows-then-columns/raw-bytes",
+      "marker21-repaired/letters/width-7/columns-then-rows/decimal-spaced",
+      "marker21-repaired/letters/width-7/columns-then-rows/decimal-compact",
+      "marker21-repaired/letters/width-7/columns-then-rows/decimal-csv",
+      "marker21-repaired/letters/width-7/columns-then-rows/raw-bytes",
+      "marker21-repaired/letters/width-12/rows/decimal-spaced",
+      "marker21-repaired/letters/width-12/rows/decimal-compact",
+      "marker21-repaired/letters/width-12/rows/decimal-csv",
+      "marker21-repaired/letters/width-12/rows/raw-bytes",
+      "marker21-repaired/letters/width-12/columns/decimal-spaced",
+      "marker21-repaired/letters/width-12/columns/decimal-compact",
+      "marker21-repaired/letters/width-12/columns/decimal-csv",
+      "marker21-repaired/letters/width-12/columns/raw-bytes",
+      "marker21-repaired/letters/width-12/rows-then-columns/decimal-spaced",
+      "marker21-repaired/letters/width-12/rows-then-columns/decimal-compact",
+      "marker21-repaired/letters/width-12/rows-then-columns/decimal-csv",
+      "marker21-repaired/letters/width-12/rows-then-columns/raw-bytes",
+      "marker21-repaired/letters/width-12/columns-then-rows/decimal-spaced",
+      "marker21-repaired/letters/width-12/columns-then-rows/decimal-compact",
+      "marker21-repaired/letters/width-12/columns-then-rows/decimal-csv",
+      "marker21-repaired/letters/width-12/columns-then-rows/raw-bytes"
+    ],
+    "direct": {
+      "candidates": 111,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 222,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 222,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": []
+    },
+    "encrypted": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 107,
+          "decryptions": 428,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.004,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 107,
+          "decryptions": 428,
+          "valid_padding": 4,
+          "padding_1": 4
+        },
+        "elapsed_seconds": 0.004,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 16,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 16,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 107,
+          "decryptions": 428,
+          "valid_padding": 2,
+          "padding_1": 2
+        },
+        "elapsed_seconds": 0.002,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  }
+}

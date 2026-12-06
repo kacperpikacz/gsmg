@@ -1,0 +1,238 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase1/README.md",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/sowut_messages.json"
+  ],
+  "scope": "The source lyric line starts with the published 16-letter path and continues with another 20 letters, matching the size of the outer marked-ring field. Test those bytes literally and under simple bitwise operations with the existing outer field. The first 19 boundary colors are fixed regardless of any appended 4 bytes, giving a test without arbitrary ending choices. Also compare the entire 36-letter line against the 36 inner cells under every fixed shared letter-to-bit map and the declared raster geometries. Check original and transformed texts as real inputs to later gates.",
+  "shape": {
+    "URL_fragment_characters": 16,
+    "following_fragment_letters": 20,
+    "whole_line_letters": 36,
+    "outer_field_bytes": 20,
+    "inner_image_cells": 36
+  },
+  "outer_boundary_checks": {
+    "literal continuation": {
+      "(False, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 8,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(False, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 8,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 12,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 12,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      }
+    },
+    "XOR with poster outer bytes": {
+      "(False, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 10,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(False, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 10,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 12,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 12,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      }
+    },
+    "OR with poster outer bytes": {
+      "(False, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 13,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(False, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 13,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 15,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 15,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      }
+    },
+    "AND with poster outer bytes": {
+      "(False, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 13,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(False, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 13,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 14,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 14,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      }
+    },
+    "complement of continuation bytes": {
+      "(False, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 13,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(False, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 13,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, False)": {
+        "matched_colors_on_the_19_fixed_gaps": 10,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      },
+      "(True, True)": {
+        "matched_colors_on_the_19_fixed_gaps": 10,
+        "plausible_with_4_arbitrary_remaining_bytes": false
+      }
+    }
+  },
+  "inner_shared_map": {
+    "physical_variants": 4608,
+    "best_matches": 33,
+    "one_best_recipe": [
+      "snake",
+      0,
+      11,
+      true,
+      false
+    ],
+    "exact": 0
+  },
+  "password_materials": 93,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 186,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 186,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 93,
+        "decryptions": 372
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 93,
+        "decryptions": 372
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 93,
+        "decryptions": 372,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Split the first sixty ordinary DBBI letters into thirty prime and thirty nonprime letters using either of the two observed indexing conventions. Use the thirty raw glyphs that encode the colored schedule as a third lane. Test the third lane as a selector, a signed switch or a third numeric input for a thirty-column FAED transformation. Decode the resulting 19 by 30 field by the literal decimal or base-nine integer conventions and check original address and AES oracles. Compare original and reversed lanes and the two physical FAED fills. These are declared operations, not a claim that the source uses one of them.",
+  "lanes": {
+    "first_ordinary": 30,
+    "second_ordinary": 30,
+    "raw_color_glyphs": {
+      "b": 23,
+      "e": 7
+    },
+    "terminal_E_outside": true
+  },
+  "distinct_column_keys": 80,
+  "field_transforms": 640,
+  "materials": 5840,
+  "direct_and_hashed_scalar_inputs": 5840,
+  "recognized_literal_indicators": [],
+  "printable_derived_text_count": 2000,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 11680,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 11680,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 5840,
+        "decryptions": 23360,
+        "valid_padding": 97,
+        "padding_1": 97
+      },
+      "elapsed_seconds": 0.17,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 388,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 388,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 5840,
+        "decryptions": 23360,
+        "valid_padding": 92,
+        "padding_1": 92
+      },
+      "elapsed_seconds": 0.13,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 5840,
+        "decryptions": 23360,
+        "valid_padding": 78,
+        "padding_1": 77,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.156,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 312,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 312,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

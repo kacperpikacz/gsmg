@@ -1,0 +1,101 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-or-collision-audit.json"
+  ],
+  "bitstream_scope": "Exact target bits reconstructed from the unmodified poster, including the 160 positions left undecided by both color sequences. Test both bit directions and polarity and fixed base9/10/16 numeral conventions with any injective letter relabeling.",
+  "target_lengths": {
+    "full-url": 192,
+    "first-23-bytes": 184,
+    "full-grid": 196,
+    "URL-without-each-byte-low-bit": 168,
+    "bits-outside-both-marker-constraints": 160,
+    "ASCII7-bits-outside-both-marker-constraints": 136,
+    "bits-never-used-by-OR-gates": 146
+  },
+  "unknown_plane_hex": "66e5b332ee372ee9c69cb264c9c72e1e61bb4d32",
+  "restore_known_full_URL": true,
+  "tests": {
+    "83": {
+      "tested_read_orders": 66,
+      "minimum_bits_with_any_fixed_base9_bijection": 182,
+      "exact_targets": [],
+      "trials": 6996,
+      "alternative_terminal_byte_matches": []
+    },
+    "84": {
+      "tested_read_orders": 2,
+      "minimum_bits_with_any_fixed_base9_bijection": 188,
+      "exact_targets": [],
+      "trials": 218,
+      "alternative_terminal_byte_matches": []
+    }
+  },
+  "checksum_sweep": {
+    "base9_A_I_assignment_byte_lengths": {
+      "83-native": {
+        "24": 362880
+      },
+      "83-reverse": {
+        "24": 362880
+      },
+      "84-native": {
+        "25": 224640,
+        "24": 138240
+      },
+      "84-reverse": {
+        "25": 221760,
+        "24": 141120
+      }
+    },
+    "24_byte_formats_checked": [
+      "CRC32 big",
+      "CRC32 little",
+      "four-byte double SHA-256 prefix as trailer",
+      "Base58Check mainnet version byte zero"
+    ],
+    "matches": []
+  },
+  "embedded_bit_plane_sweep": {
+    "layouts": [
+      "83-native",
+      "83-reverse",
+      "84-native",
+      "84-reverse"
+    ],
+    "targets": [
+      "bits-outside-both-marker-constraints/reverse-False/complement-False",
+      "bits-outside-both-marker-constraints/reverse-False/complement-True",
+      "bits-outside-both-marker-constraints/reverse-True/complement-False",
+      "bits-outside-both-marker-constraints/reverse-True/complement-True",
+      "ASCII7-bits-outside-both-marker-constraints/reverse-False/complement-False",
+      "ASCII7-bits-outside-both-marker-constraints/reverse-False/complement-True",
+      "ASCII7-bits-outside-both-marker-constraints/reverse-True/complement-False",
+      "ASCII7-bits-outside-both-marker-constraints/reverse-True/complement-True",
+      "bits-never-used-by-OR-gates/reverse-False/complement-False",
+      "bits-never-used-by-OR-gates/reverse-False/complement-True",
+      "bits-never-used-by-OR-gates/reverse-True/complement-False",
+      "bits-never-used-by-OR-gates/reverse-True/complement-True"
+    ],
+    "matches": []
+  },
+  "controls": [
+    "Known URL reconstructed from the fixed bits and the independent residual.",
+    "The symbolic mapper accepts and rejects planted fixtures.",
+    "Known CRC32 fixture passes the packed payload check."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The tested packing did not produce an exact source payload or a checksum-valid payload."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The tested packing did not produce an exact source payload or a checksum-valid payload."
+    }
+  }
+}

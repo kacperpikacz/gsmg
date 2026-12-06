@@ -1,0 +1,137 @@
+{
+  "scope": "Transpose the original rabbit crop of thirteen rows by fourteen columns and pair the resulting fourteen rows, giving exactly 91 pairs of 15-pixel microcells. A pair has four binary values when both cells are visible, or nine ternary patterns if the occluded state is kept explicitly. Compare the raw DBBI glyphs to these pairs using direct ternary coding, an arbitrary shared bijection, or the even weaker arbitrary many-to-one lookup. Repeat with three geometric row pairings, different directions and row/column scans, and a four-position shift. A separate control ignores occluded pairs, so a failed match cannot be attributed to an assumption about hidden strokes.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-16b7y-rabbit-microgrid-audit.json"
+  ],
+  "dimensions": [
+    13,
+    14
+  ],
+  "pairs_total": 91,
+  "distinct_models": 120,
+  "results": {
+    "literal_glyph_score": {
+      "maximum": 13,
+      "min": 3,
+      "example": {
+        "model": [
+          true,
+          true,
+          "neighbors",
+          0,
+          "column",
+          4
+        ],
+        "literal_glyph_score": 13,
+        "fitted_bijection_glyph_score": 25,
+        "unrestricted_pair_glyph_score": 32,
+        "best_on_fully_visible_pairs": 24,
+        "fully_visible_pairs": 68,
+        "fully_visible_glyph_types": 9,
+        "fixed_binary_lookup_for_instruction": 56
+      }
+    },
+    "fitted_bijection_glyph_score": {
+      "maximum": 30,
+      "min": 18,
+      "example": {
+        "model": [
+          false,
+          true,
+          "neighbors",
+          0,
+          "snake",
+          0
+        ],
+        "literal_glyph_score": 3,
+        "fitted_bijection_glyph_score": 30,
+        "unrestricted_pair_glyph_score": 33,
+        "best_on_fully_visible_pairs": 24,
+        "fully_visible_pairs": 68,
+        "fully_visible_glyph_types": 9,
+        "fixed_binary_lookup_for_instruction": 58
+      }
+    },
+    "unrestricted_pair_glyph_score": {
+      "maximum": 33,
+      "min": 26,
+      "example": {
+        "model": [
+          false,
+          true,
+          "neighbors",
+          0,
+          "snake",
+          0
+        ],
+        "literal_glyph_score": 3,
+        "fitted_bijection_glyph_score": 30,
+        "unrestricted_pair_glyph_score": 33,
+        "best_on_fully_visible_pairs": 24,
+        "fully_visible_pairs": 68,
+        "fully_visible_glyph_types": 9,
+        "fixed_binary_lookup_for_instruction": 58
+      }
+    },
+    "fully_visible_glyph_types": {
+      "maximum": 9,
+      "min": 9,
+      "example": {
+        "model": [
+          false,
+          false,
+          "neighbors",
+          0,
+          "row",
+          0
+        ],
+        "literal_glyph_score": 5,
+        "fitted_bijection_glyph_score": 25,
+        "unrestricted_pair_glyph_score": 29,
+        "best_on_fully_visible_pairs": 21,
+        "fully_visible_pairs": 68,
+        "fully_visible_glyph_types": 9,
+        "fixed_binary_lookup_for_instruction": 58
+      }
+    },
+    "fixed_binary_lookup_for_instruction": {
+      "maximum": 62,
+      "min": 56,
+      "example": {
+        "model": [
+          false,
+          false,
+          "opposing_rays",
+          0,
+          "column",
+          4
+        ],
+        "literal_glyph_score": 6,
+        "fitted_bijection_glyph_score": 26,
+        "unrestricted_pair_glyph_score": 28,
+        "best_on_fully_visible_pairs": 19,
+        "fully_visible_pairs": 65,
+        "fully_visible_glyph_types": 9,
+        "fixed_binary_lookup_for_instruction": 62
+      }
+    }
+  },
+  "fully_visible_binary_compatible_models": 0,
+  "fully_visible_pair_counts": {
+    "68": 48,
+    "65": 72
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a stencil and source-text alignment without deriving private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a stencil and source-text alignment without deriving private-key candidates."
+    }
+  }
+}

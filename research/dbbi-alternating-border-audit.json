@@ -1,0 +1,1216 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "research/dbbi-nonprime-ring-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt",
+    "research/dbbi-original-24-markers.json"
+  ],
+  "mapping": {
+    "A": 0,
+    "B": 1,
+    "C": 0,
+    "D": 1,
+    "E": 0,
+    "F": 1,
+    "G": 0,
+    "H": 1,
+    "I": 0
+  },
+  "bits": "101100001000010000010011011101111101110000100000100111000000",
+  "one_positions": [
+    1,
+    3,
+    4,
+    9,
+    14,
+    20,
+    23,
+    24,
+    26,
+    27,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    43,
+    49,
+    52,
+    53,
+    54
+  ],
+  "side_one_counts": [
+    5,
+    7,
+    8,
+    4
+  ],
+  "ones_under_all_512_binary_assignments": {
+    "0": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 2,
+    "10": 6,
+    "11": 3,
+    "12": 6,
+    "13": 7,
+    "14": 6,
+    "15": 10,
+    "16": 6,
+    "17": 10,
+    "18": 12,
+    "19": 9,
+    "20": 15,
+    "21": 11,
+    "22": 15,
+    "23": 17,
+    "24": 13,
+    "25": 20,
+    "26": 13,
+    "27": 19,
+    "28": 19,
+    "29": 15,
+    "30": 20,
+    "31": 15,
+    "32": 19,
+    "33": 19,
+    "34": 13,
+    "35": 20,
+    "36": 13,
+    "37": 17,
+    "38": 15,
+    "39": 11,
+    "40": 15,
+    "41": 9,
+    "42": 12,
+    "43": 10,
+    "44": 6,
+    "45": 10,
+    "46": 6,
+    "47": 7,
+    "48": 6,
+    "49": 3,
+    "50": 6,
+    "51": 2,
+    "52": 3,
+    "53": 2,
+    "54": 1,
+    "55": 2,
+    "56": 1,
+    "57": 1,
+    "58": 1,
+    "60": 1
+  },
+  "transcript_selections": [
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-0/forward",
+      "words": [
+        "your",
+        "is",
+        "the",
+        "of",
+        "to",
+        "you",
+        "eventuality",
+        "of",
+        "anomaly",
+        "which",
+        "despite",
+        "sincerest",
+        "efforts",
+        "i",
+        "have",
+        "been",
+        "to",
+        "eliminate",
+        "from",
+        "harmony",
+        "remains",
+        "to",
+        "sedulously",
+        "avoid"
+      ],
+      "wordlist_members": 3
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-0/forward",
+      "words": [
+        "human",
+        "but",
+        "rest",
+        "be",
+        "have",
+        "i",
+        "exceedingly",
+        "efficient",
+        "it",
+        "the",
+        "function",
+        "the",
+        "you",
+        "is",
+        "now",
+        "to",
+        "to",
+        "the",
+        "source",
+        "dissemination",
+        "carry",
+        "prime",
+        "basics",
+        "after"
+      ],
+      "wordlist_members": 6
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-0/forward",
+      "words": [
+        "responses",
+        "rest",
+        "assured",
+        "the",
+        "destroyed",
+        "have",
+        "efficient",
+        "at",
+        "the",
+        "function",
+        "of",
+        "you",
+        "is",
+        "now",
+        "to",
+        "return",
+        "the",
+        "source",
+        "codes",
+        "of",
+        "reinserting",
+        "basics",
+        "after",
+        "which"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-0/reverse",
+      "words": [
+        "your",
+        "remainder",
+        "of",
+        "an",
+        "inherent",
+        "puzzle",
+        "of",
+        "an",
+        "anomaly",
+        "despite",
+        "my",
+        "sincerest",
+        "efforts",
+        "i",
+        "been",
+        "unable",
+        "to",
+        "from",
+        "what",
+        "a",
+        "it",
+        "sedulously",
+        "not",
+        "unexpected"
+      ],
+      "wordlist_members": 3
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-0/reverse",
+      "words": [
+        "human",
+        "not",
+        "be",
+        "the",
+        "i",
+        "and",
+        "efficient",
+        "at",
+        "it",
+        "function",
+        "of",
+        "the",
+        "you",
+        "is",
+        "to",
+        "return",
+        "to",
+        "source",
+        "codes",
+        "temporary",
+        "hopefully",
+        "basics",
+        "be",
+        "required"
+      ],
+      "wordlist_members": 4
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-0/reverse",
+      "words": [
+        "responses",
+        "be",
+        "the",
+        "last",
+        "have",
+        "i",
+        "at",
+        "it",
+        "the",
+        "of",
+        "the",
+        "you",
+        "is",
+        "now",
+        "return",
+        "to",
+        "the",
+        "codes",
+        "allowing",
+        "dissemination",
+        "carry",
+        "after",
+        "required",
+        "to"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-1/forward",
+      "words": [
+        "sum",
+        "remainder",
+        "of",
+        "unbalanced",
+        "equation",
+        "inherent",
+        "the",
+        "programming",
+        "of",
+        "this",
+        "puzzle",
+        "are",
+        "the",
+        "eventuality",
+        "despite",
+        "been",
+        "eliminate",
+        "from",
+        "what",
+        "precision",
+        "it",
+        "remains",
+        "avoid",
+        "unexpected"
+      ],
+      "wordlist_members": 4
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-1/forward",
+      "words": [
+        "assured",
+        "not",
+        "be",
+        "last",
+        "time",
+        "i",
+        "destroyed",
+        "a",
+        "restless",
+        "soul",
+        "and",
+        "have",
+        "become",
+        "exceedingly",
+        "function",
+        "to",
+        "the",
+        "source",
+        "codes",
+        "code",
+        "hopefully",
+        "carry",
+        "after",
+        "required"
+      ],
+      "wordlist_members": 7
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-1/forward",
+      "words": [
+        "this",
+        "be",
+        "the",
+        "time",
+        "i",
+        "have",
+        "a",
+        "restless",
+        "soul",
+        "and",
+        "i",
+        "become",
+        "exceedingly",
+        "efficient",
+        "of",
+        "return",
+        "source",
+        "codes",
+        "allowing",
+        "you",
+        "carry",
+        "reinserting",
+        "which",
+        "to"
+      ],
+      "wordlist_members": 9
+    },
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-1/reverse",
+      "words": [
+        "is",
+        "remainder",
+        "inherent",
+        "to",
+        "programming",
+        "eventuality",
+        "of",
+        "an",
+        "despite",
+        "been",
+        "what",
+        "is",
+        "otherwise",
+        "harmony",
+        "of",
+        "mathematical",
+        "precision",
+        "while",
+        "remains",
+        "a",
+        "burden",
+        "sedulously",
+        "avoid",
+        "is"
+      ],
+      "wordlist_members": 3
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-1/reverse",
+      "words": [
+        "but",
+        "not",
+        "i",
+        "have",
+        "a",
+        "exceedingly",
+        "efficient",
+        "at",
+        "function",
+        "to",
+        "codes",
+        "allowing",
+        "a",
+        "dissemination",
+        "of",
+        "the",
+        "code",
+        "you",
+        "carry",
+        "reinserting",
+        "the",
+        "basics",
+        "after",
+        "will"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-1/reverse",
+      "words": [
+        "rest",
+        "be",
+        "have",
+        "destroyed",
+        "restless",
+        "efficient",
+        "at",
+        "it",
+        "of",
+        "return",
+        "allowing",
+        "a",
+        "temporary",
+        "of",
+        "the",
+        "code",
+        "you",
+        "hopefully",
+        "reinserting",
+        "the",
+        "prime",
+        "after",
+        "which",
+        "be"
+      ],
+      "wordlist_members": 4
+    },
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-2/forward",
+      "words": [
+        "your",
+        "life",
+        "is",
+        "the",
+        "of",
+        "a",
+        "remainder",
+        "inherent",
+        "puzzle",
+        "the",
+        "eventuality",
+        "of",
+        "efforts",
+        "have",
+        "been",
+        "what",
+        "of",
+        "a",
+        "sedulously",
+        "avoid",
+        "it",
+        "is",
+        "not",
+        "and"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-2/forward",
+      "words": [
+        "human",
+        "responses",
+        "but",
+        "rest",
+        "this",
+        "will",
+        "not",
+        "i",
+        "and",
+        "become",
+        "exceedingly",
+        "efficient",
+        "you",
+        "now",
+        "to",
+        "codes",
+        "of",
+        "reinserting",
+        "basics",
+        "after",
+        "you",
+        "will",
+        "be",
+        "to"
+      ],
+      "wordlist_members": 8
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-2/forward",
+      "words": [
+        "responses",
+        "but",
+        "rest",
+        "assured",
+        "will",
+        "not",
+        "be",
+        "have",
+        "i",
+        "exceedingly",
+        "efficient",
+        "at",
+        "is",
+        "to",
+        "return",
+        "allowing",
+        "the",
+        "the",
+        "after",
+        "which",
+        "will",
+        "be",
+        "required",
+        "select"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-2/reverse",
+      "words": [
+        "your",
+        "life",
+        "the",
+        "sum",
+        "of",
+        "remainder",
+        "of",
+        "equation",
+        "this",
+        "eventuality",
+        "despite",
+        "my",
+        "efforts",
+        "from",
+        "what",
+        "is",
+        "harmony",
+        "remains",
+        "avoid",
+        "it",
+        "it",
+        "not",
+        "unexpected",
+        "and"
+      ],
+      "wordlist_members": 4
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-2/reverse",
+      "words": [
+        "human",
+        "responses",
+        "rest",
+        "assured",
+        "this",
+        "not",
+        "be",
+        "time",
+        "soul",
+        "exceedingly",
+        "function",
+        "of",
+        "you",
+        "source",
+        "codes",
+        "allowing",
+        "dissemination",
+        "carry",
+        "after",
+        "which",
+        "you",
+        "be",
+        "required",
+        "to"
+      ],
+      "wordlist_members": 8
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-2/reverse",
+      "words": [
+        "responses",
+        "but",
+        "assured",
+        "this",
+        "will",
+        "be",
+        "the",
+        "i",
+        "and",
+        "efficient",
+        "of",
+        "the",
+        "is",
+        "codes",
+        "allowing",
+        "a",
+        "of",
+        "reinserting",
+        "which",
+        "you",
+        "will",
+        "required",
+        "to",
+        "select"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-3/forward",
+      "words": [
+        "the",
+        "a",
+        "remainder",
+        "of",
+        "programming",
+        "this",
+        "puzzle",
+        "of",
+        "my",
+        "unable",
+        "from",
+        "what",
+        "otherwise",
+        "a",
+        "harmony",
+        "mathematical",
+        "precision",
+        "while",
+        "it",
+        "remains",
+        "burden",
+        "to",
+        "sedulously",
+        "not"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-3/forward",
+      "words": [
+        "rest",
+        "will",
+        "not",
+        "be",
+        "a",
+        "soul",
+        "and",
+        "efficient",
+        "of",
+        "return",
+        "source",
+        "codes",
+        "a",
+        "temporary",
+        "dissemination",
+        "the",
+        "code",
+        "you",
+        "hopefully",
+        "carry",
+        "the",
+        "prime",
+        "basics",
+        "be"
+      ],
+      "wordlist_members": 7
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-3/forward",
+      "words": [
+        "assured",
+        "not",
+        "be",
+        "the",
+        "restless",
+        "and",
+        "i",
+        "at",
+        "the",
+        "to",
+        "codes",
+        "allowing",
+        "temporary",
+        "dissemination",
+        "of",
+        "code",
+        "you",
+        "hopefully",
+        "carry",
+        "reinserting",
+        "prime",
+        "basics",
+        "after",
+        "required"
+      ],
+      "wordlist_members": 3
+    },
+    {
+      "word_window": "first-60",
+      "border_orientation": "corner-3/reverse",
+      "words": [
+        "the",
+        "of",
+        "an",
+        "unbalanced",
+        "inherent",
+        "to",
+        "the",
+        "programming",
+        "of",
+        "puzzle",
+        "you",
+        "are",
+        "eventuality",
+        "of",
+        "which",
+        "have",
+        "from",
+        "harmony",
+        "of",
+        "precision",
+        "sedulously",
+        "avoid",
+        "it",
+        "not"
+      ],
+      "wordlist_members": 4
+    },
+    {
+      "word_window": "last-60-before-select",
+      "border_orientation": "corner-3/reverse",
+      "words": [
+        "rest",
+        "be",
+        "the",
+        "last",
+        "i",
+        "have",
+        "destroyed",
+        "a",
+        "restless",
+        "and",
+        "i",
+        "have",
+        "exceedingly",
+        "efficient",
+        "the",
+        "now",
+        "source",
+        "dissemination",
+        "of",
+        "code",
+        "basics",
+        "after",
+        "which",
+        "be"
+      ],
+      "wordlist_members": 5
+    },
+    {
+      "word_window": "60-words-ending-at-select",
+      "border_orientation": "corner-3/reverse",
+      "words": [
+        "assured",
+        "the",
+        "last",
+        "time",
+        "have",
+        "destroyed",
+        "a",
+        "restless",
+        "soul",
+        "i",
+        "have",
+        "become",
+        "efficient",
+        "at",
+        "function",
+        "to",
+        "codes",
+        "of",
+        "the",
+        "you",
+        "after",
+        "which",
+        "you",
+        "required"
+      ],
+      "wordlist_members": 7
+    }
+  ],
+  "families": {
+    "border-as-data": {
+      "input_count": 80,
+      "scalar_candidate_count": 112,
+      "matches": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 224,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 224,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 80,
+            "decryptions": 320,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 80,
+            "decryptions": 320,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 80,
+            "decryptions": 320,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "choose-24-transcript-words": {
+      "input_count": 240,
+      "scalar_candidate_count": 240,
+      "matches": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 480,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 480,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 240,
+            "decryptions": 960,
+            "valid_padding": 3,
+            "padding_1": 3
+          },
+          "elapsed_seconds": 0.006,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 12,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 12,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 240,
+            "decryptions": 960,
+            "valid_padding": 6,
+            "padding_1": 6
+          },
+          "elapsed_seconds": 0.008,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 24,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 24,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 240,
+            "decryptions": 960
+          },
+          "elapsed_seconds": 0.005,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "24-border-positions-with-post-choice-indices": {
+      "input_count": 96,
+      "scalar_candidate_count": 160,
+      "matches": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 320,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 320,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 96,
+            "decryptions": 384
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 96,
+            "decryptions": 384
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 96,
+            "decryptions": 384,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

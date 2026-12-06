@@ -1,0 +1,82 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Treat the 84 Cosmic Duality blocks, including the native Salted__ header block, as seven groups of twelve. In every phase that puts one yellow in each DBBI row, treat its block as an IV. Derive a local AES key from the blue blocks or the corresponding Architect words, and attempt to decode the non-IV blocks of the same row. The original packets are read-only.",
+  "row_blue_counts_by_DBBI_phase": {
+    "1": [
+      5,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "2": [
+      4,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "3": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "4": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ]
+  },
+  "native_cosmic_blocks": 84,
+  "distinct_direct_decryptions": 1344,
+  "distinct_raw_256_bit_candidates": 158,
+  "raw_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 316,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 316,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "raw_matches": [],
+  "decoded_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "verified_or_readable_results": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

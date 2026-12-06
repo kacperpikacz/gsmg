@@ -1,0 +1,156 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "research/dbbi-16b7y-joint-rule-erasure-audit.json",
+    "research/dbbi-16b7y-architect-vocabulary-paths-audit.json"
+  ],
+  "scope": "Repeat the full sixteen-letter path census from the original Architect words plus the real path vocabulary, holding the actual host, slash and painted colors fixed. Impose both exactly matching 16B/7Y rules, or use only the byte rule as control. Separately require exactly four source words regardless of segmentation ambiguity. The two rule models and the dictionary come from the original local evidence; no candidate URL was visited.",
+  "vocabulary_words": 202,
+  "counts_by_required_rule_and_word_count": {
+    "('byte-and-painted', None)": 37726,
+    "('byte-and-painted', 4)": 221,
+    "('including-left', None)": 1312,
+    "('including-left', 4)": 70
+  },
+  "examples_with_both_and_exactly_four_words": [
+    "pleasetoallafter",
+    "pleasetoaplanted",
+    "pleasetoathinted",
+    "pleasetoiplanted",
+    "pleasetoithinted",
+    "pleasetooplanted",
+    "theacodesplanted",
+    "theaselecthinted",
+    "thegoodimplanted",
+    "thegoodisplanted",
+    "thegoodmeplanted",
+    "thegoodmyplanted",
+    "theicodesplanted",
+    "theimwhichhinted",
+    "theiselecthinted"
+  ],
+  "unique_hashed_candidates": 2624,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 5248,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 5248,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 2624,
+        "decryptions": 10496,
+        "valid_padding": 29,
+        "padding_1": 29
+      },
+      "elapsed_seconds": 0.085,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 116,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 116,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 2624,
+        "decryptions": 10496,
+        "valid_padding": 46,
+        "padding_1": 46
+      },
+      "elapsed_seconds": 0.091,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 184,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 184,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 2624,
+        "decryptions": 10496,
+        "valid_padding": 40,
+        "padding_1": 40
+      },
+      "elapsed_seconds": 0.069,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Split 11-bit Architect word indices into 3-bit and 8-bit components. Compare the 104 pooled bits against the actual neighboring command in DBBI order and against the chunk multiset within each color, allowing independent contiguous fields or a shared arbitrary split. Index encodings are all zero-based, all one-based, or the original selected prime origins. After extracting leading/trailing fields, test every 3-bit completion of the 253 bits formed by replacing the original index components or placing the instruction next to the retained 149 bits. Test projected 13-byte streams as passwords against the original envelopes.",
+  "counts": {
+    "strict_complementary": {
+      "checks": 23760,
+      "best_bits": 69,
+      "best_exact_chunks": 9,
+      "perfect_order": 0,
+      "exact_within_group_bag": 0,
+      "best_bits_recipe": {
+        "class": "strict_complementary",
+        "word_order": "appearance",
+        "index_offsets": [
+          0,
+          0
+        ],
+        "instruction_format": "reverse_within_instruction_bytes",
+        "reverse_markers_and_words": false,
+        "reverse_fields": true,
+        "complement": true,
+        "B_positions_left_to_right_zero_based": [
+          9,
+          8,
+          3
+        ],
+        "Y_positions_left_to_right_zero_based": [
+          10,
+          7,
+          6,
+          5,
+          4,
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    "independent_contiguous": {
+      "checks": 5184,
+      "best_bits": 69,
+      "best_exact_chunks": 7,
+      "perfect_order": 0,
+      "exact_within_group_bag": 0,
+      "best_bits_recipe": {
+        "class": "independent_contiguous",
+        "word_order": "appearance",
+        "index_offsets": [
+          0,
+          0
+        ],
+        "instruction_format": "forward",
+        "reverse_markers_and_words": false,
+        "reverse_fields": true,
+        "complement": true,
+        "B_positions_left_to_right_zero_based": [
+          4,
+          3,
+          2
+        ],
+        "Y_positions_left_to_right_zero_based": [
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3
+        ]
+      }
+    }
+  },
+  "maximum_multiset_chunks_correct_by_color": {
+    "B": 14,
+    "Y": 3
+  },
+  "candidate_scalars": 9216,
+  "password_materials": 160,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 18432,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 18432,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 160,
+        "decryptions": 640,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 160,
+        "decryptions": 640,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 160,
+        "decryptions": 640,
+        "valid_padding": 3,
+        "padding_1": 3
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

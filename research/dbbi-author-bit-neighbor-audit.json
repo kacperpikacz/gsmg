@@ -1,0 +1,63 @@
+{
+  "sources": [
+    "research/sowut_messages.json",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-adjacent-byte-predicate-audit.json"
+  ],
+  "author_bytes": 161,
+  "exact_source_rule": "B iff the current ASCII byte low bit is 1 or the next ASCII byte has bit 4 set. No tuning to the author message.",
+  "contiguous_24_character_windows": {
+    "tested": 276,
+    "first_20_match_count_84": 0,
+    "best_83": 19,
+    "best_84": 20,
+    "exact_matches": []
+  },
+  "seven_row_column_summaries": {
+    "tested": 40,
+    "best_83": 17,
+    "best_84": 18,
+    "exact_matches": []
+  },
+  "stable_literal_interleavings": {
+    "total_merges_across_component_directions": 980628,
+    "possible_final_bits_tested": [
+      0,
+      1
+    ],
+    "best_mismatch_count": {
+      "83": 3,
+      "84": 2
+    },
+    "best_counts_including_duplicate_spellings": {
+      "83": 936,
+      "84": 936
+    },
+    "exact_matches": [],
+    "exact_matches_including_duplicate_spellings": {}
+  },
+  "candidate_materials": 0,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "matches": [],
+  "AES": {},
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The independently read 161-byte author message matches its archived SHA-256.",
+    "The fixed bit rule correctly evaluates the two examples nt and nd without using the target mask."
+  ]
+}

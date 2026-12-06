@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "research/dbbi-omission-prediction-audit.json",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Compare three concrete error-detection interpretations for the 23 payload colors and extra marker: binary Golay with its reciprocal polynomial, shortened positional Hamming with overall parity, and a signed-prime sum. The latter uses the independently measured number of black/blue bits as the target.",
+  "Golay": {
+    "checks": [
+      {
+        "generator_hex": "0xae3",
+        "data_direction": "forward",
+        "original_nearest_code_distance": 3,
+        "nearest_codeword_count": 1,
+        "DBBI_plus_the_last_yellow_is_valid": false,
+        "23_bit_DBBI_remainder": "0x4ef",
+        "decoder_corrections_at_nearest": [
+          [
+            1,
+            7,
+            23
+          ]
+        ]
+      },
+      {
+        "generator_hex": "0xae3",
+        "data_direction": "reverse-data",
+        "original_nearest_code_distance": 3,
+        "nearest_codeword_count": 1,
+        "DBBI_plus_the_last_yellow_is_valid": false,
+        "23_bit_DBBI_remainder": "0x35d",
+        "decoder_corrections_at_nearest": [
+          [
+            2,
+            14,
+            23
+          ]
+        ]
+      },
+      {
+        "generator_hex": "0xc75",
+        "data_direction": "forward",
+        "original_nearest_code_distance": 3,
+        "nearest_codeword_count": 1,
+        "DBBI_plus_the_last_yellow_is_valid": false,
+        "23_bit_DBBI_remainder": "0x377",
+        "decoder_corrections_at_nearest": [
+          [
+            1,
+            10,
+            22
+          ]
+        ]
+      },
+      {
+        "generator_hex": "0xc75",
+        "data_direction": "reverse-data",
+        "original_nearest_code_distance": 3,
+        "nearest_codeword_count": 1,
+        "DBBI_plus_the_last_yellow_is_valid": false,
+        "23_bit_DBBI_remainder": "0x1cf",
+        "decoder_corrections_at_nearest": [
+          [
+            1,
+            17,
+            23
+          ]
+        ]
+      }
+    ],
+    "full_parity_placement_scan_with_one_or_zero_errors": [],
+    "control": "Enumerated both sets of 4,096 words and confirmed minimum weight seven in each 23-bit code and eight after adding even parity."
+  },
+  "Hamming": {
+    "checks": [
+      {
+        "direction": "forward",
+        "original_first_23_syndrome": 11,
+        "DBBI_syndrome": 30,
+        "original_is_even_parity": false,
+        "DBBI_plus_last_marker_is_even_parity": true
+      },
+      {
+        "direction": "reverse-data",
+        "original_first_23_syndrome": 25,
+        "DBBI_syndrome": 26,
+        "original_is_even_parity": false,
+        "DBBI_plus_last_marker_is_even_parity": true
+      }
+    ],
+    "scope": "Five XOR syndrome bits, using each original 1-based position as its parity-check column. Add the final marker as overall parity."
+  },
+  "signed_error_locator": {
+    "formula": {
+      "Y_to_B": "delta = 5 - 2p",
+      "B_to_Y": "delta = 2p - 5"
+    },
+    "target_number_of_ones": 101,
+    "checks": [
+      {
+        "omitted_original_marker": 1,
+        "signed_sum_before_flip": 335,
+        "target_minus_sum": -234,
+        "predicted_Y_to_B_prime": 119.5,
+        "predicted_B_to_Y_prime": -114.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 2,
+        "signed_sum_before_flip": 335,
+        "target_minus_sum": -234,
+        "predicted_Y_to_B_prime": 119.5,
+        "predicted_B_to_Y_prime": -114.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 3,
+        "signed_sum_before_flip": 335,
+        "target_minus_sum": -234,
+        "predicted_Y_to_B_prime": 119.5,
+        "predicted_B_to_Y_prime": -114.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 4,
+        "signed_sum_before_flip": 335,
+        "target_minus_sum": -234,
+        "predicted_Y_to_B_prime": 119.5,
+        "predicted_B_to_Y_prime": -114.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 5,
+        "signed_sum_before_flip": 326,
+        "target_minus_sum": -225,
+        "predicted_Y_to_B_prime": 115.0,
+        "predicted_B_to_Y_prime": -110.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 6,
+        "signed_sum_before_flip": 343,
+        "target_minus_sum": -242,
+        "predicted_Y_to_B_prime": 123.5,
+        "predicted_B_to_Y_prime": -118.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 7,
+        "signed_sum_before_flip": 343,
+        "target_minus_sum": -242,
+        "predicted_Y_to_B_prime": 123.5,
+        "predicted_B_to_Y_prime": -118.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 8,
+        "signed_sum_before_flip": 343,
+        "target_minus_sum": -242,
+        "predicted_Y_to_B_prime": 123.5,
+        "predicted_B_to_Y_prime": -118.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 9,
+        "signed_sum_before_flip": 310,
+        "target_minus_sum": -209,
+        "predicted_Y_to_B_prime": 107.0,
+        "predicted_B_to_Y_prime": -102.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 10,
+        "signed_sum_before_flip": 310,
+        "target_minus_sum": -209,
+        "predicted_Y_to_B_prime": 107.0,
+        "predicted_B_to_Y_prime": -102.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 11,
+        "signed_sum_before_flip": 363,
+        "target_minus_sum": -262,
+        "predicted_Y_to_B_prime": 133.5,
+        "predicted_B_to_Y_prime": -128.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 12,
+        "signed_sum_before_flip": 363,
+        "target_minus_sum": -262,
+        "predicted_Y_to_B_prime": 133.5,
+        "predicted_B_to_Y_prime": -128.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 13,
+        "signed_sum_before_flip": 363,
+        "target_minus_sum": -262,
+        "predicted_Y_to_B_prime": 133.5,
+        "predicted_B_to_Y_prime": -128.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 14,
+        "signed_sum_before_flip": 363,
+        "target_minus_sum": -262,
+        "predicted_Y_to_B_prime": 133.5,
+        "predicted_B_to_Y_prime": -128.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 15,
+        "signed_sum_before_flip": 282,
+        "target_minus_sum": -181,
+        "predicted_Y_to_B_prime": 93.0,
+        "predicted_B_to_Y_prime": -88.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 16,
+        "signed_sum_before_flip": 371,
+        "target_minus_sum": -270,
+        "predicted_Y_to_B_prime": 137.5,
+        "predicted_B_to_Y_prime": -132.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 17,
+        "signed_sum_before_flip": 371,
+        "target_minus_sum": -270,
+        "predicted_Y_to_B_prime": 137.5,
+        "predicted_B_to_Y_prime": -132.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 18,
+        "signed_sum_before_flip": 258,
+        "target_minus_sum": -157,
+        "predicted_Y_to_B_prime": 81.0,
+        "predicted_B_to_Y_prime": -76.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 19,
+        "signed_sum_before_flip": 258,
+        "target_minus_sum": -157,
+        "predicted_Y_to_B_prime": 81.0,
+        "predicted_B_to_Y_prime": -76.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 20,
+        "signed_sum_before_flip": 387,
+        "target_minus_sum": -286,
+        "predicted_Y_to_B_prime": 145.5,
+        "predicted_B_to_Y_prime": -140.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 21,
+        "signed_sum_before_flip": 250,
+        "target_minus_sum": -149,
+        "predicted_Y_to_B_prime": 77.0,
+        "predicted_B_to_Y_prime": -72.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 22,
+        "signed_sum_before_flip": 250,
+        "target_minus_sum": -149,
+        "predicted_Y_to_B_prime": 77.0,
+        "predicted_B_to_Y_prime": -72.0,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 23,
+        "signed_sum_before_flip": 403,
+        "target_minus_sum": -302,
+        "predicted_Y_to_B_prime": 153.5,
+        "predicted_B_to_Y_prime": -148.5,
+        "legal_flips": []
+      },
+      {
+        "omitted_original_marker": 24,
+        "signed_sum_before_flip": 242,
+        "target_minus_sum": -141,
+        "predicted_Y_to_B_prime": 73.0,
+        "predicted_B_to_Y_prime": -68.0,
+        "legal_flips": [
+          {
+            "prime_slot": 73,
+            "flipped_original_marker": 21,
+            "old_color": "Y"
+          }
+        ]
+      }
+    ],
+    "unique_valid_location": {
+      "omitted_original_marker": 24,
+      "signed_sum_before_flip": 242,
+      "target_minus_sum": -141,
+      "predicted_Y_to_B_prime": 73.0,
+      "predicted_B_to_Y_prime": -68.0,
+      "legal_flips": [
+        {
+          "prime_slot": 73,
+          "flipped_original_marker": 21,
+          "old_color": "Y"
+        }
+      ]
+    },
+    "caution": "These formulas describe the earlier selected signed-sum rule; they do not prove that the author used it as an error-correcting code."
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests verification and error-location codes; it derives no private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests verification and error-location codes; it derives no private scalar."
+    }
+  }
+}

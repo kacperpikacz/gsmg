@@ -1,0 +1,259 @@
+{
+  "scope": "Test whether the 24th BIP39 checksum ending matches any word printed in the decoded poster URL. Freeze the natural path segmentation the/seed/is/planted before comparing; separately allow every dictionary substring in the path or full URL. Compare four physical choices of the last three entropy bits and repeat on all stable merges of the 16 and 7 independently selected Architect groups. This audits the semantic match only. The existing exhaustive direct-scalar search includes all these candidates and both targets, with no matches.",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/assets/bip39-english.txt",
+    "research/dbbi-nearwhite-seed-audit.json",
+    "research/dbbi-raw-stable-merge-audit.json"
+  ],
+  "original_tail_choices": {
+    "marked_byte_low_three": [
+      {
+        "bits": "110",
+        "word": "seed",
+        "in_path_exact": true,
+        "in_path_substring": true
+      }
+    ],
+    "marked_byte_any_three_adjacent": [
+      {
+        "bits": "011",
+        "word": "lava",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "101",
+        "word": "polar",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "110",
+        "word": "seed",
+        "in_path_exact": true,
+        "in_path_substring": true
+      },
+      {
+        "bits": "111",
+        "word": "upon",
+        "in_path_exact": false,
+        "in_path_substring": false
+      }
+    ],
+    "any_letter_low_three": [
+      {
+        "bits": "000",
+        "word": "aspect",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "001",
+        "word": "cherry",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "011",
+        "word": "lava",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "100",
+        "word": "meadow",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "101",
+        "word": "polar",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "110",
+        "word": "seed",
+        "in_path_exact": true,
+        "in_path_substring": true
+      },
+      {
+        "bits": "111",
+        "word": "upon",
+        "in_path_exact": false,
+        "in_path_substring": false
+      }
+    ],
+    "any_URL_byte_any_three_adjacent": [
+      {
+        "bits": "000",
+        "word": "aspect",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "001",
+        "word": "cherry",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "010",
+        "word": "fence",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "011",
+        "word": "lava",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "100",
+        "word": "meadow",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "101",
+        "word": "polar",
+        "in_path_exact": false,
+        "in_path_substring": false
+      },
+      {
+        "bits": "110",
+        "word": "seed",
+        "in_path_exact": true,
+        "in_path_substring": true
+      },
+      {
+        "bits": "111",
+        "word": "upon",
+        "in_path_exact": false,
+        "in_path_substring": false
+      }
+    ]
+  },
+  "target_words": {
+    "exact_path_words": [
+      "seed"
+    ],
+    "any_path_substrings": [
+      "seed"
+    ],
+    "any_URL_substrings": [
+      "seed"
+    ]
+  },
+  "word_ending_could_be_seed_with_any_contiguous_three_bit_window": {
+    "1": [
+      4
+    ],
+    "2": [
+      3
+    ],
+    "3": [
+      1,
+      4
+    ],
+    "4": [
+      4
+    ],
+    "5": [
+      0
+    ],
+    "6": [
+      4
+    ],
+    "7": [
+      4
+    ],
+    "9": [
+      3
+    ],
+    "10": [
+      4
+    ],
+    "11": [
+      4
+    ],
+    "12": [
+      3
+    ],
+    "13": [
+      4
+    ],
+    "14": [
+      4
+    ],
+    "15": [
+      4
+    ],
+    "16": [
+      4
+    ],
+    "17": [
+      3
+    ],
+    "18": [
+      3
+    ],
+    "19": [
+      1,
+      4
+    ],
+    "20": [
+      4
+    ],
+    "21": [
+      0,
+      4
+    ],
+    "22": [
+      3
+    ],
+    "23": [
+      4
+    ],
+    "24": [
+      4
+    ]
+  },
+  "stable_interleavings": 245157,
+  "stable_merge_matches": {
+    "marked_byte_low_three": {
+      "exact_path_words": 995,
+      "any_path_substrings": 995,
+      "any_URL_substrings": 995
+    },
+    "marked_byte_any_three_adjacent": {
+      "exact_path_words": 995,
+      "any_path_substrings": 995,
+      "any_URL_substrings": 995
+    },
+    "any_letter_low_three": {
+      "exact_path_words": 995,
+      "any_path_substrings": 995,
+      "any_URL_substrings": 995
+    },
+    "any_URL_byte_any_three_adjacent": {
+      "exact_path_words": 995,
+      "any_path_substrings": 995,
+      "any_URL_substrings": 995
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares checksum words. Both addresses were checked in the predecessor direct-scalar and mnemonic audits."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares checksum words. Both addresses were checked in the predecessor direct-scalar and mnemonic audits."
+    }
+  }
+}

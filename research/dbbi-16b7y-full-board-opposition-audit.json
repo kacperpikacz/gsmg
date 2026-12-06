@@ -1,0 +1,602 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "output/architect-16x16-dbbi-overlay.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Color every pair of cells related by half-turn, either axial reflection, or either diagonal reflection in the full 16\u00d716 DBBI board. For the inner 14\u00d714, count native bit opposition and record unavoidable same-color pairs even if the blue, yellow, gray, and four padding cells are individually changeable. For the outer ring, use the actual first 60 ordinary letters in the direction described by the page. Evaluate both prime palettes and every binary letter mapping, in each of 60 offsets and either direction. Report the exact maximum number of opposite pairs, rather than only testing equal color totals.",
+  "ordinary_perimeter_letters": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA",
+  "untested_final_ordinary_symbol": "E",
+  "paired_core": {
+    "half_turn": {
+      "pairs": 98,
+      "fixed_cells_impossible_to_complement": 0,
+      "exact_native_opposite": 49,
+      "unpainted_nonpadding_pairs": 71,
+      "unavoidable_unpainted_nonpadding_same_color_pairs": 30,
+      "sample_unavoidable_pairs_r_c": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            14,
+            10
+          ]
+        ],
+        [
+          [
+            1,
+            8
+          ],
+          [
+            14,
+            7
+          ]
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          [
+            14,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            13,
+            13
+          ]
+        ],
+        [
+          [
+            2,
+            6
+          ],
+          [
+            13,
+            9
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            13,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            9
+          ],
+          [
+            13,
+            6
+          ]
+        ],
+        [
+          [
+            2,
+            12
+          ],
+          [
+            13,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            12,
+            11
+          ]
+        ]
+      ],
+      "best_palette_preserving_black_white_score": 60
+    },
+    "left_right_reflection": {
+      "pairs": 98,
+      "fixed_cells_impossible_to_complement": 0,
+      "exact_native_opposite": 41,
+      "unpainted_nonpadding_pairs": 71,
+      "unavoidable_unpainted_nonpadding_same_color_pairs": 42,
+      "sample_unavoidable_pairs_r_c": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            13
+          ]
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            12
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        [
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            14
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            13
+          ]
+        ],
+        [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            10
+          ]
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      ],
+      "best_palette_preserving_black_white_score": 45
+    },
+    "top_bottom_reflection": {
+      "pairs": 98,
+      "fixed_cells_impossible_to_complement": 0,
+      "exact_native_opposite": 55,
+      "unpainted_nonpadding_pairs": 71,
+      "unavoidable_unpainted_nonpadding_same_color_pairs": 28,
+      "sample_unavoidable_pairs_r_c": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            7
+          ],
+          [
+            14,
+            7
+          ]
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          [
+            14,
+            9
+          ]
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          [
+            14,
+            10
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            13,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            8
+          ],
+          [
+            13,
+            8
+          ]
+        ],
+        [
+          [
+            2,
+            13
+          ],
+          [
+            13,
+            13
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            12,
+            2
+          ]
+        ]
+      ],
+      "best_palette_preserving_black_white_score": 57
+    },
+    "main_diagonal_reflection": {
+      "pairs": 91,
+      "fixed_cells_impossible_to_complement": 14,
+      "exact_native_opposite": 42,
+      "unpainted_nonpadding_pairs": 65,
+      "unavoidable_unpainted_nonpadding_same_color_pairs": 35,
+      "sample_unavoidable_pairs_r_c": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            11
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            12
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            13
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            6
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            8
+          ],
+          [
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            14
+          ],
+          [
+            14,
+            2
+          ]
+        ]
+      ],
+      "best_palette_preserving_black_white_score": 47
+    },
+    "anti_diagonal_reflection": {
+      "pairs": 91,
+      "fixed_cells_impossible_to_complement": 14,
+      "exact_native_opposite": 45,
+      "unpainted_nonpadding_pairs": 74,
+      "unavoidable_unpainted_nonpadding_same_color_pairs": 40,
+      "sample_unavoidable_pairs_r_c": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            11,
+            14
+          ]
+        ],
+        [
+          [
+            1,
+            7
+          ],
+          [
+            8,
+            14
+          ]
+        ],
+        [
+          [
+            1,
+            8
+          ],
+          [
+            7,
+            14
+          ]
+        ],
+        [
+          [
+            1,
+            9
+          ],
+          [
+            6,
+            14
+          ]
+        ],
+        [
+          [
+            1,
+            10
+          ],
+          [
+            5,
+            14
+          ]
+        ],
+        [
+          [
+            1,
+            11
+          ],
+          [
+            4,
+            14
+          ]
+        ],
+        [
+          [
+            1,
+            12
+          ],
+          [
+            3,
+            14
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            14,
+            13
+          ]
+        ]
+      ],
+      "best_palette_preserving_black_white_score": 46
+    }
+  },
+  "paired_border": {
+    "half_turn": {
+      "A0_prime": {
+        "native": 14,
+        "best_rotation_or_reverse": 14
+      },
+      "A1_prime": {
+        "native": 10,
+        "best_rotation_or_reverse": 10
+      },
+      "pairs": 30,
+      "fixed_cells_impossible_to_complement": 0,
+      "best_any_palette_native_start": 18,
+      "best_any_palette_all_starts": 18,
+      "native_bijective_exchange_between_prime_palettes": 36
+    },
+    "left_right_reflection": {
+      "A0_prime": {
+        "native": 18,
+        "best_rotation_or_reverse": 22
+      },
+      "A1_prime": {
+        "native": 16,
+        "best_rotation_or_reverse": 22
+      },
+      "pairs": 30,
+      "fixed_cells_impossible_to_complement": 0,
+      "best_any_palette_native_start": 21,
+      "best_any_palette_all_starts": 24,
+      "native_bijective_exchange_between_prime_palettes": 24
+    },
+    "top_bottom_reflection": {
+      "A0_prime": {
+        "native": 14,
+        "best_rotation_or_reverse": 22
+      },
+      "A1_prime": {
+        "native": 14,
+        "best_rotation_or_reverse": 22
+      },
+      "pairs": 30,
+      "fixed_cells_impossible_to_complement": 0,
+      "best_any_palette_native_start": 23,
+      "best_any_palette_all_starts": 24,
+      "native_bijective_exchange_between_prime_palettes": 34
+    },
+    "main_diagonal_reflection": {
+      "A0_prime": {
+        "native": 12,
+        "best_rotation_or_reverse": 22
+      },
+      "A1_prime": {
+        "native": 8,
+        "best_rotation_or_reverse": 22
+      },
+      "pairs": 29,
+      "fixed_cells_impossible_to_complement": 2,
+      "best_any_palette_native_start": 20,
+      "best_any_palette_all_starts": 23,
+      "native_bijective_exchange_between_prime_palettes": 38
+    },
+    "anti_diagonal_reflection": {
+      "A0_prime": {
+        "native": 12,
+        "best_rotation_or_reverse": 22
+      },
+      "A1_prime": {
+        "native": 10,
+        "best_rotation_or_reverse": 22
+      },
+      "pairs": 29,
+      "fixed_cells_impossible_to_complement": 2,
+      "best_any_palette_native_start": 20,
+      "best_any_palette_all_starts": 23,
+      "native_bijective_exchange_between_prime_palettes": 38
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests exact color opposition and generates no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests exact color opposition and generates no private-key candidates."
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-exact-grid-matches.json"
+  ],
+  "target_sums": [
+    42,
+    59
+  ],
+  "null_model_for_exact_character_counts": "60 common ordinary letters independent uniform over A-I, terminal ordinary E fixed. This is a declared reference distribution, not an author model.",
+  "counts": {
+    "two_prime_conventions_both_split_30_30_and_A1_sum_336": 9103157611644775402707896659176831619417165471477280,
+    "same_plus_last_column_six_shared_slots_sum_37": 556507042658909833556494415669551429823075991938544,
+    "full_60_slot_strings": 1797010299914431210413179829509605039731475627537851106401,
+    "joint_unconditional": {
+      "numerator": 6870457316776664611808573032957425059544148048624,
+      "denominator": 22185312344622607535965183080365494317672538611578408721,
+      "approximate": 3.096849487648508e-07
+    },
+    "last_column_conditional_on_both_balances_and_A1_sum": {
+      "numerator": 58024881602134115778689940666931969611,
+      "denominator": 949151766521309597008157568269873522570,
+      "approximate": 0.06113340737361562
+    },
+    "last_column_given_exact_histogram_and_fixed_final_E": {
+      "numerator": 1619927,
+      "denominator": 25031930,
+      "approximate": 0.06471442673417512
+    },
+    "last_column_given_exact_histogram_without_fixed_E": {
+      "numerator": 2843165,
+      "denominator": 43627078,
+      "approximate": 0.06516973243085407
+    }
+  },
+  "search_scope": {
+    "shuffles": 25000,
+    "distinct_row_column_bands": 39,
+    "observed_matching_bands": [
+      {
+        "bands": [
+          "7x12/cols/12"
+        ],
+        "sum": 42
+      }
+    ],
+    "possible_matching_bands_any_shuffled": 13546,
+    "shuffles_at_least_as_many_matching_bands": 13546,
+    "null_per_band": [
+      {
+        "bands": [
+          "7x12/rows/1"
+        ],
+        "hits": 487
+      },
+      {
+        "bands": [
+          "7x12/rows/2"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/rows/3"
+        ],
+        "hits": 1479
+      },
+      {
+        "bands": [
+          "7x12/rows/4"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/rows/5"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/rows/6"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/rows/7"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/cols/1"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/cols/2"
+        ],
+        "hits": 240
+      },
+      {
+        "bands": [
+          "7x12/cols/3"
+        ],
+        "hits": 141
+      },
+      {
+        "bands": [
+          "7x12/cols/4"
+        ],
+        "hits": 1635
+      },
+      {
+        "bands": [
+          "7x12/cols/5"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/cols/6"
+        ],
+        "hits": 1586
+      },
+      {
+        "bands": [
+          "7x12/cols/7"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/cols/8"
+        ],
+        "hits": 1587
+      },
+      {
+        "bands": [
+          "7x12/cols/9"
+        ],
+        "hits": 1574
+      },
+      {
+        "bands": [
+          "7x12/cols/10"
+        ],
+        "hits": 1604
+      },
+      {
+        "bands": [
+          "7x12/cols/11"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "7x12/cols/12"
+        ],
+        "hits": 1665
+      },
+      {
+        "bands": [
+          "6x14/rows/1"
+        ],
+        "hits": 19
+      },
+      {
+        "bands": [
+          "6x14/rows/2"
+        ],
+        "hits": 1361
+      },
+      {
+        "bands": [
+          "6x14/rows/3"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/rows/4"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/rows/5"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/rows/6"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/1"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/2"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/3"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/4"
+        ],
+        "hits": 542
+      },
+      {
+        "bands": [
+          "6x14/cols/5"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/6"
+        ],
+        "hits": 484
+      },
+      {
+        "bands": [
+          "6x14/cols/7"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/8"
+        ],
+        "hits": 487
+      },
+      {
+        "bands": [
+          "6x14/cols/9"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/10"
+        ],
+        "hits": 525
+      },
+      {
+        "bands": [
+          "6x14/cols/11"
+        ],
+        "hits": 2594
+      },
+      {
+        "bands": [
+          "6x14/cols/12"
+        ],
+        "hits": 493
+      },
+      {
+        "bands": [
+          "6x14/cols/13"
+        ],
+        "hits": 0
+      },
+      {
+        "bands": [
+          "6x14/cols/14"
+        ],
+        "hits": 349
+      }
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The test only counts conventional placements. It generates no private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The test only counts conventional placements. It generates no private keys."
+    }
+  },
+  "controls": [
+    "Exact combinatorial count agrees with brute-force enumeration on all 9^4 four-letter strings.",
+    "The six sampled ordinary slots are all in the last column of the real 7 x 12 readout."
+  ],
+  "interpretation_limit": "The checksum family and target were selected after inspection. These counts quantify sensitivity to assumptions, not the discovery probability or evidence that a specific author operation generated the text."
+}

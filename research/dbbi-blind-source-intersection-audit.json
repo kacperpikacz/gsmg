@@ -1,0 +1,286 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-faed-ternary-transfer-audit.json",
+    "research/dbbi-raster-route-audit.json"
+  ],
+  "scope": "Generate source output masks independently of DBBI. Poster uses the single near-white-selected OR rule across all raster paths. FAED uses six-glyph records, prime positions and all shared ternary predicates in the existing fixed 432-layout search. Join the two sets by the equality of all 22 nonterminal colors and disagreement at the terminal color. Compare the resulting pairs to the original DBBI only afterward.",
+  "result": {
+    "all_flagged_OR": {
+      "all_numeric_layouts": {
+        "distinct_poster_masks": 27204,
+        "distinct_FAED_masks": 5745,
+        "marks": {
+          "identical": 1123,
+          "last_bit_only": 744,
+          "last_bit_only_left_blue": 236,
+          "also_expected_counts": 2
+        },
+        "original_DBBI_pair": [
+          {
+            "colorMask": {
+              "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+              "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+            },
+            "posters": [
+              {
+                "kind": "spiral",
+                "symmetry": 0,
+                "traverse_reverse": false,
+                "offset": 0,
+                "reflect": false,
+                "invert": 0,
+                "painted_byte_ends": 24,
+                "raw_hex": "67736d672e696f2f746865736565646973706c616e746564"
+              }
+            ],
+            "FAED": [
+              {
+                "layout": "native",
+                "origin": 0,
+                "reverse": true,
+                "left_lane": 0,
+                "right_lane": 1,
+                "alphabet": 146
+              }
+            ]
+          }
+        ],
+        "last_only_pairs_with_full_painted_and_original_polarity": []
+      },
+      "native_glyph_flags": {
+        "distinct_poster_masks": 27204,
+        "distinct_FAED_masks": 144,
+        "marks": {
+          "identical": 1,
+          "last_bit_only": 1,
+          "last_bit_only_left_blue": 1,
+          "also_expected_counts": 1
+        },
+        "original_DBBI_pair": [
+          {
+            "colorMask": {
+              "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+              "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+            },
+            "posters": [
+              {
+                "kind": "spiral",
+                "symmetry": 0,
+                "traverse_reverse": false,
+                "offset": 0,
+                "reflect": false,
+                "invert": 0,
+                "painted_byte_ends": 24,
+                "raw_hex": "67736d672e696f2f746865736565646973706c616e746564"
+              }
+            ],
+            "FAED": [
+              {
+                "layout": "native",
+                "origin": 0,
+                "reverse": true,
+                "left_lane": 0,
+                "right_lane": 1,
+                "alphabet": 146
+              }
+            ]
+          }
+        ],
+        "last_only_pairs_with_full_painted_and_original_polarity": []
+      }
+    },
+    "painted_ends": {
+      "all_numeric_layouts": {
+        "distinct_poster_masks": 16,
+        "distinct_FAED_masks": 5745,
+        "marks": {
+          "identical": 1,
+          "last_bit_only": 3,
+          "last_bit_only_left_blue": 2,
+          "also_expected_counts": 1
+        },
+        "original_DBBI_pair": [
+          {
+            "colorMask": {
+              "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+              "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+            },
+            "posters": [
+              {
+                "kind": "spiral",
+                "symmetry": 0,
+                "traverse_reverse": false,
+                "offset": 0,
+                "reflect": false,
+                "invert": 0,
+                "painted_byte_ends": 24,
+                "raw_hex": "67736d672e696f2f746865736565646973706c616e746564"
+              }
+            ],
+            "FAED": [
+              {
+                "layout": "native",
+                "origin": 0,
+                "reverse": true,
+                "left_lane": 0,
+                "right_lane": 1,
+                "alphabet": 146
+              }
+            ]
+          }
+        ],
+        "last_only_pairs_with_full_painted_and_original_polarity": []
+      },
+      "native_glyph_flags": {
+        "distinct_poster_masks": 16,
+        "distinct_FAED_masks": 144,
+        "marks": {
+          "identical": 0,
+          "last_bit_only": 1,
+          "last_bit_only_left_blue": 1,
+          "also_expected_counts": 1
+        },
+        "original_DBBI_pair": [
+          {
+            "colorMask": {
+              "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+              "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+            },
+            "posters": [
+              {
+                "kind": "spiral",
+                "symmetry": 0,
+                "traverse_reverse": false,
+                "offset": 0,
+                "reflect": false,
+                "invert": 0,
+                "painted_byte_ends": 24,
+                "raw_hex": "67736d672e696f2f746865736565646973706c616e746564"
+              }
+            ],
+            "FAED": [
+              {
+                "layout": "native",
+                "origin": 0,
+                "reverse": true,
+                "left_lane": 0,
+                "right_lane": 1,
+                "alphabet": 146
+              }
+            ]
+          }
+        ],
+        "last_only_pairs_with_full_painted_and_original_polarity": []
+      }
+    },
+    "painted_ends_and_original_polarity": {
+      "all_numeric_layouts": {
+        "distinct_poster_masks": 8,
+        "distinct_FAED_masks": 5745,
+        "marks": {
+          "identical": 0,
+          "last_bit_only": 1,
+          "last_bit_only_left_blue": 1,
+          "also_expected_counts": 1
+        },
+        "original_DBBI_pair": [
+          {
+            "colorMask": {
+              "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+              "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+            },
+            "posters": [
+              {
+                "kind": "spiral",
+                "symmetry": 0,
+                "traverse_reverse": false,
+                "offset": 0,
+                "reflect": false,
+                "invert": 0,
+                "painted_byte_ends": 24,
+                "raw_hex": "67736d672e696f2f746865736565646973706c616e746564"
+              }
+            ],
+            "FAED": [
+              {
+                "layout": "native",
+                "origin": 0,
+                "reverse": true,
+                "left_lane": 0,
+                "right_lane": 1,
+                "alphabet": 146
+              }
+            ]
+          }
+        ],
+        "last_only_pairs_with_full_painted_and_original_polarity": [
+          {
+            "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+          }
+        ]
+      },
+      "native_glyph_flags": {
+        "distinct_poster_masks": 8,
+        "distinct_FAED_masks": 144,
+        "marks": {
+          "identical": 0,
+          "last_bit_only": 1,
+          "last_bit_only_left_blue": 1,
+          "also_expected_counts": 1
+        },
+        "original_DBBI_pair": [
+          {
+            "colorMask": {
+              "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+              "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+            },
+            "posters": [
+              {
+                "kind": "spiral",
+                "symmetry": 0,
+                "traverse_reverse": false,
+                "offset": 0,
+                "reflect": false,
+                "invert": 0,
+                "painted_byte_ends": 24,
+                "raw_hex": "67736d672e696f2f746865736565646973706c616e746564"
+              }
+            ],
+            "FAED": [
+              {
+                "layout": "native",
+                "origin": 0,
+                "reverse": true,
+                "left_lane": 0,
+                "right_lane": 1,
+                "alphabet": 146
+              }
+            ]
+          }
+        ],
+        "last_only_pairs_with_full_painted_and_original_polarity": [
+          {
+            "poster": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "faed": "BBBBYBBBYYBBBBYBBYYBBYY"
+          }
+        ]
+      }
+    }
+  },
+  "tested_poster_routes": 36864,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This test joins source-derived color schedules and does not derive private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This test joins source-derived color schedules and does not derive private scalars."
+    }
+  }
+}

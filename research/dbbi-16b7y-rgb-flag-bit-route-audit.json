@@ -1,0 +1,278 @@
+{
+  "scope": "Take the 24-bit RGB value of the original near-white cell. Its count of set bits is treated as a one-based URL-byte ordinal and its Hamming distance from 24-bit white as a zero-based offset from the most significant side of a byte. Use both parameters to predict the physical location on a given 14x14 raster traversal. In a blind route control withhold the URL, DBBI mask, and actual position used in each route while enumerating routes and both within-byte directions. Only then compare the predicted coordinate, URL, and canonical DBBI. These two RGB numbers sum to 24 and are one fitted observation, not two independent clues. Plausible grayscale controls and the number of unrestricted same-weight RGB values are recorded.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "measured_RGB": [
+    254,
+    254,
+    254
+  ],
+  "set_RGB_bits": 21,
+  "distance_to_white_bits": 3,
+  "predicted_one_based_spiral_bit": 164,
+  "predicted_coordinate_one_based": [
+    8,
+    5
+  ],
+  "displayed_D_value_one_based": 4,
+  "physical_routes_tested": 9408,
+  "filter_counts": {
+    "paint_framed": 8,
+    "flag_index_match": 1
+  },
+  "recovered_routes_and_outputs": [
+    {
+      "family": "spiral",
+      "flags": [
+        false,
+        false,
+        false
+      ],
+      "reversed": false,
+      "phase": 0,
+      "reverse_within_bytes": false,
+      "byte_stream_hex": "67736d672e696f2f746865736565646973706c616e746564",
+      "known_URL": true,
+      "known_DBBI": true
+    }
+  ],
+  "number_of_RGB_values_with_same_weight": 2024,
+  "grayscale_controls": [
+    {
+      "shade": "#3f3f3f",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#5f5f5f",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#6f6f6f",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#777777",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#7b7b7b",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#7d7d7d",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#7e7e7e",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#7f7f7f",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#9f9f9f",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#afafaf",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#b7b7b7",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#bbbbbb",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#bdbdbd",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#bebebe",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#bfbfbf",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#cfcfcf",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#d7d7d7",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#dbdbdb",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#dddddd",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#dedede",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#dfdfdf",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#e7e7e7",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#ebebeb",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#ededed",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#eeeeee",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#efefef",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#f3f3f3",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#f5f5f5",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#f6f6f6",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#f7f7f7",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#f9f9f9",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#fafafa",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#fbfbfb",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#fcfcfc",
+      "predicted_one_based_spiral_bit": 143,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#fdfdfd",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": false
+    },
+    {
+      "shade": "#fefefe",
+      "predicted_one_based_spiral_bit": 164,
+      "predicts_observed_flag": true,
+      "shade_one_step_below_white_per_channel": true
+    },
+    {
+      "shade": "#ffffff",
+      "predicted_one_based_spiral_bit": 185,
+      "predicts_observed_flag": false,
+      "shade_one_step_below_white_per_channel": false
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage route selection and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage route selection and derives no private key candidates."
+    }
+  }
+}

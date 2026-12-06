@@ -1,0 +1,132 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-terminal-e-infers-last-marker-audit.json"
+  ],
+  "scope": "Read the first ordinary D as either the fourth bit from the left (A1 ordinal) or the zero-based bit index 3 (A0). Read the last ordinary E either as the fifth cell counted back or as a count of four padding cells (A0). In the separate painted-marker rule, use D=4 as the ring number counting the external ring as zero. Hide the distinct gray shade and test all raster routes with the last painted marker at the position specified by E. Report the other possible ring and terminal-value pairs under the same geometry model and choose the matching orientation only after decoding the independent inputs. This tests a retrospective rule, not evidence that the author explicitly told solvers to read D and E this way.",
+  "first_and_final_DBBI_glyphs": [
+    "D",
+    "E"
+  ],
+  "zero_based_interpretation": {
+    "right_bit_index": 3,
+    "padding_cells": 4,
+    "number_of_full_data_cells": 192
+  },
+  "one_based_interpretation": {
+    "right_bit_ordinal": 4,
+    "last_painted_bit_counted_backwards": 5
+  },
+  "routes_tested": 9408,
+  "routes_matching_E_endpoint": 794,
+  "routes_with_ring_and_byte_agreement": 2,
+  "routes_with_both_and_sixteen_blue": 1,
+  "exact_matching_route_details": [
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 0,
+      "ringMask": 5881071,
+      "byteMask": 5881071,
+      "blue_in_ring_mask": 16,
+      "blue_in_byte_mask": 16,
+      "decodes_to_original_URL": true,
+      "mask_matches_poster": true
+    }
+  ],
+  "nominal_white_anchor_candidates_positioned_by_D_and_ring": [
+    [
+      5,
+      6
+    ],
+    [
+      8,
+      5
+    ]
+  ],
+  "ring_and_terminal_value_pairs_with_sixteen_blue": {
+    "[0,5]": 313,
+    "[2,5]": 389,
+    "[4,5]": 311,
+    "[5,5]": 249,
+    "[0,6]": 308,
+    "[2,6]": 384,
+    "[4,6]": 307,
+    "[5,6]": 246,
+    "[0,7]": 291,
+    "[2,7]": 365,
+    "[4,7]": 293,
+    "[5,7]": 239,
+    "[0,8]": 283,
+    "[2,8]": 356,
+    "[4,8]": 283,
+    "[5,8]": 234,
+    "[0,9]": 106,
+    "[2,9]": 162,
+    "[4,9]": 113,
+    "[5,9]": 75,
+    "[0,1]": 426,
+    "[1,1]": 588,
+    "[3,1]": 523,
+    "[0,2]": 403,
+    "[1,2]": 567,
+    "[3,2]": 483,
+    "[0,3]": 381,
+    "[1,3]": 543,
+    "[3,3]": 429,
+    "[0,4]": 375,
+    "[1,4]": 535,
+    "[3,4]": 429,
+    "[1,5]": 424,
+    "[3,5]": 333,
+    "[1,6]": 412,
+    "[3,6]": 330,
+    "[1,7]": 391,
+    "[3,7]": 311,
+    "[1,8]": 380,
+    "[3,8]": 310,
+    "[2,1]": 553,
+    "[4,1]": 434,
+    "[5,1]": 335,
+    "[2,2]": 532,
+    "[4,2]": 410,
+    "[5,2]": 314,
+    "[2,3]": 499,
+    "[4,3]": 386,
+    "[5,3]": 304,
+    "[2,4]": 496,
+    "[4,4]": 382,
+    "[5,4]": 301,
+    "[1,9]": 147,
+    "[3,9]": 139
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This selects geometric source routes and generates no private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This selects geometric source routes and generates no private keys."
+    }
+  },
+  "independent_comparison_from_source_png": {
+    "mask_regenerated_by_both_D_rules": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "endpoint_regenerated_from_E": 192
+  },
+  "ring_and_terminal_value_pairs_with_exact_DBBI": {
+    "[4,5]": 1,
+    "[4,6]": 1,
+    "[4,7]": 1,
+    "[4,8]": 1,
+    "[4,9]": 1,
+    "[4,1]": 1,
+    "[4,2]": 1,
+    "[4,3]": 1,
+    "[4,4]": 1
+  }
+}

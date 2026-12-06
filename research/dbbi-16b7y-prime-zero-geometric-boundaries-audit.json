@@ -1,0 +1,156 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-extra-b-prime-and-window-audit.json"
+  ],
+  "scope": "Read the 24 prime-numbered zero sites from the intact spiral, without considering any FAED glyphs. Ask whether their 23 gaps are an alternative explanation for DBBI. Compare all two-input tables on bits selected from the enclosing bytes, and the same marked-ring geometric formula using the zero sites. Count exact duplicate enclosing byte pairs requiring contradictory colors. Verify the location of prime-index zero 89 and sensitivity to the four padding zeros. This tests the source geometry, not an arbitrary keyed FAED transform.",
+  "zero_count_ignoring_padding": 91,
+  "zero_count_including_padding": 95,
+  "prime_indices_of_zeros": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89
+  ],
+  "terminal_prime_zero": {
+    "spiral_bit_1_based": 189,
+    "grid_location_1_based": [
+      7,
+      9
+    ],
+    "byte_1_based": 24,
+    "bit_within_byte_1_based": 5,
+    "glyph": "d"
+  },
+  "raw_end_position_last_zero": {
+    "spiral_bit_1_based": 192,
+    "grid_location_1_based": [
+      6,
+      7
+    ],
+    "byte_1_based": 24,
+    "bit_within_byte_1_based": 8,
+    "glyph": "d"
+  },
+  "earlier_nearwhite_tile": {
+    "spiral_bit_1_based": 164,
+    "grid_location_1_based": [
+      8,
+      5
+    ],
+    "byte_1_based": 21,
+    "bit_within_byte_1_based": 4,
+    "glyph": "n"
+  },
+  "enclosing_byte_counts": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 2,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "17": 2,
+    "19": 1,
+    "20": 2,
+    "22": 1,
+    "23": 1,
+    "24": 1
+  },
+  "number_of_URL_bytes_with_no_prime_zero": 4,
+  "repeated_enclosing_byte_pair_conflicts": [
+    {
+      "enclosing_byte_pair": [
+        "e",
+        "d"
+      ],
+      "required_colors": [
+        [
+          15,
+          "Y"
+        ],
+        [
+          23,
+          "B"
+        ]
+      ]
+    }
+  ],
+  "completely_free_enclosing_byte_pair_lookup_upper_bound": 22,
+  "exact_gate_conditional_results": {
+    "forward": {
+      "native_OR_agrees_at": 17,
+      "best_two_bit_table": [
+        19,
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "exact": 0
+    },
+    "reverse": {
+      "native_OR_agrees_at": 17,
+      "best_two_bit_table": [
+        18,
+        [
+          0,
+          6,
+          10
+        ]
+      ],
+      "exact": 0
+    }
+  },
+  "geometry_ring_OR_scores": {
+    "0": 17,
+    "1": 16,
+    "2": 17,
+    "3": 15,
+    "4": 15,
+    "5": 16,
+    "6": 16
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical zero-cell order and generates no private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9JUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical zero-cell order and generates no private keys."
+    }
+  }
+}

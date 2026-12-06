@@ -1,0 +1,87 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-free-padding-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Extend every exact 24-byte poster alternative by eight bytes: seven yellow left or right endpoint bytes plus the terminal E or final URL byte, seven yellow Architect initials or endings with the same terminal choice, or the actual salt of one original envelope. Try extension on either side and test SHA-256 of the poster bytes as the standard alternative. Use these as direct AES-256-CBC keys. Invalid final padding rules out every IV for a tested key and envelope, and valid padding receives specific IV and plaintext checks. Independently compare every constructed 32-byte value as a raw scalar to both actual addresses.",
+  "input_24_byte_count": 17,
+  "different_raw_256_bit_keys": 391,
+  "direct_AES256_by_envelope": {
+    "salphaseion-inner": {
+      "direct_keys_tested": 391,
+      "PKCS7_impossible_for_any_IV": 391
+    },
+    "cosmic-duality": {
+      "direct_keys_tested": 391,
+      "PKCS7_impossible_for_any_IV": 389,
+      "valid_padding_for_any_IV": 2,
+      "valid_padding_candidate_IV_checks": 10
+    },
+    "phase32-final": {
+      "direct_keys_tested": 391,
+      "PKCS7_impossible_for_any_IV": 391
+    }
+  },
+  "valid_padding_candidates_any_IV": [
+    {
+      "gate": "cosmic-duality",
+      "recipe": {
+        "family": "cosmic-duality original salt",
+        "extend_before": false,
+        "original_posted_URL": false
+      },
+      "candidate_sha256": "2c6dee4d0c47d3fa2a9d1b2d81b05c029ab4d6c032cc76a2b9d6a897bfca8c99",
+      "plaintext_length": 1327,
+      "tail_all_ASCII": false,
+      "possible_length_for_bare_32_byte_key_or_64_hex_digits": false
+    },
+    {
+      "gate": "cosmic-duality",
+      "recipe": {
+        "family": "yellow Architect final letters/d",
+        "extend_before": true,
+        "original_posted_URL": false
+      },
+      "candidate_sha256": "2ef94fc6eac0b75022c8ab95722af96680a5b64a3b34d2eb31aba673e1d20c80",
+      "plaintext_length": 1327,
+      "tail_all_ASCII": false,
+      "possible_length_for_bare_32_byte_key_or_64_hex_digits": false
+    }
+  ],
+  "readable_or_matching_outputs": [],
+  "first_order_candidate_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 782,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 782,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "direct_address_matches": [],
+  "decrypted_candidate_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Independent AES-256-CBC confirmation: changing the IV changes only the first block of the fixture and not its padding."
+  ]
+}

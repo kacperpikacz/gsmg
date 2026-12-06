@@ -1,0 +1,101 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/sowut_messages.json",
+    "research/dbbi-16b7y-original-color-poem-layout-audit.json"
+  ],
+  "scope": "Read the four capitalized color words in the original clue 1710. Test their first-letter numbers against the 23 measured prime slots, raw e count, raw b count, and ordinary b count. Under the declared retrospective hypothesis, yellow count is Y minus R, so the 84-slot raw code can be parsed without consulting the prior color sequence. Compare the unique result with the independently reconstructed physical poster. The role assignment was found after examining the evidence. The uniform filler reference is a declared model, not a probability that the interpretation is intentional.",
+  "color_initials_in_source_order": [
+    "W",
+    "R",
+    "Y",
+    "B"
+  ],
+  "initial_numeric_conventions": {
+    "standard initial value with A=1": {
+      "values": {
+        "W": 23,
+        "R": 18,
+        "Y": 25,
+        "B": 2
+      },
+      "roles_matched": 4
+    },
+    "standard initial value with A=0": {
+      "values": {
+        "W": 22,
+        "R": 17,
+        "Y": 24,
+        "B": 1
+      },
+      "roles_matched": 0
+    },
+    "reverse alphabet with Z=1": {
+      "values": {
+        "W": 4,
+        "R": 9,
+        "Y": 2,
+        "B": 25
+      },
+      "roles_matched": 0
+    },
+    "reverse alphabet with Z=0": {
+      "values": {
+        "W": 3,
+        "R": 8,
+        "Y": 1,
+        "B": 24
+      },
+      "roles_matched": 0
+    }
+  },
+  "hypothesized_roles": {
+    "W": "every prime position",
+    "R": "every raw e glyph",
+    "Y": "every raw b glyph",
+    "B": "ordinary b glyphs"
+  },
+  "roles_measured_in_original": {
+    "W": 23,
+    "R": 18,
+    "Y": 25,
+    "B": 2
+  },
+  "equations": {
+    "raw_b_equals_prime_b_plus_ordinary_b": true,
+    "yellow_tokens_hypothesis_Y_minus_R": 7,
+    "blue_slots_W_minus_yellow": 16,
+    "decoded_slots_raw_length_minus_yellow": 84
+  },
+  "raw_readout_match_to_both_poster_and_previous_interpretation": true,
+  "observed_independent_decoded_readings": 1,
+  "predicted_color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "reference_controls": {
+    "ordinary_b_required": 2,
+    "ordinary_e_required": 11,
+    "probability_exact_if_ordinary_glyphs_are_independent_uniform_A_to_I": 0.0011623128186555641,
+    "exact_fraction": [
+      2088688106846623176023235261016393101516303116798415650,
+      1797010299914431210413179829509605039731475627537851106401
+    ],
+    "matching_ordered_glyph_pairs_for_measured_ordinary_histogram": [
+      [
+        "B",
+        "E"
+      ]
+    ],
+    "alphabet_glyph_pair_opportunities": 72
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit derives the source color sequence from clue conditions and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit derives the source color sequence from clue conditions and does not derive private keys."
+    }
+  }
+}

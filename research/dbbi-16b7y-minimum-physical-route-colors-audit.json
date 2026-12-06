@@ -1,0 +1,642 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-counts-vs-order-audit.json"
+  ],
+  "scope": "Keep the original visible painted byte ends. For each family of adjacent two-bit truth tables, collect the color-position differences of every competitor. Search every labeled subset of boundaries from small to large for a hitting set that forces either the native physical route or both native bit taps. Test with and without the known 16B/7Y totals. These are selection properties after the candidate families are specified, not a way to infer the historically intended amount of redundancy.",
+  "physically_framed_routes": 8,
+  "criteria": {
+    "fixed_flagged_OR": "native palette and OR on the left LSB and FEFEFE-column bit",
+    "original_palette_free_table": "native palette; arbitrary pair of bits and Boolean table",
+    "any_palette_free_table": "all palettes and tables, require only the exact physical route",
+    "any_palette_and_fixed_16B7Y_counts": "same, but counts independently fixed",
+    "free_palette_recover_both_physical_inputs": "also exclude any rule with different tap positions on the original route",
+    "free_palette_recover_both_inputs_with_counts": "same, but counts independently fixed"
+  },
+  "result": {
+    "fixed_flagged_OR": {
+      "distinct_competing_difference_masks": 7,
+      "undominated_constraints": 7,
+      "min_known_labeled_colors": 2,
+      "number_of_minimum_witnesses": 11,
+      "positions_in_every_minimum_witness": [],
+      "some_minimum_witnesses": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          19,
+          21
+        ]
+      ],
+      "counts_by_query_number": [
+        {
+          "queries": 1,
+          "subsets_tested": 23,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 2,
+          "subsets_tested": 253,
+          "unique_certificates": 11
+        }
+      ]
+    },
+    "original_palette_free_table": {
+      "distinct_competing_difference_masks": 2170,
+      "undominated_constraints": 158,
+      "min_known_labeled_colors": 7,
+      "number_of_minimum_witnesses": 133,
+      "positions_in_every_minimum_witness": [
+        21
+      ],
+      "some_minimum_witnesses": [
+        [
+          1,
+          2,
+          4,
+          5,
+          9,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          4,
+          9,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          9,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          5,
+          9,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          5,
+          9,
+          13,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          5,
+          9,
+          13,
+          21,
+          22
+        ],
+        [
+          1,
+          2,
+          5,
+          9,
+          14,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          5,
+          9,
+          18,
+          21,
+          23
+        ],
+        [
+          1,
+          2,
+          5,
+          10,
+          16,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          5,
+          10,
+          17,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          6,
+          9,
+          10,
+          15,
+          21
+        ]
+      ],
+      "counts_by_query_number": [
+        {
+          "queries": 1,
+          "subsets_tested": 23,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 2,
+          "subsets_tested": 253,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 3,
+          "subsets_tested": 1771,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 4,
+          "subsets_tested": 8855,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 5,
+          "subsets_tested": 33649,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 6,
+          "subsets_tested": 100947,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 7,
+          "subsets_tested": 245157,
+          "unique_certificates": 133
+        }
+      ]
+    },
+    "any_palette_free_table": {
+      "distinct_competing_difference_masks": 2680,
+      "undominated_constraints": 164,
+      "min_known_labeled_colors": 7,
+      "number_of_minimum_witnesses": 64,
+      "positions_in_every_minimum_witness": [
+        21
+      ],
+      "some_minimum_witnesses": [
+        [
+          1,
+          2,
+          4,
+          5,
+          9,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          4,
+          9,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          2,
+          7,
+          9,
+          10,
+          14,
+          21
+        ],
+        [
+          1,
+          2,
+          8,
+          9,
+          10,
+          15,
+          21
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          9,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          10,
+          11,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          10,
+          14,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          10,
+          16,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          7,
+          9,
+          10,
+          14,
+          21
+        ],
+        [
+          1,
+          4,
+          9,
+          10,
+          18,
+          21,
+          23
+        ]
+      ],
+      "counts_by_query_number": [
+        {
+          "queries": 1,
+          "subsets_tested": 23,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 2,
+          "subsets_tested": 253,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 3,
+          "subsets_tested": 1771,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 4,
+          "subsets_tested": 8855,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 5,
+          "subsets_tested": 33649,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 6,
+          "subsets_tested": 100947,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 7,
+          "subsets_tested": 245157,
+          "unique_certificates": 64
+        }
+      ]
+    },
+    "any_palette_and_fixed_16B7Y_counts": {
+      "distinct_competing_difference_masks": 127,
+      "undominated_constraints": 79,
+      "min_known_labeled_colors": 3,
+      "number_of_minimum_witnesses": 2,
+      "positions_in_every_minimum_witness": [
+        15,
+        19
+      ],
+      "some_minimum_witnesses": [
+        [
+          15,
+          18,
+          19
+        ],
+        [
+          15,
+          19,
+          22
+        ]
+      ],
+      "counts_by_query_number": [
+        {
+          "queries": 1,
+          "subsets_tested": 23,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 2,
+          "subsets_tested": 253,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 3,
+          "subsets_tested": 1771,
+          "unique_certificates": 2
+        }
+      ]
+    },
+    "free_palette_recover_both_physical_inputs": {
+      "distinct_competing_difference_masks": 2988,
+      "undominated_constraints": 163,
+      "min_known_labeled_colors": 7,
+      "number_of_minimum_witnesses": 22,
+      "positions_in_every_minimum_witness": [
+        21
+      ],
+      "some_minimum_witnesses": [
+        [
+          1,
+          2,
+          7,
+          9,
+          10,
+          14,
+          21
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          9,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          10,
+          11,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          10,
+          14,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          5,
+          10,
+          16,
+          18,
+          21
+        ],
+        [
+          1,
+          4,
+          7,
+          9,
+          10,
+          14,
+          21
+        ],
+        [
+          1,
+          4,
+          9,
+          10,
+          18,
+          21,
+          23
+        ],
+        [
+          1,
+          5,
+          6,
+          7,
+          10,
+          18,
+          21
+        ],
+        [
+          1,
+          5,
+          6,
+          10,
+          12,
+          18,
+          21
+        ],
+        [
+          1,
+          5,
+          6,
+          10,
+          14,
+          18,
+          21
+        ]
+      ],
+      "counts_by_query_number": [
+        {
+          "queries": 1,
+          "subsets_tested": 23,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 2,
+          "subsets_tested": 253,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 3,
+          "subsets_tested": 1771,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 4,
+          "subsets_tested": 8855,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 5,
+          "subsets_tested": 33649,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 6,
+          "subsets_tested": 100947,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 7,
+          "subsets_tested": 245157,
+          "unique_certificates": 22
+        }
+      ]
+    },
+    "free_palette_recover_both_inputs_with_counts": {
+      "distinct_competing_difference_masks": 137,
+      "undominated_constraints": 84,
+      "min_known_labeled_colors": 3,
+      "number_of_minimum_witnesses": 2,
+      "positions_in_every_minimum_witness": [
+        15,
+        19
+      ],
+      "some_minimum_witnesses": [
+        [
+          15,
+          18,
+          19
+        ],
+        [
+          15,
+          19,
+          22
+        ]
+      ],
+      "counts_by_query_number": [
+        {
+          "queries": 1,
+          "subsets_tested": 23,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 2,
+          "subsets_tested": 253,
+          "unique_certificates": 0
+        },
+        {
+          "queries": 3,
+          "subsets_tested": 1771,
+          "unique_certificates": 2
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts distinguishing marker subsets, not candidate private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts distinguishing marker subsets, not candidate private scalars."
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "scope": "Extend the one-output-bit DBBI transducer hypothesis to a table using the current glyph plus one through eight preceding output bits. Check exact reproduction over the same rectangular layouts and reset conventions. A second fit sees only the first 49 bits and then attempts to generate a 42-bit holdout without reference to true output bits; teacher-forced counts are separately recorded. Use native source order for a smaller control that reorders the 13 original ASCII data octets as intact seven-bit groups.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-16b7y-matrixsumlist-state-machine-audit.json"
+  ],
+  "layouts": 60,
+  "global_minimum_depth_if_fitted_to_all_bits": 7,
+  "results_by_memory_bits": {
+    "1": {
+      "training_exact_cases": 0,
+      "exact_cases_all_91": 0
+    },
+    "2": {
+      "training_exact_cases": 0,
+      "exact_cases_all_91": 0
+    },
+    "3": {
+      "training_exact_cases": 0,
+      "exact_cases_all_91": 0
+    },
+    "4": {
+      "training_exact_cases": 1,
+      "exact_cases_all_91": 0,
+      "best_holdout_exact_prefix": 0,
+      "best_holdout_case": {
+        "version": "reverse_all",
+        "block_reset": 91,
+        "seed": 1,
+        "dbbi_layout": [
+          [
+            7,
+            13
+          ],
+          false,
+          false,
+          false,
+          false,
+          4
+        ],
+        "full_exact": false,
+        "distinct_transitions": 62,
+        "heldout": {
+          "teacher_forced_predictions": 17,
+          "teacher_forced_correct": 8,
+          "free_run_predictions_before_new_transition": 0,
+          "free_run_correct": 0,
+          "free_run_exact_prefix": 0
+        }
+      },
+      "exact_examples": []
+    },
+    "5": {
+      "training_exact_cases": 36,
+      "exact_cases_all_91": 0,
+      "best_holdout_exact_prefix": 3,
+      "best_holdout_case": {
+        "version": "reverse_bytes",
+        "block_reset": 7,
+        "seed": 0,
+        "dbbi_layout": [
+          [
+            7,
+            13
+          ],
+          true,
+          true,
+          false,
+          true,
+          0
+        ],
+        "full_exact": false,
+        "distinct_transitions": 62,
+        "heldout": {
+          "teacher_forced_predictions": 21,
+          "teacher_forced_correct": 17,
+          "free_run_predictions_before_new_transition": 3,
+          "free_run_correct": 3,
+          "free_run_exact_prefix": 3
+        }
+      },
+      "exact_examples": []
+    },
+    "6": {
+      "training_exact_cases": 115,
+      "exact_cases_all_91": 0,
+      "best_holdout_exact_prefix": 3,
+      "best_holdout_case": {
+        "version": "reverse_bytes",
+        "block_reset": 7,
+        "seed": 0,
+        "dbbi_layout": [
+          [
+            7,
+            13
+          ],
+          true,
+          true,
+          false,
+          true,
+          0
+        ],
+        "full_exact": false,
+        "distinct_transitions": 63,
+        "heldout": {
+          "teacher_forced_predictions": 20,
+          "teacher_forced_correct": 16,
+          "free_run_predictions_before_new_transition": 3,
+          "free_run_correct": 3,
+          "free_run_exact_prefix": 3
+        }
+      },
+      "exact_examples": []
+    },
+    "7": {
+      "training_exact_cases": 238,
+      "exact_cases_all_91": 34,
+      "best_holdout_exact_prefix": 3,
+      "best_holdout_case": {
+        "version": "reverse_bytes",
+        "block_reset": 7,
+        "seed": 0,
+        "dbbi_layout": [
+          [
+            7,
+            13
+          ],
+          true,
+          true,
+          false,
+          true,
+          0
+        ],
+        "full_exact": false,
+        "distinct_transitions": 63,
+        "heldout": {
+          "teacher_forced_predictions": 20,
+          "teacher_forced_correct": 16,
+          "free_run_predictions_before_new_transition": 3,
+          "free_run_correct": 3,
+          "free_run_exact_prefix": 3
+        }
+      },
+      "exact_examples": [
+        {
+          "version": "original",
+          "block_reset": 91,
+          "seed": 0,
+          "dbbi_layout": [
+            [
+              7,
+              13
+            ],
+            true,
+            true,
+            false,
+            false,
+            0
+          ],
+          "full_exact": true,
+          "distinct_transitions": 87,
+          "heldout": {
+            "teacher_forced_predictions": 0,
+            "teacher_forced_correct": 0,
+            "free_run_predictions_before_new_transition": 0,
+            "free_run_correct": 0,
+            "free_run_exact_prefix": 0
+          }
+        },
+        {
+          "version": "original",
+          "block_reset": 91,
+          "seed": 0,
+          "dbbi_layout": [
+            [
+              7,
+              13
+            ],
+            true,
+            true,
+            true,
+            true,
+            0
+          ],
+          "full_exact": true,
+          "distinct_transitions": 86,
+          "heldout": {
+            "teacher_forced_predictions": 1,
+            "teacher_forced_correct": 1,
+            "free_run_predictions_before_new_transition": 0,
+            "free_run_correct": 0,
+            "free_run_exact_prefix": 0
+          }
+        },
+        {
+          "version": "original",
+          "block_reset": 91,
+          "seed": 0,
+          "dbbi_layout": [
+            [
+              13,
+              7
+            ],
+            false,
+            false,
+            false,
+            true,
+            0
+          ],
+          "full_exact": true,
+          "distinct_transitions": 86,
+          "heldout": {
+            "teacher_forced_predictions": 4,
+            "teacher_forced_correct": 4,
+            "free_run_predictions_before_new_transition": 0,
+            "free_run_correct": 0,
+            "free_run_exact_prefix": 0
+          }
+        }
+      ]
+    },
+    "8": {
+      "training_exact_cases": 311,
+      "exact_cases_all_91": 63,
+      "best_holdout_exact_prefix": 3,
+      "best_holdout_case": {
+        "version": "reverse_bytes",
+        "block_reset": 7,
+        "seed": 0,
+        "dbbi_layout": [
+          [
+            7,
+            13
+          ],
+          true,
+          true,
+          false,
+          true,
+          0
+        ],
+        "full_exact": false,
+        "distinct_transitions": 63,
+        "heldout": {
+          "teacher_forced_predictions": 20,
+          "teacher_forced_correct": 16,
+          "free_run_predictions_before_new_transition": 3,
+          "free_run_correct": 3,
+          "free_run_exact_prefix": 3
+        }
+      },
+      "exact_examples": [
+        {
+          "version": "original",
+          "block_reset": 91,
+          "seed": 0,
+          "dbbi_layout": [
+            [
+              7,
+              13
+            ],
+            false,
+            false,
+            false,
+            false,
+            0
+          ],
+          "full_exact": true,
+          "distinct_transitions": 88,
+          "heldout": {
+            "teacher_forced_predictions": 1,
+            "teacher_forced_correct": 1,
+            "free_run_predictions_before_new_transition": 0,
+            "free_run_correct": 0,
+            "free_run_exact_prefix": 0
+          }
+        },
+        {
+          "version": "original",
+          "block_reset": 91,
+          "seed": 0,
+          "dbbi_layout": [
+            [
+              7,
+              13
+            ],
+            false,
+            false,
+            false,
+            true,
+            4
+          ],
+          "full_exact": true,
+          "distinct_transitions": 89,
+          "heldout": {
+            "teacher_forced_predictions": 2,
+            "teacher_forced_correct": 2,
+            "free_run_predictions_before_new_transition": 0,
+            "free_run_correct": 0,
+            "free_run_exact_prefix": 0
+          }
+        },
+        {
+          "version": "original",
+          "block_reset": 91,
+          "seed": 0,
+          "dbbi_layout": [
+            [
+              7,
+              13
+            ],
+            true,
+            false,
+            false,
+            false,
+            4
+          ],
+          "full_exact": true,
+          "distinct_transitions": 90,
+          "heldout": {
+            "teacher_forced_predictions": 0,
+            "teacher_forced_correct": 0,
+            "free_run_predictions_before_new_transition": 0,
+            "free_run_correct": 0,
+            "free_run_exact_prefix": 0
+          }
+        }
+      ]
+    }
+  },
+  "native_exact_models_by_depth_and_reset": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [
+      [
+        91,
+        0
+      ]
+    ],
+    "9": [
+      [
+        91,
+        0
+      ]
+    ],
+    "10": [
+      [
+        91,
+        0
+      ]
+    ]
+  },
+  "native_byte_permutation_control": {
+    "trials": 700,
+    "estimated_minimum_exact_depth_histogram": {
+      "6": 2,
+      "7": 44,
+      "8": 104,
+      "9": 101,
+      "10": 123,
+      "11": 326
+    },
+    "overflow_label_means_greater_than_10": 11
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests symbol-level prediction against a known instruction and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests symbol-level prediction against a known instruction and derives no private key candidates."
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "model": "Fixed raw token spans or decoded prime slots retain their DBBI blue/yellow classification. A board sums one color, both colors, ordinary cells or a signed combination. Distances are taken directly or cumulatively before the actual word select.",
+  "boards": [
+    "decoded-7x12/rows",
+    "decoded-7x12/cols",
+    "decoded-6x14/rows",
+    "decoded-6x14/cols",
+    "raw-7x13/rows",
+    "raw-7x13/cols",
+    "decoded-yellow/starts-group",
+    "decoded-yellow/ends-group"
+  ],
+  "known_row_sums": [
+    42,
+    52,
+    55,
+    47,
+    36,
+    50,
+    49
+  ],
+  "known_words_at_direct_distances": [
+    "and",
+    "be",
+    "this",
+    "have",
+    "at",
+    "last",
+    "time"
+  ],
+  "unique_sum_lists": 161,
+  "unique_word_reads": 447,
+  "whole_contiguous_Architect_phrase_matches": [],
+  "candidate_materials": 2547,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 5094,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 5094,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 2547,
+        "decryptions": 10188,
+        "valid_padding": 42,
+        "padding_1": 42
+      },
+      "elapsed_seconds": 0.08,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 168,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 168,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 2547,
+        "decryptions": 10188,
+        "valid_padding": 43,
+        "padding_1": 43
+      },
+      "elapsed_seconds": 0.075,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 172,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 172,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 2547,
+        "decryptions": 10188,
+        "valid_padding": 40,
+        "padding_1": 40
+      },
+      "elapsed_seconds": 0.057,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The exact decrypted word stream agrees with the current transcript and reproduces the known direct row-sum extraction."
+  ]
+}

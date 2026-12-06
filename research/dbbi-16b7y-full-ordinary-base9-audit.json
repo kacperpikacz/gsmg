@@ -1,0 +1,271 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Read all sixty-one ordinary characters of the 16B/7Y reading as one base-nine integer. Compare literal original poster bytes with reversible byte/bit directions, allowing even arbitrary rearrangement and bijection as a necessary histogram check, plus a separate ordered comparison allowing both global alphabet mapping models. The cryptographic part uses native digit maps and 24-byte values only, with each authentic eight-byte salt or SHA256 for a direct scalar.",
+  "digit_count": 61,
+  "source_letter_histogram": {
+    "D": 4,
+    "I": 5,
+    "F": 10,
+    "H": 8,
+    "C": 8,
+    "G": 10,
+    "A": 3,
+    "E": 11,
+    "B": 2
+  },
+  "structured_orders": 338,
+  "poster_url_comparisons": {
+    "native-URL": {
+      "radix9_target_digit_histogram": [
+        3,
+        6,
+        6,
+        6,
+        7,
+        7,
+        8,
+        9,
+        9
+      ],
+      "target_and_ordinary_histograms_can_match": false,
+      "best_count_under_arbitrary_permutation_and_bijection": 54,
+      "best_matching_digits_for_tested_routes_with_bijection": [
+        24,
+        [
+          "cycle-61",
+          true,
+          12
+        ]
+      ],
+      "best_matching_digits_for_tested_routes_with_many_to_one": [
+        27,
+        [
+          "perimeter-with-extra-E",
+          true,
+          12,
+          "first"
+        ]
+      ]
+    },
+    "reverse-URL": {
+      "radix9_target_digit_histogram": [
+        3,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        9
+      ],
+      "target_and_ordinary_histograms_can_match": false,
+      "best_count_under_arbitrary_permutation_and_bijection": 52,
+      "best_matching_digits_for_tested_routes_with_bijection": [
+        24,
+        [
+          "cycle-61",
+          true,
+          58
+        ]
+      ],
+      "best_matching_digits_for_tested_routes_with_many_to_one": [
+        24,
+        [
+          "cycle-61",
+          true,
+          58
+        ]
+      ]
+    },
+    "native-192bit-reversed": {
+      "radix9_target_digit_histogram": [
+        4,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        8,
+        9
+      ],
+      "target_and_ordinary_histograms_can_match": false,
+      "best_count_under_arbitrary_permutation_and_bijection": 52,
+      "best_matching_digits_for_tested_routes_with_bijection": [
+        23,
+        [
+          "perimeter-with-extra-E",
+          true,
+          42,
+          "last"
+        ]
+      ],
+      "best_matching_digits_for_tested_routes_with_many_to_one": [
+        24,
+        [
+          "cycle-61",
+          true,
+          44
+        ]
+      ]
+    },
+    "native-192bit-complement": {
+      "radix9_target_digit_histogram": [
+        3,
+        4,
+        5,
+        5,
+        8,
+        8,
+        9,
+        9,
+        10
+      ],
+      "target_and_ordinary_histograms_can_match": false,
+      "best_count_under_arbitrary_permutation_and_bijection": 58,
+      "best_matching_digits_for_tested_routes_with_bijection": [
+        24,
+        [
+          "cycle-61",
+          true,
+          51
+        ]
+      ],
+      "best_matching_digits_for_tested_routes_with_many_to_one": [
+        26,
+        [
+          "cycle-61",
+          true,
+          51
+        ]
+      ]
+    }
+  },
+  "fixed_24_byte_materials": 120,
+  "distinct_256_bit_candidates": 1560,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 3120,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 3120,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 120,
+        "decryptions": 480,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 120,
+        "decryptions": 480,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 120,
+        "decryptions": 480,
+        "valid_padding": 3,
+        "padding_1": 3
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

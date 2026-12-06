@@ -1,0 +1,72 @@
+{
+  "scope": "Apply the poster-derived low-left/fourth-from-left OR rule with its fixed polarity to every contiguous 24-byte window of archived text authored by the original puzzle creator. Use three predefined normalizations, both directions, and no sliding window across different posts. Exclude source messages containing excluded solver phrases and any exact copy of the known decoded poster URL. Decode the all-binary author post 8446 for its literal comparison. Count all 16B/7Y masks found as a descriptive control for how common an exact sequence is in this corpus. This is a fixed-rule test, not a population-wide probability or proof of author intent.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/sowut_messages.json",
+    "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json"
+  ],
+  "snapshot_sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+  "author_records": 492,
+  "messages_with_any_window": 322,
+  "unique_windows": 90084,
+  "author_8446_readout": {
+    "source8446_origin": 8446,
+    "source8446_was_decoded": true
+  },
+  "known_poster_positive_control_mask_bit_count": 16,
+  "exact_matches": [],
+  "best_matches_in_author_texts": 22,
+  "closest_window_examples": [
+    {
+      "message_id": 32755,
+      "normalization": "without_whitespace",
+      "reverse": true,
+      "one_based_byte_start_within_normalized_message": 26,
+      "window_sha256": "ef29a9e409e4f5bfa6eac0aa3ffb700a876c384ed041828867405acbb3bccb2b"
+    },
+    {
+      "message_id": 39241,
+      "normalization": "utf8_as_posted",
+      "reverse": true,
+      "one_based_byte_start_within_normalized_message": 11,
+      "window_sha256": "26a205b0537e951445c6405df4aa574c01eebed3177a9e0b2fde6c2aa16f20c8"
+    }
+  ],
+  "distinct_16B7Y_masks_seen": 12701,
+  "all_16B7Y_patterns": 245157,
+  "best_score_distribution": {
+    "22": 2,
+    "21": 10,
+    "20": 86,
+    "19": 333,
+    "18": 1214,
+    "17": 3052,
+    "16": 7266,
+    "15": 10094,
+    "14": 13610,
+    "13": 15177,
+    "12": 14157,
+    "11": 10878,
+    "10": 7310,
+    "9": 4009,
+    "8": 1876,
+    "7": 669,
+    "6": 274,
+    "5": 57,
+    "4": 8,
+    "3": 2
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares original author text windows with the DBBI color fingerprint and produces no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares original author text windows with the DBBI color fingerprint and produces no private key candidates."
+    }
+  }
+}

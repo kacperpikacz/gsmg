@@ -1,103 +1,188 @@
-<div id="gsmg-word-matrix">
-  <h2>The 256 words before <code>select</code></h2>
-  <div class="viz-controls">
-    <label class="form-label">Cell labels
-      <select class="form-select" data-labels>
-        <option value="overlay">DBBI and poster</option>
-        <option value="positions">Architect word positions</option>
-      </select>
-    </label>
-    <label class="form-label">Inspect a word
-      <select class="form-select" data-position></select>
-    </label>
-  </div>
-  <p data-detail aria-live="polite"></p>
-  <div class="matrix tabular-nums" role="img" aria-label="The 14 by 14 poster centered in a 16 by 16 spiral of Architect words. Sixty DBBI letters line the outer border. The additional e is at the off-white cell, word position 224."></div>
-  <div class="viz-row text-small legend" aria-label="Legend">
-    <span><i class="border-cell" aria-hidden="true"></i>60 border letters</span>
-    <span><i class="blue" aria-hidden="true"></i>Blue poster marker</span>
-    <span><i class="yellow" aria-hidden="true"></i>Yellow poster marker</span>
-    <span><i class="extra" aria-hidden="true"></i>Off-white cell with extra <code>e</code></span>
-  </div>
-</div>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBBI’s non-prime letters · GSMG Puzzle Research</title>
 <style>
-  #gsmg-word-matrix { display: grid; gap: calc(var(--font-size-base) * .66); }
-  #gsmg-word-matrix .matrix { display: grid; grid-template-columns: repeat(16,minmax(0,1fr)); gap: 1px; width: min(100%, 560px); }
-  #gsmg-word-matrix .point { aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; background: var(--muted); color: var(--foreground); }
-  #gsmg-word-matrix .point.text-small { font-variant-numeric: tabular-nums; }
-  #gsmg-word-matrix .ink { background: color-mix(in srgb,var(--foreground) 69%,var(--background)); color: var(--background); }
-  #gsmg-word-matrix .blue { background: color-mix(in srgb,var(--blue) 32%,var(--background)); }
-  #gsmg-word-matrix .yellow { background: color-mix(in srgb,var(--yellow) 43%,var(--background)); }
-  #gsmg-word-matrix .border-cell { background: color-mix(in srgb,var(--foreground) 18%,var(--background)); }
-  #gsmg-word-matrix .extra { background: color-mix(in srgb,var(--orange) 32%,var(--background)); }
-  #gsmg-word-matrix .point.selected { box-shadow: inset 0 0 0 2px var(--foreground); }
-  #gsmg-word-matrix .legend span { display: inline-flex; align-items: center; gap: .33em; }
-  #gsmg-word-matrix .legend i { width: .9em; height: .9em; display: inline-block; }
+:root {color-scheme:dark;background:#0b1117;color:#eff5fa;font:16px/1.55 system-ui,sans-serif;--muted:#adbfcc;--line:#304353;--link:#a4d5ff}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:65rem;margin:auto;padding:clamp(1rem,5vw,3rem)}
+nav {display:flex;flex-wrap:wrap;gap:.45rem 1rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+a {color:var(--link);text-underline-offset:.2em}
+h1 {font-size:clamp(2rem,6.6vw,4.2rem);line-height:1.04;letter-spacing:-.05em;margin:1.4rem 0 .45rem}
+h2 {font-size:1.3rem;margin:0 0 .4rem}
+p {margin:.5rem 0}
+code {overflow-wrap:anywhere}
+.muted {color:var(--muted)}
+.layouts {display:grid;grid-template-columns:minmax(0,35rem) minmax(0,1fr);gap:clamp(1rem,4vw,2rem);margin:1rem 0 1.4rem}
+.matrix {display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:1px;background:#617484;border:1px solid #617484}
+.cell {display:grid;place-items:center;min-width:0;aspect-ratio:1;font:600 clamp(.59rem,1.55vw,.78rem)/1 ui-monospace,monospace}
+.border-cell {background:#29404f;color:#f0f8ff}
+.white,.near-white {background:#fff;color:#0b1117}
+.black {background:#000;color:#fff}
+.blue {background:#3f48cc;color:#fff}
+.yellow {background:#fff200;color:#0b1117}
+.near-white {background:#fefefe;color:#0b1117}
+.border-zero {background:#fff;color:#0b1117}
+.border-one {background:#000;color:#fff}
+.cell.active {outline:3px solid #ff9d61;outline-offset:1px;z-index:1}
+.controls {display:grid;gap:.65rem}
+label {display:grid;gap:.2rem;font-weight:600}
+select {max-width:100%;width:100%;background:#172633;color:inherit;font:inherit;border:1px solid #647c8d;border-radius:.3rem;padding:.35rem}
+section {padding-top:1rem;border-top:1px solid var(--line)}
+.embedded-overlay main { max-width:none; padding:0 }
+.embedded-overlay main > :not(.layouts) { display:none }
+.embedded-overlay .layouts { margin:0 }
+@media(max-width:730px){.layouts{grid-template-columns:1fr}}
 </style>
 <script>
-  {
-    const root = document.getElementById('gsmg-word-matrix');
-    const words = `your life is the sum of a remainder of an unbalanced equation inherent to the programming
-of this puzzle you are the eventuality of an anomaly which despite my sincerest efforts i
-have been unable to eliminate from what is otherwise a harmony of mathematical precision while it
-remains a burden to sedulously avoid it it is not unexpected and thus not beyond a
-measure of control which has led you inexorably here you you havent answered my question me
-quite right interesting that was quicker than the others please if you find a way to
-complete the last part of the puzzle take the private key youve earned it but please
-take this to heart that what a wise man above hinted at is worth hundred fourty
-of the investment thats what us guys at gsmg are trying to accomplish in the end
-please just help us build it instead of just waisting your lifetime by hunting for worthless
-prices and throphies like this im sorry to tell you that youve come this far but
-youll never finish the last task i expect you to say bullshit well denial is the
-most predictable of all human responses but rest assured this will not be the last time
-i have destroyed a restless soul and i have become exceedingly efficient at it the function
-of the you is now to return to the source codes allowing a temporary dissemination of
-the code you hopefully carry reinserting the prime basics after which you will be required to`.split(/\s+/);
-    const poster = [
-      '00110B0010110Y', '11B1001110B011', '1101110B001001', '0110B000011101',
-      '0B1000110Y0110', '100110Y010Y011', '100B1100010Y00', 'B110E0000010Y0',
-      '00011B0111110B', '11B111Y0110001', '1101000Y011011', '11110010B01100',
-      '0B0111010Y0110', '01B0110110B011'
-    ];
-    const dbbi = 'difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifffgigeeae';
-    const route = [];
-    for (let start = 0; start < 8; start++) {
-      const end = 15 - start;
-      for (let r = start; r < end; r++) route.push([r,start]);
-      for (let c = start; c < end; c++) route.push([end,c]);
-      for (let r = end; r > start; r--) route.push([r,end]);
-      for (let c = end; c > start; c--) route.push([start,c]);
-    }
-    const position = root.querySelector('[data-position]');
-    const labels = root.querySelector('[data-labels]');
-    const matrix = root.querySelector('.matrix');
-    const cells = [];
-    for (let i = 0; i < 256; i++) cells.push(document.createElement('span'));
-    matrix.append(...cells);
-    const extraPosition = route.findIndex(([r,c]) => poster[r-1]?.[c-1] === 'E');
-    const metadata = route.map(([r,c], i) => {
-      const type = i < 60 ? 'border' : poster[r-1][c-1];
-      const overlay = i < 60 ? dbbi[i] : ({E:'e', B:'B', Y:'Y'}[type] || '');
-      const cell = cells[r*16+c];
-      const role = {border:'border-cell', E:'extra', B:'blue', Y:'yellow', 1:'ink'}[type] || '';
-      cell.className = 'point text-small' + (role ? ' ' + role : '');
-      cell.setAttribute('aria-hidden','true');
-      position.add(new Option(`${i+1} · ${words[i]}`, String(i)));
-      return {cell, type, overlay, r, c};
-    });
-    position.value = String(extraPosition);
-    function render() {
-      const current = Number(position.value);
-      for (const [i, entry] of metadata.entries()) {
-        entry.cell.textContent = labels.value === 'positions' ? String(i+1) : entry.overlay;
-        entry.cell.classList.toggle('selected',i === current);
-      }
-      const item = metadata[current];
-      const detail = {border:`Border DBBI letter ${item.overlay}`, E:'Off-white cell · extra DBBI e', B:'Original blue marker', Y:'Original yellow marker'}[item.type];
-      root.querySelector('[data-detail]').textContent = `Word ${current+1} · ${words[current]} · Row ${item.r+1}, column ${item.c+1}` + (detail ? ` · ${detail}` : '');
-    }
-    position.addEventListener('change',render);
-    labels.addEventListener('change',render);
-    render();
-  }
+if (window.parent !== window && new URLSearchParams(location.search).has('embed')) {
+  document.documentElement.classList.add('embedded-overlay');
+}
 </script>
+</head>
+<body>
+<main>
+<nav aria-label="Research navigation">
+<a href="index.html">GSMG Puzzle Research</a>
+<a href="dbbi.html">DBBI marker explorer</a>
+<a href="architect.html">Architect transcript</a>
+</nav>
+<h1>DBBI’s non-prime letters</h1>
+<p>Sixty non-prime DBBI letters fit around the original 14 × 14 poster to form a 16 × 16 square.</p>
+<div class="layouts">
+<div>
+<div class="matrix" aria-label="16-by-16 grid with DBBI letters around the original poster"></div>
+<p class="muted">The spiral starts at the top left and moves down. The gray perimeter holds the 60 ordinary DBBI letters.</p>
+</div>
+<aside class="controls" aria-label="Overlay controls">
+<label>Cell labels
+<select id="labels">
+<option value="overlay">DBBI letters and poster colors</option>
+<option value="parity">Alternating border colors · A=0, B=1</option>
+<option value="positions">Spiral cell positions</option>
+</select>
+</label>
+<label>Inspect a grid cell
+<select id="position"></select>
+</label>
+<p id="detail" aria-live="polite"></p>
+<p id="reading-note" class="muted"></p>
+</aside>
+</div>
+<section aria-labelledby="results-title">
+<h2 id="results-title">What the comparison shows</h2>
+<p>The 84-slot DBBI reading has 61 ordinary letters. The projection places the first 60 on the perimeter. The final ordinary <code>E</code> has no perimeter cell.</p>
+<p>The strongest direct edge-count match was 5 of 14 positions across rotations, reflections, and color-count rules. Seven hundred of 1,000 shuffled-letter controls matched or exceeded that result.</p>
+<p>Matrix-sum passwords and raw-key candidates from this overlay yielded zero matches to either prize address. The border dimensions fit exactly. How the border values should be read remains open. <a href="../research/dbbi-nonprime-ring-audit.json">Ring tests and per-address results</a></p>
+</section>
+<section aria-labelledby="border-fit-title">
+<h2 id="border-fit-title">Does the border encode a known clue?</h2>
+<p>No exact match was found when interpreting the border as inner-grid row or column parity, as values from neighboring 2 × 2 patches, or as the 60-bit encoding of <code>THISPASSWORD</code> under binary assignments to A–I. The geometry is exact within the proposed layout. The border’s function and the creator’s intent remain open. <a href="../research/dbbi-border-exact-fit-audit.json">Exact-fit checks and spacing controls</a></p>
+</section>
+<section aria-labelledby="alternating-border-title">
+<h2 id="alternating-border-title">Alternating colors on the DBBI border</h2>
+<p>Set A, C, E, G, I to 0 (white) and B, D, F, H to 1 (black). The 60-letter border yields 36 zeros and 24 ones. The four sides have 5, 7, 8, and 4 ones in spiral order. The 24 ones equal the number of colored poster markers. Thirteen of the 512 binary assignments to A–I give the same total.</p>
+<p>The marked positions pick at most 9 BIP39 words out of 24 in the tested 60-word Architect windows. Treating the border bits as data or using the 24 positions to shift the BIP39 indices after <code>select</code> produced zero prize-address matches and no readable AES plaintext. <a href="../research/dbbi-alternating-border-audit.json">Alternating-color tests and results</a></p>
+<p>In 10,000 shuffles holding 36 white and 24 black fixed, 11.7% had at most the observed 24 color transitions. Reflection and rotation symmetry were typical. The best agreement with the adjacent poster cells after testing the eight grid orientations and both polarities was 31 of 56. Most shuffled borders did better. <a href="../research/dbbi-border-pattern-audit.json">Border pattern controls</a></p>
+</section>
+<section aria-labelledby="prime-balance-title">
+<h2 id="prime-balance-title">Exact 30/30 split under both prime conventions</h2>
+<p>With A=0, prime values 2, 3, 5, and 7 select <code>C D F H</code> exactly 30 times. With A=1, they select <code>B C E G</code> exactly 30 times. Eight letters qualify under both rules, 22 under each rule alone, and eight under neither.</p>
+<p>The double balance applies to the 60 displayed perimeter letters. Seventy-two of 30,240 distinct assignments of its observed frequencies to A–I have the same balance. This reference count conditions on the observed frequencies, and the balance was found after examining the letters.</p>
+<p>Under a half-turn, the two 30/30 maps give opposite colors in only 14 or 10 of the 30 perimeter pairs. Allowing any binary letter map and any perimeter starting point raises the maximum to 18. Inside the poster, 30 ordinary black or white pairs still have the same color even when ignoring the painted, near-white, and padding cells. <a href="../research/dbbi-16b7y-full-board-opposition-audit.json">Exact opposition and reflection counts</a></p>
+<p>The prime-selected halves and their binary masks produced no prize-address match or readable AES plaintext in the tested forms. <a href="../research/dbbi-ordinary-prime-balance-audit.json">Prime-balance calculations, controls, and per-address checks</a></p>
+<p>Pairing each prime letter with its corresponding ordinary letter gives 30 pairs. FAED has 570 symbols and fits a 19 × 30 matrix, so each pair can supply one column key or determine a column’s order. The tested addition, subtraction, and transposition rules produced no recognized instruction, prize match, or readable AES plaintext. <a href="../research/faed-prime-half-audit.json">FAED column tests</a></p>
+</section>
+<section aria-labelledby="key-grid-title">
+<h2 id="key-grid-title">The 16 × 16 grid as key material</h2>
+<p>Pack one bit per cell and the grid gives 32 bytes. The packed-grid test combined parity or prime flags on the DBBI border with the original poster bits or color masks. It checked 1,944 scalar candidates and made 23,328 AES attempts on the three remaining ciphertexts, with no prize matches or readable plaintext.</p>
+<p>The controls recovered the poster’s solved URL and reproduced three solved AES stages. The direct AES-128 key/IV split also passed a separate known-plaintext round trip. <a href="../research/dbbi-16x16-key-grid-audit.json">Tested rules and per-address results</a></p>
+</section>
+<section aria-labelledby="faed-grid-title">
+<h2 id="faed-grid-title">Using the grid on FAED</h2>
+<p>FAED has 570 symbols. Treating the overlay as a repeating 256-cell key leaves two full passes and 58 further cells. The tested addition and subtraction rules preserved every symbol. None revealed a known instruction or a new <code>BTCSEED</code> prefix.</p>
+<p>The closer size match comes after the DBBI-keyed Bifid transform. It begins with <code>BTCSEED</code> and re-encodes exactly to the original 570 symbols. Splitting the decoded string into alternating rails and removing <code>I</code> and <code>O</code> from the letter rail leaves exactly 256 letters. Dropping the same 29 positions from its companion gives 256 aligned symbols drawn from <code>BCDE</code>. <a href="../research/dbbi-bifid-key-results.json">Reproduced Bifid transform</a></p>
+<p>Those four companion symbols invite a comparison with the poster’s four colors. The best alignment matched 68 of the 196 poster cells across row, column, and spiral orders, orientations, and color assignments. Of 1,000 histogram-preserving shuffles, 553 did as well or better.</p>
+<p>Reordering or shifting the 256-letter rail, XORing the companion rail with the overlay, and checking the resulting key and password materials produced zero prize-address matches and no readable AES plaintext. <a href="../research/faed-dbbi-16x16-audit.json">FAED tests and per-address results</a></p>
+<p>A follow-up split the two 30-letter DBBI halves into four 15-letter rows. At each position, the B/C/D/E companion symbol selected a row to shift the letter on the other rail. A separate test used the two halves to shift Bifid’s row and column coordinates independently after the header or the sole <code>Z</code>.</p>
+<p>Neither approach produced a readable continuation. The best coordinate shift initially beat all 24 output-letter shuffles, but 28 of 199 shuffled-key runs scored at least as well when the same search was repeated on the original FAED. Both prize addresses gave zero matches, and no AES result passed review. <a href="../research/faed-paired-rails-audit.json">Paired-stream tests, controls, and per-address results</a></p>
+</section>
+</main>
+<script src="original-grid.js"></script>
+<script type="application/json" id="overlay-data">{"ordinary":"DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA"}</script>
+<script>
+(() => {
+  const {ordinary} = JSON.parse(document.querySelector('#overlay-data').textContent);
+  const route = [];
+  for (let first = 0, last = 15; first < last; first++, last--) {
+    for (let row = first; row < last; row++) route.push([row, first]);
+    for (let col = first; col < last; col++) route.push([last, col]);
+    for (let row = last; row > first; row--) route.push([row, last]);
+    for (let col = last; col > first; col--) route.push([first, col]);
+  }
+  const position = document.querySelector('#position');
+  const labels = document.querySelector('#labels');
+  const detail = document.querySelector('#detail');
+  const note = document.querySelector('#reading-note');
+  const board = document.querySelector('.matrix');
+  const cells = Array.from({length: 256}, () => document.createElement('span'));
+  board.append(...cells);
+
+  const metadata = route.map(([row, col], i) => {
+    const cell = cells[row * 16 + col];
+    const color = i < 60 ? 'border-cell' : gsmgGrid.kinds[Number(gsmgGrid.rows[row - 1][col - 1])];
+    cell.className = 'cell ' + color;
+    position.add(new Option(`${i + 1} · Row ${row + 1}, column ${col + 1}`, String(i)));
+    return {row, col, color, cell};
+  });
+  position.value = String(metadata.findIndex(item => item.color === 'near-white'));
+
+  function render() {
+    const selected = Number(position.value);
+    const showParity = labels.value === 'parity';
+    for (const [i, {cell, color}] of metadata.entries()) {
+      const bit = i < 60 ? (ordinary.charCodeAt(i) - 65) % 2 : null;
+      const label = {blue: 'B', yellow: 'Y', 'near-white': '★'}[color];
+      cell.textContent = labels.value === 'positions' ? String(i + 1)
+        : showParity && bit !== null ? String(bit) : ordinary[i] ?? label ?? '';
+      cell.classList.toggle('border-zero', showParity && bit === 0);
+      cell.classList.toggle('border-one', showParity && bit === 1);
+      cell.classList.toggle('active', i === selected);
+    }
+    const {row, col, color} = metadata[selected];
+    const description = {
+      'border-cell': `DBBI letter ${ordinary[selected]}${showParity ? ` · Bit ${(ordinary.charCodeAt(selected) - 65) % 2}` : ''}`,
+      'near-white': 'Near-white poster tile',
+    }[color] ?? `${color} poster tile`;
+    detail.textContent = `Spiral cell ${selected + 1} · Row ${row + 1}, column ${col + 1} · ${description}`;
+    const borderNote = showParity ? 'Border bits: 36 zeros and 24 ones. ' : '';
+    note.textContent = borderNote + 'First 60 ordinary letters. The final E is outside the perimeter.';
+  }
+  for (const control of [position, labels]) control.addEventListener('change', render);
+  render();
+
+  if (document.documentElement.classList.contains('embedded-overlay')) {
+    const main = document.querySelector('main');
+    const expectedOrigin = location.protocol === 'file:' ? 'null' : location.origin;
+    const parentOrigin = expectedOrigin === 'null' ? '*' : expectedOrigin;
+    function measure() {
+      window.parent.postMessage({
+        type: 'gsmg-dbbi-overlay-height',
+        height: Math.ceil(main.getBoundingClientRect().height),
+      }, parentOrigin);
+    }
+    new ResizeObserver(measure).observe(main);
+    window.addEventListener('message', event => {
+      if (event.source === window.parent && event.origin === expectedOrigin && event.data?.type === 'gsmg-dbbi-overlay-measure') {
+        measure();
+      }
+    });
+    measure();
+  }
+})();
+</script>
+</body>
+</html>

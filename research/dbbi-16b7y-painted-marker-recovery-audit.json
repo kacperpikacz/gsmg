@@ -1,0 +1,218 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Treat the 24 original painted colors as erased while keeping their locations and all other original raster pale/dark values. Derive which individual LSBs the adjacent-byte 16B/7Y rule can fix. Enumerate the free bits and compare with knowing the total blue count, using the alternative geometric check too, or requiring the original hostname and lowercase path.",
+  "original_number_of_paint_cells": 24,
+  "results": {
+    "byte_DBBI_only": {
+      "candidate_painted_colorings": 128,
+      "fixed_painted_markers_one_based": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        22,
+        23
+      ],
+      "still_unknown_original_painted_markers_one_based": [
+        1,
+        8,
+        11,
+        16,
+        17,
+        21,
+        24
+      ],
+      "possible_letters_at_21": [
+        "n",
+        "o"
+      ],
+      "possible_letters_at_24": [
+        "d",
+        "e"
+      ]
+    },
+    "also_original_blue_count": {
+      "candidate_painted_colorings": 21,
+      "fixed_painted_markers_one_based": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        22,
+        23
+      ],
+      "still_unknown_original_painted_markers_one_based": [
+        1,
+        8,
+        11,
+        16,
+        17,
+        21,
+        24
+      ],
+      "possible_letters_at_21": [
+        "n",
+        "o"
+      ],
+      "possible_letters_at_24": [
+        "d",
+        "e"
+      ]
+    },
+    "also_left_neighbor_rule": {
+      "candidate_painted_colorings": 4,
+      "fixed_painted_markers_one_based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23
+      ],
+      "still_unknown_original_painted_markers_one_based": [
+        21,
+        24
+      ],
+      "possible_letters_at_21": [
+        "n",
+        "o"
+      ],
+      "possible_letters_at_24": [
+        "d",
+        "e"
+      ]
+    },
+    "also_left_neighbor_rule_and_blue_count": {
+      "candidate_painted_colorings": 1,
+      "fixed_painted_markers_one_based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "still_unknown_original_painted_markers_one_based": [],
+      "possible_letters_at_21": [
+        "n"
+      ],
+      "possible_letters_at_24": [
+        "d"
+      ]
+    },
+    "also_original_host_and_lowercase_path": {
+      "candidate_painted_colorings": 32,
+      "fixed_painted_markers_one_based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        22,
+        23
+      ],
+      "still_unknown_original_painted_markers_one_based": [
+        11,
+        16,
+        17,
+        21,
+        24
+      ],
+      "possible_letters_at_21": [
+        "n",
+        "o"
+      ],
+      "possible_letters_at_24": [
+        "d",
+        "e"
+      ]
+    }
+  },
+  "why_boundary21_differs": "The right byte supplies 1, so DBBI is blue regardless of the erased left painted color.",
+  "why_painted_marker24_remains_free": "The terminal LSB is not read. Boundary 23 uses a different bit from the final byte.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source marker recovery after erasures; no private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source marker recovery after erasures; no private scalar was derived."
+    }
+  },
+  "derived_limit": "The combination of both exact rules forces 22 original marker bits and leaves only 21 and 24. Those remaining bits are both zero if the known total of fifteen blue painted markers is supplied. Under that added premise all 24 original colors are recoverable from the common 23-color signature."
+}

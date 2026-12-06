@@ -1,0 +1,767 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-yellow-row-expansion-audit.json",
+    "research/dbbi-sum-information-audit.json"
+  ],
+  "model": "The FAED glyph at each always-zero leading bit is a check digit for the other seven prime glyphs, those selected by the one bits, or one original DBBI column. Test all bijective base-nine digit relabelings, both shared and independent.",
+  "proof": "A mod-nine bijection uses each mod-three residue exactly three times, so the complete exact search first enumerates the 1,680 balanced residue maps and checks all lifts to mod nine.",
+  "cases": [
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "efhfaifeihdce",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 2
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 2
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 6
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 2
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 2
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 6
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": false,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "acaggbidihced",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 3,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 12,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 3,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 6,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 0,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "hiegggadbbccb",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 12,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 4,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 2
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 2
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": false,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "own-remaining-seven",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "own-mask-ones",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 4,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 4
+        },
+        "A1": {
+          "satisfied_without_offset": 1,
+          "best_fixed_offset_matches": 4
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-4-shifted-columns",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 2
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 2
+        }
+      }
+    },
+    {
+      "FAED_reverse": true,
+      "prime_origin": 1,
+      "reflect_bits_per_byte": true,
+      "target": "DBBI-native-columns",
+      "leading_Faed_glyphs": "ibhfgghgggega",
+      "same_map_mod3_eligible": 0,
+      "different_maps_mod3_eligible": 0,
+      "same_map_mod9_exact_count": 0,
+      "different_maps_mod9_exact_count": 0,
+      "same_map_mod9_examples": [],
+      "different_maps_mod9_examples": [],
+      "literal_alphabet_scores": {
+        "A0": {
+          "satisfied_without_offset": 0,
+          "best_fixed_offset_matches": 3
+        },
+        "A1": {
+          "satisfied_without_offset": 2,
+          "best_fixed_offset_matches": 3
+        }
+      }
+    }
+  ],
+  "best_literal_matches_out_of_13": 6,
+  "exact_same_map_cases": 0,
+  "exact_different_map_cases": 0,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The check-digit analysis does not derive a private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The check-digit analysis does not derive a private key."
+    }
+  },
+  "controls": [
+    "An individual residue map lifts to all 216 possible base-nine assignments.",
+    "Planted consistency fixtures verify repeated and conflicting check digits."
+  ]
+}

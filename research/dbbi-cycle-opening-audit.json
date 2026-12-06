@@ -1,0 +1,103 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-cyclic-closure-audit.json"
+  ],
+  "scope": "For each native circular carrier, remove the closing edge after each of 24 starting elements. Do not select starts using URL text or DBBI. Compare all pairs for agreement at the first 22 open edges and disagreement at the final edge, then check the exact masks. Separately reverse both carriers in every combination and recompute the asymmetric OR rules before opening.",
+  "unique_open_schedules_including_reverse": {
+    "poster": 48,
+    "FAED": 48
+  },
+  "results": {
+    "native_directions_only": {
+      "counts": {
+        "route_pairs_compared": 576,
+        "agree_first_22_differ_at_last": 1,
+        "agree_first_22_with_original_color_counts": 1,
+        "exact_original_pair": 1,
+        "complementary_removed_closures": 1
+      },
+      "endpoint_fits": [
+        {
+          "poster": {
+            "reversed": false,
+            "offset": 0,
+            "sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "removed_closure": "Y",
+            "first_element": 1,
+            "last_element": 24,
+            "removed_edge": [
+              24,
+              1
+            ]
+          },
+          "FAED": {
+            "reversed": false,
+            "offset": 0,
+            "sequence": "BBBBYBBBYYBBBBYBBYYBBYY",
+            "removed_closure": "B",
+            "first_element": 89,
+            "last_element": 2,
+            "removed_edge": [
+              2,
+              89
+            ]
+          },
+          "exact_actual_pair": true
+        }
+      ]
+    },
+    "allowing_recomputed_reverse_rules": {
+      "counts": {
+        "route_pairs_compared": 2304,
+        "agree_first_22_differ_at_last": 1,
+        "agree_first_22_with_original_color_counts": 1,
+        "exact_original_pair": 1,
+        "complementary_removed_closures": 1
+      },
+      "endpoint_fits": [
+        {
+          "poster": {
+            "reversed": false,
+            "offset": 0,
+            "sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "removed_closure": "Y",
+            "first_element": 1,
+            "last_element": 24,
+            "removed_edge": [
+              24,
+              1
+            ]
+          },
+          "FAED": {
+            "reversed": false,
+            "offset": 0,
+            "sequence": "BBBBYBBBYYBBBBYBBYYBBYY",
+            "removed_closure": "B",
+            "first_element": 89,
+            "last_element": 2,
+            "removed_edge": [
+              2,
+              89
+            ]
+          },
+          "exact_actual_pair": true
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts alternatives for the same two known cyclic data carriers. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts alternatives for the same two known cyclic data carriers. No private scalar was derived."
+    }
+  }
+}

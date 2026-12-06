@@ -1,0 +1,506 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-nearwhite-reflection-audit.json",
+    "research/dbbi-cosmic-block-audit.json"
+  ],
+  "physical_base64_lines": 28,
+  "characters_per_line": 64,
+  "binary_blocks_per_line": 3,
+  "ciphertext_16_byte_blocks": 83,
+  "scope": "Preserve original header and salt, permute all 83 ciphertext blocks by the native line triples, DBBI color buckets and local adjacent swaps. Try declared solved answers and literal source clues as raw or SHA-256 hex passwords.",
+  "distinct_full_transpositions": 132,
+  "native_triple_orders": 62,
+  "passwords": 38,
+  "counts": {
+    "attempts": 10032,
+    "valid_padding": 55,
+    "padding-1": 55
+  },
+  "review_candidates": [],
+  "all_permutation_printable_first_block_test": [
+    {
+      "input": "previous-phase-three/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "previous-phase-three/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "previous-phase-three/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "previous-phase-three/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "architect-gate/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "architect-gate/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "architect-gate/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "architect-gate/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "previous-phase-two/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "previous-phase-two/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "previous-phase-two/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "previous-phase-two/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-path/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-path/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-path/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-path/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL-color-OR/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL-color-OR/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL-color-OR/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "poster-URL-color-OR/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "secondary-page-text/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "secondary-page-text/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "secondary-page-text/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "secondary-page-text/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "SalPhaseIon/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "SalPhaseIon/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "SalPhaseIon/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "SalPhaseIon/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "Cosmic Duality/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "Cosmic Duality/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "Cosmic Duality/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "Cosmic Duality/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "cosmicduality/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "cosmicduality/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "cosmicduality/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "cosmicduality/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "salphaseion/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "salphaseion/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "salphaseion/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "salphaseion/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-raw/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-raw/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-raw/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-raw/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-core/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-core/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-core/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-core/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-ordinary/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-ordinary/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-ordinary/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-ordinary/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-prime-colors/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-prime-colors/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-prime-colors/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "DBBI-prime-colors/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "matrixsumlist/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "matrixsumlist/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "matrixsumlist/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "matrixsumlist/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "lastwordsbeforearchichoice/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "lastwordsbeforearchichoice/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "lastwordsbeforearchichoice/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "lastwordsbeforearchichoice/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "thispassword/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "thispassword/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "thispassword/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "thispassword/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "known-row-sum-words/literal",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "known-row-sum-words/literal",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "known-row-sum-words/SHA256-hex",
+      "kdf": "sha256",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    },
+    {
+      "input": "known-row-sum-words/SHA256-hex",
+      "kdf": "md5",
+      "possible_fully_printable_first_blocks_among_all_permutations": [],
+      "recognized_container_prefix_candidates_among_all_permutations": []
+    }
+  ],
+  "first_block_checked_container_signatures": [
+    "53616c7465645f5f",
+    "504b0304",
+    "1f8b08",
+    "fd377a585a00",
+    "425a68"
+  ],
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Independent AES block decryption and CBC reconstruction match the known earlier phase."
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "scope": "Keep the original eight-byte host and slash fixed. Generate distinct sixteen-character lowercase paths from words in the verified Architect plaintext plus four words of the original path. No external dictionary, estimated language score, word count limit or network probing. Count via the deterministic set of trie positions, thereby deduplicating alternate segmentations.",
+  "vocabulary_size": 202,
+  "native_expansions_for_path": [
+    [
+      "the",
+      "seed",
+      "is",
+      "planted"
+    ]
+  ],
+  "candidate_counts": {
+    "unconstrained": {
+      "distinct_strings": 2344260841149,
+      "first_examples": []
+    },
+    "painted": {
+      "distinct_strings": 701756,
+      "first_examples": []
+    },
+    "DBBI": {
+      "distinct_strings": 3766105,
+      "first_examples": [
+        "pleasebeallaabea",
+        "pleasebeallaabei",
+        "pleasebeallaabeo",
+        "pleasebeallaafar",
+        "pleasebeallaafor",
+        "pleasebeallaahas",
+        "pleasebeallaaled",
+        "pleasebeallaanaa",
+        "pleasebeallaanai",
+        "pleasebeallaanan",
+        "pleasebeallaanao",
+        "pleasebeallaanat"
+      ]
+    },
+    "combined": {
+      "distinct_strings": 37726,
+      "first_examples": [
+        "pleasebeallafter",
+        "pleasebeandafter",
+        "pleasebeanhelpan",
+        "pleasebeanhelpat",
+        "pleasebeanhelpif",
+        "pleasebeanhelpin",
+        "pleasebeanhelpit",
+        "pleasebeanhelpof",
+        "pleasebeanhelpor",
+        "pleasebeanhinted",
+        "pleasebeaplanted",
+        "pleasebeathelpan"
+      ]
+    }
+  },
+  "some_passing_path_segmentations": {
+    "pleasebeallafter": [
+      [
+        "please",
+        "be",
+        "all",
+        "after"
+      ]
+    ],
+    "pleasebeandafter": [
+      [
+        "please",
+        "be",
+        "and",
+        "after"
+      ]
+    ],
+    "pleasebeanhelpan": [
+      [
+        "please",
+        "be",
+        "an",
+        "help",
+        "an"
+      ]
+    ],
+    "pleasebeanhelpat": [
+      [
+        "please",
+        "be",
+        "an",
+        "help",
+        "at"
+      ]
+    ],
+    "pleasebeanhelpif": [
+      [
+        "please",
+        "be",
+        "an",
+        "help",
+        "if"
+      ]
+    ],
+    "pleasebeanhelpin": [
+      [
+        "please",
+        "be",
+        "an",
+        "help",
+        "in"
+      ]
+    ],
+    "pleasebeanhelpit": [
+      [
+        "please",
+        "be",
+        "an",
+        "help",
+        "it"
+      ]
+    ],
+    "pleasebeanhelpof": [
+      [
+        "please",
+        "be",
+        "an",
+        "help",
+        "of"
+      ]
+    ],
+    "pleasebeanhelpor": [
+      [
+        "please",
+        "be",
+        "an",
+        "help",
+        "or"
+      ]
+    ],
+    "pleasebeanhinted": [
+      [
+        "please",
+        "be",
+        "an",
+        "hinted"
+      ]
+    ],
+    "pleasebeaplanted": [
+      [
+        "please",
+        "be",
+        "a",
+        "planted"
+      ]
+    ],
+    "pleasebeathelpan": [
+      [
+        "please",
+        "be",
+        "at",
+        "help",
+        "an"
+      ]
+    ]
+  },
+  "hashed_candidates_evaluated": 75452,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 150904,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 150904,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 75452,
+        "decryptions": 301808,
+        "valid_padding": 1175,
+        "padding_1": 1171,
+        "padding_2": 4
+      },
+      "elapsed_seconds": 2.549,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4700,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4700,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 75452,
+        "decryptions": 301808,
+        "valid_padding": 1198,
+        "padding_1": 1193,
+        "padding_2": 5
+      },
+      "elapsed_seconds": 2.548,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4792,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4792,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 75452,
+        "decryptions": 301808,
+        "valid_padding": 1171,
+        "padding_1": 1169,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 2.027,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

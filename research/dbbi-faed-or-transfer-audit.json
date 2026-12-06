@@ -1,0 +1,506 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Both index origins for the 24 prime-numbered six-glyph records, three source layouts, two directions, all 36 left/right lane choices, and either a shared or independent arbitrary A-I-to-bit map. OR classifies the 23 consecutive record boundaries. Endpoints of yellow edges are forced zero. Every non-forced glyph can be set to one simultaneously, and that saturating rule certifies whether every blue edge can be reached.",
+  "layout_fields": [
+    "source",
+    "prime_index_origin",
+    "reverse_records",
+    "left_glyph_lane",
+    "right_glyph_lane"
+  ],
+  "results": {
+    "84": {
+      "shared": {
+        "models": 432,
+        "max_matches_with_zero_false_positives": 22,
+        "best_fit": {
+          "layout": [
+            "six-consecutive-glyphs",
+            0,
+            true,
+            0,
+            1
+          ],
+          "allow_one_mask": [
+            154,
+            154
+          ]
+        },
+        "fit_mismatch_histogram": {
+          "1": 1,
+          "2": 1,
+          "3": 6,
+          "4": 9,
+          "5": 18,
+          "6": 33,
+          "7": 27,
+          "8": 46,
+          "9": 34,
+          "10": 45,
+          "11": 43,
+          "12": 49,
+          "13": 38,
+          "14": 35,
+          "15": 18,
+          "16": 29
+        },
+        "exact_models": [],
+        "held_out_last_seven_max_correct": 7
+      },
+      "independent": {
+        "models": 432,
+        "max_matches_with_zero_false_positives": 23,
+        "best_fit": {
+          "layout": [
+            "six-consecutive-glyphs",
+            0,
+            false,
+            2,
+            2
+          ],
+          "allow_one_mask": [
+            405,
+            185
+          ]
+        },
+        "fit_mismatch_histogram": {
+          "0": 6,
+          "1": 11,
+          "2": 45,
+          "3": 69,
+          "4": 75,
+          "5": 56,
+          "6": 69,
+          "7": 54,
+          "8": 30,
+          "9": 9,
+          "10": 3,
+          "11": 4,
+          "12": 1
+        },
+        "exact_models": [
+          {
+            "layout": [
+              "six-consecutive-glyphs",
+              0,
+              false,
+              2,
+              2
+            ],
+            "allow_one_mask": [
+              405,
+              185
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              0,
+              false,
+              1,
+              2
+            ],
+            "allow_one_mask": [
+              476,
+              31
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              1,
+              true,
+              1,
+              2
+            ],
+            "allow_one_mask": [
+              418,
+              445
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              1,
+              true,
+              2,
+              2
+            ],
+            "allow_one_mask": [
+              297,
+              445
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              1,
+              true,
+              3,
+              2
+            ],
+            "allow_one_mask": [
+              146,
+              445
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              1,
+              true,
+              4,
+              2
+            ],
+            "allow_one_mask": [
+              414,
+              445
+            ]
+          }
+        ],
+        "held_out_last_seven_max_correct": 7
+      }
+    },
+    "83": {
+      "shared": {
+        "models": 432,
+        "max_matches_with_zero_false_positives": 23,
+        "best_fit": {
+          "layout": [
+            "six-consecutive-glyphs",
+            0,
+            true,
+            0,
+            1
+          ],
+          "allow_one_mask": [
+            154,
+            154
+          ]
+        },
+        "fit_mismatch_histogram": {
+          "0": 1,
+          "2": 2,
+          "3": 4,
+          "4": 5,
+          "5": 12,
+          "6": 21,
+          "7": 32,
+          "8": 37,
+          "9": 44,
+          "10": 43,
+          "11": 58,
+          "12": 42,
+          "13": 46,
+          "14": 25,
+          "15": 60
+        },
+        "exact_models": [
+          {
+            "layout": [
+              "six-consecutive-glyphs",
+              0,
+              true,
+              0,
+              1
+            ],
+            "allow_one_mask": [
+              154,
+              154
+            ],
+            "all_exact_shared_alphabets": [
+              "beh",
+              "bdeh"
+            ]
+          }
+        ],
+        "held_out_last_seven_max_correct": 7
+      },
+      "independent": {
+        "models": 432,
+        "max_matches_with_zero_false_positives": 23,
+        "best_fit": {
+          "layout": [
+            "six-consecutive-glyphs",
+            0,
+            true,
+            0,
+            1
+          ],
+          "allow_one_mask": [
+            158,
+            186
+          ]
+        },
+        "fit_mismatch_histogram": {
+          "0": 4,
+          "1": 10,
+          "2": 25,
+          "3": 54,
+          "4": 60,
+          "5": 80,
+          "6": 55,
+          "7": 51,
+          "8": 41,
+          "9": 24,
+          "10": 16,
+          "11": 11,
+          "13": 1
+        },
+        "exact_models": [
+          {
+            "layout": [
+              "six-consecutive-glyphs",
+              0,
+              true,
+              0,
+              1
+            ],
+            "allow_one_mask": [
+              158,
+              186
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              0,
+              false,
+              1,
+              2
+            ],
+            "allow_one_mask": [
+              476,
+              23
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              0,
+              false,
+              1,
+              3
+            ],
+            "allow_one_mask": [
+              476,
+              155
+            ]
+          },
+          {
+            "layout": [
+              "six-readout-lanes",
+              1,
+              true,
+              1,
+              2
+            ],
+            "allow_one_mask": [
+              386,
+              441
+            ]
+          }
+        ],
+        "held_out_last_seven_max_correct": 6
+      }
+    }
+  },
+  "shuffle_controls": {
+    "84": {
+      "shared": {
+        "controls": 1200,
+        "exact_match_occurred": 58,
+        "controls_at_least_as_good": 345,
+        "minimum_missed_blue_histogram": {
+          "0": 58,
+          "1": 287,
+          "2": 583,
+          "3": 255,
+          "4": 17
+        }
+      },
+      "independent": {
+        "controls": 1200,
+        "exact_match_occurred": 1041,
+        "controls_at_least_as_good": 1041,
+        "minimum_missed_blue_histogram": {
+          "0": 1041,
+          "1": 159
+        }
+      }
+    },
+    "83": {
+      "shared": {
+        "controls": 1200,
+        "exact_match_occurred": 35,
+        "controls_at_least_as_good": 35,
+        "minimum_missed_blue_histogram": {
+          "0": 35,
+          "1": 161,
+          "2": 497,
+          "3": 427,
+          "4": 75,
+          "5": 5
+        }
+      },
+      "independent": {
+        "controls": 1200,
+        "exact_match_occurred": 831,
+        "controls_at_least_as_good": 831,
+        "minimum_missed_blue_histogram": {
+          "0": 831,
+          "1": 363,
+          "2": 6
+        }
+      }
+    }
+  },
+  "distinct_exact_fit_materials": 17,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 34,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 34,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 17,
+        "decryptions": 68,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 17,
+        "decryptions": 68
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 17,
+        "decryptions": 68
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "fixed_classifiers": {
+    "count": 20,
+    "best": {
+      "84": [
+        22,
+        "A1-bit-1/inverted",
+        [
+          "six-readout-lanes",
+          1,
+          true,
+          4,
+          2
+        ]
+      ],
+      "83": [
+        21,
+        "A1-bit-2/inverted",
+        [
+          "six-readout-lanes",
+          0,
+          false,
+          2,
+          4
+        ]
+      ]
+    }
+  }
+}

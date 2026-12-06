@@ -1,0 +1,139 @@
+{
+  "scope": "Test whether the 91 raw DBBI glyphs generate the 91 ASCII data bits of the original matrixsumlist instruction by cumulative XOR, or by an arbitrary shared two-state transition table with the current glyph as input. For exact reproduction every occurrence of the same (prior state, glyph) must yield the same next bit. Compare rectangular scans, a four-position shift, the declared ASCII bit conventions and resets per seven bits, thirteen bits or whole field. Separately score actual cumulative XOR walks for every fixed A-I bit map. The teacher-forced consistency score is not a bound on scores after a wrong prediction changes the internal state.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "match_models_total": 1440,
+  "distinct_DBBI_layouts": 60,
+  "states_exact_matches": 0,
+  "xor_exact_matches": 0,
+  "fewest_contradictory_transition_entries": 9,
+  "best_cumulative_XOR_free_run_score": 67,
+  "native_seven_bit_reset_conflict": {
+    "glyph": "b",
+    "previous_instruction_bit": 1,
+    "positions_requiring_different_next_bits": [
+      2,
+      3
+    ]
+  },
+  "best_teacher_forced_transition_results": [
+    {
+      "readout": [
+        [
+          13,
+          7
+        ],
+        true,
+        true,
+        true,
+        true,
+        0
+      ],
+      "target": "reverse_data_bits",
+      "reset_every": 13,
+      "initial": 0,
+      "matches_all_for_free_two_state_machine": false,
+      "number_contradictory_two_state_entries": 9,
+      "matches_all_for_cum_XOR": false,
+      "teacher_forced_two_state_best_transitions": 74,
+      "teacher_forced_XOR_best_transitions": 70
+    },
+    {
+      "readout": [
+        [
+          13,
+          7
+        ],
+        true,
+        true,
+        true,
+        true,
+        0
+      ],
+      "target": "reverse_data_bits",
+      "reset_every": 7,
+      "initial": 1,
+      "matches_all_for_free_two_state_machine": false,
+      "number_contradictory_two_state_entries": 11,
+      "matches_all_for_cum_XOR": false,
+      "teacher_forced_two_state_best_transitions": 72,
+      "teacher_forced_XOR_best_transitions": 67
+    },
+    {
+      "readout": [
+        [
+          13,
+          7
+        ],
+        true,
+        true,
+        true,
+        true,
+        0
+      ],
+      "target": "reverse_data_bits",
+      "reset_every": 13,
+      "initial": 1,
+      "matches_all_for_free_two_state_machine": false,
+      "number_contradictory_two_state_entries": 11,
+      "matches_all_for_cum_XOR": false,
+      "teacher_forced_two_state_best_transitions": 72,
+      "teacher_forced_XOR_best_transitions": 66
+    },
+    {
+      "readout": [
+        [
+          13,
+          7
+        ],
+        true,
+        true,
+        true,
+        true,
+        0
+      ],
+      "target": "reverse_data_bits",
+      "reset_every": 91,
+      "initial": 1,
+      "matches_all_for_free_two_state_machine": false,
+      "number_contradictory_two_state_entries": 11,
+      "matches_all_for_cum_XOR": false,
+      "teacher_forced_two_state_best_transitions": 72,
+      "teacher_forced_XOR_best_transitions": 67
+    },
+    {
+      "readout": [
+        [
+          13,
+          7
+        ],
+        true,
+        true,
+        true,
+        true,
+        0
+      ],
+      "target": "reverse_data_bits",
+      "reset_every": 91,
+      "initial": 0,
+      "matches_all_for_free_two_state_machine": false,
+      "number_contradictory_two_state_entries": 11,
+      "matches_all_for_cum_XOR": false,
+      "teacher_forced_two_state_best_transitions": 71,
+      "teacher_forced_XOR_best_transitions": 66
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares known fields and produces no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares known fields and produces no private key candidates."
+    }
+  }
+}

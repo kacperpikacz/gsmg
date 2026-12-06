@@ -1,0 +1,447 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-endpoint-letters-audit.json"
+  ],
+  "scope": "Reuse the observed D=4 and E=5 interpretations as a fixed within-record ordinal and reverse distance to the final record. The original 570 FAED glyphs fit 95 six-symbol records; the reverse E count leaves exactly 91. Test adjacent and parallel record fills, both directions, and every other fixed within-record column as a control. Compare outputs to raw DBBI and matrixsumlist data with a fully flexible but fixed symbol map, test literal 84-letter grammar and use the exact D column outputs as later cryptographic material.",
+  "whole_FAED_records": 95,
+  "characters_per_FAED_record": 6,
+  "D_selected_column": 4,
+  "E_implied_last_record": 91,
+  "unused_end_records": 4,
+  "direct_forward_D_results": [
+    {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": false,
+        "within_record_column_one_based": 4,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 28,
+      "fixed_binary_map_maximum_to_matrixsumlist": 58,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": false,
+        "within_record_column_one_based": 4,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 61,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    }
+  ],
+  "all_alignments": {
+    "('six adjacent glyphs per record', False, 1)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": false,
+        "within_record_column_one_based": 1,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 30,
+      "fixed_binary_map_maximum_to_matrixsumlist": 61,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', False, 2)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": false,
+        "within_record_column_one_based": 2,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 61,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', False, 3)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": false,
+        "within_record_column_one_based": 3,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 33,
+      "fixed_binary_map_maximum_to_matrixsumlist": 57,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', False, 4)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": false,
+        "within_record_column_one_based": 4,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 28,
+      "fixed_binary_map_maximum_to_matrixsumlist": 58,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', False, 5)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": false,
+        "within_record_column_one_based": 5,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 30,
+      "fixed_binary_map_maximum_to_matrixsumlist": 62,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', False, 6)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": false,
+        "within_record_column_one_based": 6,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 26,
+      "fixed_binary_map_maximum_to_matrixsumlist": 59,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', True, 1)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": true,
+        "within_record_column_one_based": 1,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 64,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', True, 2)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": true,
+        "within_record_column_one_based": 2,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 63,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', True, 3)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": true,
+        "within_record_column_one_based": 3,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 33,
+      "fixed_binary_map_maximum_to_matrixsumlist": 58,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', True, 4)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": true,
+        "within_record_column_one_based": 4,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 31,
+      "fixed_binary_map_maximum_to_matrixsumlist": 58,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', True, 5)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": true,
+        "within_record_column_one_based": 5,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 27,
+      "fixed_binary_map_maximum_to_matrixsumlist": 59,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six adjacent glyphs per record', True, 6)": {
+      "recipe": {
+        "layout": "six adjacent glyphs per record",
+        "reverse_records": true,
+        "within_record_column_one_based": 6,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 57,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', False, 1)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": false,
+        "within_record_column_one_based": 1,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 31,
+      "fixed_binary_map_maximum_to_matrixsumlist": 63,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', False, 2)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": false,
+        "within_record_column_one_based": 2,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 58,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', False, 3)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": false,
+        "within_record_column_one_based": 3,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 31,
+      "fixed_binary_map_maximum_to_matrixsumlist": 56,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', False, 4)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": false,
+        "within_record_column_one_based": 4,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 61,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', False, 5)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": false,
+        "within_record_column_one_based": 5,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 32,
+      "fixed_binary_map_maximum_to_matrixsumlist": 59,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', False, 6)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": false,
+        "within_record_column_one_based": 6,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 31,
+      "fixed_binary_map_maximum_to_matrixsumlist": 65,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', True, 1)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": true,
+        "within_record_column_one_based": 1,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 31,
+      "fixed_binary_map_maximum_to_matrixsumlist": 61,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', True, 2)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": true,
+        "within_record_column_one_based": 2,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 30,
+      "fixed_binary_map_maximum_to_matrixsumlist": 57,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', True, 3)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": true,
+        "within_record_column_one_based": 3,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 30,
+      "fixed_binary_map_maximum_to_matrixsumlist": 57,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', True, 4)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": true,
+        "within_record_column_one_based": 4,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 33,
+      "fixed_binary_map_maximum_to_matrixsumlist": 61,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', True, 5)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": true,
+        "within_record_column_one_based": 5,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 27,
+      "fixed_binary_map_maximum_to_matrixsumlist": 58,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    },
+    "('six parallel tapes', True, 6)": {
+      "recipe": {
+        "layout": "six parallel tapes",
+        "reverse_records": true,
+        "within_record_column_one_based": 6,
+        "terminal_record_one_based": 91
+      },
+      "fixed_symbol_map_maximum_to_original_DBBI": 26,
+      "fixed_binary_map_maximum_to_matrixsumlist": 60,
+      "same_84_letter_DBBI_grammar": false,
+      "same_glyph_histogram": false
+    }
+  },
+  "best_raw_DBBI_fit": 33,
+  "best_matrixsumlist_data_fit": 65,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 24,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 24,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 12,
+        "decryptions": 48
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 12,
+        "decryptions": 48
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 12,
+        "decryptions": 48
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "distinct_materials_checked": 12,
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

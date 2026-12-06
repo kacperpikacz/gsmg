@@ -1,0 +1,58 @@
+{
+  "source": "src/secondary-path/phase.html",
+  "source_SHA256": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+  "scope": "Read original HTML text areas directly, without preset numeric offsets. Extract maximal contiguous lowercase a/b runs whose length is byte aligned and whose decode is printable ASCII. Test exact boundaries from the uniform spacing and the first visible z delimiter, both embedded packet halves and the independent Cosmic envelope.",
+  "printable_maximal_binary_runs": [
+    {
+      "first_glyph_one_based": 92,
+      "last_glyph_one_based": 195,
+      "length": 104,
+      "decoded": "matrixsumlist"
+    },
+    {
+      "first_glyph_one_based": 960,
+      "last_glyph_one_based": 999,
+      "length": 40,
+      "decoded": "enter"
+    }
+  ],
+  "first_A_I_glyph_segment_lengths": {
+    "DBBI": 91,
+    "matrixsumlist": 104,
+    "FAED": 570
+  },
+  "raw_boundary_WHITESPACE": {
+    "DBBI_instruction": {
+      "characters": " ",
+      "linebreak": false,
+      "space_count": 1
+    },
+    "instruction_FAED": {
+      "characters": " ",
+      "linebreak": false,
+      "space_count": 1
+    },
+    "gaps_in_full_first_A_I_run": {
+      " ": 764
+    }
+  },
+  "short_envelope": {
+    "left_base64_characters": 64,
+    "right_base64_characters": 64,
+    "joined_decoded_bytes": 96,
+    "phrase": "enter"
+  },
+  "literal_boundary_check": "The two alphanumeric alphabet changes, together with the known binary text, delimit DBBI and FAED. Standard inter-glyph spaces contain no independent split signal.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This parses original source boundaries and encrypted envelopes. No candidate private scalar is derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This parses original source boundaries and encrypted envelopes. No candidate private scalar is derived here."
+    }
+  }
+}

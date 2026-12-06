@@ -1,0 +1,48 @@
+{
+  "scope": "The second line of the creator\u2019s color clue, literal ourfirsthintisyourlastcommand and the decimal source for thispassword each contain 29 glyphs. Test a shared cyclic phase and both orientations, affine decimal combinations of the two literal letter values, and a fitted fixed pair lookup as an upper bound. Only actual seven-zero outputs may count as exact zero-mask hits. The primary fitted lookup is tested by withholding every glyph in turn and comparing its score against shuffled copies of the real digit histogram. No new passwords or keys are inferred by a fit.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/sowut_messages.json"
+  ],
+  "source_length": 1075,
+  "equal_lengths": {
+    "color_hint_second_line": 29,
+    "decimal_password_field": 29,
+    "literal_last_command": 29
+  },
+  "native_pair_occurrence_histogram": {
+    "1": 29
+  },
+  "native_pair_lookup_fitted_digits": 29,
+  "native_pair_lookup_fitted_zero_mask": 29,
+  "native_pair_holdout_attempted": 0,
+  "native_pair_holdout_correct": 0,
+  "shuffle_count": 1200,
+  "shuffle_at_or_above_native_heldout": 1200,
+  "distinct_affine_choices_tested": 114840,
+  "max_affine_digit_matches": 12,
+  "best_affine_digits_example": [
+    false,
+    false,
+    0,
+    4,
+    4,
+    8,
+    12
+  ],
+  "matching_all_digits": 0,
+  "best_zero_mask_score_among_7_zero_outputs": 27,
+  "matching_zero_mask": 0,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a literal relationship between already published fields, without deriving a candidate private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a literal relationship between already published fields, without deriving a candidate private key."
+    }
+  }
+}

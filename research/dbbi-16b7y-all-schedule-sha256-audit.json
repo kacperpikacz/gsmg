@@ -1,0 +1,104 @@
+{
+  "scope": "Keep the 61 ordinary letters and the 23 one-based prime slots of the documented 84-slot DBBI reading fixed. Generate every way to assign seven Y and sixteen B to those slots. SHA-256 each rebuilt 91-glyph b/be stream, its direct 91-digit decimal recoding, and the 84-letter A1Z26 reading in lowercase. Compare each digest as a direct scalar and also use its printed hexadecimal as the password for the original joined SalPhaseIon packet under the OpenSSL legacy SHA256 KDF. This deliberately relaxes only the known color order; only the native schedule is asserted to be in the original source.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "schedules_tested": 245157,
+  "SHA256_and_AES_counts": {
+    "raw_a_i SHA256": 245157,
+    "raw_a_i AES trials": 245157,
+    "decoded_a_i_b_y SHA256": 245157,
+    "decoded_a_i_b_y AES trials": 245157,
+    "decimal_1_9 SHA256": 245157,
+    "decimal_1_9 AES trials": 245157,
+    "decoded_a_i_b_y PKCS7 valid": 931,
+    "raw_a_i PKCS7 valid": 973,
+    "decimal_1_9 PKCS7 valid": 998
+  },
+  "included_known_native_schedule": true,
+  "direct_address_results": {
+    "raw_a_i": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "decoded_a_i_b_y": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "decimal_1_9": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      }
+    }
+  },
+  "AES_address_results": {
+    "raw_a_i": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 3892,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 3892,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "decoded_a_i_b_y": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 3724,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 3724,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "decimal_1_9": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 3992,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 3992,
+        "matches": 0,
+        "status": "no-match"
+      }
+    }
+  },
+  "direct_matches": [],
+  "AES_matches": [],
+  "fully_printable_AES_plaintexts": [],
+  "verification_controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

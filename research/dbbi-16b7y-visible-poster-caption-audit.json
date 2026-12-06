@@ -1,0 +1,426 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Transcribe the visible poster caption, printed prize address and actual ZXing-decoded QR payload independent of the hidden URL. Check every contiguous 24-byte window of these fields, both reading directions and declared case/spacing normalizations. Include the two visible text fields concatenated in either order and the actual SalPhaseIon slug. The native rule ORs the left low bit and right bit 4. A separate exact upper bound includes all 64 bit pairs and all 16 Boolean tables. Check sha256 binary and hexadecimal projections as further controls. Only matches of the original fixed rule contribute candidates.",
+  "observed_poster_fields": {
+    "QR": [
+      "https://www.blockchain.com/btc/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe"
+    ],
+    "Text": [
+      "GSMG.IO 5 BTC PUZZLE CHALLENGE",
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe"
+    ]
+  },
+  "positive_control_hidden_URL": 23,
+  "results": {
+    "visible caption": {
+      "ASCII": {
+        "windows": 48,
+        "best_native": 19,
+        "best_any_table": 20,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "ASCII",
+          "normalization": "no spaces",
+          "case": "identity",
+          "start_one_based": 1,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 4,
+          "reversed": true
+        }
+      },
+      "SHA256 binary": {
+        "windows": 108,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "alphanumeric",
+          "case": "lower",
+          "start_one_based": 7,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "no spaces",
+          "case": "identity",
+          "start_one_based": 9,
+          "reversed": true
+        }
+      },
+      "SHA256 hex": {
+        "windows": 492,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 32,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 24,
+          "reversed": false
+        }
+      }
+    },
+    "printed Base58 address": {
+      "ASCII": {
+        "windows": 66,
+        "best_native": 17,
+        "best_any_table": 20,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 1,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 3,
+          "reversed": true
+        }
+      },
+      "SHA256 binary": {
+        "windows": 54,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "lower",
+          "start_one_based": 3,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 1,
+          "reversed": true
+        }
+      },
+      "SHA256 hex": {
+        "windows": 246,
+        "best_native": 20,
+        "best_any_table": 22,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "upper",
+          "start_one_based": 21,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "lower",
+          "start_one_based": 16,
+          "reversed": false
+        }
+      }
+    },
+    "QR decoded payload": {
+      "ASCII": {
+        "windows": 552,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 5,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 4,
+          "reversed": false
+        }
+      },
+      "SHA256 binary": {
+        "windows": 108,
+        "best_native": 20,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "lower",
+          "start_one_based": 5,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 5,
+          "reversed": true
+        }
+      },
+      "SHA256 hex": {
+        "windows": 492,
+        "best_native": 20,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "alphanumeric",
+          "case": "upper",
+          "start_one_based": 14,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "upper",
+          "start_one_based": 20,
+          "reversed": false
+        }
+      }
+    },
+    "caption followed by printed address": {
+      "ASCII": {
+        "windows": 690,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "ASCII",
+          "normalization": "no spaces",
+          "case": "identity",
+          "start_one_based": 1,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "ASCII",
+          "normalization": "no spaces",
+          "case": "identity",
+          "start_one_based": 14,
+          "reversed": true
+        }
+      },
+      "SHA256 binary": {
+        "windows": 162,
+        "best_native": 18,
+        "best_any_table": 22,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "alphanumeric",
+          "case": "upper",
+          "start_one_based": 3,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 4,
+          "reversed": false
+        }
+      },
+      "SHA256 hex": {
+        "windows": 738,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "no spaces",
+          "case": "identity",
+          "start_one_based": 6,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "upper",
+          "start_one_based": 21,
+          "reversed": false
+        }
+      }
+    },
+    "printed address followed by caption": {
+      "ASCII": {
+        "windows": 690,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "ASCII",
+          "normalization": "no spaces",
+          "case": "identity",
+          "start_one_based": 35,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 19,
+          "reversed": false
+        }
+      },
+      "SHA256 binary": {
+        "windows": 162,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "no spaces",
+          "case": "identity",
+          "start_one_based": 9,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 8,
+          "reversed": false
+        }
+      },
+      "SHA256 hex": {
+        "windows": 738,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "lower",
+          "start_one_based": 25,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "upper",
+          "start_one_based": 4,
+          "reversed": false
+        }
+      }
+    },
+    "official SalPhaseIon link slug": {
+      "ASCII": {
+        "windows": 164,
+        "best_native": 18,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 17,
+          "reversed": true
+        },
+        "any_table_example": {
+          "encoding": "ASCII",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 24,
+          "reversed": false
+        }
+      },
+      "SHA256 binary": {
+        "windows": 36,
+        "best_native": 17,
+        "best_any_table": 22,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 9,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "SHA256 binary",
+          "normalization": "literal",
+          "case": "upper",
+          "start_one_based": 5,
+          "reversed": false
+        }
+      },
+      "SHA256 hex": {
+        "windows": 164,
+        "best_native": 19,
+        "best_any_table": 21,
+        "exact_native": 0,
+        "exact_any_table": 0,
+        "native_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "upper",
+          "start_one_based": 5,
+          "reversed": false
+        },
+        "any_table_example": {
+          "encoding": "SHA256 hex",
+          "normalization": "literal",
+          "case": "identity",
+          "start_one_based": 26,
+          "reversed": true
+        }
+      }
+    }
+  },
+  "fixed_rule_candidate_count": 0,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "address_matches": [],
+  "AES": {},
+  "verification_controls": []
+}

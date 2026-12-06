@@ -1,0 +1,3976 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "instruction": "matrixsumlist",
+  "instruction_bits": {
+    "width_with_ASCII_leading_zero": 104,
+    "width_without": 91,
+    "ones": 56,
+    "ones_per_character": [
+      5,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      4,
+      4,
+      5,
+      4
+    ]
+  },
+  "counts_to_sums": {
+    "contiguous-7/reverse-groups-False": {
+      "digit_count_rows": [
+        [
+          0,
+          4,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "literal_A1_sums": [
+        27,
+        30,
+        32,
+        43,
+        30,
+        44,
+        29,
+        28,
+        26,
+        37,
+        28,
+        43,
+        25
+      ],
+      "modular_test": {
+        "2": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 1
+        },
+        "13": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            12,
+            8,
+            2,
+            12,
+            10,
+            8,
+            11,
+            3,
+            11,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 11
+        }
+      },
+      "same_counts_as_ASCII_bit_groups": [],
+      "best_bitwise_substitution_matches": 56,
+      "number_of_best_bitwise_maps": 4
+    },
+    "contiguous-7/reverse-groups-True": {
+      "digit_count_rows": [
+        [
+          1,
+          2,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          3,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "literal_A1_sums": [
+        25,
+        43,
+        28,
+        37,
+        26,
+        28,
+        29,
+        44,
+        30,
+        43,
+        32,
+        30,
+        27
+      ],
+      "modular_test": {
+        "2": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "nonzero_residue": 1
+        },
+        "13": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            5,
+            7,
+            5,
+            1,
+            1,
+            0,
+            8,
+            1,
+            10,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 7
+        }
+      },
+      "same_counts_as_ASCII_bit_groups": [],
+      "best_bitwise_substitution_matches": 57,
+      "number_of_best_bitwise_maps": 2
+    },
+    "columns-of-7x13/reverse-groups-False": {
+      "digit_count_rows": [
+        [
+          0,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      ],
+      "literal_A1_sums": [
+        28,
+        38,
+        42,
+        37,
+        24,
+        33,
+        15,
+        34,
+        35,
+        39,
+        26,
+        33,
+        38
+      ],
+      "modular_test": {
+        "2": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 1
+        },
+        "13": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            11,
+            11,
+            8,
+            1,
+            4,
+            12,
+            10,
+            10,
+            10,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 2
+        }
+      },
+      "same_counts_as_ASCII_bit_groups": [],
+      "best_bitwise_substitution_matches": 60,
+      "number_of_best_bitwise_maps": 8
+    },
+    "columns-of-7x13/reverse-groups-True": {
+      "digit_count_rows": [
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "literal_A1_sums": [
+        38,
+        33,
+        26,
+        39,
+        35,
+        34,
+        15,
+        33,
+        24,
+        37,
+        42,
+        38,
+        28
+      ],
+      "modular_test": {
+        "2": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 1
+        },
+        "13": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            0,
+            7,
+            8,
+            7,
+            0,
+            10,
+            11,
+            4,
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 6
+        }
+      },
+      "same_counts_as_ASCII_bit_groups": [],
+      "best_bitwise_substitution_matches": 61,
+      "number_of_best_bitwise_maps": 2
+    },
+    "columns-of-7x13-row-snake/reverse-groups-False": {
+      "digit_count_rows": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          3,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "literal_A1_sums": [
+        38,
+        28,
+        32,
+        42,
+        32,
+        40,
+        15,
+        27,
+        27,
+        34,
+        36,
+        43,
+        28
+      ],
+      "modular_test": {
+        "2": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 1
+        },
+        "13": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            7,
+            0,
+            8,
+            7,
+            12,
+            3,
+            10,
+            12,
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 10
+        }
+      },
+      "same_counts_as_ASCII_bit_groups": [],
+      "best_bitwise_substitution_matches": 58,
+      "number_of_best_bitwise_maps": 1
+    },
+    "columns-of-7x13-row-snake/reverse-groups-True": {
+      "digit_count_rows": [
+        [
+          0,
+          3,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          3,
+          2,
+          0,
+          0
+        ]
+      ],
+      "literal_A1_sums": [
+        28,
+        43,
+        36,
+        34,
+        27,
+        27,
+        15,
+        40,
+        32,
+        42,
+        32,
+        28,
+        38
+      ],
+      "modular_test": {
+        "2": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 1
+        },
+        "13": {
+          "rank": 9,
+          "inconsistent": true,
+          "witness_coefficients": [
+            11,
+            12,
+            1,
+            2,
+            5,
+            10,
+            6,
+            4,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "nonzero_residue": 4
+        }
+      },
+      "same_counts_as_ASCII_bit_groups": [],
+      "best_bitwise_substitution_matches": 60,
+      "number_of_best_bitwise_maps": 16
+    }
+  },
+  "additive_model": "A single arbitrary weight per digit a-i. Each seven-symbol group sums to the corresponding target letter modulo 26. An affine output offset is covered as seven is invertible modulo 26.",
+  "binary_model": "All fixed 512 maps from a-i to one bit, measuring exact copied bits and exact per-character counts.",
+  "checks_of_literal_instruction": {
+    "comparisons": 0,
+    "addresses": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": "not-run: no scalar is derived by excluding a direct layout",
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": "not-run: no scalar is derived by excluding a direct layout"
+    }
+  },
+  "zero_and_sum": {
+    "rule": "Pair the 91 ASCII data bits with 91 raw positions in source order. Retain the selected polarity and sum natural groups or cross-groups. Count backward from select by each sum.",
+    "word_selections": [
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-0/13-groups/forward",
+        "steps": [
+          6,
+          13,
+          6,
+          14,
+          3,
+          15,
+          6,
+          8,
+          8,
+          14,
+          14,
+          11,
+          9
+        ],
+        "words": [
+          "which",
+          "hopefully",
+          "which",
+          "you",
+          "be",
+          "code",
+          "which",
+          "basics",
+          "basics",
+          "you",
+          "you",
+          "reinserting",
+          "prime"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-0/13-groups/reverse",
+        "steps": [
+          9,
+          11,
+          14,
+          14,
+          8,
+          8,
+          6,
+          15,
+          3,
+          14,
+          6,
+          13,
+          6
+        ],
+        "words": [
+          "prime",
+          "reinserting",
+          "you",
+          "you",
+          "basics",
+          "basics",
+          "which",
+          "code",
+          "be",
+          "you",
+          "which",
+          "hopefully",
+          "which"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-0/7-cross-groups/forward",
+        "steps": [
+          0,
+          0,
+          14,
+          21,
+          25,
+          44,
+          23
+        ],
+        "words": [
+          "you",
+          "allowing",
+          "to",
+          "restless",
+          "source"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-0/7-cross-groups/reverse",
+        "steps": [
+          23,
+          44,
+          25,
+          21,
+          14,
+          0,
+          0
+        ],
+        "words": [
+          "source",
+          "restless",
+          "to",
+          "allowing",
+          "you"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-1/13-groups/forward",
+        "steps": [
+          14,
+          10,
+          19,
+          22,
+          20,
+          22,
+          16,
+          13,
+          11,
+          16,
+          7,
+          25,
+          9
+        ],
+        "words": [
+          "you",
+          "the",
+          "temporary",
+          "codes",
+          "a",
+          "codes",
+          "the",
+          "hopefully",
+          "reinserting",
+          "the",
+          "after",
+          "to",
+          "prime"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-1/13-groups/reverse",
+        "steps": [
+          9,
+          25,
+          7,
+          16,
+          11,
+          13,
+          16,
+          22,
+          20,
+          22,
+          19,
+          10,
+          14
+        ],
+        "words": [
+          "prime",
+          "to",
+          "after",
+          "the",
+          "reinserting",
+          "hopefully",
+          "the",
+          "codes",
+          "a",
+          "codes",
+          "temporary",
+          "the",
+          "you"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-1/7-cross-groups/forward",
+        "steps": [
+          56,
+          45,
+          22,
+          25,
+          15,
+          17,
+          24
+        ],
+        "words": [
+          "assured",
+          "a",
+          "codes",
+          "to",
+          "code",
+          "of",
+          "the"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A0/keep-1/7-cross-groups/reverse",
+        "steps": [
+          24,
+          17,
+          15,
+          25,
+          22,
+          45,
+          56
+        ],
+        "words": [
+          "the",
+          "of",
+          "code",
+          "to",
+          "codes",
+          "a",
+          "assured"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-0/13-groups/forward",
+        "steps": [
+          8,
+          17,
+          9,
+          17,
+          6,
+          18,
+          8,
+          10,
+          10,
+          17,
+          17,
+          13,
+          12
+        ],
+        "words": [
+          "basics",
+          "of",
+          "prime",
+          "of",
+          "which",
+          "dissemination",
+          "basics",
+          "the",
+          "the",
+          "of",
+          "of",
+          "hopefully",
+          "carry"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-0/13-groups/reverse",
+        "steps": [
+          12,
+          13,
+          17,
+          17,
+          10,
+          10,
+          8,
+          18,
+          6,
+          17,
+          9,
+          17,
+          8
+        ],
+        "words": [
+          "carry",
+          "hopefully",
+          "of",
+          "of",
+          "the",
+          "the",
+          "basics",
+          "dissemination",
+          "which",
+          "of",
+          "prime",
+          "of",
+          "basics"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-0/7-cross-groups/forward",
+        "steps": [
+          0,
+          0,
+          20,
+          28,
+          32,
+          54,
+          28
+        ],
+        "words": [
+          "a",
+          "now",
+          "of",
+          "will",
+          "now"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-0/7-cross-groups/reverse",
+        "steps": [
+          28,
+          54,
+          32,
+          28,
+          20,
+          0,
+          0
+        ],
+        "words": [
+          "now",
+          "will",
+          "of",
+          "now",
+          "a"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-1/13-groups/forward",
+        "steps": [
+          19,
+          13,
+          23,
+          26,
+          24,
+          26,
+          21,
+          18,
+          16,
+          20,
+          11,
+          30,
+          13
+        ],
+        "words": [
+          "temporary",
+          "hopefully",
+          "source",
+          "return",
+          "the",
+          "return",
+          "allowing",
+          "dissemination",
+          "the",
+          "a",
+          "reinserting",
+          "you",
+          "hopefully"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-1/13-groups/reverse",
+        "steps": [
+          13,
+          30,
+          11,
+          20,
+          16,
+          18,
+          21,
+          26,
+          24,
+          26,
+          23,
+          13,
+          19
+        ],
+        "words": [
+          "hopefully",
+          "you",
+          "reinserting",
+          "a",
+          "the",
+          "dissemination",
+          "allowing",
+          "return",
+          "the",
+          "return",
+          "source",
+          "hopefully",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-1/7-cross-groups/forward",
+        "steps": [
+          69,
+          58,
+          29,
+          31,
+          21,
+          20,
+          32
+        ],
+        "words": [
+          "bullshit",
+          "but",
+          "is",
+          "the",
+          "allowing",
+          "a",
+          "of"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-forward/A1/keep-1/7-cross-groups/reverse",
+        "steps": [
+          32,
+          20,
+          21,
+          31,
+          29,
+          58,
+          69
+        ],
+        "words": [
+          "of",
+          "a",
+          "allowing",
+          "the",
+          "is",
+          "but",
+          "bullshit"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-0/13-groups/forward",
+        "steps": [
+          12,
+          3,
+          11,
+          21,
+          5,
+          11,
+          1,
+          10,
+          9,
+          13,
+          6,
+          17,
+          4
+        ],
+        "words": [
+          "carry",
+          "be",
+          "reinserting",
+          "allowing",
+          "you",
+          "reinserting",
+          "to",
+          "the",
+          "prime",
+          "hopefully",
+          "which",
+          "of",
+          "will"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-0/13-groups/reverse",
+        "steps": [
+          4,
+          17,
+          6,
+          13,
+          9,
+          10,
+          1,
+          11,
+          5,
+          21,
+          11,
+          3,
+          12
+        ],
+        "words": [
+          "will",
+          "of",
+          "which",
+          "hopefully",
+          "prime",
+          "the",
+          "to",
+          "reinserting",
+          "you",
+          "allowing",
+          "reinserting",
+          "be",
+          "carry"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-0/7-cross-groups/forward",
+        "steps": [
+          19,
+          41,
+          18,
+          26,
+          19,
+          0,
+          0
+        ],
+        "words": [
+          "temporary",
+          "i",
+          "dissemination",
+          "return",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-0/7-cross-groups/reverse",
+        "steps": [
+          0,
+          0,
+          19,
+          26,
+          18,
+          41,
+          19
+        ],
+        "words": [
+          "temporary",
+          "return",
+          "dissemination",
+          "i",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-1/13-groups/forward",
+        "steps": [
+          8,
+          20,
+          14,
+          15,
+          18,
+          26,
+          21,
+          11,
+          10,
+          17,
+          15,
+          19,
+          14
+        ],
+        "words": [
+          "basics",
+          "a",
+          "you",
+          "code",
+          "dissemination",
+          "return",
+          "allowing",
+          "reinserting",
+          "the",
+          "of",
+          "code",
+          "temporary",
+          "you"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-1/13-groups/reverse",
+        "steps": [
+          14,
+          19,
+          15,
+          17,
+          10,
+          11,
+          21,
+          26,
+          18,
+          15,
+          14,
+          20,
+          8
+        ],
+        "words": [
+          "you",
+          "temporary",
+          "code",
+          "of",
+          "the",
+          "reinserting",
+          "allowing",
+          "return",
+          "dissemination",
+          "code",
+          "you",
+          "a",
+          "basics"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-1/7-cross-groups/forward",
+        "steps": [
+          37,
+          4,
+          18,
+          20,
+          21,
+          61,
+          47
+        ],
+        "words": [
+          "efficient",
+          "will",
+          "dissemination",
+          "a",
+          "allowing",
+          "all",
+          "have"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A0/keep-1/7-cross-groups/reverse",
+        "steps": [
+          47,
+          61,
+          21,
+          20,
+          18,
+          4,
+          37
+        ],
+        "words": [
+          "have",
+          "all",
+          "allowing",
+          "a",
+          "dissemination",
+          "will",
+          "efficient"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-0/13-groups/forward",
+        "steps": [
+          15,
+          5,
+          14,
+          24,
+          7,
+          13,
+          3,
+          13,
+          12,
+          16,
+          9,
+          21,
+          6
+        ],
+        "words": [
+          "code",
+          "you",
+          "you",
+          "the",
+          "after",
+          "hopefully",
+          "be",
+          "hopefully",
+          "carry",
+          "the",
+          "prime",
+          "allowing",
+          "which"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-0/13-groups/reverse",
+        "steps": [
+          6,
+          21,
+          9,
+          16,
+          12,
+          13,
+          3,
+          13,
+          7,
+          24,
+          14,
+          5,
+          15
+        ],
+        "words": [
+          "which",
+          "allowing",
+          "prime",
+          "the",
+          "carry",
+          "hopefully",
+          "be",
+          "hopefully",
+          "after",
+          "the",
+          "you",
+          "you",
+          "code"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-0/7-cross-groups/forward",
+        "steps": [
+          24,
+          51,
+          25,
+          33,
+          25,
+          0,
+          0
+        ],
+        "words": [
+          "the",
+          "the",
+          "to",
+          "function",
+          "to"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-0/7-cross-groups/reverse",
+        "steps": [
+          0,
+          0,
+          25,
+          33,
+          25,
+          51,
+          24
+        ],
+        "words": [
+          "to",
+          "function",
+          "to",
+          "the",
+          "the"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-1/13-groups/forward",
+        "steps": [
+          12,
+          25,
+          18,
+          19,
+          23,
+          31,
+          26,
+          15,
+          14,
+          21,
+          19,
+          22,
+          19
+        ],
+        "words": [
+          "carry",
+          "to",
+          "dissemination",
+          "temporary",
+          "source",
+          "the",
+          "return",
+          "code",
+          "you",
+          "allowing",
+          "temporary",
+          "codes",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-1/13-groups/reverse",
+        "steps": [
+          19,
+          22,
+          19,
+          21,
+          14,
+          15,
+          26,
+          31,
+          23,
+          19,
+          18,
+          25,
+          12
+        ],
+        "words": [
+          "temporary",
+          "codes",
+          "temporary",
+          "allowing",
+          "you",
+          "code",
+          "return",
+          "the",
+          "source",
+          "temporary",
+          "dissemination",
+          "to",
+          "carry"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-1/7-cross-groups/forward",
+        "steps": [
+          45,
+          7,
+          24,
+          26,
+          28,
+          74,
+          60
+        ],
+        "words": [
+          "a",
+          "after",
+          "the",
+          "return",
+          "now",
+          "i",
+          "human"
+        ]
+      },
+      {
+        "recipe": "contiguous-7/bits-reverse/A1/keep-1/7-cross-groups/reverse",
+        "steps": [
+          60,
+          74,
+          28,
+          26,
+          24,
+          7,
+          45
+        ],
+        "words": [
+          "human",
+          "i",
+          "now",
+          "return",
+          "the",
+          "after",
+          "a"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-0/13-groups/forward",
+        "steps": [
+          10,
+          11,
+          16,
+          12,
+          6,
+          5,
+          5,
+          14,
+          0,
+          14,
+          9,
+          9,
+          16
+        ],
+        "words": [
+          "the",
+          "reinserting",
+          "the",
+          "carry",
+          "which",
+          "you",
+          "you",
+          "you",
+          "you",
+          "prime",
+          "prime",
+          "the"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-0/13-groups/reverse",
+        "steps": [
+          16,
+          9,
+          9,
+          14,
+          0,
+          14,
+          5,
+          5,
+          6,
+          12,
+          16,
+          11,
+          10
+        ],
+        "words": [
+          "the",
+          "prime",
+          "prime",
+          "you",
+          "you",
+          "you",
+          "you",
+          "which",
+          "carry",
+          "the",
+          "reinserting",
+          "the"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-0/7-cross-groups/forward",
+        "steps": [
+          19,
+          16,
+          7,
+          21,
+          16,
+          28,
+          20
+        ],
+        "words": [
+          "temporary",
+          "the",
+          "after",
+          "allowing",
+          "the",
+          "now",
+          "a"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-0/7-cross-groups/reverse",
+        "steps": [
+          20,
+          28,
+          16,
+          21,
+          7,
+          16,
+          19
+        ],
+        "words": [
+          "a",
+          "now",
+          "the",
+          "allowing",
+          "after",
+          "the",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-1/13-groups/forward",
+        "steps": [
+          11,
+          20,
+          19,
+          18,
+          11,
+          21,
+          3,
+          13,
+          28,
+          18,
+          10,
+          17,
+          15
+        ],
+        "words": [
+          "reinserting",
+          "a",
+          "temporary",
+          "dissemination",
+          "reinserting",
+          "allowing",
+          "be",
+          "hopefully",
+          "now",
+          "dissemination",
+          "the",
+          "of",
+          "code"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-1/13-groups/reverse",
+        "steps": [
+          15,
+          17,
+          10,
+          18,
+          28,
+          13,
+          3,
+          21,
+          11,
+          18,
+          19,
+          20,
+          11
+        ],
+        "words": [
+          "code",
+          "of",
+          "the",
+          "dissemination",
+          "now",
+          "hopefully",
+          "be",
+          "allowing",
+          "reinserting",
+          "dissemination",
+          "temporary",
+          "a",
+          "reinserting"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-1/7-cross-groups/forward",
+        "steps": [
+          23,
+          36,
+          48,
+          26,
+          20,
+          22,
+          29
+        ],
+        "words": [
+          "source",
+          "at",
+          "i",
+          "return",
+          "a",
+          "codes",
+          "is"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A0/keep-1/7-cross-groups/reverse",
+        "steps": [
+          29,
+          22,
+          20,
+          26,
+          48,
+          36,
+          23
+        ],
+        "words": [
+          "is",
+          "codes",
+          "a",
+          "return",
+          "i",
+          "at",
+          "source"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-0/13-groups/forward",
+        "steps": [
+          13,
+          13,
+          20,
+          14,
+          9,
+          6,
+          9,
+          18,
+          0,
+          18,
+          11,
+          12,
+          19
+        ],
+        "words": [
+          "hopefully",
+          "hopefully",
+          "a",
+          "you",
+          "prime",
+          "which",
+          "prime",
+          "dissemination",
+          "dissemination",
+          "reinserting",
+          "carry",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-0/13-groups/reverse",
+        "steps": [
+          19,
+          12,
+          11,
+          18,
+          0,
+          18,
+          9,
+          6,
+          9,
+          14,
+          20,
+          13,
+          13
+        ],
+        "words": [
+          "temporary",
+          "carry",
+          "reinserting",
+          "dissemination",
+          "dissemination",
+          "prime",
+          "which",
+          "prime",
+          "you",
+          "a",
+          "hopefully",
+          "hopefully"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-0/7-cross-groups/forward",
+        "steps": [
+          25,
+          21,
+          11,
+          26,
+          20,
+          34,
+          25
+        ],
+        "words": [
+          "to",
+          "allowing",
+          "reinserting",
+          "return",
+          "a",
+          "the",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-0/7-cross-groups/reverse",
+        "steps": [
+          25,
+          34,
+          20,
+          26,
+          11,
+          21,
+          25
+        ],
+        "words": [
+          "to",
+          "the",
+          "a",
+          "return",
+          "reinserting",
+          "allowing",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-1/13-groups/forward",
+        "steps": [
+          15,
+          25,
+          22,
+          23,
+          15,
+          27,
+          6,
+          16,
+          35,
+          21,
+          15,
+          21,
+          19
+        ],
+        "words": [
+          "code",
+          "to",
+          "codes",
+          "source",
+          "code",
+          "to",
+          "which",
+          "the",
+          "it",
+          "allowing",
+          "code",
+          "allowing",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-1/13-groups/reverse",
+        "steps": [
+          19,
+          21,
+          15,
+          21,
+          35,
+          16,
+          6,
+          27,
+          15,
+          23,
+          22,
+          25,
+          15
+        ],
+        "words": [
+          "temporary",
+          "allowing",
+          "code",
+          "allowing",
+          "it",
+          "the",
+          "which",
+          "to",
+          "code",
+          "source",
+          "codes",
+          "to",
+          "code"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-1/7-cross-groups/forward",
+        "steps": [
+          30,
+          44,
+          57,
+          34,
+          29,
+          29,
+          37
+        ],
+        "words": [
+          "you",
+          "restless",
+          "rest",
+          "the",
+          "is",
+          "is",
+          "efficient"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-forward/A1/keep-1/7-cross-groups/reverse",
+        "steps": [
+          37,
+          29,
+          29,
+          34,
+          57,
+          44,
+          30
+        ],
+        "words": [
+          "efficient",
+          "is",
+          "is",
+          "the",
+          "rest",
+          "restless",
+          "you"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-0/13-groups/forward",
+        "steps": [
+          8,
+          10,
+          12,
+          18,
+          0,
+          11,
+          5,
+          4,
+          13,
+          9,
+          9,
+          9,
+          15
+        ],
+        "words": [
+          "basics",
+          "the",
+          "carry",
+          "dissemination",
+          "reinserting",
+          "you",
+          "will",
+          "hopefully",
+          "prime",
+          "prime",
+          "prime",
+          "code"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-0/13-groups/reverse",
+        "steps": [
+          15,
+          9,
+          9,
+          9,
+          13,
+          4,
+          5,
+          11,
+          0,
+          18,
+          12,
+          10,
+          8
+        ],
+        "words": [
+          "code",
+          "prime",
+          "prime",
+          "prime",
+          "hopefully",
+          "will",
+          "you",
+          "reinserting",
+          "dissemination",
+          "carry",
+          "the",
+          "basics"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-0/7-cross-groups/forward",
+        "steps": [
+          15,
+          32,
+          16,
+          11,
+          14,
+          14,
+          21
+        ],
+        "words": [
+          "code",
+          "of",
+          "the",
+          "reinserting",
+          "you",
+          "you",
+          "allowing"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-0/7-cross-groups/reverse",
+        "steps": [
+          21,
+          14,
+          14,
+          11,
+          16,
+          32,
+          15
+        ],
+        "words": [
+          "allowing",
+          "you",
+          "you",
+          "reinserting",
+          "the",
+          "of",
+          "code"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-1/13-groups/forward",
+        "steps": [
+          13,
+          21,
+          23,
+          12,
+          17,
+          15,
+          3,
+          23,
+          15,
+          23,
+          10,
+          17,
+          16
+        ],
+        "words": [
+          "hopefully",
+          "allowing",
+          "source",
+          "carry",
+          "of",
+          "code",
+          "be",
+          "source",
+          "code",
+          "source",
+          "the",
+          "of",
+          "the"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-1/13-groups/reverse",
+        "steps": [
+          16,
+          17,
+          10,
+          23,
+          15,
+          23,
+          3,
+          15,
+          17,
+          12,
+          23,
+          21,
+          13
+        ],
+        "words": [
+          "the",
+          "of",
+          "the",
+          "source",
+          "code",
+          "source",
+          "be",
+          "code",
+          "of",
+          "carry",
+          "source",
+          "allowing",
+          "hopefully"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-1/7-cross-groups/forward",
+        "steps": [
+          27,
+          20,
+          39,
+          36,
+          22,
+          36,
+          28
+        ],
+        "words": [
+          "to",
+          "a",
+          "become",
+          "at",
+          "codes",
+          "at",
+          "now"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A0/keep-1/7-cross-groups/reverse",
+        "steps": [
+          28,
+          36,
+          22,
+          36,
+          39,
+          20,
+          27
+        ],
+        "words": [
+          "now",
+          "at",
+          "codes",
+          "at",
+          "become",
+          "a",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-0/13-groups/forward",
+        "steps": [
+          11,
+          13,
+          14,
+          22,
+          0,
+          15,
+          9,
+          5,
+          16,
+          11,
+          13,
+          11,
+          18
+        ],
+        "words": [
+          "reinserting",
+          "hopefully",
+          "you",
+          "codes",
+          "code",
+          "prime",
+          "you",
+          "the",
+          "reinserting",
+          "hopefully",
+          "reinserting",
+          "dissemination"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-0/13-groups/reverse",
+        "steps": [
+          18,
+          11,
+          13,
+          11,
+          16,
+          5,
+          9,
+          15,
+          0,
+          22,
+          14,
+          13,
+          11
+        ],
+        "words": [
+          "dissemination",
+          "reinserting",
+          "hopefully",
+          "reinserting",
+          "the",
+          "you",
+          "prime",
+          "code",
+          "codes",
+          "you",
+          "hopefully",
+          "reinserting"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-0/7-cross-groups/forward",
+        "steps": [
+          20,
+          38,
+          20,
+          16,
+          18,
+          19,
+          27
+        ],
+        "words": [
+          "a",
+          "exceedingly",
+          "a",
+          "the",
+          "dissemination",
+          "temporary",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-0/7-cross-groups/reverse",
+        "steps": [
+          27,
+          19,
+          18,
+          16,
+          20,
+          38,
+          20
+        ],
+        "words": [
+          "to",
+          "temporary",
+          "dissemination",
+          "the",
+          "a",
+          "exceedingly",
+          "a"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-1/13-groups/forward",
+        "steps": [
+          17,
+          25,
+          28,
+          15,
+          24,
+          18,
+          6,
+          29,
+          19,
+          28,
+          13,
+          22,
+          20
+        ],
+        "words": [
+          "of",
+          "to",
+          "now",
+          "code",
+          "the",
+          "dissemination",
+          "which",
+          "is",
+          "temporary",
+          "now",
+          "hopefully",
+          "codes",
+          "a"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-1/13-groups/reverse",
+        "steps": [
+          20,
+          22,
+          13,
+          28,
+          19,
+          29,
+          6,
+          18,
+          24,
+          15,
+          28,
+          25,
+          17
+        ],
+        "words": [
+          "a",
+          "codes",
+          "hopefully",
+          "now",
+          "temporary",
+          "is",
+          "which",
+          "dissemination",
+          "the",
+          "code",
+          "now",
+          "to",
+          "of"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-1/7-cross-groups/forward",
+        "steps": [
+          35,
+          27,
+          48,
+          44,
+          31,
+          44,
+          35
+        ],
+        "words": [
+          "it",
+          "to",
+          "i",
+          "restless",
+          "the",
+          "restless",
+          "it"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13/bits-reverse/A1/keep-1/7-cross-groups/reverse",
+        "steps": [
+          35,
+          44,
+          31,
+          44,
+          48,
+          27,
+          35
+        ],
+        "words": [
+          "it",
+          "restless",
+          "the",
+          "restless",
+          "i",
+          "to",
+          "it"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-0/13-groups/forward",
+        "steps": [
+          11,
+          8,
+          17,
+          8,
+          1,
+          18,
+          5,
+          1,
+          5,
+          18,
+          8,
+          12,
+          15
+        ],
+        "words": [
+          "reinserting",
+          "basics",
+          "of",
+          "basics",
+          "to",
+          "dissemination",
+          "you",
+          "to",
+          "you",
+          "dissemination",
+          "basics",
+          "carry",
+          "code"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-0/13-groups/reverse",
+        "steps": [
+          15,
+          12,
+          8,
+          18,
+          5,
+          1,
+          5,
+          18,
+          1,
+          8,
+          17,
+          8,
+          11
+        ],
+        "words": [
+          "code",
+          "carry",
+          "basics",
+          "dissemination",
+          "you",
+          "to",
+          "you",
+          "dissemination",
+          "to",
+          "basics",
+          "of",
+          "basics",
+          "reinserting"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-0/7-cross-groups/forward",
+        "steps": [
+          19,
+          16,
+          7,
+          21,
+          16,
+          28,
+          20
+        ],
+        "words": [
+          "temporary",
+          "the",
+          "after",
+          "allowing",
+          "the",
+          "now",
+          "a"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-0/7-cross-groups/reverse",
+        "steps": [
+          20,
+          28,
+          16,
+          21,
+          7,
+          16,
+          19
+        ],
+        "words": [
+          "a",
+          "now",
+          "the",
+          "allowing",
+          "after",
+          "the",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-1/13-groups/forward",
+        "steps": [
+          20,
+          13,
+          8,
+          27,
+          24,
+          15,
+          3,
+          19,
+          15,
+          9,
+          21,
+          24,
+          6
+        ],
+        "words": [
+          "a",
+          "hopefully",
+          "basics",
+          "to",
+          "the",
+          "code",
+          "be",
+          "temporary",
+          "code",
+          "prime",
+          "allowing",
+          "the",
+          "which"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-1/13-groups/reverse",
+        "steps": [
+          6,
+          24,
+          21,
+          9,
+          15,
+          19,
+          3,
+          15,
+          24,
+          27,
+          8,
+          13,
+          20
+        ],
+        "words": [
+          "which",
+          "the",
+          "allowing",
+          "prime",
+          "code",
+          "temporary",
+          "be",
+          "code",
+          "the",
+          "to",
+          "basics",
+          "hopefully",
+          "a"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-1/7-cross-groups/forward",
+        "steps": [
+          23,
+          36,
+          48,
+          26,
+          20,
+          22,
+          29
+        ],
+        "words": [
+          "source",
+          "at",
+          "i",
+          "return",
+          "a",
+          "codes",
+          "is"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A0/keep-1/7-cross-groups/reverse",
+        "steps": [
+          29,
+          22,
+          20,
+          26,
+          48,
+          36,
+          23
+        ],
+        "words": [
+          "is",
+          "codes",
+          "a",
+          "return",
+          "i",
+          "at",
+          "source"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-0/13-groups/forward",
+        "steps": [
+          13,
+          10,
+          21,
+          10,
+          2,
+          22,
+          9,
+          2,
+          7,
+          22,
+          10,
+          15,
+          19
+        ],
+        "words": [
+          "hopefully",
+          "the",
+          "allowing",
+          "the",
+          "required",
+          "codes",
+          "prime",
+          "required",
+          "after",
+          "codes",
+          "the",
+          "code",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-0/13-groups/reverse",
+        "steps": [
+          19,
+          15,
+          10,
+          22,
+          7,
+          2,
+          9,
+          22,
+          2,
+          10,
+          21,
+          10,
+          13
+        ],
+        "words": [
+          "temporary",
+          "code",
+          "the",
+          "codes",
+          "after",
+          "required",
+          "prime",
+          "codes",
+          "required",
+          "the",
+          "allowing",
+          "the",
+          "hopefully"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-0/7-cross-groups/forward",
+        "steps": [
+          25,
+          21,
+          11,
+          26,
+          20,
+          34,
+          25
+        ],
+        "words": [
+          "to",
+          "allowing",
+          "reinserting",
+          "return",
+          "a",
+          "the",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-0/7-cross-groups/reverse",
+        "steps": [
+          25,
+          34,
+          20,
+          26,
+          11,
+          21,
+          25
+        ],
+        "words": [
+          "to",
+          "the",
+          "a",
+          "return",
+          "reinserting",
+          "allowing",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-1/13-groups/forward",
+        "steps": [
+          25,
+          18,
+          11,
+          32,
+          30,
+          18,
+          6,
+          25,
+          20,
+          12,
+          26,
+          28,
+          9
+        ],
+        "words": [
+          "to",
+          "dissemination",
+          "reinserting",
+          "of",
+          "you",
+          "dissemination",
+          "which",
+          "to",
+          "a",
+          "carry",
+          "return",
+          "now",
+          "prime"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-1/13-groups/reverse",
+        "steps": [
+          9,
+          28,
+          26,
+          12,
+          20,
+          25,
+          6,
+          18,
+          30,
+          32,
+          11,
+          18,
+          25
+        ],
+        "words": [
+          "prime",
+          "now",
+          "return",
+          "carry",
+          "a",
+          "to",
+          "which",
+          "dissemination",
+          "you",
+          "of",
+          "reinserting",
+          "dissemination",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-1/7-cross-groups/forward",
+        "steps": [
+          30,
+          44,
+          57,
+          34,
+          29,
+          29,
+          37
+        ],
+        "words": [
+          "you",
+          "restless",
+          "rest",
+          "the",
+          "is",
+          "is",
+          "efficient"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-forward/A1/keep-1/7-cross-groups/reverse",
+        "steps": [
+          37,
+          29,
+          29,
+          34,
+          57,
+          44,
+          30
+        ],
+        "words": [
+          "efficient",
+          "is",
+          "is",
+          "the",
+          "rest",
+          "restless",
+          "you"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-0/13-groups/forward",
+        "steps": [
+          15,
+          10,
+          6,
+          25,
+          11,
+          5,
+          5,
+          10,
+          2,
+          2,
+          15,
+          9,
+          8
+        ],
+        "words": [
+          "code",
+          "the",
+          "which",
+          "to",
+          "reinserting",
+          "you",
+          "you",
+          "the",
+          "required",
+          "required",
+          "code",
+          "prime",
+          "basics"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-0/13-groups/reverse",
+        "steps": [
+          8,
+          9,
+          15,
+          2,
+          2,
+          10,
+          5,
+          5,
+          11,
+          25,
+          6,
+          10,
+          15
+        ],
+        "words": [
+          "basics",
+          "prime",
+          "code",
+          "required",
+          "required",
+          "the",
+          "you",
+          "you",
+          "reinserting",
+          "to",
+          "which",
+          "the",
+          "code"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-0/7-cross-groups/forward",
+        "steps": [
+          15,
+          32,
+          16,
+          11,
+          14,
+          14,
+          21
+        ],
+        "words": [
+          "code",
+          "of",
+          "the",
+          "reinserting",
+          "you",
+          "you",
+          "allowing"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-0/7-cross-groups/reverse",
+        "steps": [
+          21,
+          14,
+          14,
+          11,
+          16,
+          32,
+          15
+        ],
+        "words": [
+          "allowing",
+          "you",
+          "you",
+          "reinserting",
+          "the",
+          "of",
+          "code"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-1/13-groups/forward",
+        "steps": [
+          16,
+          11,
+          19,
+          10,
+          14,
+          28,
+          3,
+          10,
+          18,
+          25,
+          14,
+          27,
+          13
+        ],
+        "words": [
+          "the",
+          "reinserting",
+          "temporary",
+          "the",
+          "you",
+          "now",
+          "be",
+          "the",
+          "dissemination",
+          "to",
+          "you",
+          "to",
+          "hopefully"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-1/13-groups/reverse",
+        "steps": [
+          13,
+          27,
+          14,
+          25,
+          18,
+          10,
+          3,
+          28,
+          14,
+          10,
+          19,
+          11,
+          16
+        ],
+        "words": [
+          "hopefully",
+          "to",
+          "you",
+          "to",
+          "dissemination",
+          "the",
+          "be",
+          "now",
+          "you",
+          "the",
+          "temporary",
+          "reinserting",
+          "the"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-1/7-cross-groups/forward",
+        "steps": [
+          27,
+          20,
+          39,
+          36,
+          22,
+          36,
+          28
+        ],
+        "words": [
+          "to",
+          "a",
+          "become",
+          "at",
+          "codes",
+          "at",
+          "now"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A0/keep-1/7-cross-groups/reverse",
+        "steps": [
+          28,
+          36,
+          22,
+          36,
+          39,
+          20,
+          27
+        ],
+        "words": [
+          "now",
+          "at",
+          "codes",
+          "at",
+          "become",
+          "a",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-0/13-groups/forward",
+        "steps": [
+          19,
+          13,
+          8,
+          29,
+          13,
+          6,
+          9,
+          14,
+          3,
+          4,
+          19,
+          11,
+          10
+        ],
+        "words": [
+          "temporary",
+          "hopefully",
+          "basics",
+          "is",
+          "hopefully",
+          "which",
+          "prime",
+          "you",
+          "be",
+          "will",
+          "temporary",
+          "reinserting",
+          "the"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-0/13-groups/reverse",
+        "steps": [
+          10,
+          11,
+          19,
+          4,
+          3,
+          14,
+          9,
+          6,
+          13,
+          29,
+          8,
+          13,
+          19
+        ],
+        "words": [
+          "the",
+          "reinserting",
+          "temporary",
+          "will",
+          "be",
+          "you",
+          "prime",
+          "which",
+          "hopefully",
+          "is",
+          "basics",
+          "hopefully",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-0/7-cross-groups/forward",
+        "steps": [
+          20,
+          38,
+          20,
+          16,
+          18,
+          19,
+          27
+        ],
+        "words": [
+          "a",
+          "exceedingly",
+          "a",
+          "the",
+          "dissemination",
+          "temporary",
+          "to"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-0/7-cross-groups/reverse",
+        "steps": [
+          27,
+          19,
+          18,
+          16,
+          20,
+          38,
+          20
+        ],
+        "words": [
+          "to",
+          "temporary",
+          "dissemination",
+          "the",
+          "a",
+          "exceedingly",
+          "a"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-1/13-groups/forward",
+        "steps": [
+          19,
+          15,
+          24,
+          13,
+          19,
+          34,
+          6,
+          13,
+          24,
+          30,
+          17,
+          32,
+          18
+        ],
+        "words": [
+          "temporary",
+          "code",
+          "the",
+          "hopefully",
+          "temporary",
+          "the",
+          "which",
+          "hopefully",
+          "the",
+          "you",
+          "of",
+          "of",
+          "dissemination"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-1/13-groups/reverse",
+        "steps": [
+          18,
+          32,
+          17,
+          30,
+          24,
+          13,
+          6,
+          34,
+          19,
+          13,
+          24,
+          15,
+          19
+        ],
+        "words": [
+          "dissemination",
+          "of",
+          "of",
+          "you",
+          "the",
+          "hopefully",
+          "which",
+          "the",
+          "temporary",
+          "hopefully",
+          "the",
+          "code",
+          "temporary"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-1/7-cross-groups/forward",
+        "steps": [
+          35,
+          27,
+          48,
+          44,
+          31,
+          44,
+          35
+        ],
+        "words": [
+          "it",
+          "to",
+          "i",
+          "restless",
+          "the",
+          "restless",
+          "it"
+        ]
+      },
+      {
+        "recipe": "columns-of-7x13-row-snake/bits-reverse/A1/keep-1/7-cross-groups/reverse",
+        "steps": [
+          35,
+          44,
+          31,
+          44,
+          48,
+          27,
+          35
+        ],
+        "words": [
+          "it",
+          "restless",
+          "the",
+          "restless",
+          "i",
+          "to",
+          "it"
+        ]
+      }
+    ],
+    "candidate_materials": 320,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 640,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 640,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 320,
+          "decryptions": 1280,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.008,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 320,
+          "decryptions": 1280,
+          "valid_padding": 5,
+          "padding_1": 5
+        },
+        "elapsed_seconds": 0.009,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 20,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 20,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 320,
+          "decryptions": 1280,
+          "valid_padding": 5,
+          "padding_1": 5
+        },
+        "elapsed_seconds": 0.007,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The modular elimination accepts a planted substitution using the same 13 group counts. Contradictions are verified by recomputing each witness against the input matrix."
+  ]
+}

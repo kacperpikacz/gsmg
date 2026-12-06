@@ -1,0 +1,552 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-full-grammar-census.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "rule": "Read A1Z26 with one/two digits everywhere, exactly two different codes at prime positions, and no insertions or removals. Try both indexing origins. Check the original poster and the two exact-color sequences after parsing.",
+  "families": {
+    "rotations": {
+      "tested_streams": 182,
+      "tested_origins": 2,
+      "parse_counts": {
+        "23": 6,
+        "22": 4
+      },
+      "best_alignments": {
+        "original_poster24": {
+          "route": "forward/shift-0",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "prime_slots": 23,
+          "prefix": 20,
+          "overlap_same": 22,
+          "whole_match": false,
+          "color_label_swapped": false
+        },
+        "DBBI-83": {
+          "route": "forward/shift-0",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+          "prime_slots": 23,
+          "prefix": 23,
+          "overlap_same": 23,
+          "whole_match": true,
+          "color_label_swapped": false
+        },
+        "DBBI-84": {
+          "route": "forward/shift-0",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "prime_slots": 23,
+          "prefix": 23,
+          "overlap_same": 23,
+          "whole_match": true,
+          "color_label_swapped": false
+        }
+      },
+      "matching_layouts": {
+        "original_poster24": [],
+        "DBBI-83": [
+          {
+            "route": "forward/shift-0",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+            "prime_slots": 23,
+            "prefix": 23,
+            "overlap_same": 23,
+            "whole_match": true,
+            "color_label_swapped": false
+          }
+        ],
+        "DBBI-84": [
+          {
+            "route": "forward/shift-0",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "prime_slots": 23,
+            "prefix": 23,
+            "overlap_same": 23,
+            "whole_match": true,
+            "color_label_swapped": false
+          },
+          {
+            "route": "forward/shift-90",
+            "origin": 0,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "EDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAB",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "prime_slots": 23,
+            "prefix": 23,
+            "overlap_same": 23,
+            "whole_match": true,
+            "color_label_swapped": false
+          }
+        ]
+      },
+      "native_spelling_matches": {
+        "B=2/Y=25": [
+          {
+            "target": "DBBI-84",
+            "route": "forward/shift-0",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "prime_slots": 23
+          },
+          {
+            "target": "DBBI-83",
+            "route": "forward/shift-0",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+            "prime_slots": 23
+          },
+          {
+            "target": "DBBI-84",
+            "route": "forward/shift-90",
+            "origin": 0,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "EDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAB",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "prime_slots": 23
+          }
+        ]
+      },
+      "all_completely_parsed_variants": [
+        {
+          "route": "forward/shift-0",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBBBBYYBBYB",
+          "prime_slots": 23
+        },
+        {
+          "route": "forward/shift-0",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBBBBYYBBYY",
+          "prime_slots": 23
+        },
+        {
+          "route": "forward/shift-0",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "prime_slots": 23
+        },
+        {
+          "route": "forward/shift-0",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+          "prime_slots": 23
+        },
+        {
+          "route": "forward/shift-89",
+          "origin": 0,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "YDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEA",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBBBBYYBBY",
+          "prime_slots": 22
+        },
+        {
+          "route": "forward/shift-89",
+          "origin": 0,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "YDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEA",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBY",
+          "prime_slots": 22
+        },
+        {
+          "route": "forward/shift-90",
+          "origin": 0,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "EDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAB",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBBBBYYBBYB",
+          "prime_slots": 23
+        },
+        {
+          "route": "forward/shift-90",
+          "origin": 0,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "EDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEL",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBBBBYYBBY",
+          "prime_slots": 22
+        },
+        {
+          "route": "forward/shift-90",
+          "origin": 0,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "EDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAB",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "prime_slots": 23
+        },
+        {
+          "route": "forward/shift-90",
+          "origin": 0,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "EDBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEL",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBY",
+          "prime_slots": 22
+        }
+      ]
+    },
+    "dihedral-matrix-reads": {
+      "tested_streams": 62,
+      "tested_origins": 2,
+      "parse_counts": {
+        "23": 4
+      },
+      "best_alignments": {
+        "original_poster24": {
+          "route": "7x13/transpose-False/reverse-False,False/rows",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "prime_slots": 23,
+          "prefix": 20,
+          "overlap_same": 22,
+          "whole_match": false,
+          "color_label_swapped": false
+        },
+        "DBBI-83": {
+          "route": "7x13/transpose-False/reverse-False,False/rows",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+          "prime_slots": 23,
+          "prefix": 23,
+          "overlap_same": 23,
+          "whole_match": true,
+          "color_label_swapped": false
+        },
+        "DBBI-84": {
+          "route": "7x13/transpose-False/reverse-False,False/rows",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "prime_slots": 23,
+          "prefix": 23,
+          "overlap_same": 23,
+          "whole_match": true,
+          "color_label_swapped": false
+        }
+      },
+      "matching_layouts": {
+        "original_poster24": [],
+        "DBBI-83": [
+          {
+            "route": "7x13/transpose-False/reverse-False,False/rows",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+            "prime_slots": 23,
+            "prefix": 23,
+            "overlap_same": 23,
+            "whole_match": true,
+            "color_label_swapped": false
+          }
+        ],
+        "DBBI-84": [
+          {
+            "route": "7x13/transpose-False/reverse-False,False/rows",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "prime_slots": 23,
+            "prefix": 23,
+            "overlap_same": 23,
+            "whole_match": true,
+            "color_label_swapped": false
+          }
+        ]
+      },
+      "native_spelling_matches": {
+        "B=2/Y=25": [
+          {
+            "target": "DBBI-84",
+            "route": "7x13/transpose-False/reverse-False,False/rows",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+            "prime_slots": 23
+          },
+          {
+            "target": "DBBI-83",
+            "route": "7x13/transpose-False/reverse-False,False/rows",
+            "origin": 1,
+            "codes": [
+              2,
+              25
+            ],
+            "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+            "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+            "prime_slots": 23
+          }
+        ]
+      },
+      "all_completely_parsed_variants": [
+        {
+          "route": "7x13/transpose-False/reverse-False,False/rows",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBBBBYYBBYB",
+          "prime_slots": 23
+        },
+        {
+          "route": "7x13/transpose-False/reverse-False,False/rows",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBBBBYYBBYY",
+          "prime_slots": 23
+        },
+        {
+          "route": "7x13/transpose-False/reverse-False,False/rows",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "prime_slots": 23
+        },
+        {
+          "route": "7x13/transpose-False/reverse-False,False/rows",
+          "origin": 1,
+          "codes": [
+            2,
+            25
+          ],
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY",
+          "color_sequence_low_code_B": "BBBBYBBBYYBBBBYBBYYBBYY",
+          "prime_slots": 23
+        }
+      ]
+    }
+  },
+  "candidate_materials": 26,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 52,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 52,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 26,
+        "decryptions": 104,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 26,
+        "decryptions": 104
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 26,
+        "decryptions": 104
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The independent incremental parser reproduces all four known native parses and rejects the native zero-based parse."
+  ]
+}

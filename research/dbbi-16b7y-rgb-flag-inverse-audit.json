@@ -1,0 +1,234 @@
+{
+  "scope": "Normalize the original near-white cell back to white before choosing any route or candidate flag coordinate. On each established route with all 24 painted bit ends, use all possible RGB Hamming weights between 17 and 23 to forecast an eligible white coordinate and right-bit offset. Repeat with the smaller set of uniform RGB grays. Compare accepting only sixteen blue and seven yellow boundaries against accepting all ordered DBBI colors. The RGB interpretation is fixed in advance of this inverse test but was developed with the observed poster. Among colors with a fixed set-bit count, preferring the lightest uniform gray is a separate choice.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-rgb-flag-bit-route-audit.json"
+  ],
+  "original_nearwhite_hidden_before_enumeration": true,
+  "physically_framed_routes": 8,
+  "rgb_weight_count": 7,
+  "candidate_counts": {
+    "all_eligible_RGB_weights": {
+      "possible_pairs_of_route_and_flag_coordinate": 21,
+      "when_only_color_counts_are_required": [
+        {
+          "route": {
+            "family": "spiral",
+            "flags": [
+              false,
+              false,
+              false
+            ],
+            "reversed": false,
+            "phase": 0,
+            "reverse_within_bytes": false
+          },
+          "candidate_bit": 164,
+          "coordinate_one_based": [
+            8,
+            5
+          ],
+          "set_bits": 21,
+          "bit_offset_zero_based": 3,
+          "possible_RGB_values_before_grayscale_restriction": 2024,
+          "grays_ascending": [
+            "#7F7F7F",
+            "#BFBFBF",
+            "#DFDFDF",
+            "#EFEFEF",
+            "#F7F7F7",
+            "#FBFBFB",
+            "#FDFDFD",
+            "#FEFEFE"
+          ],
+          "nearest_neutral_gray": "#FEFEFE",
+          "poster_color_sequence_count": {
+            "B": 16,
+            "Y": 7
+          },
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "candidate_is_real_flag_coordinate": true,
+          "exact_DBBI": true,
+          "native_URL": true
+        },
+        {
+          "route": {
+            "family": "spiral",
+            "flags": [
+              true,
+              false,
+              false
+            ],
+            "reversed": false,
+            "phase": 5,
+            "reverse_within_bytes": true
+          },
+          "candidate_bit": 157,
+          "coordinate_one_based": [
+            5,
+            5
+          ],
+          "set_bits": 20,
+          "bit_offset_zero_based": 4,
+          "possible_RGB_values_before_grayscale_restriction": 10626,
+          "grays_ascending": [],
+          "nearest_neutral_gray": null,
+          "poster_color_sequence_count": {
+            "B": 16,
+            "Y": 7
+          },
+          "color_sequence": "BYBBBBBBYBBBBYBBBYYBBYY",
+          "candidate_is_real_flag_coordinate": false,
+          "exact_DBBI": false,
+          "native_URL": false
+        }
+      ],
+      "when_full_color_order_is_required": [
+        {
+          "route": {
+            "family": "spiral",
+            "flags": [
+              false,
+              false,
+              false
+            ],
+            "reversed": false,
+            "phase": 0,
+            "reverse_within_bytes": false
+          },
+          "candidate_bit": 164,
+          "coordinate_one_based": [
+            8,
+            5
+          ],
+          "set_bits": 21,
+          "bit_offset_zero_based": 3,
+          "possible_RGB_values_before_grayscale_restriction": 2024,
+          "grays_ascending": [
+            "#7F7F7F",
+            "#BFBFBF",
+            "#DFDFDF",
+            "#EFEFEF",
+            "#F7F7F7",
+            "#FBFBFB",
+            "#FDFDFD",
+            "#FEFEFE"
+          ],
+          "nearest_neutral_gray": "#FEFEFE",
+          "poster_color_sequence_count": {
+            "B": 16,
+            "Y": 7
+          },
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "candidate_is_real_flag_coordinate": true,
+          "exact_DBBI": true,
+          "native_URL": true
+        }
+      ],
+      "number_of_different_coordinates_with_counts": 2,
+      "number_of_different_coordinates_with_order": 1
+    },
+    "neutral_grayscale_weights": {
+      "possible_pairs_of_route_and_flag_coordinate": 11,
+      "when_only_color_counts_are_required": [
+        {
+          "route": {
+            "family": "spiral",
+            "flags": [
+              false,
+              false,
+              false
+            ],
+            "reversed": false,
+            "phase": 0,
+            "reverse_within_bytes": false
+          },
+          "candidate_bit": 164,
+          "coordinate_one_based": [
+            8,
+            5
+          ],
+          "set_bits": 21,
+          "bit_offset_zero_based": 3,
+          "possible_RGB_values_before_grayscale_restriction": 2024,
+          "grays_ascending": [
+            "#7F7F7F",
+            "#BFBFBF",
+            "#DFDFDF",
+            "#EFEFEF",
+            "#F7F7F7",
+            "#FBFBFB",
+            "#FDFDFD",
+            "#FEFEFE"
+          ],
+          "nearest_neutral_gray": "#FEFEFE",
+          "poster_color_sequence_count": {
+            "B": 16,
+            "Y": 7
+          },
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "candidate_is_real_flag_coordinate": true,
+          "exact_DBBI": true,
+          "native_URL": true
+        }
+      ],
+      "when_full_color_order_is_required": [
+        {
+          "route": {
+            "family": "spiral",
+            "flags": [
+              false,
+              false,
+              false
+            ],
+            "reversed": false,
+            "phase": 0,
+            "reverse_within_bytes": false
+          },
+          "candidate_bit": 164,
+          "coordinate_one_based": [
+            8,
+            5
+          ],
+          "set_bits": 21,
+          "bit_offset_zero_based": 3,
+          "possible_RGB_values_before_grayscale_restriction": 2024,
+          "grays_ascending": [
+            "#7F7F7F",
+            "#BFBFBF",
+            "#DFDFDF",
+            "#EFEFEF",
+            "#F7F7F7",
+            "#FBFBFB",
+            "#FDFDFD",
+            "#FEFEFE"
+          ],
+          "nearest_neutral_gray": "#FEFEFE",
+          "poster_color_sequence_count": {
+            "B": 16,
+            "Y": 7
+          },
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "candidate_is_real_flag_coordinate": true,
+          "exact_DBBI": true,
+          "native_URL": true
+        }
+      ],
+      "number_of_different_coordinates_with_counts": 1,
+      "number_of_different_coordinates_with_order": 1
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers a flag coordinate from puzzle structure without deriving private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers a flag coordinate from puzzle structure without deriving private key candidates."
+    }
+  }
+}

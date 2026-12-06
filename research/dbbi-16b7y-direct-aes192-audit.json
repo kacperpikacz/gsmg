@@ -1,0 +1,154 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-free-padding-audit.json"
+  ],
+  "scope": "Treat the native 24-byte poster URL and all 17 exact alternative 24-byte streams surviving the four-omission DBBI rule as direct 192-bit keys. Also check four fixed 24-byte packings of the original 23 colors and terminal character or bit. For each original Salted__ body, rule out direct AES-192-CBC with any IV if padding fails, since its last block is independent of the IV. Review valid-padding candidates under fixed IV conventions. Test the same materials under the author-style legacy password derivation for AES-192 and as hashed private-key candidates.",
+  "different_24_byte_inputs": 21,
+  "direct_AES_192_CBC_by_envelope": {
+    "salphaseion-inner": {
+      "direct_keys_tested": 21,
+      "not_valid_for_any_IV": 21
+    },
+    "cosmic-duality": {
+      "direct_keys_tested": 21,
+      "not_valid_for_any_IV": 21
+    },
+    "phase32-final": {
+      "direct_keys_tested": 21,
+      "not_valid_for_any_IV": 21
+    }
+  },
+  "direct_192_bit_key_candidates_with_valid_padding": [],
+  "direct_AES_candidates_with_readable_text_or_address": [],
+  "final_plaintext_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "hashed_scalar_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 42,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 42,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "hashed_address_matches": [],
+  "as_password_in_AES192": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 21,
+        "decryptions": 84
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        192
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 21,
+        "decryptions": 84,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        192
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 21,
+        "decryptions": 84
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        192
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "An independent OpenSSL AES-192 encryption control decrypts correctly, and changing the IV changes only the first block."
+  ]
+}

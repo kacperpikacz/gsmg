@@ -1,0 +1,166 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "One yellow token occurs in each equal row of the retained 16B/7Y rotated layouts. Treat it as a row cut: take either side first, with optional reversal of either side. Read the resulting seven fields as text or as one base-nine numeral, and check a fixed eleven-bit completion from the marked/final URL bytes. Exhaust all row permutations in the natural four-symbol phase with all rows cut immediately after yellow.",
+  "unique_per_row_layouts": 32,
+  "one_letter_per_row_at_each_yellow_boundary": {
+    "1": {
+      "immediately-before": "chehfcg",
+      "immediately-after": "ggbfcde"
+    },
+    "2": {
+      "immediately-before": "chehfcg",
+      "immediately-after": "ggbfede"
+    },
+    "3": {
+      "immediately-before": "chehfcg",
+      "immediately-after": "ggbfede"
+    },
+    "4": {
+      "immediately-before": "chfhfcg",
+      "immediately-after": "ggbfede"
+    }
+  },
+  "fixed_crypto_inputs": 164,
+  "fixed_scalar_inputs": 196,
+  "fixed_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 392,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 392,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "fixed_matches": [],
+  "AES_for_fixed_inputs": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 164,
+        "decryptions": 656,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 164,
+        "decryptions": 656,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 164,
+        "decryptions": 656,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "full_sweep": {
+    "row_permutations": 5040,
+    "raw_scalars": 10080,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 20160,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 20160,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": []
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

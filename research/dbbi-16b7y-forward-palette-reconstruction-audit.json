@@ -1,0 +1,61 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/README.md",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Recover the byte values from the documented historical byte chunks, not from the measured near-white shade. Compare the 23 first painted color bits to 16B/7Y to find the corrected boundary. Try all eight right-bit columns under the shared OR model. Treat the near-white tile as a nominally white bit in either of the two neighboring bytes, at that single inferred column, then compare the predicted physical shade layout with the original PNG.",
+  "original_first_23_colors": "BBBBYBBBYYBBBBYBBYYBYYB",
+  "DBBI_16B7Y": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "correction_boundary_one_based": 21,
+  "right_column_zero_based_from_LSB": 4,
+  "candidate_local_positions": [
+    {
+      "URL_byte_one_based": 21,
+      "ASCII": "n",
+      "required_to_be_white_bit": 0,
+      "spiral_position_one_based": 164,
+      "row_one_based": 8,
+      "col_one_based": 5
+    },
+    {
+      "URL_byte_one_based": 22,
+      "ASCII": "t",
+      "required_to_be_white_bit": 1,
+      "spiral_position_one_based": 172,
+      "row_one_based": 9,
+      "col_one_based": 10
+    }
+  ],
+  "predicted_nearwhite_tile": {
+    "URL_byte_one_based": 21,
+    "ASCII": "n",
+    "required_to_be_white_bit": 0,
+    "spiral_position_one_based": 164,
+    "row_one_based": 8,
+    "col_one_based": 5
+  },
+  "palette_cells_reconstructed": 196,
+  "palette_histogram": {
+    "0": 85,
+    "1": 86,
+    "2": 15,
+    "3": 9,
+    "4": 1
+  },
+  "number_of_mismatched_cells_against_original_PNG": 0,
+  "assumptions": "One uniform local OR. The author marks an affected byte in the exceptional neighboring pair. A visually nearly white cell represents nominal white rather than black. The original spiral begins at the top left and the final four unused tiles are white. This does not predict actual rabbit or poster artwork.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This predicts source shade geometry and does not derive a candidate private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This predicts source shade geometry and does not derive a candidate private scalar."
+    }
+  }
+}

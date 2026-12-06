@@ -1,0 +1,392 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json"
+  ],
+  "scope": "All 32 binary palette maps, both byte directions, and every raster path used in the original census with FEFEFE in the 192-bit readout. All 64 left/right bit-position sets and sixteen deterministic truth tables. Increase physical constraints separately: white/black differ, all 24 painted markers at byte ends, blue=1/yellow=0, right bit specified by FEFEFE, and left physical LSB. No readable-text filter is used.",
+  "palette_bits": [
+    "white",
+    "black",
+    "blue",
+    "yellow",
+    "FEFEFE"
+  ],
+  "route_palette_entries": 589824,
+  "computed_compatible_families": {
+    "any": {
+      "route_palette_matches": 96,
+      "distinct_routes": 16,
+      "distinct_palettes": 12,
+      "palettes": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26
+      ],
+      "distinct_decoded_streams": 96,
+      "compatible_truth_tables_counting_alternative_unused_entries": 128
+    },
+    "distinct_bw": {
+      "route_palette_matches": 64,
+      "distinct_routes": 8,
+      "distinct_palettes": 8,
+      "palettes": [
+        5,
+        6,
+        9,
+        10,
+        21,
+        22,
+        25,
+        26
+      ],
+      "distinct_decoded_streams": 64,
+      "compatible_truth_tables_counting_alternative_unused_entries": 64
+    },
+    "painted": {
+      "route_palette_matches": 8,
+      "distinct_routes": 1,
+      "distinct_palettes": 8,
+      "palettes": [
+        5,
+        6,
+        9,
+        10,
+        21,
+        22,
+        25,
+        26
+      ],
+      "distinct_decoded_streams": 8,
+      "compatible_truth_tables_counting_alternative_unused_entries": 8,
+      "matched_tables": [
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f808a9b9a",
+          "palette": 5,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c616e746564",
+          "palette": 6,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e818b9a9b",
+          "palette": 9,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 7,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "66726c662f686e2e756964726464656872716d606f756465",
+          "palette": 10,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 11,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f908a9b9a",
+          "palette": 21,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c617e746564",
+          "palette": 22,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e918b9a9b",
+          "palette": 25,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 7,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "66726c662f686e2e756964726464656872716d607f756465",
+          "palette": 26,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 11,
+              "undetermined_states": 0
+            }
+          ]
+        }
+      ]
+    },
+    "painted_and_blue1_yellow0": {
+      "route_palette_matches": 4,
+      "distinct_routes": 1,
+      "distinct_palettes": 4,
+      "palettes": [
+        5,
+        6,
+        21,
+        22
+      ],
+      "distinct_decoded_streams": 4,
+      "compatible_truth_tables_counting_alternative_unused_entries": 4,
+      "matched_tables": [
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f808a9b9a",
+          "palette": 5,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c616e746564",
+          "palette": 6,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f908a9b9a",
+          "palette": 21,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c617e746564",
+          "palette": 22,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        }
+      ]
+    },
+    "painted_color_and_flag": {
+      "route_palette_matches": 4,
+      "distinct_routes": 1,
+      "distinct_palettes": 4,
+      "palettes": [
+        5,
+        6,
+        21,
+        22
+      ],
+      "distinct_decoded_streams": 4,
+      "compatible_truth_tables_counting_alternative_unused_entries": 4,
+      "matched_tables": [
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f808a9b9a",
+          "palette": 5,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c616e746564",
+          "palette": 6,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f908a9b9a",
+          "palette": 21,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c617e746564",
+          "palette": 22,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        }
+      ]
+    },
+    "painted_color_flag_and_LSB": {
+      "route_palette_matches": 4,
+      "distinct_routes": 1,
+      "distinct_palettes": 4,
+      "palettes": [
+        5,
+        6,
+        21,
+        22
+      ],
+      "distinct_decoded_streams": 4,
+      "compatible_truth_tables_counting_alternative_unused_entries": 4,
+      "matched_tables": [
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f808a9b9a",
+          "palette": 5,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c616e746564",
+          "palette": 6,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "998d9399d09791d18a969b8d9b9b9a978d8e929f908a9b9a",
+          "palette": 21,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 13,
+              "undetermined_states": 0
+            }
+          ]
+        },
+        {
+          "route": "spiral/0/false/0/false",
+          "hex": "67736d672e696f2f746865736565646973706c617e746564",
+          "palette": 22,
+          "rules": [
+            {
+              "left_lsb_origin": 0,
+              "right_lsb_origin": 4,
+              "table": 14,
+              "undetermined_states": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Finite derivation of the observed marker colors, not private-key material."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Finite derivation of the observed marker colors, not private-key material."
+    }
+  }
+}

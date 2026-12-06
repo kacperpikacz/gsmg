@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-05",
+  "source": "src/secondary-path/phase.html",
+  "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The adjacent numeric field decodes to thispassword under its normal decimal codec.",
+    "The actual 96-byte inner envelope is accepted after stripping decimal zeros in a positive-control round trip.",
+    "Exact interval matcher passes feasible and infeasible boundary fixtures."
+  ],
+  "original_codec_outputs": [
+    {
+      "label": "forward/decimal-naive",
+      "byte_length": 237,
+      "hex_prefix": "1bd5951d3c34f95f20426ba5bc33fbf3",
+      "printable_ASCII_total": 78,
+      "salted_header": false,
+      "gunzip_header": false,
+      "exact_thispassword": false
+    },
+    {
+      "label": "forward/base-nine-A0",
+      "byte_length": 226,
+      "hex_prefix": "411d3d324c1b8c92b1f079206f4bc801",
+      "printable_ASCII_total": 90,
+      "salted_header": false,
+      "gunzip_header": false,
+      "exact_thispassword": false
+    },
+    {
+      "label": "reversed/decimal-naive",
+      "byte_length": 237,
+      "hex_prefix": "120b54a82ec274b3b600374b4f1316cf",
+      "printable_ASCII_total": 79,
+      "salted_header": false,
+      "gunzip_header": false,
+      "exact_thispassword": false
+    },
+    {
+      "label": "reversed/base-nine-A0",
+      "byte_length": 226,
+      "hex_prefix": "267cd5f1e100d6de064c6b7ae5ebecf6",
+      "printable_ASCII_total": 99,
+      "salted_header": false,
+      "gunzip_header": false,
+      "exact_thispassword": false
+    }
+  ],
+  "zero_restoration_prefix_tests": {
+    "OpenSSL Salted__": {
+      "header_hex": "53616c7465645f5f",
+      "comparisons": 228,
+      "maximum_known_prefix_agreement": 2,
+      "matches": []
+    },
+    "OpenSSL Base64 opening": {
+      "header_hex": "553246736447566b5831",
+      "comparisons": 906,
+      "maximum_known_prefix_agreement": 2,
+      "matches": []
+    },
+    "GSMG link with scheme": {
+      "header_hex": "68747470733a2f2f67736d672e696f2f",
+      "comparisons": 3624,
+      "maximum_known_prefix_agreement": 3,
+      "matches": []
+    },
+    "GSMG link without scheme": {
+      "header_hex": "67736d672e696f2f",
+      "comparisons": 3624,
+      "maximum_known_prefix_agreement": 3,
+      "matches": []
+    },
+    "Neighbor instruction anchor": {
+      "header_hex": "7468697370617373776f7264",
+      "comparisons": 3624,
+      "maximum_known_prefix_agreement": 6,
+      "matches": []
+    }
+  },
+  "fixed_width_integer_packings": [
+    {
+      "direction": "forward",
+      "packing": "decimal-byte",
+      "groups": 190,
+      "out_of_range_groups": 167
+    },
+    {
+      "direction": "forward",
+      "packing": "decimal-uint16",
+      "groups": 114,
+      "out_of_range_groups": 49
+    },
+    {
+      "direction": "forward",
+      "packing": "decimal-uint32",
+      "groups": 57,
+      "out_of_range_groups": 42
+    },
+    {
+      "direction": "forward",
+      "packing": "base9-uint16",
+      "groups": 114,
+      "out_of_range_groups": 0,
+      "byte_length": 228,
+      "padded_block_length_compatible": false,
+      "salted_header": false,
+      "salted_magic_at_any_offset": false,
+      "printable_ASCII_total": 87
+    },
+    {
+      "direction": "forward",
+      "packing": "base9-uint32",
+      "groups": 57,
+      "out_of_range_groups": 0,
+      "byte_length": 228,
+      "padded_block_length_compatible": false,
+      "salted_header": false,
+      "salted_magic_at_any_offset": false,
+      "printable_ASCII_total": 80
+    },
+    {
+      "direction": "reversed",
+      "packing": "decimal-byte",
+      "groups": 190,
+      "out_of_range_groups": 158
+    },
+    {
+      "direction": "reversed",
+      "packing": "decimal-uint16",
+      "groups": 114,
+      "out_of_range_groups": 53
+    },
+    {
+      "direction": "reversed",
+      "packing": "decimal-uint32",
+      "groups": 57,
+      "out_of_range_groups": 44
+    },
+    {
+      "direction": "reversed",
+      "packing": "base9-uint16",
+      "groups": 114,
+      "out_of_range_groups": 0,
+      "byte_length": 228,
+      "padded_block_length_compatible": false,
+      "salted_header": false,
+      "salted_magic_at_any_offset": false,
+      "printable_ASCII_total": 77
+    },
+    {
+      "direction": "reversed",
+      "packing": "base9-uint32",
+      "groups": 57,
+      "out_of_range_groups": 0,
+      "byte_length": 228,
+      "padded_block_length_compatible": false,
+      "salted_header": false,
+      "salted_magic_at_any_offset": false,
+      "printable_ASCII_total": 84
+    }
+  ],
+  "scope": "Test arbitrary restored decimal zeros, retaining the nonzero stream in order, and inspect fixed byte prefixes up to 2,048 underlying bytes. This does not cover alternate codecs, unknown plaintext prefixes, or per-row encryption.",
+  "digit_profile": {
+    "observed_a_to_i": {
+      "a": 54,
+      "b": 49,
+      "c": 52,
+      "d": 49,
+      "e": 69,
+      "f": 57,
+      "g": 107,
+      "h": 58,
+      "i": 75
+    },
+    "expected_under_equal_nonzero_digit_frequencies": 63.333333333333336,
+    "Pearson_chi2_uniform_nine_symbols": 43.73684210526316,
+    "largest_symbol_count": {
+      "symbol": "g",
+      "count": 107,
+      "independent_uniform_digit_union_bound_for_any_symbol_at_least_as_frequent": 4.630142407071944e-07,
+      "interpretation": "Uniform independent digits are a comparison model only. The bound is not a probability that FAED is encrypted, nor proof of a particular encoding."
+    }
+  },
+  "direct_candidates": 8,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 16,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 16,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_checks": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 8,
+        "decryptions": 32
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 8,
+        "decryptions": 32
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 8,
+        "decryptions": 32,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 2.147,
+  "fixed_width_one_word_metadata_checks": {
+    "expected": "The discarded four bytes must actually encode the body length, CRC-32, or Adler-32. No cipher is inferred merely from block alignment.",
+    "tests": [
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 5,
+        "metadata_word": "first",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 5,
+        "metadata_word": "first",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 5,
+        "metadata_word": "last",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 5,
+        "metadata_word": "last",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 10,
+        "metadata_word": "first",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 10,
+        "metadata_word": "first",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 10,
+        "metadata_word": "last",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "forward",
+        "base9_digits_per_group": 10,
+        "metadata_word": "last",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 5,
+        "metadata_word": "first",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 5,
+        "metadata_word": "first",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 5,
+        "metadata_word": "last",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 5,
+        "metadata_word": "last",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 10,
+        "metadata_word": "first",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 10,
+        "metadata_word": "first",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 10,
+        "metadata_word": "last",
+        "metadata_endian": "big",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      },
+      {
+        "direction": "reversed",
+        "base9_digits_per_group": 10,
+        "metadata_word": "last",
+        "metadata_endian": "little",
+        "AES_sized_body_bytes": 224,
+        "matches": []
+      }
+    ],
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "No four-byte metadata check matched, so this framing produced no separate key candidate."
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "No four-byte metadata check matched, so this framing produced no separate key candidate."
+      }
+    }
+  }
+}

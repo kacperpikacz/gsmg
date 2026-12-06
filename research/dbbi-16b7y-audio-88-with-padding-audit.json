@@ -1,0 +1,179 @@
+{
+  "scope": "Test whether the 88 original audio-command bits can be read from the canonical 84-token DBBI sequence with four added bits. Compare all fixed maps from the eleven glyph roles to bits, layouts of 84 including row/column and snake orders and a four-place phase, and the original audio orientation or standard bit and byte reversals. Enumerate all ways to remove four arbitrary audio bits and separately all ways to remove only four zeros. This is a fixed-alphabet equality test, even when padding locations are left completely free.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/secondary-path/README.md",
+    "research/original-audio-command.json"
+  ],
+  "canonical_DBBI_slots": 84,
+  "verified_audio_bits": 88,
+  "unique_DBBI_layouts": 172,
+  "unique_DBBI_bit_patterns": 351538,
+  "literal_A1prime_mapping_after_four_zeros_native_matches": 41,
+  "results": {
+    "audio_original": {
+      "unique_84_bit_slices_with_any_four_omitted": 361347,
+      "unique_84_bit_slices_with_four_zeros_omitted": 29391,
+      "exact_intersections_arbitrary_bits": 0,
+      "exact_intersections_zero_bits": 0,
+      "front_or_end_only": [
+        {
+          "padding_at_front": 0,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 63,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 1,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 64,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 2,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 64,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 3,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 65,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 4,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 63,
+          "exact_mapping": false
+        }
+      ]
+    },
+    "reverse_audio_bits": {
+      "unique_84_bit_slices_with_any_four_omitted": 361347,
+      "unique_84_bit_slices_with_four_zeros_omitted": 29391,
+      "exact_intersections_arbitrary_bits": 0,
+      "exact_intersections_zero_bits": 0,
+      "front_or_end_only": [
+        {
+          "padding_at_front": 0,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 63,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 1,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 64,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 2,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 63,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 3,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 64,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 4,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 63,
+          "exact_mapping": false
+        }
+      ]
+    },
+    "reverse_audio_bytes": {
+      "unique_84_bit_slices_with_any_four_omitted": 361403,
+      "unique_84_bit_slices_with_four_zeros_omitted": 29418,
+      "exact_intersections_arbitrary_bits": 0,
+      "exact_intersections_zero_bits": 0,
+      "front_or_end_only": [
+        {
+          "padding_at_front": 0,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 64,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 1,
+          "outside_bits_all_zero": true,
+          "best_glyph_count": 66,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 2,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 65,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 3,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 64,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 4,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 63,
+          "exact_mapping": false
+        }
+      ]
+    },
+    "reverse_audio_bits_in_bytes": {
+      "unique_84_bit_slices_with_any_four_omitted": 361403,
+      "unique_84_bit_slices_with_four_zeros_omitted": 29418,
+      "exact_intersections_arbitrary_bits": 0,
+      "exact_intersections_zero_bits": 0,
+      "front_or_end_only": [
+        {
+          "padding_at_front": 0,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 63,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 1,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 65,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 2,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 65,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 3,
+          "outside_bits_all_zero": true,
+          "best_glyph_count": 65,
+          "exact_mapping": false
+        },
+        {
+          "padding_at_front": 4,
+          "outside_bits_all_zero": false,
+          "best_glyph_count": 64,
+          "exact_mapping": false
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks an already decoded audio instruction and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks an already decoded audio instruction and derives no private key candidates."
+    }
+  }
+}

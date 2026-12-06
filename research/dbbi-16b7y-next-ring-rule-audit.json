@@ -1,0 +1,177 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-geometric-marker-gaps-audit.json"
+  ],
+  "scope": "Treat the original painted squares as an ordered path. For each of its 23 edges, read blue if the left square is blue or the right square lies in the same concentric ring as FEFEFE. Count rings from zero at the outer edge. Compare all seven reference rings and all 9,408 declared physical routes. The rule reads marker positions and colors only, independent of the interior poster bits. Treat the other white cells in the working ring as candidate flag counterfactuals.",
+  "colored_right_endpoints_in_the_flagged_ring_one_based": [
+    21,
+    22
+  ],
+  "flagged_ring_zero_based": 4,
+  "flagged_bit_in_original_spiral_one_based": 164,
+  "nominal_white_flag_candidates_same_ring": [
+    [
+      5,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "nominal_white_flag_candidates_same_ring_and_same_byte_column": [
+    [
+      8,
+      5
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "route_counts": {
+    "distinct_painted_orders": 1,
+    "distinct_payloads": 12,
+    "painted_frame_routes": 1,
+    "framed_examples": [
+      {
+        "kind": "spiral",
+        "t": 0,
+        "rev": false,
+        "offset": 0,
+        "payload_is_original": true
+      }
+    ],
+    "routes_with_original_DBBI": 12
+  },
+  "route_examples": [
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 0,
+      "payload_is_original": true
+    },
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 1,
+      "payload_is_original": false
+    },
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 2,
+      "payload_is_original": false
+    },
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 3,
+      "payload_is_original": false
+    },
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 4,
+      "payload_is_original": false
+    },
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 5,
+      "payload_is_original": false
+    },
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 6,
+      "payload_is_original": false
+    },
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 7,
+      "payload_is_original": false
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts geometric route matches and does not derive private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts geometric route matches and does not derive private scalars."
+    }
+  },
+  "first_party_png_independent_check": {
+    "source": "src/primary-path/phase0/puzzle.png",
+    "recovered_mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "nearby_markers": [
+      {
+        "marker": 20,
+        "row_column_one_based": [
+          4,
+          5
+        ],
+        "ring_zero_based": 3
+      },
+      {
+        "marker": 21,
+        "row_column_one_based": [
+          10,
+          7
+        ],
+        "ring_zero_based": 4
+      },
+      {
+        "marker": 22,
+        "row_column_one_based": [
+          5,
+          10
+        ],
+        "ring_zero_based": 4
+      },
+      {
+        "marker": 23,
+        "row_column_one_based": [
+          9,
+          6
+        ],
+        "ring_zero_based": 5
+      }
+    ]
+  }
+}

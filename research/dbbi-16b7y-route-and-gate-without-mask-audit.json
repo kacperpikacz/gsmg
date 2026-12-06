@@ -1,0 +1,523 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "research/dbbi-16b7y-rabbit-eye-ray-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json"
+  ],
+  "scope": "Normalize the gray source cell to white. Enumerate 9,408 raster routes from spiral, row, snake and diagonal families. For each route group the first 192 cells in eights, and form an independent painted-marker sequence in that route order. Require the byte model and the ring model to agree with the same truth table and produce sixteen blue and seven yellow boundaries. Try both operand sides and bit-column directions. Score without reading the actual DBBI string or requiring an ASCII URL. Then compare unconstrained routes and routes with the visible byte framing, rabbit eye row, and optional inner padding and normal bit direction. The code family and geometry were developed using the puzzle, so this is not evidence that the author followed this exact analysis order.",
+  "considered_raster_routes": 9408,
+  "nominal_white_positions": 86,
+  "white_eye_row_positions": [
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      8,
+      14
+    ]
+  ],
+  "routes_with_all_24_painted_byte_ends": 4,
+  "profiles": {
+    "all routes": {
+      "recipes_count": 17,
+      "unique_byte_streams": 11,
+      "unique_predicted_color_sequences": [
+        "BBBBYBBBYYBBBBYBBYYBBYB",
+        "BBBYYBBBBYBBYYBYYBBBBBB",
+        "BBBYYBBBBYBBYYBBYBYBBBB",
+        "BBYYBBBBYBBYYBYYBBBBBBB",
+        "BYYBBBBYBBYYBYYBBBBBBBB",
+        "YYBBBBYBBYYBYYBBBBBBBBB",
+        "YBBBBYBBYYBBYBYBBBBYBBB",
+        "BBYYBBYBBBBBBYYBBBYBBBY",
+        "BBYBBBBBBYYBBBYBBBYYBYB",
+        "BYBYYBBBYBBBYYBBBBBBYBB",
+        "YBBYBBBBYBYBBBBYBBBYYBB",
+        "BBYBBBBYBYBBBBYBBBYYBBY"
+      ],
+      "unique_gates": [
+        14
+      ],
+      "unique_anchor_spots_in_picture": 9,
+      "first_three_examples": [
+        {
+          "ring": 4,
+          "phase": 3,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 164,
+              "source_row_col": [
+                8,
+                5
+              ]
+            },
+            {
+              "spiral_coordinate": 180,
+              "source_row_col": [
+                5,
+                6
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        },
+        {
+          "ring": 4,
+          "phase": 4,
+          "flip": false,
+          "mirror": true,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 173,
+              "source_row_col": [
+                8,
+                10
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        },
+        {
+          "ring": 0,
+          "phase": 6,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 7,
+              "source_row_col": [
+                1,
+                7
+              ]
+            }
+          ],
+          "framed": false,
+          "centralWhitePadding": false,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 40
+          },
+          "payload": "696f2f746865736565646973706c616e746564067736d672",
+          "sequence": "BBBYYBBBBYBBYYBYYBBBBBB"
+        }
+      ],
+      "has_actual_URL_and_full_DBBI": true,
+      "has_only_actual_URL": false
+    },
+    "eye line only": {
+      "recipes_count": 10,
+      "unique_byte_streams": 6,
+      "unique_predicted_color_sequences": [
+        "BBBBYBBBYYBBBBYBBYYBBYB",
+        "BBBYYBBBBYBBYYBBYBYBBBB",
+        "YBBBBYBBYYBBYBYBBBBYBBB",
+        "BBYYBBYBBBBBBYYBBBYBBBY",
+        "BBYBBBBBBYYBBBYBBBYYBYB",
+        "BYBYYBBBYBBBYYBBBBBBYBB"
+      ],
+      "unique_gates": [
+        14
+      ],
+      "unique_anchor_spots_in_picture": 3,
+      "first_three_examples": [
+        {
+          "ring": 4,
+          "phase": 3,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 164,
+              "source_row_col": [
+                8,
+                5
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        },
+        {
+          "ring": 4,
+          "phase": 4,
+          "flip": false,
+          "mirror": true,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 173,
+              "source_row_col": [
+                8,
+                10
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        },
+        {
+          "ring": 4,
+          "phase": 3,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 124,
+              "source_row_col": [
+                8,
+                5
+              ]
+            }
+          ],
+          "framed": false,
+          "centralWhitePadding": false,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 40
+          },
+          "payload": "696f2f746865736565646973706c616e746564067736d672",
+          "sequence": "BBBYYBBBBYBBYYBBYBYBBBB"
+        }
+      ],
+      "has_actual_URL_and_full_DBBI": true,
+      "has_only_actual_URL": false
+    },
+    "every byte out of 24 ends in paint": {
+      "recipes_count": 2,
+      "unique_byte_streams": 1,
+      "unique_predicted_color_sequences": [
+        "BBBBYBBBYYBBBBYBBYYBBYB"
+      ],
+      "unique_gates": [
+        14
+      ],
+      "unique_anchor_spots_in_picture": 3,
+      "first_three_examples": [
+        {
+          "ring": 4,
+          "phase": 3,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 164,
+              "source_row_col": [
+                8,
+                5
+              ]
+            },
+            {
+              "spiral_coordinate": 180,
+              "source_row_col": [
+                5,
+                6
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        },
+        {
+          "ring": 4,
+          "phase": 4,
+          "flip": false,
+          "mirror": true,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 173,
+              "source_row_col": [
+                8,
+                10
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        }
+      ],
+      "has_actual_URL_and_full_DBBI": true,
+      "has_only_actual_URL": true
+    },
+    "paint and eye line": {
+      "recipes_count": 2,
+      "unique_byte_streams": 1,
+      "unique_predicted_color_sequences": [
+        "BBBBYBBBYYBBBBYBBYYBBYB"
+      ],
+      "unique_gates": [
+        14
+      ],
+      "unique_anchor_spots_in_picture": 2,
+      "first_three_examples": [
+        {
+          "ring": 4,
+          "phase": 3,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 164,
+              "source_row_col": [
+                8,
+                5
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        },
+        {
+          "ring": 4,
+          "phase": 4,
+          "flip": false,
+          "mirror": true,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 173,
+              "source_row_col": [
+                8,
+                10
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        }
+      ],
+      "has_actual_URL_and_full_DBBI": true,
+      "has_only_actual_URL": true
+    },
+    "paint and eye line with native bit coding": {
+      "recipes_count": 1,
+      "unique_byte_streams": 1,
+      "unique_predicted_color_sequences": [
+        "BBBBYBBBYYBBBBYBBYYBBYB"
+      ],
+      "unique_gates": [
+        14
+      ],
+      "unique_anchor_spots_in_picture": 1,
+      "first_three_examples": [
+        {
+          "ring": 4,
+          "phase": 3,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 164,
+              "source_row_col": [
+                8,
+                5
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        }
+      ],
+      "has_actual_URL_and_full_DBBI": true,
+      "has_only_actual_URL": true
+    },
+    "paint and eye line with central white padding": {
+      "recipes_count": 2,
+      "unique_byte_streams": 1,
+      "unique_predicted_color_sequences": [
+        "BBBBYBBBYYBBBBYBBYYBBYB"
+      ],
+      "unique_gates": [
+        14
+      ],
+      "unique_anchor_spots_in_picture": 2,
+      "first_three_examples": [
+        {
+          "ring": 4,
+          "phase": 3,
+          "flip": false,
+          "mirror": false,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 164,
+              "source_row_col": [
+                8,
+                5
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        },
+        {
+          "ring": 4,
+          "phase": 4,
+          "flip": false,
+          "mirror": true,
+          "gate": 14,
+          "anchors": [
+            {
+              "spiral_coordinate": 173,
+              "source_row_col": [
+                8,
+                10
+              ]
+            }
+          ],
+          "framed": true,
+          "centralWhitePadding": true,
+          "route": {
+            "kind": "spiral",
+            "t": 0,
+            "rev": false,
+            "offset": 0
+          },
+          "payload": "67736d672e696f2f746865736565646973706c616e746564",
+          "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+        }
+      ],
+      "has_actual_URL_and_full_DBBI": true,
+      "has_only_actual_URL": true
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This computes poster source reconstructions and generates no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This computes poster source reconstructions and generates no private-key candidates."
+    }
+  }
+}

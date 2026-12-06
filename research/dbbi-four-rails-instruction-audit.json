@@ -1,0 +1,196 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "The two 24-value source lanes from the poster and two from FAED give 96 bits before OR; include the complete poster byte containing FEFEFE. Compare every rail order, direction, inversion and placement of the unmodified or bit-reversed anchor byte to the exact 104-bit instruction. Test the direct canonical forms as candidate hash and AES inputs.",
+  "four_source_lanes": [
+    "poster-left-LSB",
+    "poster-right-FEFEFE-column",
+    "FAED-left-flag",
+    "FAED-right-flag"
+  ],
+  "raw_lane_lengths": {
+    "poster-left-LSB": 24,
+    "poster-right-FEFEFE-column": 24,
+    "FAED-left-flag": 24,
+    "FAED-right-flag": 24
+  },
+  "lane_one_counts": {
+    "poster-left-LSB": 15,
+    "poster-right-FEFEFE-column": 6,
+    "FAED-left-flag": 10,
+    "FAED-right-flag": 8
+  },
+  "poster_flagged_byte_one_based": 21,
+  "flagged_byte_ascii": "n",
+  "distinct_96_bit_projections": 12288,
+  "distinct_104_bit_words": 318672,
+  "target_weight": 56,
+  "observed_weight_counts": {
+    "38": 19948,
+    "42": 19940,
+    "44": 19936,
+    "46": 19932,
+    "48": 19936,
+    "50": 39824,
+    "52": 19940,
+    "54": 19884,
+    "56": 39816,
+    "58": 19888,
+    "60": 19892,
+    "62": 19936,
+    "64": 19884,
+    "68": 19916
+  },
+  "exact_literal_hits": [],
+  "best_literal_fit": {
+    "matching_bits": 76,
+    "layout": [
+      [
+        [
+          "poster-right-FEFEFE-column",
+          "FAED-right-flag",
+          "poster-left-LSB",
+          "FAED-left-flag"
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        "record-first"
+      ],
+      12,
+      true
+    ],
+    "bytes_hex": "0b007506f57a7254ef747b7776"
+  },
+  "canonical_crypto_materials": 96,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 192,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 192,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

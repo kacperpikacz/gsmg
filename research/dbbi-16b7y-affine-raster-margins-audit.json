@@ -1,0 +1,148 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-column-witness-audit.json"
+  ],
+  "scope": "Assign any fixed rational weight to each of the five physical colors and allow a common constant. Read the resulting raster as thirteen adjacent row/column pair sums, differences, absolute per-color count differences, or leave out the line through FEFEFE. Compare to the retained 16B/7Y thirteen unsigned DBBI column sums. For the arbitrary-order control, exhaust all possible assignments of values from the target multiset to an independent row basis, then derive all other values exactly.",
+  "target_column_sum_multiset": [
+    15,
+    24,
+    26,
+    28,
+    33,
+    33,
+    34,
+    35,
+    37,
+    38,
+    38,
+    39,
+    42
+  ],
+  "tests": {
+    "rows/omit-FEFEFE-line": {
+      "affine_rank": 4,
+      "basis_positions_1_based": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 9006,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    },
+    "rows/adjacent-pair-sum": {
+      "affine_rank": 5,
+      "basis_positions_1_based": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 70110,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    },
+    "rows/adjacent-signed-difference": {
+      "affine_rank": 5,
+      "basis_positions_1_based": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 70110,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    },
+    "rows/adjacent-absolute-difference": {
+      "affine_rank": 5,
+      "basis_positions_1_based": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 70110,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    },
+    "columns/omit-FEFEFE-line": {
+      "affine_rank": 4,
+      "basis_positions_1_based": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 9006,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    },
+    "columns/adjacent-pair-sum": {
+      "affine_rank": 5,
+      "basis_positions_1_based": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 70110,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    },
+    "columns/adjacent-signed-difference": {
+      "affine_rank": 5,
+      "basis_positions_1_based": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 70110,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    },
+    "columns/adjacent-absolute-difference": {
+      "affine_rank": 6,
+      "basis_positions_1_based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ordered_matches": [],
+      "unlabeled_basis_cases": 490320,
+      "modular_survivors": 0,
+      "permuted_rational_matches": []
+    }
+  },
+  "reproductions": [],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is an affine check on source matrix sums, not a private scalar derivation."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is an affine check on source matrix sums, not a private scalar derivation."
+    }
+  }
+}

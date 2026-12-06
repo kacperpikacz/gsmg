@@ -1,0 +1,57 @@
+{
+  "scope": "Independently verify the author\u2019s first posted SHA-256 checkpoint against the known Phase 1 password. Expand the original 14x14 poster to 16x16 using the first 60 ordinary DBBI letters and every deterministic A-I binary map. Pack four conventional traversals, both read directions and gray bit values. Combine each 32-byte grid with the official first checkpoint or its byte reversal using XOR and modular byte arithmetic. Test exact address matches, the actual SalPhaseIon path digest and the original packet AES gates. This is a fixed family of combined-key hypotheses motivated by the literal first-hint instruction, not a reconstruction of every possible command.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase1/README.md",
+    "research/sowut_messages.json",
+    "src/secondary-path/README.md",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "verified_first_checkpoint_matches_password_SHA256": true,
+  "distinct_grid_packings": 8192,
+  "distinct_32_byte_candidates": 49154,
+  "actual_SalPhaseIon_path_digest_encountered": false,
+  "direct_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 98308,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 98308,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "direct_matches": [],
+  "AES_counts": {
+    "SalPhaseIon direct_zero_IV": 49154,
+    "SalPhaseIon direct_salt_twice_IV": 49154,
+    "SalPhaseIon legacy_SHA256_hex": 49154,
+    "Cosmic direct_zero_IV": 49154,
+    "Cosmic direct_salt_twice_IV": 49154,
+    "Cosmic legacy_SHA256_hex": 49154,
+    "Phase_3_2_final direct_zero_IV": 49154,
+    "Phase_3_2_final direct_salt_twice_IV": 49154,
+    "Phase_3_2_final legacy_SHA256_hex": 49154
+  },
+  "AES_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 4476,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 4476,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "AES_readable_or_verified": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

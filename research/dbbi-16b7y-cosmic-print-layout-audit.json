@@ -1,0 +1,420 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "The 28 printed Base64 lines divide into seven consecutive groups of four lines, three 16-byte blocks per line. A 12-block grouping may begin only at a physical line boundary if this layout is used. Locate the seven yellow DBBI slots after each repeated 12-block phase and count exact support over all 16B/7Y placements. Verify that the command-line default OpenSSL Base64 formatter reproduces the observed wraps byte for byte. Test the literal printed lines that contain a yellow slot and their groups as material for the remaining archived ciphertexts; compare selected lines to the two actual halves of enter.",
+  "packet_line_lengths": [
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "actual_OpenSSL_wrap_matches_entire_Cosmic_body": true,
+  "actual_OpenSSL_wrap_matches_both_original_enter_halves": true,
+  "phases_one_yellow_per_row": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "phases_one_yellow_per_row_and_printed_line_aligned": [
+    3
+  ],
+  "exact_16B7Y_schedule_controls": {
+    "all schedules": 245157,
+    "aligns for phase 3": 3888,
+    "has some printed-line aligned phase": 11568,
+    "phase 3 is the sole line-aligned arrangement": 2912,
+    "all twelve phase comparison exactly matches the source": 1256
+  },
+  "layouts": {
+    "0": {
+      "yellow_per_group": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "every_group_starts_on_a_printed_line": true,
+      "groups": [
+        {
+          "group": 1,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 11,
+              "printed_line_1_based": 4,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 23,
+              "printed_line_1_based": 8,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 29,
+              "printed_line_1_based": 10,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 4,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 47,
+              "printed_line_1_based": 16,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 6,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 61,
+              "printed_line_1_based": 21,
+              "block_in_line_1_based": 1
+            },
+            {
+              "yellow_source_slot_1_based": 67,
+              "printed_line_1_based": 23,
+              "block_in_line_1_based": 1
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 79,
+              "printed_line_1_based": 27,
+              "block_in_line_1_based": 1
+            }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "yellow_per_group": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "every_group_starts_on_a_printed_line": true,
+      "groups": [
+        {
+          "group": 1,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 11,
+              "printed_line_1_based": 4,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 23,
+              "printed_line_1_based": 8,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 29,
+              "printed_line_1_based": 10,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 4,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 47,
+              "printed_line_1_based": 16,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 5,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 61,
+              "printed_line_1_based": 21,
+              "block_in_line_1_based": 1
+            }
+          ]
+        },
+        {
+          "group": 6,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 67,
+              "printed_line_1_based": 23,
+              "block_in_line_1_based": 1
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 79,
+              "printed_line_1_based": 27,
+              "block_in_line_1_based": 1
+            }
+          ]
+        }
+      ]
+    },
+    "4": {
+      "yellow_per_group": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "every_group_starts_on_a_printed_line": false,
+      "groups": [
+        {
+          "group": 1,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 11,
+              "printed_line_1_based": 4,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 23,
+              "printed_line_1_based": 8,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 29,
+              "printed_line_1_based": 10,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 4,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 47,
+              "printed_line_1_based": 16,
+              "block_in_line_1_based": 2
+            }
+          ]
+        },
+        {
+          "group": 5,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 61,
+              "printed_line_1_based": 21,
+              "block_in_line_1_based": 1
+            }
+          ]
+        },
+        {
+          "group": 6,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 67,
+              "printed_line_1_based": 23,
+              "block_in_line_1_based": 1
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "yellow_markers": [
+            {
+              "yellow_source_slot_1_based": 79,
+              "printed_line_1_based": 27,
+              "block_in_line_1_based": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "selected_line_matches_either_enter_half": [],
+  "distinct_materials_checked": 34,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 82,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 82,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 34,
+        "decryptions": 136
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 34,
+        "decryptions": 136
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 34,
+        "decryptions": 136
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

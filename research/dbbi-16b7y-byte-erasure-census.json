@@ -1,0 +1,5499 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Recover masked bytes from the known original readout, allowing all 256 byte values for any single byte, and only lowercase letters for arbitrary pairs and contiguous path windows. Keep the known unmasked bytes fixed. Compare recorded byte-end colors alone, the retained 16B/7Y boundary rule alone, and both together, against each declared alphabet. Exhaustive dynamic counts use no English-word heuristic.",
+  "source_image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "flagged_byte": {
+    "syntax_or_byte_alphabet": {
+      "count": 256,
+      "uniquely_recovered_bytes": {}
+    },
+    "painted_only": {
+      "count": 128,
+      "uniquely_recovered_bytes": {}
+    },
+    "DBBI_only": {
+      "count": 256,
+      "uniquely_recovered_bytes": {}
+    },
+    "painted_and_DBBI": {
+      "count": 128,
+      "uniquely_recovered_bytes": {}
+    }
+  },
+  "flagged_and_terminal_pair": {
+    "syntax_or_byte_alphabet": {
+      "count": 676,
+      "uniquely_recovered_bytes": {}
+    },
+    "painted_only": {
+      "count": 169,
+      "uniquely_recovered_bytes": {}
+    },
+    "DBBI_only": {
+      "count": 676,
+      "uniquely_recovered_bytes": {}
+    },
+    "painted_and_DBBI": {
+      "count": 169,
+      "uniquely_recovered_bytes": {}
+    }
+  },
+  "summary": {
+    "any_single_byte": {
+      "syntax_or_byte_alphabet": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 8,
+        "smallest_candidate_count": 256
+      },
+      "painted_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 8,
+        "smallest_candidate_count": 128
+      },
+      "DBBI_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 8,
+        "smallest_candidate_count": 64
+      },
+      "painted_and_DBBI": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 8,
+        "smallest_candidate_count": 64
+      }
+    },
+    "lowercase_single_path_byte": {
+      "syntax_or_byte_alphabet": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 7,
+        "smallest_candidate_count": 26
+      },
+      "painted_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 7,
+        "smallest_candidate_count": 13
+      },
+      "DBBI_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 7,
+        "smallest_candidate_count": 6
+      },
+      "painted_and_DBBI": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 7,
+        "smallest_candidate_count": 6
+      }
+    },
+    "lowercase_path_pairs": {
+      "syntax_or_byte_alphabet": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 84,
+        "smallest_candidate_count": 676
+      },
+      "painted_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 84,
+        "smallest_candidate_count": 169
+      },
+      "DBBI_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 84,
+        "smallest_candidate_count": 42
+      },
+      "painted_and_DBBI": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 84,
+        "smallest_candidate_count": 42
+      }
+    },
+    "lowercase_path_windows": {
+      "syntax_or_byte_alphabet": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 120,
+        "smallest_candidate_count": 26
+      },
+      "painted_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 120,
+        "smallest_candidate_count": 13
+      },
+      "DBBI_only": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 120,
+        "smallest_candidate_count": 6
+      },
+      "painted_and_DBBI": {
+        "unique_complete_cases": 0,
+        "cases_recovering_at_least_one_byte": 0,
+        "cases_where_DBBI_shrank_painted_results": 120,
+        "smallest_candidate_count": 6
+      }
+    }
+  },
+  "any_single_byte": {
+    "1": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "2": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "3": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "4": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "5": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "6": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "7": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "8": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "22": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "23": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "24": {
+      "syntax_or_byte_alphabet": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 128,
+        "uniquely_recovered_bytes": {}
+      }
+    }
+  },
+  "lowercase_single_path_byte": {
+    "9": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 15,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 15,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "22": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 6,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 6,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "23": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "24": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    }
+  },
+  "lowercase_path_pairs": {
+    "9,10": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,11": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,12": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,13": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,14": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,15": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,11": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 105,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,12": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,13": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,14": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,15": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 105,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 182,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 49,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 49,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 182,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 42,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 42,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 182,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,12": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 139,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,13": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,14": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,15": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 225,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 390,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 105,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 120,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 390,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 90,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 120,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 390,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,13": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 234,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,14": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,15": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,14": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 234,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,15": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,15": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 247,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 285,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 105,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 120,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 390,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 90,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 120,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 390,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17,18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 247,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 182,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 208,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 156,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 208,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18,19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 338,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19,20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 182,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 42,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 42,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 182,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20,21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 285,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 208,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21,22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 247,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 208,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "22,23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "22,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 156,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "23,24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 285,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    }
+  },
+  "lowercase_path_windows": {
+    "9:9": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:10": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:11": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1365,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 728,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:12": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 12649,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 9464,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:13": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 230867,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 123032,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:14": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4222036,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1599416,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:15": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 81683602,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 20792408,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1225254030,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 166339264,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 23279826570,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2162410432,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 141167095653376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 137858491849,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 219157104166,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 28111335616,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 3670344486987776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 1792160394037,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1534099729162,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 196779349312,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 95428956661682176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 23298085122481,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 12272797833296,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1574234794496,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 2481152873203736576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 302875106592253,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 437218422811170,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 20465052328448,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 64509974703297150976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 3937376385699289,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4115989573341646,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 122790313970688,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 1677259342285725925376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 51185893014090757,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 32927916586733168,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 982322511765504,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "9:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 43608742899428874059776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 665416609183179841,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1173057028402369110,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 12770192652951552,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:10": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:11": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 105,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:12": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 973,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 728,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:13": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 17759,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 9464,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:14": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 324772,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 123032,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:15": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 6283354,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1599416,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 94250310,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 12795328,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1790755890,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 166339264,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 16858238782,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2162410432,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 141167095653376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 137858491849,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 118007671474,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 15136873024,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 3670344486987776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 1792160394037,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 944061371792,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 121094984192,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 95428956661682176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 23298085122481,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 33632186370090,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1574234794496,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 2481152873203736576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 302875106592253,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 316614582564742,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 9445408766976,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 64509974703297150976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 3937376385699289,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 2532916660517936,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 75563270135808,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "10:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 1677259342285725925376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 51185893014090757,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 90235156030951470,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 982322511765504,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:11": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 15,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:12": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 139,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:13": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 2537,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1352,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:14": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 46396,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:15": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 897622,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 228488,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13464330,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1827904,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 255822270,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 23762752,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 2408319826,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 16858238782,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2162410432,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 141167095653376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 137858491849,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 134865910256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 17299283456,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 3670344486987776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 1792160394037,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4804598052870,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 224890684928,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 95428956661682176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 23298085122481,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 45230654652106,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1349344109568,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 2481152873203736576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 302875106592253,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 361845237216848,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 10794752876544,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "11:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 64509974703297150976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 3937376385699289,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 12890736575850210,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 140331787395072,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:12": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:13": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 234,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:14": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4277,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:15": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 82745,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1241175,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 228488,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 23582325,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2970344,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 222004835,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 38614472,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1554033845,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 270301304,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 12432270760,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2162410432,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 141167095653376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 137858491849,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 442899645825,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 28111335616,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 3670344486987776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 1792160394037,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4169472806135,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 168668013696,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 95428956661682176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 23298085122481,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 33355782449080,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1349344109568,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "12:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 2481152873203736576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 302875106592253,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1188299749748475,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 17541473424384,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:13": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:14": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 234,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:15": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4524,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 67860,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1289340,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 228488,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 12137892,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2970344,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 84965244,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 20792408,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 679721952,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 166339264,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 24215094540,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 2162410432,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 141167095653376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 137858491849,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 227961749652,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 12974462592,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 3670344486987776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 1792160394037,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1823693997216,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 103795700736,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "13:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 95428956661682176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 23298085122481,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 64969098650820,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1349344109568,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:14": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:15": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 247,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 3705,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1352,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 70395,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 662701,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 228488,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4638907,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1599416,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 37111256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 12795328,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1322088495,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 166339264,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 12446187481,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 998035584,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 141167095653376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 137858491849,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 99569499848,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 7984284672,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "14:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 3670344486987776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 1792160394037,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 3547163432085,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 103795700736,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:15": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 195,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 3705,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1352,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 34879,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 244153,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 123032,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1953224,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 984256,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 69583605,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 12795328,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 655062499,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 76771968,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 5240499992,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 614175744,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "15:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 141167095653376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 137858491849,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 186692812215,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 7984284672,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:16": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 15,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 285,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 2683,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1352,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 18781,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 9464,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 150248,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 75712,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 5352585,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 984256,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 50389423,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 5905536,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 403115384,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 47244288,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "16:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 5429503678976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 10604499373,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 14360985555,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 614175744,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:17": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 247,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1729,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 1183,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13832,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 9464,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 492765,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 123032,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 4638907,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 738192,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 37111256,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 5905536,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "17:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 208827064576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 815730721,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1322088495,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 76771968,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18:18": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 91,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 728,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 728,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 25935,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 9464,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 244153,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56784,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1953224,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 454272,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "18:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 8031810176,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 62748517,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 69583605,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 5905536,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19:19": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 7,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 56,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1995,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 728,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 18781,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 4368,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 150248,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 34944,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "19:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 308915776,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 4826809,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 5352585,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 454272,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20:20": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 285,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 2683,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 624,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 21464,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 4992,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "20:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 11881376,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 371293,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 764655,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 64896,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21:21": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 247,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 78,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 624,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "21:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 456976,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 28561,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 70395,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8112,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "22:22": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 6,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 6,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "22:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 48,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "22:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 17576,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 2197,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 1710,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 624,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "23:23": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 8,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "23:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 676,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 169,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 285,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 104,
+        "uniquely_recovered_bytes": {}
+      }
+    },
+    "24:24": {
+      "syntax_or_byte_alphabet": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_only": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      },
+      "DBBI_only": {
+        "count": 26,
+        "uniquely_recovered_bytes": {}
+      },
+      "painted_and_DBBI": {
+        "count": 13,
+        "uniquely_recovered_bytes": {}
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source-byte repairs and does not derive private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source-byte repairs and does not derive private scalars."
+    }
+  }
+}

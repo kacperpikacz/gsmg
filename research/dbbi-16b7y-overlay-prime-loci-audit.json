@@ -1,0 +1,94 @@
+{
+  "scope": "Embed the original poster exactly as the 14x14 interior of the 16x16 DBBI overlay. Test zero-based or one-based prime positions on the full board or renumbering within the interior, in spiral, row, snake, diagonal and diagonal-snake scans with dihedral symmetries and reversed direction. Also test simple prime row/column masks. Compare the resulting sets with the original 24 painted coordinates and the subset leaving out the last one. As a route-aware reference put one random marker within each of the 24 original URL bytes, then repeat the same mask search. This asks whether ordinal prime geometry could place the 23 fields, regardless of colors or a fitted glyph map.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "known_slots": 23,
+  "unique_prime_position_masks": 192,
+  "native_spiral": {
+    "inner_prime_positions": 37,
+    "painted_overlap": 0,
+    "overlap_without_final": 0,
+    "full_board_prime_positions": 54
+  },
+  "test_results": {
+    "whole_paint": {
+      "maximum_overlap": 18,
+      "exact_same_set": 0,
+      "maximum_with_exact_same_size": null,
+      "examples": [
+        {
+          "route": "prime_coordinates",
+          "combination": "either",
+          "bases": [
+            0,
+            0
+          ],
+          "length": 132
+        },
+        {
+          "route": "prime_coordinates",
+          "combination": "either",
+          "bases": [
+            1,
+            1
+          ],
+          "length": 132
+        }
+      ]
+    },
+    "without_final": {
+      "maximum_overlap": 17,
+      "exact_same_set": 0,
+      "maximum_with_exact_same_size": null,
+      "examples": [
+        {
+          "route": "prime_coordinates",
+          "combination": "either",
+          "bases": [
+            0,
+            0
+          ],
+          "length": 132
+        },
+        {
+          "route": "prime_coordinates",
+          "combination": "either",
+          "bases": [
+            1,
+            1
+          ],
+          "length": 132
+        }
+      ]
+    }
+  },
+  "reference_control": {
+    "trials": 1600,
+    "at_or_above_whole_paint_score": 1200,
+    "counts_by_score": {
+      "15": 8,
+      "16": 93,
+      "17": 299,
+      "18": 545,
+      "19": 409,
+      "20": 169,
+      "21": 65,
+      "22": 11,
+      "23": 1
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares locations on the poster only and generates no candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares locations on the poster only and generates no candidate private keys."
+    }
+  }
+}

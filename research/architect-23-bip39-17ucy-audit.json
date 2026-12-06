@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-03",
+  "hypothesis": "Select 23 BIP39 words from the Architect message (via 16/7 DBBI prime-index masks, prime positions, or select-anchored windows), brute-force the 24th checksum-valid BIP39 word, and check legacy Bitcoin addresses.",
+  "positive_controls": [
+    "secp256k1 k=1 compressed & uncompressed",
+    "BIP32 Test Vector 1 (m and m/0')",
+    "BIP39 official vector abandon*11+about -> m/44'/0'/0'/0/0 = 1LqBGSKuX5yYUonjxT5qGfpUsXKYYWeabA",
+    "BIP39 24th-word checksum finder (abandon*23 -> includes art)"
+  ],
+  "paths_checked": [
+    "m",
+    "m/44'/0'/0'/0/0",
+    "m/44'/0'/0'/0/1",
+    "m/44'/0'/0'/0/2",
+    "m/44'/0'/0'/0/3",
+    "m/44'/0'/0'/0/4",
+    "m/44'/0'/0'/1/0",
+    "m/0'/0/0",
+    "m/0'/0/1",
+    "m/0'/0'/0'",
+    "m/0/0",
+    "m/0",
+    "m/49'/0'/0'/0/0",
+    "m/84'/0'/0'/0/0"
+  ],
+  "direct_derivations_checked": [
+    "raw_entropy",
+    "sha256_entropy",
+    "sha256_mnemonic",
+    "sha256_nospace",
+    "seed_first32",
+    "seed_last32"
+  ],
+  "canonical_extra_passphrases_count": 28,
+  "elapsed_seconds": 57.4,
+  "stats": {
+    "prefixes_tested": 134,
+    "mnemonics_tested_empty_passphrase": 1072,
+    "mnemonics_tested_with_extra_passphrases": 2912,
+    "keys_derived": 68032,
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": true,
+        "comparisons": 136064,
+        "matches": []
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": true,
+        "comparisons": 136064,
+        "matches": []
+      }
+    }
+  },
+  "sample_prefix_labels": [
+    "interleave/dbbi84/speech",
+    "interleave/dbbi84/speech/rev_all",
+    "interleave/dbbi84_rev/speech",
+    "interleave/dbbi84_rev/speech/rev_all",
+    "interleave/dbbi83/speech",
+    "interleave/dbbi83/speech/rev_all",
+    "interleave/dbbi83_rev/speech",
+    "interleave/dbbi83_rev/speech/rev_all",
+    "concat/B_then_Y/speech",
+    "concat/Y_then_B/speech",
+    "concat/B_then_Y/speech_rev",
+    "concat/Y_then_B/speech_rev",
+    "interleave/dbbi84/last",
+    "interleave/dbbi84/last/rev_all",
+    "interleave/dbbi84_rev/last",
+    "interleave/dbbi84_rev/last/rev_all",
+    "interleave/dbbi83/last",
+    "interleave/dbbi83/last/rev_all",
+    "interleave/dbbi83_rev/last",
+    "interleave/dbbi83_rev/last/rev_all",
+    "concat/B_then_Y/last",
+    "concat/Y_then_B/last",
+    "concat/B_then_Y/last_rev",
+    "concat/Y_then_B/last_rev",
+    "interleave/dbbi84/dict"
+  ]
+}

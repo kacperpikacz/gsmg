@@ -1,0 +1,302 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "shape": [
+    24,
+    23
+  ],
+  "remaining_glyphs": 18,
+  "selected_widths": {
+    "blue": 16,
+    "yellow": 7
+  },
+  "selected_bit_lengths": {
+    "blue": 384,
+    "yellow": 168
+  },
+  "source_long_segment_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "scope": "Each fitting contiguous 552-glyph window, both row and column fills, both axes independently reversed, both orientations of DBBI, and both readouts. Exact-match test allows every fixed A-I binary classifier via independent optimal counts per glyph. The separate scalar and AES tests use four declared even/prime classifiers.",
+  "route_fields": [
+    "zero_based_window_start",
+    "column_major_fill",
+    "flip_rows",
+    "flip_columns",
+    "reverse_schedule",
+    "column_read"
+  ],
+  "distinct_binary_input_routes": 608,
+  "best_reference_bit_matches_out_of_384": {
+    "left-half": {
+      "bits": 233,
+      "route": [
+        8,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "counts": {
+        "a": [
+          15,
+          23
+        ],
+        "b": [
+          11,
+          26
+        ],
+        "c": [
+          20,
+          15
+        ],
+        "d": [
+          16,
+          19
+        ],
+        "e": [
+          19,
+          22
+        ],
+        "f": [
+          11,
+          22
+        ],
+        "g": [
+          46,
+          26
+        ],
+        "h": [
+          20,
+          26
+        ],
+        "i": [
+          29,
+          18
+        ]
+      }
+    },
+    "right-half": {
+      "bits": 235,
+      "route": [
+        17,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "counts": {
+        "a": [
+          14,
+          19
+        ],
+        "b": [
+          21,
+          19
+        ],
+        "c": [
+          23,
+          15
+        ],
+        "d": [
+          21,
+          11
+        ],
+        "e": [
+          30,
+          14
+        ],
+        "f": [
+          15,
+          22
+        ],
+        "g": [
+          21,
+          49
+        ],
+        "h": [
+          14,
+          20
+        ],
+        "i": [
+          26,
+          30
+        ]
+      }
+    },
+    "paired-XOR": {
+      "bits": 238,
+      "route": [
+        17,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "counts": {
+        "a": [
+          19,
+          16
+        ],
+        "b": [
+          12,
+          22
+        ],
+        "c": [
+          9,
+          25
+        ],
+        "d": [
+          20,
+          11
+        ],
+        "e": [
+          32,
+          16
+        ],
+        "f": [
+          11,
+          30
+        ],
+        "g": [
+          32,
+          45
+        ],
+        "h": [
+          22,
+          17
+        ],
+        "i": [
+          23,
+          22
+        ]
+      }
+    }
+  },
+  "distinct_materials_for_crypto": 2432,
+  "distinct_scalars": 6944,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 13888,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 13888,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 2432,
+        "decryptions": 9728,
+        "valid_padding": 39,
+        "padding_1": 39
+      },
+      "elapsed_seconds": 0.069,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 156,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 156,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 2432,
+        "decryptions": 9728,
+        "valid_padding": 35,
+        "padding_1": 34,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.067,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 140,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 140,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 2432,
+        "decryptions": 9728,
+        "valid_padding": 31,
+        "padding_1": 31
+      },
+      "elapsed_seconds": 0.055,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

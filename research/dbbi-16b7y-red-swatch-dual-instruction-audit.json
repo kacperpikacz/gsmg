@@ -1,0 +1,68 @@
+{
+  "scope": "The exact red swatch has eleven one bits and thirteen zero bits, the lengths of the two known instructions HASHTHETEXT and matrixsumlist. Use the red RGB channels as a selection mask over all 24 URL bytes in original or reverse order, including all channel orders, channel directions and cyclic phases. Compare the selected and unselected strings to the two known instructions, directly and allowing a common arbitrary deterministic letter mapping. An additional histogram check rules out a common bijection even for an arbitrary partition and reordering of the 24 bytes.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/README.md",
+    "research/dbbi-16b7y-full-poster-swatch-audit.json"
+  ],
+  "canonical_red_bitmap": "111011010001110000100100",
+  "canonical_split": {
+    "one_positions_11": "gsm.i/seelt",
+    "zero_positions_13": "gothedispaned"
+  },
+  "expected_instructions": [
+    "hashthetext",
+    "matrixsumlist"
+  ],
+  "distinct_oriented_red_masks": 192,
+  "distinct_two_streams": 384,
+  "original_order_literal_matches_out_of_24": 3,
+  "maximum_literal_matches_out_of_24": 5,
+  "maximum_with_fixed_lookup_out_of_24": 19,
+  "full_exact_stream_matches": 0,
+  "full_exact_fixed_lookup_matches": 0,
+  "any_permutation_bijection_possible": false,
+  "url_glyph_count_histogram": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4
+  ],
+  "instruction_glyph_count_histogram": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    5
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests known literals rather than deriving private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests known literals rather than deriving private key candidates."
+    }
+  }
+}

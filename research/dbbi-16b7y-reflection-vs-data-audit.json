@@ -1,0 +1,75 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "On the original layout, compare reflecting the yellow endpoint of the byte marked by #FEFEFE and flipping its color once against the original flagged adjacent-byte OR computation. Keep the geometry, all 24 painted low bits, host and slash, and the original multiset of characters in the path. Since the reflection consumes only paint values and fixed coordinates, it accepts all candidate streams with those inputs. Count exactly how many also satisfy the eight-bit byte rule without changing the assumed gray value. Check all same-parity transpositions independently, presenting counterexamples that retain the position and value of the near-white bit.",
+  "gray_anchor_1_based": [
+    8,
+    5
+  ],
+  "reflection_omitted_marker": 24,
+  "reflection_flipped_marker": 21,
+  "fixed_parity_permutations": 8467200,
+  "fixed_parity_preserve_nearwhite_bit": 5292000,
+  "reflection_passes_for_all_preserved": 5292000,
+  "adjacent_OR_with_fixed_parity": 324000,
+  "adjacent_OR_also_preserving_nearwhite": 194400,
+  "conditional_adjacent_OR_fraction": 0.036734693877551024,
+  "single_transpositions": {
+    "tested": 44,
+    "passed_both": 28,
+    "grouped_by_gray_byte_untouched_and_color_mismatch_count": {
+      "0": {
+        "0": 4
+      },
+      "1": {
+        "1": 14,
+        "0": 24,
+        "2": 2
+      }
+    },
+    "counterexample_by_mismatch_count": {
+      "1": {
+        "swap_one_based": [
+          9,
+          10
+        ],
+        "url": "gsmg.io/hteseedisplanted",
+        "changed_boundaries": [
+          9
+        ],
+        "reflection": "BBBBYBBBYYBBBBYBBYYBBYB",
+        "byte_OR": "BBBBYBBBBYBBBBYBBYYBBYB",
+        "flag_byte_untouched": true
+      },
+      "2": {
+        "swap_one_based": [
+          10,
+          22
+        ],
+        "url": "gsmg.io/tteseedisplanhed",
+        "changed_boundaries": [
+          9,
+          21
+        ],
+        "reflection": "BBBBYBBBYYBBBBYBBYYBBYB",
+        "byte_OR": "BBBBYBBBBYBBBBYBBYYBYYB",
+        "flag_byte_untouched": true
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests data sensitivity of two matching models, not candidate private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests data sensitivity of two matching models, not candidate private scalars."
+    }
+  }
+}

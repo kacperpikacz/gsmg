@@ -1,0 +1,370 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/assets/bip39-english.txt",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "scope": "Keep the original host and slash and enumerate distinct 16-letter path strings from the given dictionaries. Count paths under the painted bits alone, under painted bits plus flagged adjacent-byte DBBI, or under all these conditions and the immediate-left DBBI check. Test paths of arbitrary length in source words, exactly four words, and exactly four words including the literal word seed from the already recovered URL. A deterministic set of trie positions counts each spelled string once regardless of segmentation. Only for the strongest constrained set of four words including seed, check SHA-256 of both the path and its full domain form against both prize addresses and as password material for the original envelopes.",
+  "standard_dictionary_path_words_present": [
+    "seed"
+  ],
+  "dictionary_sizes": {
+    "BIP39 only": 2048,
+    "BIP39 plus original four path words": 2051,
+    "Architect words plus original path words": 202
+  },
+  "distinct_counts": {
+    "BIP39 only": {
+      "painted only": {
+        "any word count": {
+          "distinct_strings": 13468707,
+          "contains_original_path": false
+        },
+        "exactly four": {
+          "distinct_strings": 3038479,
+          "contains_original_path": false
+        },
+        "exactly four including seed": {
+          "distinct_strings": 5685,
+          "contains_original_path": false
+        }
+      },
+      "byte OR and painted": {
+        "any word count": {
+          "distinct_strings": 296657,
+          "contains_original_path": false
+        },
+        "exactly four": {
+          "distinct_strings": 116105,
+          "contains_original_path": false
+        },
+        "exactly four including seed": {
+          "distinct_strings": 0,
+          "contains_original_path": false
+        }
+      },
+      "both OR rules and painted": {
+        "any word count": {
+          "distinct_strings": 5935,
+          "contains_original_path": false
+        },
+        "exactly four": {
+          "distinct_strings": 2679,
+          "contains_original_path": false
+        },
+        "exactly four including seed": {
+          "distinct_strings": 0,
+          "contains_original_path": false,
+          "first_eight_examples": []
+        }
+      }
+    },
+    "BIP39 plus original four path words": {
+      "painted only": {
+        "any word count": {
+          "distinct_strings": 16727718,
+          "contains_original_path": true
+        },
+        "exactly four": {
+          "distinct_strings": 3251705,
+          "contains_original_path": true
+        },
+        "exactly four including seed": {
+          "distinct_strings": 7592,
+          "contains_original_path": true
+        }
+      },
+      "byte OR and painted": {
+        "any word count": {
+          "distinct_strings": 585319,
+          "contains_original_path": true
+        },
+        "exactly four": {
+          "distinct_strings": 143357,
+          "contains_original_path": true
+        },
+        "exactly four including seed": {
+          "distinct_strings": 227,
+          "contains_original_path": true
+        }
+      },
+      "both OR rules and painted": {
+        "any word count": {
+          "distinct_strings": 16509,
+          "contains_original_path": true
+        },
+        "exactly four": {
+          "distinct_strings": 4173,
+          "contains_original_path": true
+        },
+        "exactly four including seed": {
+          "distinct_strings": 29,
+          "contains_original_path": true,
+          "first_eight_examples": [
+            "theseedauthorpen",
+            "theseedauthorpet",
+            "theseedauthorten",
+            "theseedauthortip",
+            "theseedauthortop",
+            "theseedcallenter",
+            "theseedcalloften",
+            "theseedeitherpen"
+          ]
+        }
+      }
+    },
+    "Architect words plus original path words": {
+      "painted only": {
+        "any word count": {
+          "distinct_strings": 701756,
+          "contains_original_path": true
+        },
+        "exactly four": {
+          "distinct_strings": 2776,
+          "contains_original_path": true
+        },
+        "exactly four including seed": {
+          "distinct_strings": 20,
+          "contains_original_path": true
+        }
+      },
+      "byte OR and painted": {
+        "any word count": {
+          "distinct_strings": 37726,
+          "contains_original_path": true
+        },
+        "exactly four": {
+          "distinct_strings": 221,
+          "contains_original_path": true
+        },
+        "exactly four including seed": {
+          "distinct_strings": 5,
+          "contains_original_path": true
+        }
+      },
+      "both OR rules and painted": {
+        "any word count": {
+          "distinct_strings": 1312,
+          "contains_original_path": true
+        },
+        "exactly four": {
+          "distinct_strings": 70,
+          "contains_original_path": true
+        },
+        "exactly four including seed": {
+          "distinct_strings": 4,
+          "contains_original_path": true,
+          "first_eight_examples": [
+            "theseedimplanted",
+            "theseedisplanted",
+            "theseedmeplanted",
+            "theseedmyplanted"
+          ]
+        }
+      }
+    }
+  },
+  "strongest_path_set_size": 32,
+  "checked_scalar_inputs": 64,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 128,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 128,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 64,
+        "decryptions": 256,
+        "valid_padding": 3,
+        "padding_1": 3
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 64,
+        "decryptions": 256
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 64,
+        "decryptions": 256
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "seed_position_witness": {
+    "painted only": [
+      {
+        "seed_start_in_path_one_based": 4,
+        "BIP39_prefix_and_suffix_counts": [
+          {
+            "words_before": 0,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 16464
+          },
+          {
+            "words_before": 1,
+            "prefix_segmentations": 3,
+            "suffix_segmentations": 1896
+          },
+          {
+            "words_before": 2,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 0
+          },
+          {
+            "words_before": 3,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 0
+          }
+        ]
+      }
+    ],
+    "byte OR and painted": [
+      {
+        "seed_start_in_path_one_based": 4,
+        "BIP39_prefix_and_suffix_counts": [
+          {
+            "words_before": 0,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 1680
+          },
+          {
+            "words_before": 1,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 226
+          },
+          {
+            "words_before": 2,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 0
+          },
+          {
+            "words_before": 3,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 0
+          }
+        ]
+      }
+    ],
+    "both OR rules and painted": [
+      {
+        "seed_start_in_path_one_based": 4,
+        "BIP39_prefix_and_suffix_counts": [
+          {
+            "words_before": 0,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 90
+          },
+          {
+            "words_before": 1,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 28
+          },
+          {
+            "words_before": 2,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 0
+          },
+          {
+            "words_before": 3,
+            "prefix_segmentations": 0,
+            "suffix_segmentations": 0
+          }
+        ]
+      }
+    ]
+  }
+}

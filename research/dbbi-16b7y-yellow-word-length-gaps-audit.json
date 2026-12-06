@@ -1,0 +1,508 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "The seven zero-based-prime Architect words contain 39 letters, the number of zeros on even spiral positions. Treat each yellow DBBI boundary as a cyclic cut in the even-zero sequence. Test common local offsets, including the actual left and right OR taps, and then permit a separate placement for each cut anywhere in its own eight-step span. Compare the seven resulting lengths with the word lengths even under arbitrary word reordering. Separately count seven-word sets of length 39 exactly in three specified dictionaries. No assumptions about the original author\u2019s choices are imposed beyond this tested model.",
+  "lengths_of_seven_yellow_words": [
+    6,
+    7,
+    7,
+    4,
+    6,
+    6,
+    3
+  ],
+  "even_zero_count": 39,
+  "native_cut_placements": {
+    "(0, 'before coincident zero')": {
+      "ranks": [
+        6,
+        12,
+        15,
+        21,
+        26,
+        28,
+        33
+      ],
+      "segment_lengths": [
+        6,
+        3,
+        6,
+        5,
+        2,
+        5,
+        12
+      ],
+      "sorted_length_matches": 1,
+      "sorted_length_L1_difference": 10,
+      "largest_gap": 12
+    },
+    "(0, 'after coincident zero')": {
+      "ranks": [
+        7,
+        13,
+        16,
+        22,
+        27,
+        29,
+        34
+      ],
+      "segment_lengths": [
+        6,
+        3,
+        6,
+        5,
+        2,
+        5,
+        12
+      ],
+      "sorted_length_matches": 1,
+      "sorted_length_L1_difference": 10,
+      "largest_gap": 12
+    },
+    "(1, 'before coincident zero')": {
+      "ranks": [
+        7,
+        13,
+        16,
+        22,
+        27,
+        29,
+        34
+      ],
+      "segment_lengths": [
+        6,
+        3,
+        6,
+        5,
+        2,
+        5,
+        12
+      ],
+      "sorted_length_matches": 1,
+      "sorted_length_L1_difference": 10,
+      "largest_gap": 12
+    },
+    "(1, 'after coincident zero')": {
+      "ranks": [
+        7,
+        13,
+        16,
+        22,
+        27,
+        29,
+        34
+      ],
+      "segment_lengths": [
+        6,
+        3,
+        6,
+        5,
+        2,
+        5,
+        12
+      ],
+      "sorted_length_matches": 1,
+      "sorted_length_L1_difference": 10,
+      "largest_gap": 12
+    },
+    "(4, 'before coincident zero')": {
+      "ranks": [
+        7,
+        13,
+        16,
+        22,
+        27,
+        29,
+        34
+      ],
+      "segment_lengths": [
+        6,
+        3,
+        6,
+        5,
+        2,
+        5,
+        12
+      ],
+      "sorted_length_matches": 1,
+      "sorted_length_L1_difference": 10,
+      "largest_gap": 12
+    },
+    "(4, 'after coincident zero')": {
+      "ranks": [
+        8,
+        14,
+        17,
+        23,
+        28,
+        30,
+        35
+      ],
+      "segment_lengths": [
+        6,
+        3,
+        6,
+        5,
+        2,
+        5,
+        12
+      ],
+      "sorted_length_matches": 1,
+      "sorted_length_L1_difference": 10,
+      "largest_gap": 12
+    },
+    "(8, 'before coincident zero')": {
+      "ranks": [
+        9,
+        15,
+        17,
+        24,
+        28,
+        31,
+        35
+      ],
+      "segment_lengths": [
+        6,
+        2,
+        7,
+        4,
+        3,
+        4,
+        13
+      ],
+      "sorted_length_matches": 2,
+      "sorted_length_L1_difference": 12,
+      "largest_gap": 13
+    },
+    "(8, 'after coincident zero')": {
+      "ranks": [
+        9,
+        16,
+        17,
+        24,
+        29,
+        31,
+        35
+      ],
+      "segment_lengths": [
+        7,
+        1,
+        7,
+        5,
+        2,
+        4,
+        13
+      ],
+      "sorted_length_matches": 1,
+      "sorted_length_L1_difference": 14,
+      "largest_gap": 13
+    }
+  },
+  "relaxed_count": 10080,
+  "smallest_possible_longest_gap": 10,
+  "best_relaxed_comparison": {
+    "cut_ranks": [
+      6,
+      12,
+      15,
+      21,
+      26,
+      28,
+      35
+    ],
+    "segment_lengths": [
+      6,
+      3,
+      6,
+      5,
+      2,
+      7,
+      10
+    ],
+    "sorted_length_matches": 3,
+    "sorted_length_L1_difference": 6,
+    "largest_gap": 10
+  },
+  "histogram_for_relaxed_cases": [
+    {
+      "characters_of_lengths_match": 0,
+      "sum_absolute_difference": 10,
+      "count": 42
+    },
+    {
+      "characters_of_lengths_match": 0,
+      "sum_absolute_difference": 12,
+      "count": 258
+    },
+    {
+      "characters_of_lengths_match": 0,
+      "sum_absolute_difference": 14,
+      "count": 671
+    },
+    {
+      "characters_of_lengths_match": 0,
+      "sum_absolute_difference": 16,
+      "count": 861
+    },
+    {
+      "characters_of_lengths_match": 0,
+      "sum_absolute_difference": 18,
+      "count": 542
+    },
+    {
+      "characters_of_lengths_match": 0,
+      "sum_absolute_difference": 20,
+      "count": 173
+    },
+    {
+      "characters_of_lengths_match": 1,
+      "sum_absolute_difference": 8,
+      "count": 25
+    },
+    {
+      "characters_of_lengths_match": 1,
+      "sum_absolute_difference": 10,
+      "count": 345
+    },
+    {
+      "characters_of_lengths_match": 1,
+      "sum_absolute_difference": 12,
+      "count": 979
+    },
+    {
+      "characters_of_lengths_match": 1,
+      "sum_absolute_difference": 14,
+      "count": 1223
+    },
+    {
+      "characters_of_lengths_match": 1,
+      "sum_absolute_difference": 16,
+      "count": 822
+    },
+    {
+      "characters_of_lengths_match": 1,
+      "sum_absolute_difference": 18,
+      "count": 207
+    },
+    {
+      "characters_of_lengths_match": 1,
+      "sum_absolute_difference": 20,
+      "count": 16
+    },
+    {
+      "characters_of_lengths_match": 2,
+      "sum_absolute_difference": 8,
+      "count": 231
+    },
+    {
+      "characters_of_lengths_match": 2,
+      "sum_absolute_difference": 10,
+      "count": 697
+    },
+    {
+      "characters_of_lengths_match": 2,
+      "sum_absolute_difference": 12,
+      "count": 937
+    },
+    {
+      "characters_of_lengths_match": 2,
+      "sum_absolute_difference": 14,
+      "count": 623
+    },
+    {
+      "characters_of_lengths_match": 2,
+      "sum_absolute_difference": 16,
+      "count": 235
+    },
+    {
+      "characters_of_lengths_match": 2,
+      "sum_absolute_difference": 18,
+      "count": 18
+    },
+    {
+      "characters_of_lengths_match": 3,
+      "sum_absolute_difference": 6,
+      "count": 59
+    },
+    {
+      "characters_of_lengths_match": 3,
+      "sum_absolute_difference": 8,
+      "count": 281
+    },
+    {
+      "characters_of_lengths_match": 3,
+      "sum_absolute_difference": 10,
+      "count": 331
+    },
+    {
+      "characters_of_lengths_match": 3,
+      "sum_absolute_difference": 12,
+      "count": 228
+    },
+    {
+      "characters_of_lengths_match": 3,
+      "sum_absolute_difference": 14,
+      "count": 91
+    },
+    {
+      "characters_of_lengths_match": 3,
+      "sum_absolute_difference": 16,
+      "count": 21
+    },
+    {
+      "characters_of_lengths_match": 4,
+      "sum_absolute_difference": 6,
+      "count": 60
+    },
+    {
+      "characters_of_lengths_match": 4,
+      "sum_absolute_difference": 8,
+      "count": 63
+    },
+    {
+      "characters_of_lengths_match": 4,
+      "sum_absolute_difference": 10,
+      "count": 22
+    },
+    {
+      "characters_of_lengths_match": 4,
+      "sum_absolute_difference": 12,
+      "count": 12
+    },
+    {
+      "characters_of_lengths_match": 4,
+      "sum_absolute_difference": 14,
+      "count": 3
+    },
+    {
+      "characters_of_lengths_match": 5,
+      "sum_absolute_difference": 6,
+      "count": 4
+    }
+  ],
+  "word_set_length_controls": {
+    "the 23 selected words with color labels removed": {
+      "total_seven_word_sets": 245157,
+      "sum_39_sets": 12415,
+      "fraction": 0.050641017796758815,
+      "distribution": {
+        "26": 21,
+        "27": 224,
+        "28": 953,
+        "29": 2877,
+        "30": 6636,
+        "31": 12627,
+        "32": 20172,
+        "33": 27946,
+        "34": 33690,
+        "35": 35757,
+        "36": 33384,
+        "37": 27494,
+        "38": 19788,
+        "39": 12415,
+        "40": 6676,
+        "41": 3006,
+        "42": 1113,
+        "43": 310,
+        "44": 63,
+        "45": 5
+      }
+    },
+    "all 67 BIP39 words in Architect": {
+      "total_seven_word_sets": 869648208,
+      "sum_39_sets": 27631186,
+      "fraction": 0.03177283152637739,
+      "distribution": {
+        "21": 36,
+        "22": 1932,
+        "23": 32970,
+        "24": 262164,
+        "25": 1214850,
+        "26": 3922170,
+        "27": 9914961,
+        "28": 20709300,
+        "29": 36904083,
+        "30": 57377163,
+        "31": 78961254,
+        "32": 97230453,
+        "33": 107910364,
+        "34": 108549118,
+        "35": 99309575,
+        "36": 82828982,
+        "37": 63023465,
+        "38": 43741141,
+        "39": 27631186,
+        "40": 15838643,
+        "41": 8188737,
+        "42": 3789021,
+        "43": 1547779,
+        "44": 549021,
+        "45": 163381,
+        "46": 39047,
+        "47": 6783,
+        "48": 613,
+        "49": 16
+      }
+    },
+    "all 2048 BIP39 words": {
+      "total_seven_word_sets": 29677081958889142272,
+      "sum_39_sets": 3298982805795160231,
+      "fraction": 0.11116264093502022,
+      "distribution": {
+        "21": 19813501785,
+        "22": 631989428070,
+        "23": 9325418664870,
+        "24": 85400044508130,
+        "25": 550211521948170,
+        "26": 2682673517140254,
+        "27": 10398355556249918,
+        "28": 33210547694866838,
+        "29": 89781717057452515,
+        "30": 209694241818813832,
+        "31": 429804459010922914,
+        "32": 782484735028330844,
+        "33": 1277179607474108409,
+        "34": 1882498777465106118,
+        "35": 2519622240684686886,
+        "36": 3075232101713065678,
+        "37": 3433157313089167324,
+        "38": 3513076597490808458,
+        "39": 3298982805795160231,
+        "40": 2844003422795384608,
+        "41": 2249788292254403098,
+        "42": 1630996475721376676,
+        "43": 1081207231373584568,
+        "44": 653298034908762980,
+        "45": 358215204889742420,
+        "46": 177198910079083508,
+        "47": 78473722383614998,
+        "48": 30801105258874456,
+        "49": 10574011022554540,
+        "50": 3119497705179152,
+        "51": 772160529604156,
+        "52": 155122831876408,
+        "53": 24112420713612,
+        "54": 2695422323440,
+        "55": 190759795072,
+        "56": 6348337336
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical word lengths and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical word lengths and does not derive private keys."
+    }
+  }
+}

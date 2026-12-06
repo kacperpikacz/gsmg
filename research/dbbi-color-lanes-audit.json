@@ -1,0 +1,191 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "model": "The 23 colors split the 23 eligible adjacent positions into two channels of 16 and 7, with the original 24th item an unassigned endpoint. The literal enter divides the source into two lanes each containing 24 two-byte words. Blue selects one lane and yellow selects the other; independently, retain the two blue vectors as exact 32-byte values.",
+  "control_masks": {
+    "DBBI-84": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "DBBI-83": "BBBBYBBBYYBBBBYBBYYBBYY",
+    "original-poster-first23": "BBBBYBBBYYBBBBYBBYYBYYB"
+  },
+  "url_observations": {
+    "DBBI-84/endpoint-0/reverse-False/URL/blue": "gsmgio/eseeisane",
+    "DBBI-84/endpoint-0/reverse-False/URL/yellow": ".thdplt",
+    "DBBI-84/endpoint-0/reverse-False/URL/grouped": "gsmgio/eseeisane.thdplt",
+    "DBBI-84/endpoint-0/reverse-False/URL/color-selects-side": "gsmgiio/heeseeiislaanee",
+    "DBBI-84/endpoint-0/reverse-True/URL/blue": "detnlpseeset/.gs",
+    "DBBI-84/endpoint-0/reverse-True/URL/yellow": "aidhoim",
+    "DBBI-84/endpoint-0/reverse-True/URL/grouped": "detnlpseeset/.gsaidhoim",
+    "DBBI-84/endpoint-0/reverse-True/URL/color-selects-side": "detnllpsdeeesett/i..gss",
+    "DBBI-84/endpoint-1/reverse-False/URL/blue": "smg.o/tseedspntd",
+    "DBBI-84/endpoint-1/reverse-False/URL/yellow": "iheilae",
+    "DBBI-84/endpoint-1/reverse-False/URL/grouped": "smg.o/tseedspntdiheilae",
+    "DBBI-84/endpoint-1/reverse-False/URL/color-selects-side": "smg..o/tthseeddspplnttd",
+    "DBBI-84/endpoint-1/reverse-True/URL/blue": "etnapsieseh/ogmg",
+    "DBBI-84/endpoint-1/reverse-True/URL/yellow": "ldeti.s",
+    "DBBI-84/endpoint-1/reverse-True/URL/grouped": "etnapsieseh/ogmgldeti.s",
+    "DBBI-84/endpoint-1/reverse-True/URL/color-selects-side": "etnaapsiidesehh/ooigmmg",
+    "DBBI-83/endpoint-0/reverse-False/URL/blue": "gsmgio/eseeisan",
+    "DBBI-83/endpoint-0/reverse-False/URL/yellow": ".thdplte",
+    "DBBI-83/endpoint-0/reverse-False/URL/grouped": "gsmgio/eseeisan.thdplte",
+    "DBBI-83/endpoint-0/reverse-False/URL/color-selects-side": "gsmgiio/heeseeiislaaned",
+    "DBBI-83/endpoint-0/reverse-True/URL/blue": "detnlpseeset/.g",
+    "DBBI-83/endpoint-0/reverse-True/URL/yellow": "aidhoims",
+    "DBBI-83/endpoint-0/reverse-True/URL/grouped": "detnlpseeset/.gaidhoims",
+    "DBBI-83/endpoint-0/reverse-True/URL/color-selects-side": "detnllpsdeeesett/i..gsg",
+    "DBBI-83/endpoint-1/reverse-False/URL/blue": "smg.o/tseedspnt",
+    "DBBI-83/endpoint-1/reverse-False/URL/yellow": "iheilaed",
+    "DBBI-83/endpoint-1/reverse-False/URL/grouped": "smg.o/tseedspntiheilaed",
+    "DBBI-83/endpoint-1/reverse-False/URL/color-selects-side": "smg..o/tthseeddspplntte",
+    "DBBI-83/endpoint-1/reverse-True/URL/blue": "etnapsieseh/ogm",
+    "DBBI-83/endpoint-1/reverse-True/URL/yellow": "ldeti.sg",
+    "DBBI-83/endpoint-1/reverse-True/URL/grouped": "etnapsieseh/ogmldeti.sg",
+    "DBBI-83/endpoint-1/reverse-True/URL/color-selects-side": "etnaapsiidesehh/ooigmms",
+    "original-poster-first23/endpoint-0/reverse-False/URL/blue": "gsmgio/eseeisae",
+    "original-poster-first23/endpoint-0/reverse-False/URL/yellow": ".thdplnt",
+    "original-poster-first23/endpoint-0/reverse-False/URL/grouped": "gsmgio/eseeisae.thdplnt",
+    "original-poster-first23/endpoint-0/reverse-False/URL/color-selects-side": "gsmgiio/heeseeiislaatee",
+    "original-poster-first23/endpoint-0/reverse-True/URL/blue": "detnlpseeset/.s",
+    "original-poster-first23/endpoint-0/reverse-True/URL/yellow": "aidhoigm",
+    "original-poster-first23/endpoint-0/reverse-True/URL/grouped": "detnlpseeset/.saidhoigm",
+    "original-poster-first23/endpoint-0/reverse-True/URL/color-selects-side": "detnllpsdeeesett/i..mss",
+    "original-poster-first23/endpoint-1/reverse-False/URL/blue": "smg.o/tseedspnd",
+    "original-poster-first23/endpoint-1/reverse-False/URL/yellow": "iheilate",
+    "original-poster-first23/endpoint-1/reverse-False/URL/grouped": "smg.o/tseedspndiheilate",
+    "original-poster-first23/endpoint-1/reverse-False/URL/color-selects-side": "smg..o/tthseeddspplnntd",
+    "original-poster-first23/endpoint-1/reverse-True/URL/blue": "etnapsieseh/ogg",
+    "original-poster-first23/endpoint-1/reverse-True/URL/yellow": "ldeti.ms",
+    "original-poster-first23/endpoint-1/reverse-True/URL/grouped": "etnapsieseh/oggldeti.ms",
+    "original-poster-first23/endpoint-1/reverse-True/URL/color-selects-side": "etnaapsiidesehh/ooiggmg"
+  },
+  "scope": "Both edge endpoints, directions, lane polarities and per-word byte orders. Exchange and retain complementary lanes, optionally include the original unscheduled endpoint, take raw blue vectors, or use the declared pairwise combinations. Direct 32-byte scalars or SHA-256 digests, and AES password variants.",
+  "chosen_scope_recipe_counts": {
+    "DBBI-84": 112,
+    "DBBI-83": 112,
+    "original-poster-first23": 112
+  },
+  "distinct_materials": 320,
+  "distinct_direct_32_byte_values": 40,
+  "distinct_scalars": 360,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 720,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 720,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 320,
+        "decryptions": 1280,
+        "valid_padding": 6,
+        "padding_1": 6
+      },
+      "elapsed_seconds": 0.009,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 24,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 24,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 320,
+        "decryptions": 1280,
+        "valid_padding": 5,
+        "padding_1": 5
+      },
+      "elapsed_seconds": 0.009,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 20,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 20,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 320,
+        "decryptions": 1280,
+        "valid_padding": 7,
+        "padding_1": 7
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

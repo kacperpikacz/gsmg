@@ -1,0 +1,196 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Cap the blue and yellow groups at fixed minimum-one prefix/suffix lengths, preserving shorter words. Compare the lengths to the original fields. For exact length matches, test literal DBBI-order strings and fit one shared symbol map. For each tested prefix/suffix, group direction and target direction, also test every order-preserving interleaving for a possible exact shared many-to-one substitution. For the 84-letter target only ordinary slots are constrained. For the raw target, the final ordinary e is removed explicitly to compare the 90 remaining glyphs. Compare observed length hits to word samples taken from the same 67 distinct Architect BIP39 words. Verify only the projected canonical DBBI-order strings as cryptographic inputs.",
+  "original_totals": {
+    "blue": 76,
+    "yellow": 39
+  },
+  "exact_length_width_pairs_blue_then_yellow": {
+    "60": [],
+    "61": [],
+    "84": [
+      [
+        4,
+        3
+      ]
+    ],
+    "90": [
+      [
+        4,
+        4
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "91": [],
+    "104": [
+      [
+        5,
+        5
+      ]
+    ],
+    "115": [
+      [
+        7,
+        7
+      ]
+    ]
+  },
+  "matching_tests": {
+    "decoded_DBBI_with_prime_slots_masked": {
+      "total_configurations": 16,
+      "natural_DBBI_order_best_score": 32,
+      "successful_stable_interleavings": 0,
+      "witnesses": [],
+      "distinct_expected_positions": 61
+    },
+    "raw_DBBI_without_terminal_ordinary_e": {
+      "total_configurations": 32,
+      "natural_DBBI_order_best_score": 42,
+      "successful_stable_interleavings": 0,
+      "witnesses": [],
+      "distinct_expected_positions": 90
+    },
+    "literal_instruction_bits": {
+      "total_configurations": 16,
+      "natural_DBBI_order_best_score": 78,
+      "successful_stable_interleavings": 0,
+      "witnesses": [],
+      "distinct_expected_positions": 104
+    }
+  },
+  "reference_controls": {
+    "samples": 6000,
+    "first_5_sum104": 488,
+    "first_4_sum90": 1359,
+    "first_4_sum90_and_first_5_sum104": 245
+  },
+  "materials": 96,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 192,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 192,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

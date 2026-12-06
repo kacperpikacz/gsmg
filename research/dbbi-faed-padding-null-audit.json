@@ -1,0 +1,80 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "research/dbbi-faed-ternary-order-null-audit.json"
+  ],
+  "scope": "End-of-stream hypothesis, not a decoded instruction: let a trailing run of yellow boundaries reserve the immediately following FAED records as padding. With 24 records and exactly two trailing yellow boundaries, the 22 retained sextets must have the last four bits clear for canonical 16-byte Base64. Count both conditions jointly while preserving selected record flag histograms or choosing native reverse-order subsequences.",
+  "native_trailing_yellows": 2,
+  "native_three_terminal_records": [
+    {
+      "index_zero_based": 5,
+      "raw_glyphs": "gbgiga",
+      "projected_sextet": 16,
+      "as_base64_digit": "Q"
+    },
+    {
+      "index_zero_based": 3,
+      "raw_glyphs": "gcadcf",
+      "projected_sextet": 0,
+      "as_base64_digit": "A"
+    },
+    {
+      "index_zero_based": 2,
+      "raw_glyphs": "dabhhg",
+      "projected_sextet": 14,
+      "as_base64_digit": "O"
+    }
+  ],
+  "all_canonical_last_data_records_among_selected": 7,
+  "native_payload_bytes": 16,
+  "native_serialized_with_hypothetical_padding": "6Sw7JK2gABNyAyCngCIiEQ==",
+  "conditional_counts": {
+    "preserve_selected_record_histogram": {
+      "arrangements": 593676898214400,
+      "canonical_unconditional": 173155761979200,
+      "canonical_unconditional_fraction": "7/24",
+      "84": {
+        "marker_count": 254596320,
+        "joint_count_if_reserving_two_symbols": 74622240,
+        "conditional_canonical_fraction": "4711/16073",
+        "conditional_canonical_approx": 0.2931002301997138
+      },
+      "83": {
+        "marker_count": 538591680,
+        "joint_count_if_reserving_two_symbols": 165856680,
+        "conditional_canonical_fraction": "13961/45336",
+        "conditional_canonical_approx": 0.3079451208752426
+      }
+    },
+    "reverse_order_24_of_95": {
+      "arrangements": 19576288764830064381075,
+      "canonical_unconditional": 8000551716617790664697,
+      "canonical_unconditional_fraction": "8000551716617790664697/19576288764830064381075",
+      "84": {
+        "marker_count": 13443662550048166,
+        "joint_count_if_reserving_two_symbols": 8306305678382902,
+        "conditional_canonical_fraction": "4153152839191451/6721831275024083",
+        "conditional_canonical_approx": 0.6178603224724011
+      },
+      "83": {
+        "marker_count": 6662092996835639,
+        "joint_count_if_reserving_two_symbols": 3950871175016089,
+        "conditional_canonical_fraction": "3950871175016089/6662092996835639",
+        "conditional_canonical_approx": 0.5930375299313104
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts padding plausibility only. Cryptographic tests for this same block are reported in dbbi-faed-padded-base64-audit.json."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts padding plausibility only. Cryptographic tests for this same block are reported in dbbi-faed-padded-base64-audit.json."
+    }
+  }
+}

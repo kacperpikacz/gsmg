@@ -1,0 +1,229 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-adjacent-byte-predicate-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "model": "Extend the exact bitwise neighbor OR rule to a whole nibble or byte without changing its least significant bit. Interpret the resulting values directly or as a 30-position FAED column key by repeating yellow-width positions.",
+  "extensions": {
+    "single-bit-OR": {
+      "hex": "67736d672e696f2f746865736565646973706c616f7465",
+      "changed_byte_positions": [
+        21
+      ],
+      "parity": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    "full-right-nibble-OR": {
+      "hex": "67776f672e6f6f2f766e67776767666f77766e676f7667",
+      "changed_byte_positions": [
+        2,
+        3,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "parity": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    "right-nibble-rotate-OR": {
+      "hex": "77f77fe7beffff6ff67e77777767f67f77f67ee76f7667",
+      "changed_byte_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "parity": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    "right-nibble-replace": {
+      "hex": "6777676326676327766667776767666777766667677667",
+      "changed_byte_positions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "parity": "BBBBYBBBYYBBBBYBBYYBBYB"
+    }
+  },
+  "candidate_materials": 1835,
+  "materials_by_family": {
+    "boundary data": 27,
+    "FAED": 176,
+    "matrix sums": 1632
+  },
+  "exact_source_fragments": [],
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 3670,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 3670,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 1835,
+        "decryptions": 7340,
+        "valid_padding": 39,
+        "padding_1": 39
+      },
+      "elapsed_seconds": 0.056,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 156,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 156,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 1835,
+        "decryptions": 7340,
+        "valid_padding": 28,
+        "padding_1": 28
+      },
+      "elapsed_seconds": 0.053,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 112,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 112,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 1835,
+        "decryptions": 7340,
+        "valid_padding": 22,
+        "padding_1": 22
+      },
+      "elapsed_seconds": 0.043,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "All four expanded transformations reproduce every DBBI marker.",
+    "All FAED transformations retain every position in the 19 x 30 rectangle before applying the documented grouping."
+  ]
+}

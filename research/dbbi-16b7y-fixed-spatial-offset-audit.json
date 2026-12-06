@@ -1,0 +1,532 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Compare constant geometric grid displacements from the 24 physically painted markers, in both traversal directions. Allow 23 outputs by losing one off-image neighbor or by dropping the last before shifting. Include torus wrapping in a separate control. Test OR and every other fixed two-input truth table on the original binary palette. The true spiral model instead takes four steps forward, whose geometric directions are not fixed.",
+  "spiral_model_geometric_offsets": {
+    "(-4, 0)": 3,
+    "(-2, -2)": 1,
+    "(-1, 3)": 6,
+    "(0, -4)": 5,
+    "(0, 4)": 2,
+    "(2, 2)": 1,
+    "(4, 0)": 5
+  },
+  "tested_grid_models": {
+    "drop_outside": {
+      "valid_offsets_and_directions": 2,
+      "best_OR": 12,
+      "best_any_table": 16
+    },
+    "drop_last": {
+      "valid_offsets_and_directions": 1,
+      "best_OR": 12,
+      "best_any_table": 16
+    },
+    "wrap_drop_last": {
+      "valid_offsets_and_directions": 1456,
+      "best_OR": 23,
+      "best_any_table": 23
+    }
+  },
+  "exact_grid_models": {
+    "('wrap_drop_last', False, -13, -1)": [
+      13
+    ],
+    "('wrap_drop_last', False, -13, 13)": [
+      13
+    ],
+    "('wrap_drop_last', False, -9, 0)": [
+      13
+    ],
+    "('wrap_drop_last', False, -6, -7)": [
+      14
+    ],
+    "('wrap_drop_last', False, -6, -6)": [
+      13
+    ],
+    "('wrap_drop_last', False, -6, 7)": [
+      14
+    ],
+    "('wrap_drop_last', False, -6, 8)": [
+      13
+    ],
+    "('wrap_drop_last', False, -1, -8)": [
+      13
+    ],
+    "('wrap_drop_last', False, -1, 6)": [
+      13
+    ],
+    "('wrap_drop_last', False, 0, -1)": [
+      14
+    ],
+    "('wrap_drop_last', False, 0, 13)": [
+      14
+    ],
+    "('wrap_drop_last', False, 1, -1)": [
+      13
+    ],
+    "('wrap_drop_last', False, 1, 13)": [
+      13
+    ],
+    "('wrap_drop_last', False, 5, 0)": [
+      13
+    ],
+    "('wrap_drop_last', False, 8, -7)": [
+      14
+    ],
+    "('wrap_drop_last', False, 8, -6)": [
+      13
+    ],
+    "('wrap_drop_last', False, 8, 7)": [
+      14
+    ],
+    "('wrap_drop_last', False, 8, 8)": [
+      13
+    ],
+    "('wrap_drop_last', False, 13, -8)": [
+      13
+    ],
+    "('wrap_drop_last', False, 13, 6)": [
+      13
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares geometrical interpretations of 23 colors without deriving private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares geometrical interpretations of 23 colors without deriving private scalars."
+    }
+  },
+  "simple_left_neighbor_models": {
+    "wrap": {
+      "matches_16B7Y": 23,
+      "outside_markers": [
+        1
+      ],
+      "used_locations": [
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "position_relative_to_corrected_boundary_21": [
+        10,
+        6
+      ]
+    },
+    "constant-white": {
+      "matches_16B7Y": 23,
+      "outside_markers": [
+        1
+      ],
+      "used_locations": [
+        [
+          8,
+          0
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "position_relative_to_corrected_boundary_21": [
+        10,
+        6
+      ]
+    },
+    "constant-black": {
+      "matches_16B7Y": 23,
+      "outside_markers": [
+        1
+      ],
+      "used_locations": [
+        [
+          8,
+          0
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "position_relative_to_corrected_boundary_21": [
+        10,
+        6
+      ]
+    },
+    "mirror": {
+      "matches_16B7Y": 23,
+      "outside_markers": [
+        1
+      ],
+      "used_locations": [
+        [
+          8,
+          2
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "position_relative_to_corrected_boundary_21": [
+        10,
+        6
+      ]
+    }
+  },
+  "toroidal_left_neighbor_full_24_marker_output": "BBBBYBBBYYBBBBYBBYYBBYBY",
+  "native_spiral_right_inputs_vs_wrapped_left_neighbor": {
+    "shared_physical_tap_count": 0,
+    "reads_actual_FEFEFE_tile": false,
+    "reads_FEFEFE_column_of_t": false
+  }
+}

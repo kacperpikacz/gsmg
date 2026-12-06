@@ -1,0 +1,823 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json"
+  ],
+  "scope": "Use the fixed original black/blue bit mapping, physical eight-bit framing, and the original source near-white marker, without demanding a printable URL. Score the byte OR rule and the immediate left neighbor rule from each byte-end, separately and jointly. Compare the actual URL to every distinct competing byte stream in the spiral, row, snake, and diagonal route families. Flip or erase every set of up to three DBBI colors. The joint score sums both rules against the same observed mask; it does not treat the errors as statistically independent.",
+  "results": {
+    "all_byte_routes": {
+      "geometric_routes": 9216,
+      "unique_byte_streams": 9216,
+      "scorers": {
+        "byte": {
+          "minimum_decoy_distance": 3,
+          "closest_decoy_examples": [
+            {
+              "kind": "spiral",
+              "orientation": 0,
+              "reverse": true,
+              "offset": 195
+            },
+            {
+              "kind": "spiral",
+              "orientation": 1,
+              "reverse": false,
+              "offset": 30
+            },
+            {
+              "kind": "spiral",
+              "orientation": 2,
+              "reverse": false,
+              "offset": 40
+            },
+            {
+              "kind": "spiral",
+              "orientation": 3,
+              "reverse": true,
+              "offset": 124
+            },
+            {
+              "kind": "spiral",
+              "orientation": 5,
+              "reverse": false,
+              "offset": 15
+            }
+          ],
+          "cases": {
+            "0": {
+              "scenarios": 1,
+              "unique_native_best": 1,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1,
+              "examples_beaten_or_tied": []
+            },
+            "1": {
+              "scenarios": 23,
+              "unique_native_best": 23,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 23,
+              "examples_beaten_or_tied": []
+            },
+            "2": {
+              "scenarios": 253,
+              "unique_native_best": 141,
+              "native_tied": 90,
+              "native_beaten": 22,
+              "erasures_retaining_native_uniquely": 253,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    1,
+                    6
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "diagonals",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 0
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    9
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": false,
+                    "offset": 18
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    14
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "diagonals",
+                    "orientation": 2,
+                    "reverse": false,
+                    "offset": 143
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    15
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 1,
+                    "reverse": true,
+                    "offset": 46
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    18
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 1,
+                    "reverse": true,
+                    "offset": 46
+                  }
+                }
+              ]
+            },
+            "3": {
+              "scenarios": 1771,
+              "unique_native_best": 254,
+              "native_tied": 732,
+              "native_beaten": 785,
+              "erasures_retaining_native_uniquely": 1763,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "native_score": 3,
+                  "other_score": 3,
+                  "other_route": {
+                    "kind": "row-snake",
+                    "orientation": 3,
+                    "reverse": false,
+                    "offset": 166
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    6
+                  ],
+                  "native_score": 3,
+                  "other_score": 3,
+                  "other_route": {
+                    "kind": "diagonals",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 0
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    8
+                  ],
+                  "native_score": 3,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 0,
+                    "reverse": false,
+                    "offset": 36
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    9
+                  ],
+                  "native_score": 3,
+                  "other_score": 3,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": false,
+                    "offset": 18
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    10
+                  ],
+                  "native_score": 3,
+                  "other_score": 3,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 2,
+                    "reverse": false,
+                    "offset": 41
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "spatial": {
+          "minimum_decoy_distance": 1,
+          "closest_decoy_examples": [
+            {
+              "kind": "spiral",
+              "orientation": 3,
+              "reverse": true,
+              "offset": 124
+            }
+          ],
+          "cases": {
+            "0": {
+              "scenarios": 1,
+              "unique_native_best": 1,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1,
+              "examples_beaten_or_tied": []
+            },
+            "1": {
+              "scenarios": 23,
+              "unique_native_best": 20,
+              "native_tied": 2,
+              "native_beaten": 1,
+              "erasures_retaining_native_uniquely": 22,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    5
+                  ],
+                  "native_score": 1,
+                  "other_score": 1,
+                  "other_route": {
+                    "kind": "rows",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 111
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    18
+                  ],
+                  "native_score": 1,
+                  "other_score": 0,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    19
+                  ],
+                  "native_score": 1,
+                  "other_score": 1,
+                  "other_route": {
+                    "kind": "rows",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 111
+                  }
+                }
+              ]
+            },
+            "2": {
+              "scenarios": 253,
+              "unique_native_best": 113,
+              "native_tied": 98,
+              "native_beaten": 42,
+              "erasures_retaining_native_uniquely": 230,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    1,
+                    2
+                  ],
+                  "native_score": 2,
+                  "other_score": 1,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": true,
+                    "offset": 18
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    4
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 0,
+                    "reverse": true,
+                    "offset": 44
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    5
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 0,
+                    "reverse": true,
+                    "offset": 44
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    8
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 4,
+                    "reverse": true,
+                    "offset": 13
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    9
+                  ],
+                  "native_score": 2,
+                  "other_score": 1,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": true,
+                    "offset": 18
+                  }
+                }
+              ]
+            },
+            "3": {
+              "scenarios": 1771,
+              "unique_native_best": 171,
+              "native_tied": 725,
+              "native_beaten": 875,
+              "erasures_retaining_native_uniquely": 1514,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "native_score": 3,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": true,
+                    "offset": 18
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    4
+                  ],
+                  "native_score": 3,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": true,
+                    "offset": 18
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    5
+                  ],
+                  "native_score": 3,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": true,
+                    "offset": 18
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    6
+                  ],
+                  "native_score": 3,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": true,
+                    "offset": 18
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    7
+                  ],
+                  "native_score": 3,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 6,
+                    "reverse": true,
+                    "offset": 18
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "joint": {
+          "minimum_decoy_distance": 4,
+          "closest_decoy_examples": [
+            {
+              "kind": "spiral",
+              "orientation": 3,
+              "reverse": true,
+              "offset": 124
+            }
+          ],
+          "cases": {
+            "0": {
+              "scenarios": 1,
+              "unique_native_best": 1,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1,
+              "examples_beaten_or_tied": []
+            },
+            "1": {
+              "scenarios": 23,
+              "unique_native_best": 22,
+              "native_tied": 1,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 23,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    18
+                  ],
+                  "native_score": 2,
+                  "other_score": 2,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                }
+              ]
+            },
+            "2": {
+              "scenarios": 253,
+              "unique_native_best": 219,
+              "native_tied": 32,
+              "native_beaten": 2,
+              "erasures_retaining_native_uniquely": 253,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    1,
+                    18
+                  ],
+                  "native_score": 4,
+                  "other_score": 4,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    2,
+                    11
+                  ],
+                  "native_score": 4,
+                  "other_score": 4,
+                  "other_route": {
+                    "kind": "diagonal-snake",
+                    "orientation": 1,
+                    "reverse": false,
+                    "offset": 157
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    2,
+                    15
+                  ],
+                  "native_score": 4,
+                  "other_score": 4,
+                  "other_route": {
+                    "kind": "diagonal-snake",
+                    "orientation": 1,
+                    "reverse": false,
+                    "offset": 157
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    2,
+                    18
+                  ],
+                  "native_score": 4,
+                  "other_score": 4,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    3,
+                    18
+                  ],
+                  "native_score": 4,
+                  "other_score": 4,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                }
+              ]
+            },
+            "3": {
+              "scenarios": 1771,
+              "unique_native_best": 1139,
+              "native_tied": 403,
+              "native_beaten": 229,
+              "erasures_retaining_native_uniquely": 1770,
+              "examples_beaten_or_tied": [
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    11
+                  ],
+                  "native_score": 6,
+                  "other_score": 6,
+                  "other_route": {
+                    "kind": "diagonal-snake",
+                    "orientation": 1,
+                    "reverse": false,
+                    "offset": 157
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    15
+                  ],
+                  "native_score": 6,
+                  "other_score": 6,
+                  "other_route": {
+                    "kind": "diagonal-snake",
+                    "orientation": 1,
+                    "reverse": false,
+                    "offset": 157
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    2,
+                    18
+                  ],
+                  "native_score": 6,
+                  "other_score": 6,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    3,
+                    18
+                  ],
+                  "native_score": 6,
+                  "other_score": 6,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                },
+                {
+                  "changed_boundaries": [
+                    1,
+                    4,
+                    18
+                  ],
+                  "native_score": 6,
+                  "other_score": 6,
+                  "other_route": {
+                    "kind": "spiral",
+                    "orientation": 3,
+                    "reverse": true,
+                    "offset": 124
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "fully_painted_frame": {
+      "geometric_routes": 4,
+      "unique_byte_streams": 4,
+      "scorers": {
+        "byte": {
+          "minimum_decoy_distance": 7,
+          "closest_decoy_examples": [
+            {
+              "kind": "spiral",
+              "orientation": 1,
+              "reverse": false,
+              "offset": 194
+            }
+          ],
+          "cases": {
+            "0": {
+              "scenarios": 1,
+              "unique_native_best": 1,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1,
+              "examples_beaten_or_tied": []
+            },
+            "1": {
+              "scenarios": 23,
+              "unique_native_best": 23,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 23,
+              "examples_beaten_or_tied": []
+            },
+            "2": {
+              "scenarios": 253,
+              "unique_native_best": 253,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 253,
+              "examples_beaten_or_tied": []
+            },
+            "3": {
+              "scenarios": 1771,
+              "unique_native_best": 1771,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1771,
+              "examples_beaten_or_tied": []
+            }
+          }
+        },
+        "spatial": {
+          "minimum_decoy_distance": 7,
+          "closest_decoy_examples": [
+            {
+              "kind": "spiral",
+              "orientation": 1,
+              "reverse": false,
+              "offset": 194
+            }
+          ],
+          "cases": {
+            "0": {
+              "scenarios": 1,
+              "unique_native_best": 1,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1,
+              "examples_beaten_or_tied": []
+            },
+            "1": {
+              "scenarios": 23,
+              "unique_native_best": 23,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 23,
+              "examples_beaten_or_tied": []
+            },
+            "2": {
+              "scenarios": 253,
+              "unique_native_best": 253,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 253,
+              "examples_beaten_or_tied": []
+            },
+            "3": {
+              "scenarios": 1771,
+              "unique_native_best": 1771,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1771,
+              "examples_beaten_or_tied": []
+            }
+          }
+        },
+        "joint": {
+          "minimum_decoy_distance": 14,
+          "closest_decoy_examples": [
+            {
+              "kind": "spiral",
+              "orientation": 1,
+              "reverse": false,
+              "offset": 194
+            }
+          ],
+          "cases": {
+            "0": {
+              "scenarios": 1,
+              "unique_native_best": 1,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1,
+              "examples_beaten_or_tied": []
+            },
+            "1": {
+              "scenarios": 23,
+              "unique_native_best": 23,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 23,
+              "examples_beaten_or_tied": []
+            },
+            "2": {
+              "scenarios": 253,
+              "unique_native_best": 253,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 253,
+              "examples_beaten_or_tied": []
+            },
+            "3": {
+              "scenarios": 1771,
+              "unique_native_best": 1771,
+              "native_tied": 0,
+              "native_beaten": 0,
+              "erasures_retaining_native_uniquely": 1771,
+              "examples_beaten_or_tied": []
+            }
+          }
+        }
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts recovery of a previously verified poster readout and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts recovery of a previously verified poster readout and does not derive private keys."
+    }
+  }
+}

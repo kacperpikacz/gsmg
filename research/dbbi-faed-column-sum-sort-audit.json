@@ -1,0 +1,136 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Treat the 13 DBBI column sums as a transposition order for 13 blocks of two bytes from the FAED prime slots. Try actual numeric values, ordinary-only and prime-only values, signed prime positions, ascending/descending and inverse permutations. Independently estimate the maximum exact two-byte block agreement under any reordering by matching the block multiset. The fixed source codecs are direct binary flags on both prime selections and fixed base-nine groups, including a separate relaxed truncation when their value exceeds 24 bits.",
+  "distinct_DBBl_orders": 328,
+  "distinct_FAED_two_byte_block_streams": 224,
+  "best_byte_match_after_DBBl_permutation": 3,
+  "max_exact_blocks_under_any_permutation": 0,
+  "exact_literal_matches": [],
+  "distinct_26_byte_materials": 60352,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 120704,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 120704,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 60352,
+        "decryptions": 241408,
+        "valid_padding": 934,
+        "padding_1": 931,
+        "padding_2": 3
+      },
+      "elapsed_seconds": 2.073,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 3736,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 3736,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 60352,
+        "decryptions": 241408,
+        "valid_padding": 930,
+        "padding_1": 927,
+        "padding_2": 3
+      },
+      "elapsed_seconds": 1.836,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 3720,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 3720,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 60352,
+        "decryptions": 241408,
+        "valid_padding": 945,
+        "padding_1": 943,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 1.432,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

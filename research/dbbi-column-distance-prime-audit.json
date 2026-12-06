@@ -1,0 +1,148 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Treat each of the 13 DBBI column sums as a local distance for one group of eight prime FAED glyphs. Move within the full raw tape or within the prime subsequence, in either direction, strictly in bounds or cyclically. The literal instruction bits may suppress or negate a step. Test all outputs against known visible strings and the original prizes.",
+  "invalid_routes_rejected": 720,
+  "distinct_104_glyph_output_sequences": 768,
+  "best_instruction_agreement_allowing_fitted_glyph_map": 73,
+  "recipe_with_best_fitted_agreement": [
+    [
+      [
+        "literal",
+        true
+      ],
+      0,
+      true,
+      false,
+      -1,
+      true,
+      "8-glyph-chunks",
+      "use-bit-to-negate"
+    ]
+  ],
+  "recognizable_literals": [],
+  "distinct_materials": 3840,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 7680,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 7680,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 3840,
+        "decryptions": 15360,
+        "valid_padding": 61,
+        "padding_1": 61
+      },
+      "elapsed_seconds": 0.13,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 244,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 244,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 3840,
+        "decryptions": 15360,
+        "valid_padding": 53,
+        "padding_2": 1,
+        "padding_1": 52
+      },
+      "elapsed_seconds": 0.129,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 212,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 212,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 3840,
+        "decryptions": 15360,
+        "valid_padding": 60,
+        "padding_1": 60
+      },
+      "elapsed_seconds": 0.105,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html"
+  ],
+  "shared_ordinary_letters": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGEEA",
+  "four_class_counts": {
+    "2": 22,
+    "0": 8,
+    "3": 8,
+    "1": 22
+  },
+  "geometry": {
+    "scores": {
+      "rotate180": {
+        "0,0": {
+          "agree": 20,
+          "oppose": 10,
+          "pairs": 30
+        },
+        "1,1": {
+          "agree": 16,
+          "oppose": 14,
+          "pairs": 30
+        },
+        "0,1": {
+          "agree": 24,
+          "oppose": 36,
+          "pairs": 60
+        },
+        "1,0": {
+          "agree": 24,
+          "oppose": 36,
+          "pairs": 60
+        }
+      },
+      "reflect-vertical": {
+        "0,0": {
+          "agree": 14,
+          "oppose": 16,
+          "pairs": 30
+        },
+        "1,1": {
+          "agree": 12,
+          "oppose": 18,
+          "pairs": 30
+        },
+        "0,1": {
+          "agree": 36,
+          "oppose": 24,
+          "pairs": 60
+        },
+        "1,0": {
+          "agree": 36,
+          "oppose": 24,
+          "pairs": 60
+        }
+      },
+      "reflect-horizontal": {
+        "0,0": {
+          "agree": 16,
+          "oppose": 14,
+          "pairs": 30
+        },
+        "1,1": {
+          "agree": 16,
+          "oppose": 14,
+          "pairs": 30
+        },
+        "0,1": {
+          "agree": 26,
+          "oppose": 34,
+          "pairs": 60
+        },
+        "1,0": {
+          "agree": 26,
+          "oppose": 34,
+          "pairs": 60
+        }
+      },
+      "reflect-main-diagonal": {
+        "0,0": {
+          "agree": 21,
+          "oppose": 8,
+          "pairs": 29
+        },
+        "1,1": {
+          "agree": 17,
+          "oppose": 12,
+          "pairs": 29
+        },
+        "0,1": {
+          "agree": 20,
+          "oppose": 38,
+          "pairs": 58
+        },
+        "1,0": {
+          "agree": 20,
+          "oppose": 38,
+          "pairs": 58
+        }
+      },
+      "reflect-other-diagonal": {
+        "0,0": {
+          "agree": 19,
+          "oppose": 10,
+          "pairs": 29
+        },
+        "1,1": {
+          "agree": 17,
+          "oppose": 12,
+          "pairs": 29
+        },
+        "0,1": {
+          "agree": 20,
+          "oppose": 38,
+          "pairs": 58
+        },
+        "1,0": {
+          "agree": 20,
+          "oppose": 38,
+          "pairs": 58
+        }
+      }
+    },
+    "best_predeclared_symmetry_imbalance": 0.4482758620689655,
+    "shuffle_controls": 6000,
+    "shuffles_at_or_above": 1457,
+    "control_scope": "Shuffle the common 60 classes, preserving both masks and their overlap counts."
+  },
+  "exact_byte_target_test": {
+    "byte_targets": {
+      "Salted__": "53616c7465645f5f",
+      "phase2": "06286612d43ed7ed",
+      "phase3": "9fbc451d13d071f4",
+      "phase32": "eefc4c5befc1656a",
+      "phase32-final": "b45a5e3d827593ca",
+      "salphaseion-inner": "3ab585348552415d",
+      "cosmic-duality": "2d3f6fe06dc950e6"
+    },
+    "distinct_packed_strings": 18720,
+    "matches": [],
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "An exact salt or header search does not derive a scalar."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "An exact salt or header search does not derive a scalar."
+      }
+    }
+  },
+  "key_material_test": {
+    "distinct_15_byte_border_materials": 384,
+    "distinct_packed_32_byte_overlay_planes": 1440,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 3648,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 3648,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 1824,
+          "decryptions": 7296,
+          "valid_padding": 22,
+          "padding_1": 22
+        },
+        "elapsed_seconds": 0.048,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 88,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 88,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 1824,
+          "decryptions": 7296,
+          "valid_padding": 29,
+          "padding_1": 29
+        },
+        "elapsed_seconds": 0.053,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 116,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 116,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 1824,
+          "decryptions": 7296,
+          "valid_padding": 32,
+          "padding_1": 32
+        },
+        "elapsed_seconds": 0.04,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The one-bit and paired-bit packing both reproduced the independent 0xa5 fixture."
+  ]
+}

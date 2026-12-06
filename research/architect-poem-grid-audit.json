@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-05",
+  "grid": "All 196 colors in output/original-grid.js were verified against the dominant interior pixel of each tile in src/primary-path/phase0/puzzle.png.",
+  "rule": "One word per cell in the original counterclockwise spiral, starting down from the top left. Keep blue and yellow cells. Map their words to zero-based 11-bit English BIP39 indices and remove eight trailing zero bits. Treat the first 256 bits directly as the private scalar.",
+  "poem": {
+    "tokens": 196,
+    "bip39DecoyOccurrences": 72,
+    "selected": [
+      {
+        "word": "mystery",
+        "index": 1171,
+        "spiralPosition": 8,
+        "row": 8,
+        "column": 1,
+        "color": "blue"
+      },
+      {
+        "word": "powder",
+        "index": 1353,
+        "spiralPosition": 16,
+        "row": 14,
+        "column": 3,
+        "color": "blue"
+      },
+      {
+        "word": "river",
+        "index": 1494,
+        "spiralPosition": 24,
+        "row": 14,
+        "column": 11,
+        "color": "blue"
+      },
+      {
+        "word": "forward",
+        "index": 734,
+        "spiralPosition": 32,
+        "row": 9,
+        "column": 14,
+        "color": "blue"
+      },
+      {
+        "word": "prepare",
+        "index": 1359,
+        "spiralPosition": 40,
+        "row": 1,
+        "column": 14,
+        "color": "yellow"
+      },
+      {
+        "word": "cry",
+        "index": 425,
+        "spiralPosition": 48,
+        "row": 1,
+        "column": 6,
+        "color": "blue"
+      },
+      {
+        "word": "chest",
+        "index": 316,
+        "spiralPosition": 56,
+        "row": 5,
+        "column": 2,
+        "color": "blue"
+      },
+      {
+        "word": "clarify",
+        "index": 335,
+        "spiralPosition": 64,
+        "row": 13,
+        "column": 2,
+        "color": "blue"
+      },
+      {
+        "word": "health",
+        "index": 849,
+        "spiralPosition": 72,
+        "row": 13,
+        "column": 10,
+        "color": "yellow"
+      },
+      {
+        "word": "grab",
+        "index": 810,
+        "spiralPosition": 80,
+        "row": 8,
+        "column": 13,
+        "color": "yellow"
+      },
+      {
+        "word": "hand",
+        "index": 838,
+        "spiralPosition": 88,
+        "row": 2,
+        "column": 11,
+        "color": "blue"
+      },
+      {
+        "word": "north",
+        "index": 1202,
+        "spiralPosition": 96,
+        "row": 2,
+        "column": 3,
+        "color": "blue"
+      },
+      {
+        "word": "hill",
+        "index": 861,
+        "spiralPosition": 104,
+        "row": 10,
+        "column": 3,
+        "color": "blue"
+      },
+      {
+        "word": "heavy",
+        "index": 851,
+        "spiralPosition": 112,
+        "row": 12,
+        "column": 9,
+        "color": "blue"
+      },
+      {
+        "word": "rally",
+        "index": 1418,
+        "spiralPosition": 120,
+        "row": 7,
+        "column": 12,
+        "color": "yellow"
+      },
+      {
+        "word": "humble",
+        "index": 887,
+        "spiralPosition": 128,
+        "row": 3,
+        "column": 8,
+        "color": "blue"
+      },
+      {
+        "word": "virtual",
+        "index": 1955,
+        "spiralPosition": 136,
+        "row": 7,
+        "column": 4,
+        "color": "blue"
+      },
+      {
+        "word": "soul",
+        "index": 1661,
+        "spiralPosition": 144,
+        "row": 11,
+        "column": 8,
+        "color": "yellow"
+      },
+      {
+        "word": "other",
+        "index": 1256,
+        "spiralPosition": 152,
+        "row": 6,
+        "column": 11,
+        "color": "yellow"
+      },
+      {
+        "word": "flame",
+        "index": 706,
+        "spiralPosition": 160,
+        "row": 4,
+        "column": 5,
+        "color": "blue"
+      },
+      {
+        "word": "robust",
+        "index": 1498,
+        "spiralPosition": 168,
+        "row": 10,
+        "column": 7,
+        "color": "yellow"
+      },
+      {
+        "word": "day",
+        "index": 448,
+        "spiralPosition": 176,
+        "row": 5,
+        "column": 10,
+        "color": "yellow"
+      },
+      {
+        "word": "stick",
+        "index": 1709,
+        "spiralPosition": 184,
+        "row": 9,
+        "column": 6,
+        "color": "blue"
+      },
+      {
+        "word": "abandon",
+        "index": 0,
+        "spiralPosition": 192,
+        "row": 6,
+        "column": 7,
+        "color": "yellow"
+      }
+    ],
+    "roundTripExact": true,
+    "trailingBits": "00000000",
+    "addressMethod": "Node.js secp256k1 and mainnet P2PKH Base58Check, using both compressed and uncompressed SEC public keys.",
+    "addressResults": [
+      {
+        "target": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+        "checksRan": [
+          {
+            "publicKey": "compressed",
+            "derived": "1K4Nhen8tMqbwsVixjJvvA1MBYK3yDrTgz",
+            "match": false
+          },
+          {
+            "publicKey": "uncompressed",
+            "derived": "1HLQtGWwwPRoSzZkStCAHNYMEa92VCYbgV",
+            "match": false
+          }
+        ]
+      },
+      {
+        "target": "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+        "checksRan": [
+          {
+            "publicKey": "compressed",
+            "derived": "1K4Nhen8tMqbwsVixjJvvA1MBYK3yDrTgz",
+            "match": false
+          },
+          {
+            "publicKey": "uncompressed",
+            "derived": "1HLQtGWwwPRoSzZkStCAHNYMEa92VCYbgV",
+            "match": false
+          }
+        ]
+      }
+    ]
+  },
+  "originalTranscript": {
+    "source": "src/primary-path/phase3/assets/architect_word_message.txt",
+    "tokenCount": 334,
+    "bip39Occurrences": 100,
+    "windowSize": 196,
+    "windowsTested": 139,
+    "windowsWith24Bip39MarkerWords": 0,
+    "maxBip39MarkerWordsInAnyWindow": 14,
+    "bestWindowStarts": [
+      51,
+      59,
+      67
+    ],
+    "missingPoemPayloadWords": [
+      "mystery",
+      "powder",
+      "river",
+      "forward",
+      "prepare",
+      "cry",
+      "chest",
+      "clarify",
+      "health",
+      "grab",
+      "hand",
+      "north",
+      "hill",
+      "heavy",
+      "rally",
+      "humble",
+      "virtual",
+      "other",
+      "flame",
+      "robust",
+      "day",
+      "stick",
+      "abandon"
+    ],
+    "addressResults": [
+      {
+        "target": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+        "checksRan": 0,
+        "match": null,
+        "reason": "No window yielded 24 dictionary words."
+      },
+      {
+        "target": "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+        "checksRan": 0,
+        "match": null,
+        "reason": "No window yielded 24 dictionary words."
+      }
+    ],
+    "bip39MarkerWordsByWindow": [
+      4, 7, 10, 10, 6, 7, 6, 8, 4, 7, 11, 11, 6, 7, 6, 8, 5, 7, 11, 10, 5, 7, 7, 8,
+      5, 8, 12, 10, 5, 7, 7, 8, 5, 7, 12, 10, 5, 8, 7, 8, 5, 7, 13, 10, 5, 8, 7, 8,
+      5, 7, 14, 10, 5, 9, 6, 8, 5, 7, 14, 10, 6, 10, 6, 7, 5, 7, 14, 10, 7, 11, 6, 6,
+      5, 7, 13, 10, 7, 11, 6, 6, 5, 8, 13, 11, 7, 12, 7, 6, 5, 8, 12, 11, 6, 11, 7, 5,
+      6, 9, 13, 12, 6, 11, 7, 5, 7, 9, 12, 11, 6, 11, 7, 5, 6, 9, 11, 12, 5, 11, 6, 6,
+      5, 9, 10, 12, 5, 11, 5, 5, 5, 9, 10, 13, 5, 10, 5, 5, 6, 9, 10
+    ],
+    "windowCountOrder": "Array entry 0 is the window that starts at transcript word 1."
+  }
+}

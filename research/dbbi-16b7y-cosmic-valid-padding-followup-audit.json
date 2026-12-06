@@ -1,0 +1,130 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-16b7y-poster-plus-eight-aes256-audit.json"
+  ],
+  "scope": "Reconstruct the only two Cosmic Duality candidates which pass PKCS#7 in the earlier AES-256 sweep. Inspect the 1,311 plaintext bytes per candidate that do not depend on IV, including known format tags, exact original ciphertexts, and fully decodable embedded compression streams. This excludes the tested recognizable formats but does not exclude arbitrary binary encodings. Compare every 32-byte window in each fixed tail and the SHA-256 of the fixed tail and specified full readings with both prize addresses. Test the latter materials as passwords in the other original packets.",
+  "valid_padding_candidates": [
+    {
+      "source_candidate_sha256": "2c6dee4d0c47d3fa2a9d1b2d81b05c029ab4d6c032cc76a2b9d6a897bfca8c99",
+      "stable_length": 1311,
+      "stable_tail_sha256": "c23b76aa3faa50da43dffb8f7044a8d83221ccd74d66826a549f2b50a208b02f",
+      "empirical_byte_entropy_bits": 7.848157959197017,
+      "native_padding_suffix_bytes": 1,
+      "tail_markers": {},
+      "contains_either_known_inner_ciphertext": {
+        "salphaseion inner": false,
+        "Phase 3.2 final": false
+      },
+      "recoverable_zlib_or_gzip_streams": [],
+      "first_16_bytes_are_IV_dependent": true
+    },
+    {
+      "source_candidate_sha256": "2ef94fc6eac0b75022c8ab95722af96680a5b64a3b34d2eb31aba673e1d20c80",
+      "stable_length": 1311,
+      "stable_tail_sha256": "540bd86d53953047c4e6d79874e57a66be7bad407b1d75d6fed39907a2896776",
+      "empirical_byte_entropy_bits": 7.846027768210229,
+      "native_padding_suffix_bytes": 1,
+      "tail_markers": {},
+      "contains_either_known_inner_ciphertext": {
+        "salphaseion inner": false,
+        "Phase 3.2 final": false
+      },
+      "recoverable_zlib_or_gzip_streams": [],
+      "first_16_bytes_are_IV_dependent": true
+    }
+  ],
+  "random_independent_tail_baseline": {
+    "candidate_count": 391,
+    "probability_valid_padding_for_random_final_block": 0.00392156862745098,
+    "expected_valid_padding_trials": 1.5333333333333332,
+    "probability_of_at_least_two_valid_padding_trials": 0.453615152660704
+  },
+  "password_materials": 11,
+  "scalar_candidates_checked": 2571,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 5142,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 5142,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 11,
+        "decryptions": 44,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 11,
+        "decryptions": 44
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

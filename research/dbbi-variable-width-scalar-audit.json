@@ -1,0 +1,70 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Each blue BIP39 index supplies one byte; each yellow index supplies both bytes. The two bytes at poster positions 21 and 24 complete a raw 32-byte value. Test both numbering conventions plus the mixed prime convention, first/last blue index byte, both yellow byte orders, and deterministic anchor insertions.",
+  "widths": {
+    "blue": 16,
+    "yellow": 14,
+    "poster_completion": 2
+  },
+  "anchor_bytes_ascii": "nd",
+  "fixed": {
+    "scalars_evaluated": 320,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 640,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 640,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": []
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "exhaustive_two_byte_sweep_fixed_DBBl_order": {
+    "scalars_evaluated": 131072,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 262144,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 262144,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": []
+  },
+  "exhaustive_stable_order_sweep_fixed_poster_anchors": {
+    "scalars_evaluated": 245157,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 490314,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": []
+  }
+}

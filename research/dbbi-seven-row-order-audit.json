@@ -1,0 +1,355 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-yellow-row-password-audit.json",
+    "research/dbbi-yellow-row-expansion-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "row_anchor_shift": 4,
+  "ordered_rows": [
+    [
+      {
+        "color": "B",
+        "word": "key"
+      },
+      {
+        "color": "B",
+        "word": "above"
+      },
+      {
+        "color": "Y",
+        "word": "puzzle"
+      },
+      {
+        "color": "B",
+        "word": "help"
+      }
+    ],
+    [
+      {
+        "color": "B",
+        "word": "build"
+      },
+      {
+        "color": "B",
+        "word": "tell"
+      },
+      {
+        "color": "Y",
+        "word": "measure"
+      }
+    ],
+    [
+      {
+        "color": "Y",
+        "word": "control"
+      },
+      {
+        "color": "B",
+        "word": "never"
+      },
+      {
+        "color": "B",
+        "word": "task"
+      }
+    ],
+    [
+      {
+        "color": "B",
+        "word": "expect"
+      },
+      {
+        "color": "B",
+        "word": "human"
+      },
+      {
+        "color": "Y",
+        "word": "just"
+      }
+    ],
+    [
+      {
+        "color": "B",
+        "word": "time"
+      },
+      {
+        "color": "B",
+        "word": "three"
+      },
+      {
+        "color": "Y",
+        "word": "denial"
+      }
+    ],
+    [
+      {
+        "color": "Y",
+        "word": "actual"
+      },
+      {
+        "color": "B",
+        "word": "also"
+      },
+      {
+        "color": "B",
+        "word": "process"
+      }
+    ],
+    [
+      {
+        "color": "Y",
+        "word": "one"
+      },
+      {
+        "color": "B",
+        "word": "result"
+      },
+      {
+        "color": "B",
+        "word": "what"
+      },
+      {
+        "color": "B",
+        "word": "right"
+      }
+    ]
+  ],
+  "part_orders_per_family": 5040,
+  "fixed_seven_password_families": {
+    "row-words-joined": [
+      "keyabovepuzzlehelp",
+      "buildtellmeasure",
+      "controlnevertask",
+      "expecthumanjust",
+      "timethreedenial",
+      "actualalsoprocess",
+      "oneresultwhatright"
+    ],
+    "row-words-woven": [
+      "kaphebueyozlvzpele",
+      "btmueeilallsdure",
+      "cntoeanvstekrrol",
+      "ehjxuupmseatcnt",
+      "ttdihemrneeieal",
+      "aapclrtsouocaelss",
+      "orwrnehiesaguthltt"
+    ],
+    "row-words-yellow-first-woven": [
+      "pkahuebezyolzvplee",
+      "mbteueailslludre",
+      "cntoeanvstekrrol",
+      "jehuxuspmteacnt",
+      "dtteihnmrieeael",
+      "aapclrtsouocaelss",
+      "orwrnehiesaguthltt"
+    ],
+    "raw-row-A0-lastwords": [
+      "a",
+      "assured",
+      "this",
+      "exceedingly",
+      "a",
+      "have",
+      "a"
+    ],
+    "raw-row-A1-lastwords": [
+      "but",
+      "bullshit",
+      "well",
+      "the",
+      "but",
+      "human",
+      "but"
+    ]
+  },
+  "model": "Exhaust all permutations of complete rows, preserving the original ordering of letters or words within each row. Also order the groups of AES rounds in every possible way; the yellow word is held fixed as the row password ingredient and the blue steps inside a row retain their order.",
+  "unique_password_materials": 50040,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 100080,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 100080,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "single_pass_AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 50040,
+        "decryptions": 200160,
+        "valid_padding": 792,
+        "padding_1": 789,
+        "padding_2": 3
+      },
+      "elapsed_seconds": 1.363,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 3168,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 3168,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 50040,
+        "decryptions": 200160,
+        "valid_padding": 798,
+        "padding_1": 795,
+        "padding_2": 3
+      },
+      "elapsed_seconds": 1.366,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 3192,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 3192,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 50040,
+        "decryptions": 200160,
+        "valid_padding": 787,
+        "padding_1": 784,
+        "padding_2": 3
+      },
+      "elapsed_seconds": 1.091,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "sixteen_round_AES": {
+    "phase32-final": {
+      "counts": {
+        "attempts": 40320,
+        "AES_rounds": 645120,
+        "valid_final_padding": 178
+      },
+      "addresses": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 712,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 712,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "review_candidates": []
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "attempts": 40320,
+        "AES_rounds": 645120,
+        "valid_final_padding": 165
+      },
+      "addresses": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 660,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 660,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "review_candidates": []
+    },
+    "cosmic-duality": {
+      "counts": {
+        "attempts": 40320,
+        "AES_rounds": 645120,
+        "valid_final_padding": 162
+      },
+      "addresses": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      },
+      "review_candidates": []
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "An independent sixteen-round OpenSSL fixture recovers the plaintext under a nontrivial order of seven rows."
+  ]
+}

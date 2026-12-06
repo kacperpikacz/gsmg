@@ -1,0 +1,130 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "research/dbbi-sum-information-audit.json"
+  ],
+  "canonical_raw_DBBl_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "canonical_unsigned_column_sums": [
+    24,
+    33,
+    15,
+    34,
+    35,
+    39,
+    26,
+    33,
+    38,
+    28,
+    38,
+    42,
+    37
+  ],
+  "scope": "Freeze underlying ordinary digits, the exact prime positions and the native four-symbol wrapped rows. Allow any seven yellow placements with one in every row. Count the smallest labeled subsets of true unsigned column sums that force the original 16B/7Y sequence, with and without independently fixing its signed total 101. This describes what the observed sums can discriminate, not a way to obtain them from elsewhere.",
+  "reports": {
+    "all_one_yellow_per_row": {
+      "schedules": 3888,
+      "minimum_known_ordered_column_sums": 3,
+      "num_smallest_certificates": 4,
+      "smallest_certificates": [
+        [
+          2,
+          6,
+          8
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          8
+        ],
+        [
+          4,
+          6,
+          8
+        ]
+      ],
+      "fitted_hamming_histogram": {
+        "2": 2,
+        "3": 8,
+        "4": 32,
+        "5": 92,
+        "6": 239,
+        "7": 613,
+        "8": 974,
+        "9": 1179,
+        "10": 748
+      },
+      "count_by_size": [
+        {
+          "given_columns": 1,
+          "minimum_remaining_schedules": 104,
+          "checker_subsets_with_only_native_schedule": 0
+        },
+        {
+          "given_columns": 2,
+          "minimum_remaining_schedules": 2,
+          "checker_subsets_with_only_native_schedule": 0
+        },
+        {
+          "given_columns": 3,
+          "minimum_remaining_schedules": 1,
+          "checker_subsets_with_only_native_schedule": 4
+        }
+      ]
+    },
+    "also_keep_total_101": {
+      "schedules": 188,
+      "minimum_known_ordered_column_sums": 2,
+      "num_smallest_certificates": 2,
+      "smallest_certificates": [
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "fitted_hamming_histogram": {
+        "2": 1,
+        "3": 3,
+        "4": 12,
+        "5": 8,
+        "6": 27,
+        "7": 33,
+        "8": 70,
+        "9": 33
+      },
+      "count_by_size": [
+        {
+          "given_columns": 1,
+          "minimum_remaining_schedules": 10,
+          "checker_subsets_with_only_native_schedule": 0
+        },
+        {
+          "given_columns": 2,
+          "minimum_remaining_schedules": 1,
+          "checker_subsets_with_only_native_schedule": 2
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts distinguishing column-sum subsets without deriving a private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts distinguishing column-sum subsets without deriving a private scalar."
+    }
+  }
+}

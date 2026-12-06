@@ -1,0 +1,203 @@
+{
+  "checked_on": "2026-12-05",
+  "scope": "Make read-only HTTP requests for the exact path yielded by replacing the painted bits with the DBBI colors, the original Phase 1 URL, and a negative control. Query both exact spellings in the Internet Archive CDX index and availability API and in Arquivo.pt. A live 404 or empty index cannot prove a route never existed.",
+  "inputs": [
+    "research/dbbi-16b7y-poster-recolor-audit.json",
+    "src/primary-path/phase1/phase.html"
+  ],
+  "live_results": {
+    "unmodified": {
+      "request_url": "https://gsmg.io/theseedisplanted",
+      "http_status": 200,
+      "length_bytes": 832,
+      "body_sha256": "7cb766d406008a397f8ae32b3a38ca68b42724bb07b3481deb84baad5c725183"
+    },
+    "DBBI paint overwrite": {
+      "request_url": "https://gsmg.io/theseedisplaoted",
+      "http_status": 404,
+      "length_bytes": 9,
+      "body_sha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788"
+    },
+    "missing-path control": {
+      "request_url": "https://gsmg.io/dbbi-audit-missing-route-control",
+      "http_status": 404,
+      "length_bytes": 9,
+      "body_sha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788"
+    }
+  },
+  "controls": {
+    "candidate_body_equals_negative_control": true,
+    "native_page_title_and_order_of_eight_images_match_the_saved_puzzle_page": true
+  },
+  "archives": {
+    "unmodified": {
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=gsmg.io%2Ftheseedisplanted&matchType=exact&output=json",
+      "captured_statuses": {
+        "200": 9,
+        "301": 1,
+        "404": 1,
+        "-": 2
+      },
+      "captures": [
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20201112021936",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "QR2YWPFR4QU5S6EXSBRZEJSISJ2MFDXU",
+          "length": "1245"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20221224100253",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "5TDNK23I2LG4TWJJCAGDATHL325TBECG",
+          "length": "1332"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20241123030839",
+          "original": "http://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "301",
+          "digest": "OQ3OBNFR7DBCFQ4ANGEQW5P2FOXZZJRA",
+          "length": "525"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20260105131001",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "2QOUIRUORTDQOHAUTMHL7IO6YGJ3ZMZN",
+          "length": "2670"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20260226152959",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "404",
+          "digest": "SPAU6JJJPRRG4FJ5NOJXJ2V4K7DFOB3P",
+          "length": "2768"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20260405154150",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "ZSZMQBKQJKHB6MYDWBKCG3QA46XVJFA7",
+          "length": "2710"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20260418153806",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "QPMOZSEZ5OLUD6BQS52CBOYGSNITZTO7",
+          "length": "2706"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20260924062226",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "3WKFWFN65X3SS5OE37BX2NJD43I2GV7C",
+          "length": "1006"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20260924214523",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "3WKFWFN65X3SS5OE37BX2NJD43I2GV7C",
+          "length": "1001"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20261017170547",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "3WKFWFN65X3SS5OE37BX2NJD43I2GV7C",
+          "length": "676"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20261026135716",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "3WKFWFN65X3SS5OE37BX2NJD43I2GV7C",
+          "length": "680"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20261115184253",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "KJ2EHXGWEWLAHWFWYEJ5EG7OKEB4KSBL",
+          "length": "1197"
+        },
+        {
+          "urlkey": "io,gsmg)/theseedisplanted",
+          "timestamp": "20261115184845",
+          "original": "https://gsmg.io/theseedisplanted",
+          "mimetype": "text/html",
+          "statuscode": "200",
+          "digest": "3WKFWFN65X3SS5OE37BX2NJD43I2GV7C",
+          "length": "1003"
+        }
+      ],
+      "wayback_availability": {
+        "nearest": {
+          "closest": {
+            "status": "200",
+            "available": true,
+            "url": "http://web.archive.org/web/20261115184845/https://gsmg.io/theseedisplanted",
+            "timestamp": "20261115184845"
+          }
+        },
+        "nearest_to_2020_04_26": {
+          "closest": {
+            "status": "200",
+            "available": true,
+            "url": "http://web.archive.org/web/20201112021936/https://gsmg.io/theseedisplanted",
+            "timestamp": "20201112021936"
+          }
+        }
+      },
+      "arquivo_estimated_results": 0
+    },
+    "DBBI paint overwrite": {
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=gsmg.io%2Ftheseedisplaoted&matchType=exact&output=json",
+      "captured_statuses": {},
+      "captures": [],
+      "wayback_availability": {
+        "nearest": {},
+        "nearest_to_2020_04_26": {}
+      },
+      "arquivo_estimated_results": 0
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks public URL availability and generates no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks public URL availability and generates no private-key candidates."
+    }
+  }
+}

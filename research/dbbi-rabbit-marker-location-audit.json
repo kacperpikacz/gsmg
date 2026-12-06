@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-omission-prediction-audit.json"
+  ],
+  "source_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "method": "Measure black pixels in non-black poster cells and take the minimum Euclidean pixel distance to the rectangle of each marked cell. Black-on-black strokes cannot be observed. Origins are original pixels at top left and cell coordinates counted from one.",
+  "visible_rabbit_pixels": 8325,
+  "visible_rabbit_bounds": {
+    "min_x": 480,
+    "max_x": 689,
+    "min_y": 450,
+    "max_y": 644
+  },
+  "visible_rabbit_tiles": [
+    {
+      "row": 7,
+      "column": 8,
+      "black_pixels": 2025,
+      "spiral": 196
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "black_pixels": 900,
+      "spiral": 193
+    },
+    {
+      "row": 8,
+      "column": 7,
+      "black_pixels": 1350,
+      "spiral": 194
+    },
+    {
+      "row": 8,
+      "column": 8,
+      "black_pixels": 675,
+      "spiral": 195
+    },
+    {
+      "row": 8,
+      "column": 9,
+      "black_pixels": 2025,
+      "spiral": 188
+    },
+    {
+      "row": 8,
+      "column": 10,
+      "black_pixels": 900,
+      "spiral": 173
+    },
+    {
+      "row": 9,
+      "column": 7,
+      "black_pixels": 450,
+      "spiral": 185
+    }
+  ],
+  "markers": [
+    {
+      "marker": 1,
+      "row": 8,
+      "column": 1,
+      "nearest_visible_rabbit_stroke_pixels": 406.0,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 2,
+      "row": 14,
+      "column": 3,
+      "nearest_visible_rabbit_stroke_pixels": 437.444,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 3,
+      "row": 14,
+      "column": 11,
+      "nearest_visible_rabbit_stroke_pixels": 380.916,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 4,
+      "row": 9,
+      "column": 14,
+      "nearest_visible_rabbit_stroke_pixels": 286.002,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 5,
+      "row": 1,
+      "column": 14,
+      "nearest_visible_rabbit_stroke_pixels": 546.765,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 6,
+      "row": 1,
+      "column": 6,
+      "nearest_visible_rabbit_stroke_pixels": 383.604,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 7,
+      "row": 5,
+      "column": 2,
+      "nearest_visible_rabbit_stroke_pixels": 363.816,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 8,
+      "row": 13,
+      "column": 2,
+      "nearest_visible_rabbit_stroke_pixels": 442.557,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 9,
+      "row": 13,
+      "column": 10,
+      "nearest_visible_rabbit_stroke_pixels": 297.215,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 10,
+      "row": 8,
+      "column": 13,
+      "nearest_visible_rabbit_stroke_pixels": 211.0,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 11,
+      "row": 2,
+      "column": 11,
+      "nearest_visible_rabbit_stroke_pixels": 351.229,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 12,
+      "row": 2,
+      "column": 3,
+      "nearest_visible_rabbit_stroke_pixels": 425.678,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 13,
+      "row": 10,
+      "column": 3,
+      "nearest_visible_rabbit_stroke_pixels": 271.693,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 14,
+      "row": 12,
+      "column": 9,
+      "nearest_visible_rabbit_stroke_pixels": 196.308,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 15,
+      "row": 7,
+      "column": 12,
+      "nearest_visible_rabbit_stroke_pixels": 136.938,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 16,
+      "row": 3,
+      "column": 8,
+      "nearest_visible_rabbit_stroke_pixels": 226.0,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 17,
+      "row": 7,
+      "column": 4,
+      "nearest_visible_rabbit_stroke_pixels": 181.003,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 18,
+      "row": 11,
+      "column": 8,
+      "nearest_visible_rabbit_stroke_pixels": 106.005,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 19,
+      "row": 6,
+      "column": 11,
+      "nearest_visible_rabbit_stroke_pixels": 109.554,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 20,
+      "row": 4,
+      "column": 5,
+      "nearest_visible_rabbit_stroke_pixels": 213.546,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 21,
+      "row": 10,
+      "column": 7,
+      "nearest_visible_rabbit_stroke_pixels": 31.0,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 22,
+      "row": 5,
+      "column": 10,
+      "nearest_visible_rabbit_stroke_pixels": 128.693,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 23,
+      "row": 9,
+      "column": 6,
+      "nearest_visible_rabbit_stroke_pixels": 34.886,
+      "black_rabbit_pixels_on_cell": 0
+    },
+    {
+      "marker": 24,
+      "row": 6,
+      "column": 7,
+      "nearest_visible_rabbit_stroke_pixels": 1.414,
+      "black_rabbit_pixels_on_cell": 0
+    }
+  ],
+  "closest_markers": [
+    {
+      "marker": 24,
+      "row": 6,
+      "column": 7,
+      "nearest_visible_rabbit_stroke_pixels": 1.414,
+      "black_rabbit_pixels_on_cell": 0
+    }
+  ],
+  "marker_24_distance_rank": 1,
+  "nearwhite": {
+    "row": 8,
+    "column": 5,
+    "spiral": 164,
+    "visible_rabbit_distance_pixels": 106.0
+  },
+  "poster_only_prediction": {
+    "omit_closest_marker_to_rabbit": 24,
+    "flip_marker_of_nearwhite_byte": 21,
+    "predicted_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "DBBI_colors_inspected_afterward": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "exact": true
+  },
+  "geometry_controls": {
+    "if_closest_to_poster_geometric_center": [
+      24,
+      23,
+      21
+    ],
+    "orientations_about_the_same_rabbit_bounding_box_center": [
+      {
+        "rotate_quarter_turns": 0,
+        "reflect": false,
+        "three_closest_markers": [
+          24,
+          21,
+          23
+        ]
+      },
+      {
+        "rotate_quarter_turns": 0,
+        "reflect": true,
+        "three_closest_markers": [
+          23,
+          24,
+          21
+        ]
+      },
+      {
+        "rotate_quarter_turns": 1,
+        "reflect": false,
+        "three_closest_markers": [
+          24,
+          21,
+          19
+        ]
+      },
+      {
+        "rotate_quarter_turns": 1,
+        "reflect": true,
+        "three_closest_markers": [
+          24,
+          21,
+          23
+        ]
+      },
+      {
+        "rotate_quarter_turns": 2,
+        "reflect": false,
+        "three_closest_markers": [
+          24,
+          23,
+          21
+        ]
+      },
+      {
+        "rotate_quarter_turns": 2,
+        "reflect": true,
+        "three_closest_markers": [
+          24,
+          21,
+          23
+        ]
+      },
+      {
+        "rotate_quarter_turns": 3,
+        "reflect": false,
+        "three_closest_markers": [
+          23,
+          21,
+          24
+        ]
+      },
+      {
+        "rotate_quarter_turns": 3,
+        "reflect": true,
+        "three_closest_markers": [
+          24,
+          21,
+          19
+        ]
+      }
+    ],
+    "caveat": "The spiral ends near the center, so the closest marker need not be a deliberate rabbit pointer. The two operations were proposed during investigation, not supplied by an explicit author instruction."
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This geometric test did not produce any private-key candidate."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This geometric test did not produce any private-key candidate."
+    }
+  }
+}

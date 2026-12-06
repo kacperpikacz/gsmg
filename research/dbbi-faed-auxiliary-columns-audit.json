@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "hypothesis": "Seven e symbols of the 16B/7Y DBBI mask are auxiliary columns in the original 19\u00d730 FAED. Their preceding columns are the paired data columns.",
+  "layouts": {
+    "row-major/forward": {
+      "pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "distribution_chi2": 14.058395706098603,
+      "g_occurrences": 22,
+      "max_shared_affine_pair_matches": 19,
+      "affine_equality_matches": 18
+    },
+    "column-major/forward": {
+      "pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "distribution_chi2": 7.097240493722325,
+      "g_occurrences": 27,
+      "max_shared_affine_pair_matches": 24,
+      "affine_equality_matches": 11
+    },
+    "row-major/reverse": {
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          25,
+          26
+        ]
+      ],
+      "distribution_chi2": 12.563790304525874,
+      "g_occurrences": 27,
+      "max_shared_affine_pair_matches": 21,
+      "affine_equality_matches": 10
+    },
+    "column-major/reverse": {
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          25,
+          26
+        ]
+      ],
+      "distribution_chi2": 17.269938856792347,
+      "g_occurrences": 34,
+      "max_shared_affine_pair_matches": 20,
+      "affine_equality_matches": 8
+    }
+  },
+  "distribution_controls": {
+    "randomized_masks": 6000,
+    "maxima": {
+      "distribution_chi2": {
+        "observed_max": 17.269938856792347,
+        "randomized_masks_meeting_or_exceeding": 863
+      },
+      "g_occurrences": {
+        "observed_max": 34,
+        "randomized_masks_meeting_or_exceeding": 398
+      },
+      "max_shared_affine_pair_matches": {
+        "observed_max": 24,
+        "randomized_masks_meeting_or_exceeding": 2664
+      },
+      "affine_equality_matches": {
+        "observed_max": 18,
+        "randomized_masks_meeting_or_exceeding": 4738
+      }
+    },
+    "scope": "Randomly permute the same 16 B and 7 Y tokens; each shuffled template gets the same two fills and mask directions."
+  },
+  "pair_dependence_holdout": {
+    "trained_rows": 9,
+    "tested_rows": 10,
+    "chosen_fill": "row-major",
+    "chosen_direction": "forward",
+    "chosen_multiplier": -1,
+    "correct_training_pairs": 21,
+    "training_pairs": 63,
+    "correct_frozen_test_pairs": 8,
+    "test_pairs": 70,
+    "shuffles": 6000,
+    "shuffles_at_least_as_high": 2226,
+    "scope": "Learn the plus/minus direction and a per-column offset on the first nine rows, including selecting fill and mask orientation. Score on the remaining ten. Shuffle each held-out auxiliary column internally, leaving its histogram fixed."
+  },
+  "literal_outputs": [],
+  "candidate_count": 60,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 120,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 120,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_checks": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 60,
+        "decryptions": 240,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 60,
+        "decryptions": 240,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 60,
+        "decryptions": 240,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

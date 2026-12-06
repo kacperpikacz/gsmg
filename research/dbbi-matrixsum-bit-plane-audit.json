@@ -1,0 +1,7928 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-yellow-row-expansion-audit.json"
+  ],
+  "target": "matrixsumlist",
+  "scope": "The thirteen source columns may be assigned to the thirteen known ASCII letters in any order. Each row can use any fixed letter-to-bit mapping. Every physical row can represent any bit. The two constant high bits in these lowercase letters impose no restrictions. In a separate census extra e in a yellow token is made distinguishable from ordinary e.",
+  "cases": {
+    "phase-0/mark-yellow-extra-False": {
+      "source_rows": [
+        "dbbibfbhccbeg",
+        "bihabebeihbeg",
+        "gegebebbgehhe",
+        "bhhfbabfdhbef",
+        "fcdbbfcccgbfb",
+        "eeggecbedcibf",
+        "bffgigbeeeabe"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "xssirmtiautml"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "umistsxlmitra"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smmiustaxitrl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "smlxustaiitrm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rlmitsuxaitsm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "smlxustiaitrm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rlmatsuxiitsm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smmaustixitrl"
+        }
+      ],
+      "visited_search_states": 163916,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-0/mark-yellow-extra-True": {
+      "source_rows": [
+        "dbbibfbhccb@g",
+        "bihabebeihb@g",
+        "gegeb@bbgehhe",
+        "bhhfbabfdhb@f",
+        "fcdbbfcccgbfb",
+        "@eggecb@dcibf",
+        "bffgigb@eeabe"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "asutilmxrtims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            3,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "aussmxmitrilt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            4,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "xsutilmartims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iussmxmatrilt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "xussmamitrilt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "iussmamxtrilt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            6,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tmmturaliissx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lssiaxmttrimu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            6,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "issxitmraumlt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "issaitmrxtmlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            3,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "aiixmtmtssulr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            7,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "auttmlixsrmis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            1,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mrstatilxsimu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            1,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rmmxlstuiatsi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "slmmiratxuist"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            7,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smlxiratutism"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            3,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smilixarsumtt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            4,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "slmximastuitr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "xssirmtiautlm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tmxsmauslitri"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            6,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "umistaxlmitrs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "umistsxlmitra"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "siistaxlmmtru"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            3,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "aiixmtmtssulr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "altsirmumtixs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            6,
+            3,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "attumxmisrils"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            6,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rmmutaxilitss"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rmistuxilmtsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rmiatstslixum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            7,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "attuilimsrmxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "riistaxmlmtsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            7,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "altsirismtmxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "uiitstsrmmaxl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            5,
+            7,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smmxirattuisl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "uiixatstmmsrl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            3,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smilixarsumtt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tilimxusatmrs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "attumilxrsims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ittumslxrsima"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ittumalxrsims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            6,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "atrsmilxtsimu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "itrsmalxtsimu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smlxtausiitmr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            1,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ituamsltxrmis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ittamslxrsmiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            2,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "slmmiaxrttius"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rmlmixasutits"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            4,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "slmaimxrttius"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mtuaisltxrims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ittumilxrsmas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            1,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "attumilxrsmis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "attusixrlmsim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "attumilxrsims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "xuttimilrsmas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lutriamtssimx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "siisuaxmlmtrt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tiiastsrmlxum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "autlsirsmmxti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            3,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lamsitirtxmus"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "slmitstaxiurm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "smlxustaiitrm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rlmitsuxaitsm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "smlxustiaitrm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rlmatsuxiitsm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "slmatstixiurm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ittxlamursmis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            1,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "auttmilirsmxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            1,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iuttmilarsmxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "umirtxalmitss"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tmistaxlmiurs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            6,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "arttilmxsuims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mxltiritsamsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mamuisitrxlst"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            1,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "smmltruxaitsi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smmlirauxtist"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ittxlrmuasmis"
+        }
+      ],
+      "visited_search_states": 263684,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-1/mark-yellow-extra-False": {
+      "source_rows": [
+        "bbibfbhccbegb",
+        "ihabebeihbegg",
+        "egebebbgehheb",
+        "hhfbabfdhbeff",
+        "cdbbfcccgbfbe",
+        "eggecbedcibfb",
+        "ffgigbeeeabed"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2160,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ssaiimxtrmltu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ssxiimatrmltu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "aixmrittlmsus"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lmsirmttaixsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iatmrmxssuitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ttisirxlmsamu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rsaiilxtsmmut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xmalsmttiisru"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "imsmslutaixrt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "mmsislutaixrt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iiustramlstmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmlsxusairmi"
+        }
+      ],
+      "visited_search_states": 158845,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-1/mark-yellow-extra-True": {
+      "source_rows": [
+        "bbibfbhccb@gb",
+        "ihabebeihb@gg",
+        "egeb@bbgehheb",
+        "hhfbabfdhb@ff",
+        "cdbbfcccgbfb@",
+        "eggecb@dcibfb",
+        "ffgigb@eeabed"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "ussatmltrimxi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ussatmltrimxi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "mmiaxulttirss"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            2,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "sstatilxrimum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "sstatilxrimum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ssaiimxtrmltu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ssxaimltrimtu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            7,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "sstatmuxrilim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "aixmriutlmsts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "asrixmsltimtu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            2,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "miiatstlxsrmu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            4,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "iimatstlxsrmu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            6,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iixststmmurla"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            4,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "mmrtsliautxsi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "autmrixssmitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "xutmsiarsmitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iaumtirssmltx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lmsirmttaixsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "autmrixssmitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xstmsiarumitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "astmrixsumitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            5,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "iitmraxsumstl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            6,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtmraxtsisui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mltitmrsxiusa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            5,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "taismumlistxr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmuisilxsrma"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ixsmtmurstlai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "aimlttrssmuix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            6,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtmrisuxista"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            7,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "umilrxtsimsat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "suartxlimsimt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtitmssxiura"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iatmsmxrsuitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "autmrixssmitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iatmuirssmltx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "autmrixssmitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "astmsixrumitl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "samrltixitmsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            1,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iitsxalmmsutr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iatlummsstirx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ixtlummsstira"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmmixlrsisua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xisislrtammut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            7,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "mtrlsismuxita"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttismrxlmsuia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ximsartlisumt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tamsirxlisumt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmsirxlmsuia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "txismrtlisamu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "txmsmrtlisuia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ttisirxlmsamu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tamsmrtlisuix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rsaiilxtsmmut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "arsixmsmtilut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "alxmsmttiisru"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xmalsmttiisru"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xmslsmttaiiru"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "imsmslutaixrt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            4,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lmatstsimurix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            4,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lmststaimurix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            4,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lmstrmixtuasi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            4,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lmatstsimurix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "mmsisltuaixrt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xislsirtmmatu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lmstaxmiiurst"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttxlsuraimsim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "iiastrumlstmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttxlsurammsii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lmatstsimurix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "iiasurtlmstmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iiustramlstmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "iiastrumlstmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            2,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttlrisxmmsuia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ttxrisilmsamu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            5,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "iiumraxstlstm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tmilsxusimrat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tmilsatrimsxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            1,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iiusaxlmmsttr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            2,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "aimluttssmrix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            3,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "amxlrmtuiisst"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ltritismuxmsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ltritismuamsx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "musismtltxira"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "musismtltairx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "xttlriassmium"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmlsxsuairmi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "ailrxstmisumt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            6,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mmulsirtxista"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "txirmslmisaut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmlsxusairmi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmmsaurxisli"
+        }
+      ],
+      "visited_search_states": 262357,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-2/mark-yellow-extra-False": {
+      "source_rows": [
+        "bibfbhccbegbi",
+        "habebeihbegge",
+        "gebebbgehhebh",
+        "hfbabfdhbeffc",
+        "dbbfcccgbfbee",
+        "ggecbedcibfbf",
+        "fgigbeeeabedb"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "msiumttxilrsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "mritmtuailssx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "srmxitusmital"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            4,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "itasimlrstumx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            6,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtarumitsixs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            4,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "ustilaimtmrxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "luismstximrta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            7,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "xrisimmtuatls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            4,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "itarilmsstumx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            7,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xitirumltsmsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            1,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "rtsiiamlsmtxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lasusixmrtimt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xamsiutslrmit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "laurmsttmisix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "aitirulmtsmsx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xitirumltsmsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sarltummxtisi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mmtxrulitsias"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tumslrxtmisai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mxtsmsutliria"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            4,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mxtsmsutliria"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ismaltximustr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "luirmsaimtstx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "muislrtaimstx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            7,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "xrlsimmutatis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iamslrximustt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsirtlisumtx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "amslrtxistmui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "imslrtxistmua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "imsartlmsuixt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "imsxrtlmstiau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "aislrtxistmum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            2,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttlsmrxumisai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "malsmttiisrux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "xtmaisrsmitul"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            4,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iurmstxismtal"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsirumistltx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xlsirumistmta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lritmutximssa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iurisxtmsmtal"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matstxiiurmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            3,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "ltrmsxtmsiuai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rxslumttsmiai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sasmtmturlixi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "sarxulttsiimm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sismtmturlixa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rxslumttsmiia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "trtlmaimuisxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mtirlsaimtsux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xmsiruaistmtl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            1,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iurisxtlsmtam"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            1,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ilsxrummstiat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xismruaistmtl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            3,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "murmsxtlsitai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xamsittrmsliu"
+        }
+      ],
+      "visited_search_states": 584415,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-2/mark-yellow-extra-True": {
+      "source_rows": [
+        "bibfbhccb@gbi",
+        "habebeihb@gge",
+        "geb@bbgehhebh",
+        "hfbabfdhb@ffc",
+        "dbbfcccgbfb@e",
+        "ggecb@dcibfbf",
+        "fgigb@eeabedb"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            4,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ssmtmatrulxii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            4,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ssmtmxtrulaii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "msitmutxilrsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ssatmutrilxim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "mritmtuailssx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ssixmatriltum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ssiamxtriltum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            2,
+            7,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lstituiaxmsrm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            4,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "slisatrxiummt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            5,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "uritmtmsilsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lixitummrsats"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "asixmttrmlsui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            6,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "mtutalimssxir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            7,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "urixmtismlsat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rutaxisstimlm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            6,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ulisatrxmsmit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "utmsatlxmsiir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            4,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ilmtatsimsxur"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            4,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "stiraulxismmt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            6,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "sxmaitlrmiust"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "samxitlrmitsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "utmsatlxmsiir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "sxmaiultmitsr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            4,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "itasimlrstumx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "atmsisxrmitul"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            2,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "mrasiiltstumx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            5,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "srismultiaxmt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "srismultixamt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            6,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtarumitsixs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            6,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "irasmilxstumt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            4,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "urtilixmtmsas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            4,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "ustilaimtmrxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "aumxirssmittl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "triaummlisxts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "luismstximrta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "irtuxmlmtsais"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            7,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "xrisimmtuatls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "milstarsxtium"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            1,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mrtulixstasmi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            1,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "mrtuliastxsmi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            5,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "uritmtlsimsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            5,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "asitmtusimrlx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tsatmlurimsix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mttuxilmrsais"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            7,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "urixmtismlsat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tsaxmlirumsit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            7,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tstaliirxmsmu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            1,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "limiuarxmstts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            5,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "xumsiartmitls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "atmsiirumxtls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "stmuiirsmltxa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mutsxmlitrais"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            7,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lxisauttirmms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            4,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ltisimxtarums"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            6,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mtmrilxsasuit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            4,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "itarilmsstumx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            5,
+            3,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xmtirailtsmsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            7,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xitirumltsmsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lumtitsxmisar"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            1,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rxsuamttslmii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            1,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "rtsiiamlsmtxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            4,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "rtsiimaxsmtlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sarmtulixtism"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            2,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tsuimixmtlsar"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lxmsmsttuiria"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            4,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ailttrssmuixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            4,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lxmsmsttuiria"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            4,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tamsusxmlriit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            5,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "trismultiaxms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ltismstximrua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ltismstximrua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tiisastulrmmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ailrttssmuixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            7,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "milrtxssauitm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            1,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tamsusxiltimr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            4,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tamsusxmltiir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lasusixmrtimt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xmsasulmrtiit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matrtxiiusmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            2,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tisasilmrtmux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tasisilmrtmux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            1,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mitrtxaiusmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matrtxiiusmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xamsiutslrmit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rxmaiultmitss"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xaismursltimt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            1,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rxsuamttsmlii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            5,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sirttlmasuixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "saxlttmisuirm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sirxtliasmutm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "rxsmailtuitsm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            2,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ustilixmtmsar"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            2,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "limrusttmsiax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "iatslirstmumx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            3,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mstrtulixaims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tsismultixamr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "utmrixssmitla"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "utismtrsimxla"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "istuxmlmtsair"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tuiraslxmsmit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "milstarsxtium"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            7,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "xmitussrmtial"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            2,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "atmsirxumitls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            2,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "sratmtusimxli"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            2,
+            7,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mxasirtumitls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xsitmutrilsma"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tsixmmtriasul"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "stmsixrumitla"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lsatmutrimsix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tsiammtrixsul"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tsatmmurilsix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "muttxilmrsais"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tsaxmiirulsmt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            7,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tstaliirxmsmu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            5,
+            3,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matrtulixsims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            5,
+            7,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "stmuitasmixlr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            5,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "amtirixmtsusl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            5,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xmtirialtsusm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            5,
+            3,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xmtirailtsmsu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "aitirulmtsmsx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xatirmmltsusi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xitirumltsmsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            1,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rusxaittsmmil"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            2,
+            1,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "utsmalimsixrt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            2,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lsariimtstumx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "srismtmuiaxlt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sarltumixtism"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rsismultixamt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mmtxrulitsias"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            3,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "isxslmiartumt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tumslrxtmisai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mxlsmsuttiria"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            2,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "mamslrttuisix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            3,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "msurttliaxims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            4,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tsmulrxtmiais"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            4,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mxlsmsuttiria"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            4,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "mamslrttuisix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ismaltximustr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "muislrtximsta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iamslrtimustx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "muislrtximsta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "muislrtaimstx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "muislrtaimstx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            7,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "xrlsiimutatms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iamslrximustt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            1,
+            3,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xmsirtlmsuiat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            1,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsirtlmsuixt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsirtlisumtx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "amslrtxistmui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "amsirtlisumtx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xmsirtlisumta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "imslrtxistmua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "iimluasxmtsrt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xmsirtlisumta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "iimltxramtssu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tmsmrltusiiax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            6,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "tmsmrltusaixi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rsialxtsimutm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "asmultxrmisit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "asmulxtrmisit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "xsialttrmmsui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tsixmuirmlsat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "imsartlmsuixt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "imsartlmsuixt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "imsxrtlmstiau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            3,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xmsirtlmsuiat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "amsxrtlmstiiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsirtlmsuixt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            1,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "limitxramsuts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "aislrtxistmum"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            3,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "xmsmrtlisuiat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "tasirxlmsumti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rtlsmaustmxii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "tisirxlmsumta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsmrtlisuixt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "tmsmrltusaixi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tumsxtlamsiir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            4,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xamslrtsmuiit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xaisltrsmuimt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "iisatrlmsumxt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lumtisaimxstr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iisxtrlmstmau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lumtisaimxstr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            1,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rusaxlttsimim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            1,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rasuxlttsmmii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            4,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tsmslrxtmiaiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "aismtrlmsuitx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rismtlxusmati"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rasluimtstimx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xismtrlmsuita"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xasitrlismutm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rismtlxtsuima"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            2,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttlsmrxumisai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "malsmttiisrux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lrtsutmixaims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            4,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "amisxtrsitmlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            4,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xlitatsrismmu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            4,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lrtsuxmmtaiis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ltmsiraimstux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ttlxissrmiuam"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ttlrasixmsmiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "xtmairssmitul"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ttmlixsrmasui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iamslrximtstu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "uiirasttmslmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            4,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iurmstxismtal"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsmruiistlxt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "uamstrximtils"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsmruiistltx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "amsmruiistltx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xlsmruiistmta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xlsirumistmta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lritmtuximssa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rtmaixssmitul"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            7,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "sitxulsrtmiam"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            7,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lrtiutiaxmssm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sitatmrsulixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            1,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lrtumixstasmi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            2,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "isttmlxruasim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            4,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "smisxtraitmlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            4,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "smiratsxiulmt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            5,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lriumttsxmsia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            5,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "trialmusixstm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            2,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "imsartlmstixu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iurisxtmsmtal"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            2,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "imsartlmstixu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "lxmstuaimrits"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matstxiiurmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsmruiistlxt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            1,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "malstuximrits"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            2,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "umsariimstltx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "umsxriilstmta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            2,
+            7,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "amsmrtlistixu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            3,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "ltrmsxtmsiuai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            3,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matstumixrils"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rxtiulsstmiam"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            1,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iaisxttumrmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "satitmrsulixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "aiisxttumrmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lxiratutismms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tlitaurxmsims"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "mitstaxiurmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mitstxaiurmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matstxiiurmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            1,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "matstixiurmls"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            3,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matstumixrils"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            4,
+            1,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "ltirimatxsums"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            4,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sitluixrtmasm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            4,
+            3,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ltirimxtasums"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            4,
+            7,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "matruxmltsiis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sititmxsularm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iamritulmstsx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            1,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iusaximmsttrl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            2,
+            5,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "msariiltsutmx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rxslumttsmiai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sarmtmtuslixi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "sirxulttsaimm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sirutlmastixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rxslumttsmiia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            2,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "aimsurtxmslti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            2,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ttlrmsiumisxa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            2,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iilstsuamrmtx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            3,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "lxmrmtuiissta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            3,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lrmxmtuiiasts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "alirxussitmmt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "aimutrssmtixl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "trtlmaimuisxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "itmrisxlmstua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lrixmtumiasts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tsisltmuixamr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tmisxsualrmit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "irlxmtaimusts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tmisartxmsliu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            1,
+            5,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "itrlstaismuxm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            3,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "umrmsittsalxi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "amsmrliistutx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xlrtsmiasumti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            5,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "txrlsaimsuitm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "aulsirxtmitms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            5,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lismrximstaut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            3,
+            2,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "xrltmtasmisiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            3,
+            4,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "rmisxusaitmlt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            3,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "armtliusmxsit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            1,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iurisxtlsmtam"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            1,
+            3,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ilsxrummstiat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            1,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iurisatlsmtxm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            1,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "limsttsamriux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xisurmiastmtl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            3,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "umrmsittsalxi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            3,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "murmsxtlsitai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            3,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "murmsatlsitxi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            5,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "txrlsiimsuatm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            5,
+            2,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rttxaissuimlm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "aulsixrtmitms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            5,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lismrximstaut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tmisxusalrmit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            5,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tmisatrxmsliu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xamsittrmsliu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            1,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "txlrmsismiuta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            4,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "xamslrusmtiit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            4,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "axmrlsusmtiit"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            4,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "alirxussitmmt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            5,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "amtisixlustrm"
+        }
+      ],
+      "visited_search_states": 750278,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-3/mark-yellow-extra-False": {
+      "source_rows": [
+        "ibfbhccbegbih",
+        "abebeihbeggeg",
+        "ebebbgehhebhh",
+        "fbabfdhbeffcd",
+        "bbfcccgbfbeeg",
+        "gecbedcibfbff",
+        "gigbeeeabedbb"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 1080,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtaurtmsxiis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            5,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mtirailtsmsxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "mslrtxistmuia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            7,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "msurlttsimaix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "uirlxtsmtamsi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "msismxirulatt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "msiruaistmtlx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mluatrtmsxiis"
+        }
+      ],
+      "visited_search_states": 184099,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-3/mark-yellow-extra-True": {
+      "source_rows": [
+        "ibfbhccb@gbih",
+        "abebeihb@ggeg",
+        "eb@bbgehhebhh",
+        "fbabfdhb@ffcd",
+        "bbfcccgbfb@eg",
+        "gecb@dcibfbff",
+        "gigb@eeabedbb"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            5,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "riumtmsilsatx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "siamttrmlsuix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "raxmlisumsitt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tmsisxrmatuli"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tmrisasmxtuli"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            4,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "rtilamxtmsisu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            5,
+            7,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "riaummlisxtst"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tiamussmlrtix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "siamutsmlrtix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            7,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rixmtasilsmtu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            1,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tisaumtisxrml"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            2,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "iluttrsmsixma"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            6,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "titmsxlimruas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            7,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "xmristlmituas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            1,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "istsmmurtiaxl"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            2,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "isisalmrtmuxt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtaurtmsxiis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            1,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tiraultisxsmm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            4,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smamsrultiitx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smrismilxuatt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lmxariimsttus"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            7,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "siamuxrilsmtt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            7,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "staliirxmsmtu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            5,
+            7,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tmuitarmixlss"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            5,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "mtirailtsmsxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "itarmlmtsusix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "itxrmmltsusia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            1,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tsialixsmtrmu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smrislimxuatt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            2,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tsialmxsitrmu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "aiulrtmimstxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            1,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rtumasstmxlii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "mslrtxistmuia"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rtumasstmxili"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            7,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "msurlttsimaix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smalxtrmisiut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "sialttrmmsuix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "sixmuarilsmtt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "sialtxrimsmut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "uirlxtsmtamsi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rltmtmxiisusa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ritmtlximsusa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "alsistmmituxr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            5,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tsirtaisluxmm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "mrismxisulatt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            2,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "isirxlmstmtau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "aisitlmmsturx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            2,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "imuttssmrialx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            3,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smumtlxiirtsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rtlmxmatisisu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "smalimutxsirt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "stimalxtmrisu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "siumtlximrtsa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "titmsxlimruas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            1,
+            5,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "trlstaisiuxmm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "alsmrttmixisu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mrasmxtsultii"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            3,
+            2,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rltmtismisxua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            2,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mrisatxsultim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            5,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ismrximstault"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmtaurtmsxiis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            1,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tiraultisxsmm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            3,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "alumttriixmss"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            4,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smalrsumtiitx"
+        }
+      ],
+      "visited_search_states": 591978,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-4/mark-yellow-extra-False": {
+      "source_rows": [
+        "bfbhccbegbiha",
+        "bebeihbeggege",
+        "bebbgehhebhhf",
+        "babfdhbeffcdb",
+        "bfcccgbfbeegg",
+        "ecbedcibfbffg",
+        "igbeeeabedbbi"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "msmttralsuixi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            1,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "sasilmrtmitxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "susiimrxmatlt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iriuttmslmsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xstltusairimm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "arumttsxisilm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xstmutraisiml"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            1,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "usaliisxtrtmm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "tsxmiiraustml"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "slrtxistmumai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lrmiastxtmsui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            3,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mrlttsiximsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "irlxtsmtamsiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ustmmixrilsat"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "sasimmrulitxt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smsmxiralittu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            3,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "lxmttrisimsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iriuttlsmmsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "smtaxirlstmui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rmtxaislstmui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            1,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ilxaumitsstrm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "siruamstmtlxi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "striimsxmatlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            2,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "msliastxumrti"
+        }
+      ],
+      "visited_search_states": 159549,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    },
+    "phase-4/mark-yellow-extra-True": {
+      "source_rows": [
+        "bfbhccb@gbiha",
+        "bebeihb@ggege",
+        "b@bbgehhebhhf",
+        "babfdhb@ffcdb",
+        "bfcccgbfb@egg",
+        "ecb@dcibfbffg",
+        "igb@eeabedbbi"
+      ],
+      "total_row_assignments": 2520,
+      "assignments_passed_row_count_necessary_condition": 2520,
+      "fits": [
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ismttralsuixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            7,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ixmtssmlrauti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            3,
+            7,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "axmlisumritts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            5,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "trtmmixsilsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            4,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "siimxtsltumar"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "smulmastiitxr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smumlxstiitar"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            6,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "stuxiasmimtlr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            3,
+            2,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "isirxlmmustta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            3,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "isirammlusttx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            4,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "tstsiulxarmim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            4,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "tstsiulaxrmim"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            1,
+            7,
+            6,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ritsiaxlutmms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            1,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tstmlixrimsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            1,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tilixrtmsumas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            4,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "asiurtimtlmxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            6,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tilmxrtmsuias"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            6,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ismutsalrtixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            7,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "irmtasilsmtux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            3,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ilmtrsimsatux"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            3,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mamustixtlsri"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            4,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mlatsumxiirst"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            5,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tstmlixrimsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            5,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "stulmxsmiatir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            5,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "smairtsmxtilu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            6,
+            7,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "stulixsmiatmr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            3,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "atixrsmmsitul"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            5,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "stulmxsmiatir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            2,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rutmlaxtismis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            1,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "trtxmaumilsis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            1,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "sasilmrtmitxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            1,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "sisitmrtmalxu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "slsiamrtimxtu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smsaimrtiuxlt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "stsiimrxmatlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            2,
+            6,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "slsiamrxmittu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ismutsltimrxa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "mlaurtmixisst"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            4,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iriuttmslmsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rltximsmstaiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rmtlxusmstiai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iriuttmslmsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            5,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rltxaismstmui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            4,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "slamrtsitumix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            4,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "slimxtsitumar"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            5,
+            1,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "slairtsmxuimt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            5,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rttlmasmixuis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "smumlartiitxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rttliasmixums"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            6,
+            7,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "rttxiasmilums"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            1,
+            5,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "smimxarluitts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            5,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rttlmasmixuis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            5,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rmtltisuixmas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xstltusairimm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            3,
+            7,
+            5,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smumtirtialxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            5,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mtiriamltxuss"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            1,
+            7,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ismtiamlrxtus"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            5,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "aumttsimrlixs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            6,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "asmttsimrlixu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            7,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ixmursilsmtta"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            7,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "asmuxrilsmtti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            3,
+            7,
+            6,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "xalmistmsitur"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            5,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "siultasmrtixm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            5,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smulimstrtxai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            3,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ixasrtmlmiuts"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            6,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "tirimmtsusxal"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "arumttsxisilm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "xstmutraisiml"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            1,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "usaliisxtrtmm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            4,
+            7,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "tsximiraustml"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            4,
+            6,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "trmasstlximiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            1,
+            7,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ialtrsmmsxtui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "sirtxmsumtlai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "imltrsimsxtua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "itmasrilsmutx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ilmusritsamtx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "iamusrimslttx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            3,
+            7,
+            6,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "ialtrsmmsxtui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            2,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "lrmaistxtmsui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            3,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "mrlttsiximsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            4,
+            6,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "irlxtsmtamsiu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            6,
+            7,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "stumixstiamlr"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            3,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "isisalmmurttx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            5,
+            7,
+            6,
+            3,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "riusiaxmttlms"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "ltmtsrxisuiam"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tstmmixrilsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            3,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "lstuxmirmtsai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            1,
+            5,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "taummitslirxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            4,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "rasimmsulitxt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            1,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rmsmxisalittu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            1,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "sirtxmslutmai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            4,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ristamsmtulxi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            2,
+            5,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "smrixmstilaut"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            1,
+            5,
+            7
+          ],
+          "ordered_target_as_read_in_source_columns": "tlmixrtisumas"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            1,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "tmmiastirulxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            4,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "asitruimtmlxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            5,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "aumttsimrilxs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            7,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "iiltrsmtsxmua"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            3,
+            7,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "iumtssimraltx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            3,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ltmturisimsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            3,
+            7,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "lstuxmirmtsai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            5,
+            7,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmaxssmutitri"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iritutlsmmsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            4,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "isittumslmrxa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            3,
+            7,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "tstmmixrilsau"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            7,
+            1,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "iritutlsmmsax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            5,
+            7,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "isittumslmrxa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            6,
+            7,
+            5,
+            4,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rmtlmastixuis"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            2,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "malisstxumrti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            4,
+            6,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ltmriamisxust"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            5,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "ltiraimmutssx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            1,
+            6,
+            4,
+            2
+          ],
+          "ordered_target_as_read_in_source_columns": "tsuxmatmilsir"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            1,
+            4,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "ilxaumitsstrm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            1,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "sistxlrmtumai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rlstiisumtmax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "rtsliasumtmix"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            5,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "rlsximsuatimt"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            5,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smraimstitxlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            2,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "striimsxmatlu"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            1,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "malisstxumtri"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            2,
+            3,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "msmixrtatlsui"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            2,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "mslaistxumrti"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            3,
+            1,
+            6
+          ],
+          "ordered_target_as_read_in_source_columns": "mxmurtiatlssi"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            3,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lamurtiitmssx"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "isltusmtimrxa"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            4,
+            6,
+            5,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "lmaurtmixisst"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            1,
+            6,
+            3
+          ],
+          "ordered_target_as_read_in_source_columns": "maliistxumtrs"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            4,
+            6,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "ustimatrisxlm"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            6,
+            1,
+            4
+          ],
+          "ordered_target_as_read_in_source_columns": "rlutimsmstiax"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            5,
+            6,
+            2,
+            1
+          ],
+          "ordered_target_as_read_in_source_columns": "smulxtsmrtiai"
+        },
+        {
+          "LSB_first_physical_row_order_1": [
+            7,
+            6,
+            3,
+            1,
+            5
+          ],
+          "ordered_target_as_read_in_source_columns": "iaxrsumlmitts"
+        }
+      ],
+      "visited_search_states": 239579,
+      "original_order_fit": false,
+      "native_ASCII_row_order_has_some_column_permutation": false
+    }
+  },
+  "controls": [
+    "An independently planted reversed column order is recovered.",
+    "A constant row fixture correctly fails a nonconstant target."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The exercise tests whether a bit-plane layout reproduces a published instruction. It does not derive a private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The exercise tests whether a bit-plane layout reproduces a published instruction. It does not derive a private key."
+    }
+  },
+  "reporting": "At most one satisfying column permutation is retained per tested row assignment. An exact native column and native bit-order fit is checked separately."
+}

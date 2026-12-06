@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/assets/bip39-english.txt"
+  ],
+  "hypothesis": "The d=4 observation motivates a four-bit read; treat DBBI as the selector of one nibble from each of the first 23 URL bytes, with the remaining d and four zero bits reserved.",
+  "spatial_blocks": [
+    {
+      "row_offset": 0,
+      "column_offset": 0,
+      "occupied_blocks": 24
+    },
+    {
+      "row_offset": 0,
+      "column_offset": 1,
+      "occupied_blocks": 18
+    },
+    {
+      "row_offset": 1,
+      "column_offset": 0,
+      "occupied_blocks": 20
+    },
+    {
+      "row_offset": 1,
+      "column_offset": 1,
+      "occupied_blocks": 24
+    }
+  ],
+  "spiral_nibbles_total": 49,
+  "last_three_nibbles": [
+    6,
+    4,
+    0
+  ],
+  "nibble_agreement_with_Architect_values": {
+    "canonical-0": {
+      "all_23_match_some_half_of_its_URL_byte": false,
+      "slots_mismatching_either_half": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "blue-high_matches": 1,
+      "blue-low_matches": 0
+    },
+    "color-prime": {
+      "all_23_match_some_half_of_its_URL_byte": false,
+      "slots_mismatching_either_half": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "blue-high_matches": 0,
+      "blue-low_matches": 2
+    }
+  },
+  "possible_numeric_role_of_640": [
+    {
+      "label": "blue-high/chosen",
+      "checks": {
+        "nibble_sum_mod4096": 141,
+        "SHA256_first_12_bits": 2921,
+        "SHA256_last_12_bits": 960
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-high/other",
+      "checks": {
+        "nibble_sum_mod4096": 160,
+        "SHA256_first_12_bits": 823,
+        "SHA256_last_12_bits": 2472
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-high/xor",
+      "checks": {
+        "nibble_sum_mod4096": 155,
+        "SHA256_first_12_bits": 2305,
+        "SHA256_last_12_bits": 3731
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-high/bytes-recombined-selected-first",
+      "checks": {
+        "nibble_sum_mod4096": 301,
+        "SHA256_first_12_bits": 580,
+        "SHA256_last_12_bits": 1321
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-high/chosen-other",
+      "checks": {
+        "nibble_sum_mod4096": 301,
+        "SHA256_first_12_bits": 2116,
+        "SHA256_last_12_bits": 2814
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-low/chosen",
+      "checks": {
+        "nibble_sum_mod4096": 160,
+        "SHA256_first_12_bits": 823,
+        "SHA256_last_12_bits": 2472
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-low/other",
+      "checks": {
+        "nibble_sum_mod4096": 141,
+        "SHA256_first_12_bits": 2921,
+        "SHA256_last_12_bits": 960
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-low/xor",
+      "checks": {
+        "nibble_sum_mod4096": 155,
+        "SHA256_first_12_bits": 2305,
+        "SHA256_last_12_bits": 3731
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-low/bytes-recombined-selected-first",
+      "checks": {
+        "nibble_sum_mod4096": 301,
+        "SHA256_first_12_bits": 1215,
+        "SHA256_last_12_bits": 2645
+      },
+      "matches_640": []
+    },
+    {
+      "label": "blue-low/chosen-other",
+      "checks": {
+        "nibble_sum_mod4096": 301,
+        "SHA256_first_12_bits": 1836,
+        "SHA256_last_12_bits": 1984
+      },
+      "matches_640": []
+    }
+  ],
+  "exact_640_metadata_matches": [],
+  "candidate_count": 21,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 42,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 42,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_checks": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 21,
+        "decryptions": 84,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 21,
+        "decryptions": 84
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 21,
+        "decryptions": 84
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The four-bit decomposition reproduces all 24 original URL bytes and one extra zero nibble."
+  ]
+}

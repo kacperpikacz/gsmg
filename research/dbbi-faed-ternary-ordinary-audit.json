@@ -1,0 +1,1564 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "FAED_SHA256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "scope": "Map either 60 or 61 ordinary DBBI glyphs to their actual indices in the 91-filled zero-cell sequence. A FAED record contributes 12 ternary digits, drawn from its six A-I values. Test all direct high/low pairs, shared affine equations using all 12 trits, and fitted glyph prediction from the count of low trits equal to one. Three layouts, two directions, two within-record directions, and two numeral origins.",
+  "recipe_fields": [
+    "DBBI_length",
+    "record_layout",
+    "reverse_records",
+    "reverse_within_record",
+    "FAED_numeral_origin"
+  ],
+  "affine_models_producing_both_trits": [],
+  "max_direct_two_trit_matches": 17,
+  "max_fitted_flag_count_lookup_matches": 20,
+  "max_held_out_flag_count_matches": 14,
+  "native_and_reversed_consecutive_records": {
+    "(84, 'six-consecutive-glyphs', False, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 40,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          3,
+          10
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', True, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 20,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 14
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          7,
+          4
+        ],
+        [
+          14,
+          7,
+          6
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', False, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 39,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          3,
+          10
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', True, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 13
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          7,
+          4
+        ],
+        [
+          14,
+          7,
+          6
+        ]
+      ]
+    }
+  },
+  "all_configurations": {
+    "(84, 'six-consecutive-glyphs', False, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 40,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          3,
+          10
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', False, False, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 40,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          0,
+          4
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', False, True, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 40,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          9,
+          0
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', False, True, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 40,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          10,
+          6
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', True, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 20,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 14
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          7,
+          4
+        ],
+        [
+          14,
+          7,
+          6
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', True, False, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 20,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 14
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          6,
+          2
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', True, True, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 20,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 14
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          5,
+          4
+        ],
+        [
+          14,
+          5,
+          6
+        ]
+      ]
+    },
+    "(84, 'six-consecutive-glyphs', True, True, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 20,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 14
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          4,
+          8
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', False, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "abstained": 36,
+        "incorrect": 25
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          4,
+          2
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', False, False, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "abstained": 36,
+        "incorrect": 25
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          6,
+          9
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', False, True, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "abstained": 36,
+        "incorrect": 25
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          6,
+          8
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', False, True, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "abstained": 36,
+        "incorrect": 25
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          4,
+          3
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', True, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 18,
+      "flag_count_held_out": {
+        "incorrect": 34,
+        "abstained": 21,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          3,
+          10
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', True, False, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 18,
+      "flag_count_held_out": {
+        "incorrect": 34,
+        "abstained": 21,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 17,
+      "top_direct_pair_examples": [
+        [
+          17,
+          10,
+          5
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', True, True, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 18,
+      "flag_count_held_out": {
+        "incorrect": 34,
+        "abstained": 21,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          9,
+          0
+        ]
+      ]
+    },
+    "(84, 'six-readout-lanes', True, True, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 18,
+      "flag_count_held_out": {
+        "incorrect": 34,
+        "abstained": 21,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 17,
+      "top_direct_pair_examples": [
+        [
+          17,
+          0,
+          7
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', False, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 44,
+        "abstained": 17
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          3,
+          0
+        ],
+        [
+          13,
+          3,
+          1
+        ],
+        [
+          13,
+          7,
+          10
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', False, False, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 44,
+        "abstained": 17
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          3,
+          1
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', False, True, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 44,
+        "abstained": 17
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          5,
+          0
+        ],
+        [
+          13,
+          9,
+          10
+        ],
+        [
+          13,
+          9,
+          11
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', False, True, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 44,
+        "abstained": 17
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          9,
+          11
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', True, False, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 26,
+        "incorrect": 35
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          6,
+          9
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', True, False, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 26,
+        "incorrect": 35
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          1,
+          3
+        ],
+        [
+          13,
+          2,
+          3
+        ],
+        [
+          13,
+          4,
+          3
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', True, True, 0)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 26,
+        "incorrect": 35
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          4,
+          3
+        ]
+      ]
+    },
+    "(84, 'three-glyphs-from-each-half', True, True, 1)": {
+      "count": 61,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 26,
+        "incorrect": 35
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          6,
+          9
+        ],
+        [
+          13,
+          8,
+          9
+        ],
+        [
+          13,
+          11,
+          9
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', False, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 39,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          3,
+          10
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', False, False, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 39,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          0,
+          4
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', False, True, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 39,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          9,
+          0
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', False, True, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 39,
+        "abstained": 15,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          10,
+          6
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', True, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 13
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          7,
+          4
+        ],
+        [
+          14,
+          7,
+          6
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', True, False, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 13
+      },
+      "best_direct_trit_pair": 12,
+      "top_direct_pair_examples": [
+        [
+          12,
+          6,
+          2
+        ],
+        [
+          12,
+          8,
+          2
+        ],
+        [
+          12,
+          8,
+          4
+        ],
+        [
+          12,
+          8,
+          10
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', True, True, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 13
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          5,
+          4
+        ],
+        [
+          14,
+          5,
+          6
+        ]
+      ]
+    },
+    "(83, 'six-consecutive-glyphs', True, True, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 19,
+      "flag_count_held_out": {
+        "incorrect": 38,
+        "abstained": 9,
+        "correct": 13
+      },
+      "best_direct_trit_pair": 12,
+      "top_direct_pair_examples": [
+        [
+          12,
+          2,
+          0
+        ],
+        [
+          12,
+          2,
+          6
+        ],
+        [
+          12,
+          2,
+          8
+        ],
+        [
+          12,
+          4,
+          8
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', False, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "incorrect": 35,
+        "abstained": 25
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          4,
+          2
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', False, False, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "incorrect": 35,
+        "abstained": 25
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          6,
+          9
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', False, True, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "incorrect": 35,
+        "abstained": 25
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          6,
+          8
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', False, True, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 15,
+      "flag_count_held_out": {
+        "incorrect": 35,
+        "abstained": 25
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          4,
+          3
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', True, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 27,
+        "abstained": 27,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          3,
+          10
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', True, False, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 27,
+        "abstained": 27,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 16,
+      "top_direct_pair_examples": [
+        [
+          16,
+          10,
+          5
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', True, True, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 27,
+        "abstained": 27,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          9,
+          0
+        ]
+      ]
+    },
+    "(83, 'six-readout-lanes', True, True, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 17,
+      "flag_count_held_out": {
+        "incorrect": 27,
+        "abstained": 27,
+        "correct": 6
+      },
+      "best_direct_trit_pair": 16,
+      "top_direct_pair_examples": [
+        [
+          16,
+          0,
+          7
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', False, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "incorrect": 42,
+        "abstained": 18
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          3,
+          1
+        ],
+        [
+          13,
+          7,
+          10
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', False, False, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "incorrect": 42,
+        "abstained": 18
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          3,
+          1
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', False, True, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "incorrect": 42,
+        "abstained": 18
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          5,
+          0
+        ],
+        [
+          13,
+          9,
+          11
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', False, True, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "incorrect": 42,
+        "abstained": 18
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          9,
+          11
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', True, False, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 21,
+        "incorrect": 34,
+        "correct": 5
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          6,
+          9
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', True, False, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 21,
+        "incorrect": 34,
+        "correct": 5
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          1,
+          3
+        ],
+        [
+          13,
+          2,
+          3
+        ],
+        [
+          13,
+          4,
+          3
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', True, True, 0)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 21,
+        "incorrect": 34,
+        "correct": 5
+      },
+      "best_direct_trit_pair": 14,
+      "top_direct_pair_examples": [
+        [
+          14,
+          4,
+          3
+        ]
+      ]
+    },
+    "(83, 'three-glyphs-from-each-half', True, True, 1)": {
+      "count": 60,
+      "affine_systems": {
+        "0": {
+          "rank": 13,
+          "consistent": false
+        },
+        "1": {
+          "rank": 13,
+          "consistent": false
+        }
+      },
+      "exact_lookup_ceiling_for_residue_count": 16,
+      "flag_count_held_out": {
+        "abstained": 21,
+        "incorrect": 34,
+        "correct": 5
+      },
+      "best_direct_trit_pair": 13,
+      "top_direct_pair_examples": [
+        [
+          13,
+          6,
+          9
+        ],
+        [
+          13,
+          8,
+          9
+        ],
+        [
+          13,
+          11,
+          9
+        ]
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The tested rules do not yield a verified ordinary field or private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The tested rules do not yield a verified ordinary field or private scalar."
+    }
+  },
+  "held_out_count_shuffle_controls": {
+    "84": {
+      "distinct_count_contexts": 6,
+      "actual_held_out_max": 14,
+      "shuffles": 1500,
+      "shuffles_at_least_as_high": 303
+    },
+    "83": {
+      "distinct_count_contexts": 6,
+      "actual_held_out_max": 13,
+      "shuffles": 1500,
+      "shuffles_at_least_as_high": 307
+    }
+  }
+}

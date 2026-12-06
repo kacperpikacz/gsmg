@@ -1,0 +1,6753 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/faed-leading-check-digit-audit.json",
+    "research/dbbi-yellow-row-expansion-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "rule": "Read the 13 FAED glyphs at ASCII leading positions as one fixed row selector per glyph. Each glyph picks one of seven positions from its associated DBBI column or from the remaining seven prime glyphs of the same encoded group. This exact test allows any fixed selector and any injective digit relabeling.",
+  "known_short_target_byte_strings": {
+    "enter": "656e746572",
+    "URL-tail-5": "616e746564",
+    "OpenSSL-prefix-5": "53616c7465"
+  },
+  "tested_layouts": 576,
+  "exact_matches": [
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": {
+        "rows_one_based": [
+          [
+            "e",
+            6
+          ],
+          [
+            "f",
+            3
+          ],
+          [
+            "h",
+            6
+          ],
+          [
+            "i",
+            3
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            1
+          ],
+          [
+            "c",
+            1
+          ]
+        ],
+        "letters_to_digit": {
+          "g": 1,
+          "c": 8,
+          "e": 4,
+          "h": 2,
+          "b": 6,
+          "f": 3
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 30,
+      "match": {
+        "rows_one_based": [
+          [
+            "a",
+            4
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "g",
+            3
+          ],
+          [
+            "i",
+            1
+          ],
+          [
+            "d",
+            4
+          ],
+          [
+            "b",
+            5
+          ],
+          [
+            "h",
+            3
+          ],
+          [
+            "e",
+            2
+          ]
+        ],
+        "letters_to_digit": {
+          "c": 1,
+          "g": 3,
+          "f": 4,
+          "e": 8,
+          "b": 0,
+          "i": 5,
+          "d": 6
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 28,
+      "match": {
+        "rows_one_based": [
+          [
+            "a",
+            3
+          ],
+          [
+            "c",
+            7
+          ],
+          [
+            "g",
+            5
+          ],
+          [
+            "i",
+            7
+          ],
+          [
+            "d",
+            1
+          ],
+          [
+            "b",
+            3
+          ],
+          [
+            "h",
+            4
+          ],
+          [
+            "e",
+            3
+          ]
+        ],
+        "letters_to_digit": {
+          "e": 0,
+          "h": 3,
+          "b": 4,
+          "f": 8,
+          "g": 5,
+          "c": 6,
+          "i": 1,
+          "d": 2
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 32,
+      "match": {
+        "rows_one_based": [
+          [
+            "a",
+            6
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "g",
+            6
+          ],
+          [
+            "i",
+            3
+          ],
+          [
+            "d",
+            6
+          ],
+          [
+            "b",
+            3
+          ],
+          [
+            "h",
+            2
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "letters_to_digit": {
+          "g": 1,
+          "f": 3,
+          "h": 2,
+          "b": 6,
+          "c": 8,
+          "e": 4
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": {
+        "rows_one_based": [
+          [
+            "g",
+            2
+          ],
+          [
+            "b",
+            4
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "h",
+            6
+          ],
+          [
+            "i",
+            4
+          ],
+          [
+            "e",
+            7
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            5
+          ]
+        ],
+        "letters_to_digit": {
+          "d": 5,
+          "e": 6,
+          "h": 4,
+          "i": 1,
+          "g": 8,
+          "c": 2,
+          "b": 0,
+          "f": 3
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": {
+        "rows_one_based": [
+          [
+            "i",
+            1
+          ],
+          [
+            "a",
+            1
+          ],
+          [
+            "f",
+            7
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "e",
+            2
+          ],
+          [
+            "d",
+            1
+          ],
+          [
+            "g",
+            5
+          ]
+        ],
+        "letters_to_digit": {
+          "d": 1,
+          "b": 4,
+          "e": 2,
+          "g": 8,
+          "f": 7,
+          "i": 0,
+          "h": 3,
+          "c": 5
+        }
+      }
+    }
+  ],
+  "unrelated_five_letter_word_controls": [
+    {
+      "five_byte_control": "prime",
+      "matching_cases": 1,
+      "example": {
+        "source": "FAED-reverse-True/origin-1/reflect-True",
+        "board": "same-FAED-group",
+        "column_reverse": false,
+        "radix": 9,
+        "fit": {
+          "rows_one_based": [
+            [
+              "i",
+              5
+            ],
+            [
+              "a",
+              7
+            ],
+            [
+              "f",
+              6
+            ],
+            [
+              "b",
+              3
+            ],
+            [
+              "e",
+              4
+            ],
+            [
+              "d",
+              1
+            ],
+            [
+              "g",
+              7
+            ]
+          ],
+          "letters_to_digit": {
+            "i": 1,
+            "f": 0,
+            "g": 5,
+            "b": 6,
+            "a": 7,
+            "e": 3,
+            "c": 4
+          }
+        }
+      }
+    },
+    {
+      "five_byte_control": "words",
+      "matching_cases": 2,
+      "example": {
+        "source": "FAED-reverse-False/origin-1/reflect-True",
+        "board": "DBBI-4-shifted-columns",
+        "column_reverse": false,
+        "radix": 9,
+        "fit": {
+          "rows_one_based": [
+            [
+              "g",
+              6
+            ],
+            [
+              "e",
+              5
+            ],
+            [
+              "f",
+              2
+            ],
+            [
+              "i",
+              2
+            ],
+            [
+              "d",
+              1
+            ],
+            [
+              "c",
+              1
+            ],
+            [
+              "b",
+              4
+            ]
+          ],
+          "letters_to_digit": {
+            "e": 1,
+            "d": 0,
+            "f": 7,
+            "b": 4,
+            "c": 3,
+            "h": 5
+          }
+        }
+      }
+    },
+    {
+      "five_byte_control": "white",
+      "matching_cases": 2,
+      "example": {
+        "source": "FAED-reverse-False/origin-1/reflect-False",
+        "board": "same-FAED-group",
+        "column_reverse": true,
+        "radix": 9,
+        "fit": {
+          "rows_one_based": [
+            [
+              "a",
+              2
+            ],
+            [
+              "c",
+              1
+            ],
+            [
+              "g",
+              3
+            ],
+            [
+              "i",
+              1
+            ],
+            [
+              "d",
+              6
+            ],
+            [
+              "b",
+              4
+            ],
+            [
+              "h",
+              7
+            ],
+            [
+              "e",
+              3
+            ]
+          ],
+          "letters_to_digit": {
+            "g": 1,
+            "f": 3,
+            "i": 7,
+            "b": 4,
+            "e": 0,
+            "a": 6,
+            "h": 8
+          }
+        }
+      }
+    },
+    {
+      "five_byte_control": "right",
+      "matching_cases": 0,
+      "example": null
+    },
+    {
+      "five_byte_control": "first",
+      "matching_cases": 0,
+      "example": null
+    },
+    {
+      "five_byte_control": "zeros",
+      "matching_cases": 1,
+      "example": {
+        "source": "FAED-reverse-False/origin-1/reflect-False",
+        "board": "same-FAED-group",
+        "column_reverse": true,
+        "radix": 9,
+        "fit": {
+          "rows_one_based": [
+            [
+              "a",
+              7
+            ],
+            [
+              "c",
+              5
+            ],
+            [
+              "g",
+              3
+            ],
+            [
+              "i",
+              4
+            ],
+            [
+              "d",
+              2
+            ],
+            [
+              "b",
+              7
+            ],
+            [
+              "h",
+              2
+            ],
+            [
+              "e",
+              1
+            ]
+          ],
+          "letters_to_digit": {
+            "i": 1,
+            "e": 6,
+            "h": 7,
+            "f": 3,
+            "a": 8,
+            "g": 2,
+            "b": 5,
+            "c": 0
+          }
+        }
+      }
+    },
+    {
+      "five_byte_control": "three",
+      "matching_cases": 3,
+      "example": {
+        "source": "FAED-reverse-False/origin-0/reflect-True",
+        "board": "same-FAED-group",
+        "column_reverse": true,
+        "radix": 9,
+        "fit": {
+          "rows_one_based": [
+            [
+              "c",
+              1
+            ],
+            [
+              "a",
+              1
+            ],
+            [
+              "g",
+              2
+            ],
+            [
+              "b",
+              5
+            ],
+            [
+              "e",
+              4
+            ],
+            [
+              "i",
+              7
+            ],
+            [
+              "f",
+              2
+            ]
+          ],
+          "letters_to_digit": {
+            "a": 1,
+            "i": 5,
+            "g": 8,
+            "b": 6,
+            "e": 4,
+            "d": 3,
+            "c": 0,
+            "h": 7,
+            "f": 2
+          }
+        }
+      }
+    }
+  ],
+  "exact_comparison_details": [
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 12,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 9,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 9,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 18,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": {
+        "rows_one_based": [
+          [
+            "e",
+            6
+          ],
+          [
+            "f",
+            3
+          ],
+          [
+            "h",
+            6
+          ],
+          [
+            "i",
+            3
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            1
+          ],
+          [
+            "c",
+            1
+          ]
+        ],
+        "letters_to_digit": {
+          "g": 1,
+          "c": 8,
+          "e": 4,
+          "h": 2,
+          "b": 6,
+          "f": 3
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 34,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 43,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 47,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 34,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 27,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 44,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 16,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 24,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 16,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 16,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 15,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 30,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 36,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 44,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 30,
+      "match": {
+        "rows_one_based": [
+          [
+            "a",
+            4
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "g",
+            3
+          ],
+          [
+            "i",
+            1
+          ],
+          [
+            "d",
+            4
+          ],
+          [
+            "b",
+            5
+          ],
+          [
+            "h",
+            3
+          ],
+          [
+            "e",
+            2
+          ]
+        ],
+        "letters_to_digit": {
+          "c": 1,
+          "g": 3,
+          "f": 4,
+          "e": 8,
+          "b": 0,
+          "i": 5,
+          "d": 6
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 33,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 30,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 42,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 28,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 28,
+      "match": {
+        "rows_one_based": [
+          [
+            "a",
+            3
+          ],
+          [
+            "c",
+            7
+          ],
+          [
+            "g",
+            5
+          ],
+          [
+            "i",
+            7
+          ],
+          [
+            "d",
+            1
+          ],
+          [
+            "b",
+            3
+          ],
+          [
+            "h",
+            4
+          ],
+          [
+            "e",
+            3
+          ]
+        ],
+        "letters_to_digit": {
+          "e": 0,
+          "h": 3,
+          "b": 4,
+          "f": 8,
+          "g": 5,
+          "c": 6,
+          "i": 1,
+          "d": 2
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 30,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 28,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 30,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 63,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 26,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 41,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 25,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 26,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 32,
+      "match": {
+        "rows_one_based": [
+          [
+            "a",
+            6
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "g",
+            6
+          ],
+          [
+            "i",
+            3
+          ],
+          [
+            "d",
+            6
+          ],
+          [
+            "b",
+            3
+          ],
+          [
+            "h",
+            2
+          ],
+          [
+            "e",
+            1
+          ]
+        ],
+        "letters_to_digit": {
+          "g": 1,
+          "f": 3,
+          "h": 2,
+          "b": 6,
+          "c": 8,
+          "e": 4
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 46,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 37,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 80,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 82,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 37,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 37,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 79,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 19,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 15,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 12,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 13,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-False/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": {
+        "rows_one_based": [
+          [
+            "g",
+            2
+          ],
+          [
+            "b",
+            4
+          ],
+          [
+            "c",
+            1
+          ],
+          [
+            "h",
+            6
+          ],
+          [
+            "i",
+            4
+          ],
+          [
+            "e",
+            7
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "d",
+            5
+          ]
+        ],
+        "letters_to_digit": {
+          "d": 5,
+          "e": 6,
+          "h": 4,
+          "i": 1,
+          "g": 8,
+          "c": 2,
+          "b": 0,
+          "f": 3
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 22,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-0/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-False",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": {
+        "rows_one_based": [
+          [
+            "i",
+            1
+          ],
+          [
+            "a",
+            1
+          ],
+          [
+            "f",
+            7
+          ],
+          [
+            "b",
+            6
+          ],
+          [
+            "e",
+            2
+          ],
+          [
+            "d",
+            1
+          ],
+          [
+            "g",
+            5
+          ]
+        ],
+        "letters_to_digit": {
+          "d": 1,
+          "b": 4,
+          "e": 2,
+          "g": 8,
+          "f": 7,
+          "i": 0,
+          "h": 3,
+          "c": 5
+        }
+      }
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 4,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 5,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 12,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 9,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": false,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 9,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 11,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 7,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-unaltered-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 3,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 6,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 16,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 10,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "DBBI-4-shifted-columns",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 2,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 8,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "enter",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 12,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "URL-tail-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 9,
+      "arbitrary_injective_digit_map": true,
+      "visited": 9,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": false,
+      "visited": 1,
+      "match": null
+    },
+    {
+      "FAED": "FAED-reverse-True/origin-1/reflect-True",
+      "board": "same-FAED-group",
+      "reversed_columns": true,
+      "target": "OpenSSL-prefix-5",
+      "radix": 10,
+      "arbitrary_injective_digit_map": true,
+      "visited": 1,
+      "match": null
+    }
+  ],
+  "candidate_materials": 1536,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 3072,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 3072,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 1536,
+        "decryptions": 6144,
+        "valid_padding": 33,
+        "padding_1": 33
+      },
+      "elapsed_seconds": 0.044,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 132,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 132,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 1536,
+        "decryptions": 6144,
+        "valid_padding": 19,
+        "padding_1": 19
+      },
+      "elapsed_seconds": 0.037,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 76,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 76,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 1536,
+        "decryptions": 6144,
+        "valid_padding": 23,
+        "padding_1": 23
+      },
+      "elapsed_seconds": 0.031,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The exact selector solver rejects conflicting repeated controls and accepts a planted consistent selector."
+  ]
+}

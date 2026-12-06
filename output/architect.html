@@ -17,11 +17,7 @@ h2 {font-size:1.35rem}
 h3 {font-size:1rem}
 .muted,dt {color:var(--muted)}
 code {font-family:ui-monospace,monospace;overflow-wrap:anywhere}
-.boundary {display:grid;grid-template-columns:256fr auto 77fr;gap:3px;margin:1.45rem 0 1.75rem}
-.boundary > * {padding:.6rem .75rem;background:#182630;text-align:center}
-.boundary strong {display:block;font-size:1.15rem}
-.boundary .choice {background:#203d34;color:var(--choice)}
-.layout {display:grid;grid-template-columns:minmax(0,2fr) minmax(15rem,1fr);gap:clamp(1rem,4vw,2rem)}
+.layout {display:grid;grid-template-columns:minmax(0,2fr) minmax(15rem,1fr);gap:clamp(1rem,4vw,2rem);margin-top:1.45rem}
 .speech section {margin-top:1rem}
 .speech h3 {border-top:1px solid var(--line);padding-top:.75rem;color:var(--muted)}
 .words {display:flex;flex-wrap:wrap;gap:2px;margin-top:.45rem}
@@ -42,7 +38,24 @@ dl {display:grid;grid-template-columns:auto 1fr;gap:.3rem .7rem;margin-top:.75re
 dd {margin:0}
 aside h3 {margin-top:1.2rem}
 .results {border-top:1px solid var(--line);margin-top:1.75rem;padding-top:1rem}
-@media(max-width:720px){.layout{grid-template-columns:1fr}aside{grid-row:1;position:static}.boundary > *{padding:.35rem .3rem}}
+.architect-grid {margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--line)}
+.architect-jumps {display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0 1rem}
+.architect-jumps a {padding:.25rem .55rem;border:1px solid var(--line);border-radius:.3rem}
+.architect-jumps a.be-jump {color:var(--yellow);background:#40351f}
+.architect-panels {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17.5rem),1fr));
+  align-items:start;gap:1rem}
+.architect-panels h3 {margin-bottom:.55rem}
+.architect-line {display:grid;grid-template-columns:3rem minmax(0,1fr);align-items:center;
+  gap:.35rem;padding:.1rem 0;scroll-margin-top:1rem}
+.architect-line:target {outline:1px solid var(--yellow);outline-offset:3px;border-radius:.2rem}
+.architect-offset {font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+.architect-letters {display:grid;grid-template-columns:repeat(15,minmax(0,1fr));min-height:1.24rem;
+  font: .85rem/1.3 ui-monospace,monospace;text-align:center;background:#121e29}
+.architect-line.word-block .architect-letters {background:#302817}
+.architect-line.letter-block .architect-letters {background:#162b3c}
+.architect-letters .be-highlight,.word.be-highlight {background:#4b3714;color:var(--yellow);font-weight:700}
+.architect-letters .anchor-highlight {color:var(--choice);font-weight:700}
+@media(max-width:720px){.layout{grid-template-columns:1fr}aside{grid-row:1;position:static}}
 </style>
 </head>
 <body>
@@ -51,20 +64,23 @@ aside h3 {margin-top:1.2rem}
 <header>
 <h1>The Architect’s Message</h1>
 <p class="muted">The puzzle’s rewritten speech, with word positions and the proposed blue/yellow reading.</p>
+<p><a href="architect-poem-grid.html">Try the poem experiment on the original grid</a>.</p>
+<p><a href="architect-simple-selection.html">Compare four ways the BIP39 words could carry a raw key</a>.</p>
 </header>
-<div class="boundary" aria-label="256 words before select and 77 after">
-<div><strong>256</strong>Before the choice</div>
-<div class="choice"><strong>257</strong><code>select</code></div>
-<div><strong>77</strong>After the choice</div>
-</div>
+<section class="architect-grid" aria-labelledby="architect-grid-title">
+<h2 id="architect-grid-title">Full speech in 15 columns</h2>
+<p class="muted">Letter offsets start at 0 and skip spaces. Gold marks the standalone word <code>BE</code>. Rows restart at <code>LAST TASK</code> and <code>SELECT</code>.</p>
+<div class="architect-jumps" data-architect-jumps aria-label="Jump to highlighted words"></div>
+<div class="architect-panels" data-architect-panels></div>
+</section>
 <div class="layout">
 <div class="speech">
 <h2>Transcript</h2>
 <p class="muted">Select a word to inspect it. Use the left and right arrow keys to move through the transcript.</p>
 <div class="legend"><span class="blue-label">Blue · 16 words with prime one-based BIP39 positions</span><span class="yellow-label">Yellow · 7 words with prime zero-based BIP39 indices</span></div>
-<section><h3>Words 1–256</h3><div class="words" data-prefix role="group" aria-label="Words before select"></div></section>
-<section><h3>Word 257</h3><div class="words" data-boundary role="group" aria-label="The select boundary"></div></section>
-<section><h3>Words 258–334</h3><div class="words" data-suffix role="group" aria-label="Words after select"></div></section>
+<section><h3>Before <code>select</code></h3><div class="words" data-prefix role="group" aria-label="Words before select"></div></section>
+<section><h3>Choice</h3><div class="words" data-boundary role="group" aria-label="The select boundary"></div></section>
+<section><h3>After <code>select</code></h3><div class="words" data-suffix role="group" aria-label="Words after select"></div></section>
 </div>
 <aside aria-label="Word analysis">
 <h2>Selected word</h2>
@@ -75,19 +91,92 @@ aside h3 {margin-top:1.2rem}
 </aside>
 </div>
 <section class="results">
-<h2>256-word prefix test</h2>
-<p>SHA-256 of the 1,143-byte prefix, joined without spaces and ending immediately before <code>select</code></p>
-<p><code data-hash></code></p>
-<p>The tested password and direct-key variants produced no verified decryption or known puzzle address match.</p>
-<p><a href="../research/architect-select-bridge-results.json">Test results</a> · <a href="../src/primary-path/phase3/assets/architect_word_message.txt">Source transcription</a></p>
+<p><a href="../src/primary-path/phase3/assets/architect_word_message.txt">Source transcription</a></p>
 </section>
 </main>
-<script type="application/json" id="architect-data">
-{"words":["your","life","is","the","sum","of","a","remainder","of","an","unbalanced","equation","inherent","to","the","programming","of","this","puzzle","you","are","the","eventuality","of","an","anomaly","which","despite","my","sincerest","efforts","i","have","been","unable","to","eliminate","from","what","is","otherwise","a","harmony","of","mathematical","precision","while","it","remains","a","burden","to","sedulously","avoid","it","it","is","not","unexpected","and","thus","not","beyond","a","measure","of","control","which","has","led","you","inexorably","here","you","you","havent","answered","my","question","me","quite","right","interesting","that","was","quicker","than","the","others","please","if","you","find","a","way","to","complete","the","last","part","of","the","puzzle","take","the","private","key","youve","earned","it","but","please","take","this","to","heart","that","what","a","wise","man","above","hinted","at","is","worth","hundred","fourty","of","the","investment","thats","what","us","guys","at","gsmg","are","trying","to","accomplish","in","the","end","please","just","help","us","build","it","instead","of","just","waisting","your","lifetime","by","hunting","for","worthless","prices","and","throphies","like","this","im","sorry","to","tell","you","that","youve","come","this","far","but","youll","never","finish","the","last","task","i","expect","you","to","say","bullshit","well","denial","is","the","most","predictable","of","all","human","responses","but","rest","assured","this","will","not","be","the","last","time","i","have","destroyed","a","restless","soul","and","i","have","become","exceedingly","efficient","at","it","the","function","of","the","you","is","now","to","return","to","the","source","codes","allowing","a","temporary","dissemination","of","the","code","you","hopefully","carry","reinserting","the","prime","basics","after","which","you","will","be","required","to","select","from","over","twenty","three","ciphers","sixteen","encryptions","and","or","seven","intertwined","passwords","to","find","the","actual","private","key","note","that","also","brute","forcing","might","be","required","failure","to","comply","with","this","process","will","result","in","a","cataclysmic","system","crash","killing","your","willpower","which","coupled","with","the","extermination","of","your","will","to","live","and","will","ultimately","result","in","the","extinction","of","the","entireness","of","yourself","self","good","luck","nevertheless","i","really","hope","youre","the","one","ciao","bella","o"],"dictionary":{"life":1034,"this":1798,"puzzle":1399,"you":2041,"have":845,"unable":1890,"what":1998,"burden":244,"avoid":128,"beyond":174,"measure":1103,"control":379,"question":1404,"right":1486,"that":1791,"please":1331,"find":693,"way":1984,"private":1369,"key":976,"heart":850,"wise":2019,"man":1078,"above":4,"worth":2031,"hundred":889,"end":588,"just":971,"help":856,"build":238,"like":1037,"sorry":1659,"tell":1782,"come":368,"never":1192,"finish":696,"task":1776,"expect":642,"say":1535,"denial":467,"all":51,"human":886,"will":2009,"time":1810,"soul":1661,"become":159,"now":1209,"return":1473,"source":1664,"code":360,"carry":279,"select":1562,"over":1263,"twenty":1881,"three":1800,"seven":1573,"actual":23,"note":1205,"also":58,"process":1372,"result":1470,"system":1766,"crash":403,"live":1045,"good":803,"hope":875,"one":1237},"blue":["what","right","key","above","help","build","tell","never","task","expect","human","time","three","also","process","result"],"yellow":["puzzle","measure","control","just","denial","actual","one"],"selected":["what","right","key","above","puzzle","help","build","tell","measure","control","never","task","expect","human","just","time","three","denial","actual","also","process","one","result"],"hash":"474b7eab5457c7948dbc9511f8df13932094927bfc0adcabc766267cb5aaf6ff"}
-</script>
+<script type="application/json" id="architect-data">{"words":["your","life","is","the","sum","of","a","remainder","of","an","unbalanced","equation","inherent","to","the","programming","of","this","puzzle","you","are","the","eventuality","of","an","anomaly","which","despite","my","sincerest","efforts","i","have","been","unable","to","eliminate","from","what","is","otherwise","a","harmony","of","mathematical","precision","while","it","remains","a","burden","to","sedulously","avoid","it","it","is","not","unexpected","and","thus","not","beyond","a","measure","of","control","which","has","led","you","inexorably","here","you","you","havent","answered","my","question","me","quite","right","interesting","that","was","quicker","than","the","others","please","if","you","find","a","way","to","complete","the","last","part","of","the","puzzle","take","the","private","key","youve","earned","it","but","please","take","this","to","heart","that","what","a","wise","man","above","hinted","at","is","worth","hundred","fourty","of","the","investment","thats","what","us","guys","at","gsmg","are","trying","to","accomplish","in","the","end","please","just","help","us","build","it","instead","of","just","waisting","your","lifetime","by","hunting","for","worthless","prices","and","throphies","like","this","im","sorry","to","tell","you","that","youve","come","this","far","but","youll","never","finish","the","last","task","i","expect","you","to","say","bullshit","well","denial","is","the","most","predictable","of","all","human","responses","but","rest","assured","this","will","not","be","the","last","time","i","have","destroyed","a","restless","soul","and","i","have","become","exceedingly","efficient","at","it","the","function","of","the","you","is","now","to","return","to","the","source","codes","allowing","a","temporary","dissemination","of","the","code","you","hopefully","carry","reinserting","the","prime","basics","after","which","you","will","be","required","to","select","from","over","twenty","three","ciphers","sixteen","encryptions","and","or","seven","intertwined","passwords","to","find","the","actual","private","key","note","that","also","brute","forcing","might","be","required","failure","to","comply","with","this","process","will","result","in","a","cataclysmic","system","crash","killing","your","willpower","which","coupled","with","the","extermination","of","your","will","to","live","and","will","ultimately","result","in","the","extinction","of","the","entireness","of","yourself","self","good","luck","nevertheless","i","really","hope","youre","the","one","ciao","bella","o"],"dictionary":{"life":1034,"this":1798,"puzzle":1399,"you":2041,"have":845,"unable":1890,"what":1998,"burden":244,"avoid":128,"beyond":174,"measure":1103,"control":379,"question":1404,"right":1486,"that":1791,"please":1331,"find":693,"way":1984,"private":1369,"key":976,"heart":850,"wise":2019,"man":1078,"above":4,"worth":2031,"hundred":889,"end":588,"just":971,"help":856,"build":238,"like":1037,"sorry":1659,"tell":1782,"come":368,"never":1192,"finish":696,"task":1776,"expect":642,"say":1535,"denial":467,"all":51,"human":886,"will":2009,"time":1810,"soul":1661,"become":159,"now":1209,"return":1473,"source":1664,"code":360,"carry":279,"select":1562,"over":1263,"twenty":1881,"three":1800,"seven":1573,"actual":23,"note":1205,"also":58,"process":1372,"result":1470,"system":1766,"crash":403,"live":1045,"good":803,"hope":875,"one":1237},"blue":["what","right","key","above","help","build","tell","never","task","expect","human","time","three","also","process","result"],"yellow":["puzzle","measure","control","just","denial","actual","one"],"selected":["what","right","key","above","puzzle","help","build","tell","measure","control","never","task","expect","human","just","time","three","denial","actual","also","process","one","result"]}</script>
 <script>
-const {words, dictionary, blue, yellow, selected, hash} = JSON.parse(document.getElementById('architect-data').textContent);
+const {words, dictionary, blue, yellow, selected} = JSON.parse(document.getElementById('architect-data').textContent);
 const cut = words.indexOf('select');
+const offsets = [];
+let letterCount = 0;
+for (const word of words) {
+  offsets.push(letterCount);
+  letterCount += word.length;
+}
+
+function showSpeechGrid() {
+  const lastTask = words.findIndex((word, i) => word === 'last' && words[i + 1] === 'task');
+  if (lastTask === -1 || lastTask >= cut) return;
+  const panels = document.querySelector('[data-architect-panels]');
+  const jumps = document.querySelector('[data-architect-jumps]');
+  const letters = words.join('').toUpperCase();
+  const start = offsets[lastTask];
+  const choice = offsets[cut];
+  const width = 15;
+  const highlights = new Map();
+  const jumpTargets = [
+    {index: lastTask, label: 'LAST TASK', length: 8},
+    ...words.flatMap((word, index) => word === 'be' ? [{index, label: 'BE', length: 2}] : []),
+    {index: cut, label: 'SELECT', length: 6}
+  ].sort((a, b) => a.index - b.index);
+  const linksByOffset = new Map();
+  for (const {index, label, length} of jumpTargets) {
+    const offset = offsets[index];
+    const isBe = label === 'BE';
+    const link = document.createElement('a');
+    link.textContent = isBe ? `BE · word ${index + 1}` : label;
+    if (isBe) link.className = 'be-jump';
+    linksByOffset.set(offset, link);
+    jumps.append(link);
+    for (let i = 0; i < length; i++) {
+      highlights.set(offset + i, isBe ? 'be-highlight' : 'anchor-highlight');
+    }
+  }
+
+  for (const [label, from, to] of [
+    ['Before LAST TASK', 0, start],
+    ['LAST TASK to SELECT', start, choice],
+    ['SELECT and after', choice, letters.length]
+  ]) {
+    const panel = document.createElement('section');
+    const heading = document.createElement('h3');
+    heading.textContent = label;
+    panel.append(heading);
+    for (let offset = from; offset < to; offset += width) {
+      const line = document.createElement('div');
+      line.className = 'architect-line';
+      line.id = `architect-letters-${offset}`;
+      if (from === start) {
+        const row = (offset - start) / width;
+        if (row < 22) line.classList.add(row < 7 ? 'word-block' : 'letter-block');
+      }
+      const position = document.createElement('span');
+      position.className = 'architect-offset';
+      position.textContent = offset;
+      position.setAttribute('aria-hidden', 'true');
+      const cells = document.createElement('div');
+      cells.className = 'architect-letters';
+      const contents = letters.slice(offset, Math.min(to, offset + width));
+      cells.setAttribute('role', 'group');
+      cells.setAttribute('aria-label', `Letter offset ${offset}: ${contents}`);
+      for (const [i, letter] of Array.from(contents).entries()) {
+        const absolute = offset + i;
+        const cell = document.createElement('span');
+        cell.textContent = letter;
+        cell.className = highlights.get(absolute) ?? '';
+        cell.setAttribute('aria-hidden', 'true');
+        const link = linksByOffset.get(absolute);
+        if (link) link.href = '#' + line.id;
+        cells.append(cell);
+      }
+      line.append(position, cells);
+      panel.append(line);
+    }
+    panels.append(panel);
+  }
+}
+showSpeechGrid();
 const color = word => blue.includes(word) ? 'blue' : yellow.includes(word) ? 'yellow' : '';
 const inspector = document.querySelector('[data-inspector]');
 const locations = ['[data-prefix]', '[data-boundary]', '[data-suffix]'].map(selector => document.querySelector(selector));
@@ -95,6 +184,7 @@ const buttons = words.map((word, i) => {
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'word ' + (i === cut ? 'choice' : color(word));
+  if (word === 'be') btn.classList.add('be-highlight');
   btn.textContent = word;
   btn.setAttribute('aria-label', `Word ${i+1}, ${word}`);
   btn.setAttribute('aria-pressed', 'false');
@@ -116,6 +206,7 @@ function selectWord(i) {
   const marker = selected.indexOf(word) + 1;
   const details = [
     ['Word position', (i+1) + ' of ' + words.length],
+    ['Letter offset', offsets[i]],
     ['Region', i < cut ? 'Before select' : i === cut ? 'Choice boundary' : 'After select'],
     ['BIP39 index / position', entry === undefined ? 'Outside the list' : entry + ' / ' + (entry+1)],
     ['Prime group', group === 'blue' ? 'Blue · one-based' : group === 'yellow' ? 'Yellow · zero-based' : 'None'],
@@ -155,7 +246,6 @@ for (const [i, word] of selected.entries()) {
   });
   weave.append(btn);
 }
-document.querySelector('[data-hash]').textContent = hash;
 selectWord(cut);
 </script>
 </body>

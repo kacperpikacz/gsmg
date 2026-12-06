@@ -1,0 +1,733 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-nearwhite-reflection-audit.json"
+  ],
+  "resulting_lengths_per_mask": {
+    "DBBI-84": [
+      5,
+      4,
+      1,
+      5,
+      3,
+      1,
+      3,
+      2
+    ],
+    "DBBI-83": [
+      5,
+      4,
+      1,
+      5,
+      3,
+      1,
+      3,
+      1,
+      1
+    ],
+    "original-poster-first23": [
+      5,
+      4,
+      1,
+      5,
+      3,
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  "known_packet_lengths": {
+    "phase32-final": 96,
+    "salphaseion-inner": 96,
+    "cosmic-duality": 1344
+  },
+  "standard_CBC_plaintext_length_intervals": {
+    "phase32-final": [
+      64,
+      79
+    ],
+    "salphaseion-inner": [
+      64,
+      79
+    ],
+    "cosmic-duality": [
+      1312,
+      1327
+    ]
+  },
+  "group_model": "The 23 colors label the gaps between 24 consecutive 32-bit words. Each of the seven yellow gaps cuts the source. Reduce each of eight groups to one four-byte word, preserving the original group order.",
+  "channels_tested_with_exact_masks": [
+    "phase32-final",
+    "salphaseion-inner",
+    "cosmic-consecutive-96-byte-block-1",
+    "cosmic-consecutive-96-byte-block-2",
+    "cosmic-consecutive-96-byte-block-3",
+    "cosmic-consecutive-96-byte-block-4",
+    "cosmic-consecutive-96-byte-block-5",
+    "cosmic-consecutive-96-byte-block-6",
+    "cosmic-consecutive-96-byte-block-7",
+    "cosmic-consecutive-96-byte-block-8",
+    "cosmic-consecutive-96-byte-block-9",
+    "cosmic-consecutive-96-byte-block-10",
+    "cosmic-consecutive-96-byte-block-11",
+    "cosmic-consecutive-96-byte-block-12",
+    "cosmic-consecutive-96-byte-block-13",
+    "cosmic-consecutive-96-byte-block-14"
+  ],
+  "boundary_transform_cases_with_intact_Salted_header": [
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-84",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-84",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-84",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-84",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-84",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-84",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-83",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-83",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-83",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-83",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-83",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "DBBI-83",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "original-poster-first23",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "original-poster-first23",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "original-poster-first23",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "original-poster-first23",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "original-poster-first23",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "phase32-final",
+      "mask": "original-poster-first23",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-84",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-84",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-84",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-84",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-84",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-84",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-83",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-83",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-83",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-83",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-83",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "DBBI-83",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "original-poster-first23",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "original-poster-first23",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "original-poster-first23",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "original-poster-first23",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "original-poster-first23",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "salphaseion-inner",
+      "mask": "original-poster-first23",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-84",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-84",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-84",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-84",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-84",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-84",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-83",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-83",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-83",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-83",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-83",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "DBBI-83",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "original-poster-first23",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "original-poster-first23",
+      "operation": "exchange",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "original-poster-first23",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "original-poster-first23",
+      "operation": "left-xor-into-right",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "original-poster-first23",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": false,
+      "also_known_packet": []
+    },
+    {
+      "input": "cosmic-consecutive-96-byte-block-1",
+      "mask": "original-poster-first23",
+      "operation": "right-xor-into-left",
+      "selected": "Y",
+      "word_order_reversed": false,
+      "op_order_reversed": true,
+      "also_known_packet": []
+    }
+  ],
+  "exact_mask_trials": {
+    "unique_candidates": 256,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 512,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 512,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 256,
+          "decryptions": 1024,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.008,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 256,
+          "decryptions": 1024,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.007,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 256,
+          "decryptions": 1024,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.006,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Independent 24-word vector verifies group sizes and XOR.",
+    "Every local swap and XOR fills the independent original vector again when applied in reverse order."
+  ],
+  "exhaustive_xor_two_small_packets": {
+    "status": "complete",
+    "completed_packets": {
+      "phase32-final": {
+        "tested_partitions": 245157,
+        "unique_packed_keys": 245157,
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 490314,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 490314,
+            "matches": 0,
+            "status": "no-match"
+          }
+        },
+        "matches": [],
+        "elapsed_seconds": 54.23
+      },
+      "salphaseion-inner": {
+        "tested_partitions": 245157,
+        "unique_packed_keys": 245157,
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 490314,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 490314,
+            "matches": 0,
+            "status": "no-match"
+          }
+        },
+        "matches": [],
+        "elapsed_seconds": 55.56
+      }
+    }
+  }
+}

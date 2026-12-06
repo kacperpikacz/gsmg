@@ -1,0 +1,81 @@
+{
+  "scope": "Combine prime positions counted from the beginning of FAED and the beginning of the whole original textarea. In FAED position order, assign one bit to each origin and compare this placement with the native poster rather than fitting FAED glyph values. Resolve overlap by dropping it, assigning either bit, or retaining both in either order. Scan both polarities and directions, all cyclic offsets, trims to the 192 URL bits or exterior padding to 196 cells. Also compare the raw DBBI lengths compatible with 23 primes and seven two-glyph codes to see whether the 91 absolute primes determine the original FAED boundary.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "origin_counts": [
+    104,
+    91
+  ],
+  "union_count": 194,
+  "intersection_positions": [
+    2
+  ],
+  "layout_tests": {
+    "192": {
+      "compared": 3792,
+      "exact_poster": 0,
+      "best_matches": {
+        "bit_count": 119,
+        "paint_count": 19,
+        "DBBI_count": 20,
+        "DBBI_and_paint_count": 37
+      }
+    },
+    "196": {
+      "compared": 32100,
+      "exact_poster": 0,
+      "best_matches": {
+        "bit_count": 123,
+        "paint_count": 19,
+        "DBBI_count": 20,
+        "DBBI_and_paint_count": 37
+      }
+    }
+  },
+  "boundary_length_control": [
+    {
+      "hypothetical_raw_length": 90,
+      "source_FAED_start": 195,
+      "absolute_prime_positions": 91
+    },
+    {
+      "hypothetical_raw_length": 91,
+      "source_FAED_start": 196,
+      "absolute_prime_positions": 91
+    },
+    {
+      "hypothetical_raw_length": 92,
+      "source_FAED_start": 197,
+      "absolute_prime_positions": 91
+    },
+    {
+      "hypothetical_raw_length": 93,
+      "source_FAED_start": 198,
+      "absolute_prime_positions": 90
+    },
+    {
+      "hypothetical_raw_length": 94,
+      "source_FAED_start": 199,
+      "absolute_prime_positions": 90
+    },
+    {
+      "hypothetical_raw_length": 95,
+      "source_FAED_start": 200,
+      "absolute_prime_positions": 90
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares placement masks only and does not derive candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares placement masks only and does not derive candidate private keys."
+    }
+  }
+}

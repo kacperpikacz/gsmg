@@ -1,0 +1,335 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Treat the 61 ordinary DBBI letters as a 122-trit field with one pair per letter. Compare to the original 24 URL bytes in several orientations. Allow arbitrary common bijective A-I-to-trit-pair assignment and independently rotate or reverse each lane, using two separated planes or alternating lanes. The direct-key test uses fixed digit coding, physically motivated rotations, and known salts.",
+  "total_trits": 122,
+  "routes_per_plane": 122,
+  "unique_URL_refs": 4,
+  "exact_plane_tests": {
+    "native-URL": {
+      "planes": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            37,
+            [
+              false,
+              12
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            38,
+            [
+              false,
+              60
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 75
+      },
+      "interleaved": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            38,
+            [
+              false,
+              34
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            37,
+            [
+              false,
+              57
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 75
+      }
+    },
+    "reverse-URL": {
+      "planes": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            36,
+            [
+              false,
+              9
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            40,
+            [
+              true,
+              25
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 76
+      },
+      "interleaved": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            38,
+            [
+              false,
+              52
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            37,
+            [
+              false,
+              5
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 75
+      }
+    },
+    "native-192bit-reversed": {
+      "planes": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            38,
+            [
+              true,
+              47
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            39,
+            [
+              false,
+              39
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 77
+      },
+      "interleaved": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            38,
+            [
+              true,
+              4
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            37,
+            [
+              true,
+              58
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 75
+      }
+    },
+    "native-192bit-complement": {
+      "planes": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            37,
+            [
+              false,
+              12
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            38,
+            [
+              true,
+              20
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 75
+      },
+      "interleaved": {
+        "left": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            39,
+            [
+              true,
+              51
+            ]
+          ]
+        },
+        "right": {
+          "valid_single_plane_maps": [],
+          "best_single_plane_letters": [
+            38,
+            [
+              false,
+              2
+            ]
+          ]
+        },
+        "exact_bijective_dual_plane_maps": [],
+        "upper_bound_exact_trits_allowing_arbitrary_mapping": 77
+      }
+    }
+  },
+  "number_of_24_byte_materials_for_crypto": 825,
+  "direct_candidates": 5775,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 11550,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 11550,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 825,
+        "decryptions": 3300,
+        "valid_padding": 13,
+        "padding_1": 13
+      },
+      "elapsed_seconds": 0.028,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 52,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 52,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 825,
+        "decryptions": 3300,
+        "valid_padding": 9,
+        "padding_1": 9
+      },
+      "elapsed_seconds": 0.026,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 36,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 36,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 825,
+        "decryptions": 3300,
+        "valid_padding": 13,
+        "padding_1": 13
+      },
+      "elapsed_seconds": 0.023,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

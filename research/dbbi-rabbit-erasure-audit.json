@@ -1,0 +1,366 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-rabbit-marker-location-audit.json",
+    "research/dbbi-adjacent-byte-predicate-audit.json",
+    "research/dbbi-nearwhite-reflection-audit.json"
+  ],
+  "scope": "A local erasure test on the original PNG. Treat the observed black rabbit stroke on otherwise non-black cells as possible unknown data. Preserve the observed 24 marker colors only in the named controls. The 23-bit DBBI test uses the fixed neighbor OR model.",
+  "visible_rabbit_pixels": 8325,
+  "visible_rabbit_bounds": {
+    "min_x": 480,
+    "max_x": 689,
+    "min_y": 450,
+    "max_y": 644
+  },
+  "reports": {
+    "cells_with_visible_rabbit_strokes": {
+      "known_coordinate_model": "erase actual binary values at selected cells, preserve route and FEFEFE bit-column flag",
+      "unknown_raster_positions_1": [
+        173,
+        185,
+        188,
+        193,
+        194,
+        195,
+        196
+      ],
+      "unknown_URL_positions_1": [
+        173,
+        185,
+        188
+      ],
+      "unknown_padding_slots": 4,
+      "distinct_URL_counts": {
+        "raster_only": 8,
+        "original_colors_only": 8,
+        "DBBI_only": 8,
+        "both_color_sequences": 8,
+        "both_and_known_domain_lowercase_path": 2
+      },
+      "distinct_binary_grid_counts_including_unconstrained_padding": {
+        "raster_only": 128,
+        "original_colors_only": 128,
+        "DBBI_only": 128,
+        "both_color_sequences": 128,
+        "both_and_known_domain_lowercase_path": 32
+      },
+      "fixed_bits_after_constraints": {
+        "both_color_sequences": [],
+        "both_and_known_domain_lowercase_path": [
+          173,
+          185
+        ]
+      },
+      "possible_lowercase_URL_examples": [
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantet"
+      ]
+    },
+    "all_cells_touching_visible_rabbit_bounds": {
+      "known_coordinate_model": "erase actual binary values at selected cells, preserve route and FEFEFE bit-column flag",
+      "unknown_raster_positions_1": [
+        172,
+        173,
+        174,
+        185,
+        186,
+        187,
+        188,
+        189,
+        193,
+        194,
+        195,
+        196
+      ],
+      "unknown_URL_positions_1": [
+        172,
+        173,
+        174,
+        185,
+        186,
+        187,
+        188,
+        189
+      ],
+      "unknown_padding_slots": 4,
+      "distinct_URL_counts": {
+        "raster_only": 256,
+        "original_colors_only": 256,
+        "DBBI_only": 128,
+        "both_color_sequences": 128,
+        "both_and_known_domain_lowercase_path": 9
+      },
+      "distinct_binary_grid_counts_including_unconstrained_padding": {
+        "raster_only": 4096,
+        "original_colors_only": 4096,
+        "DBBI_only": 2048,
+        "both_color_sequences": 2048,
+        "both_and_known_domain_lowercase_path": 144
+      },
+      "fixed_bits_after_constraints": {
+        "both_color_sequences": [
+          172
+        ],
+        "both_and_known_domain_lowercase_path": [
+          172,
+          185,
+          186,
+          187
+        ]
+      },
+      "possible_lowercase_URL_examples": [
+        "gsmg.io/theseedisplanped",
+        "gsmg.io/theseedisplanpel",
+        "gsmg.io/theseedisplanpet",
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantel",
+        "gsmg.io/theseedisplantet",
+        "gsmg.io/theseedisplanxed",
+        "gsmg.io/theseedisplanxel",
+        "gsmg.io/theseedisplanxet"
+      ]
+    },
+    "actual_FEFEFE_cell": {
+      "known_coordinate_model": "erase actual binary values at selected cells, preserve route and FEFEFE bit-column flag",
+      "unknown_raster_positions_1": [
+        164
+      ],
+      "unknown_URL_positions_1": [
+        164
+      ],
+      "unknown_padding_slots": 0,
+      "distinct_URL_counts": {
+        "raster_only": 2,
+        "original_colors_only": 2,
+        "DBBI_only": 2,
+        "both_color_sequences": 2,
+        "both_and_known_domain_lowercase_path": 1
+      },
+      "distinct_binary_grid_counts_including_unconstrained_padding": {
+        "raster_only": 2,
+        "original_colors_only": 2,
+        "DBBI_only": 2,
+        "both_color_sequences": 2,
+        "both_and_known_domain_lowercase_path": 1
+      },
+      "fixed_bits_after_constraints": {
+        "both_color_sequences": [],
+        "both_and_known_domain_lowercase_path": [
+          164
+        ]
+      },
+      "possible_lowercase_URL_examples": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "two_yellow_cells_21_and_24": {
+      "known_coordinate_model": "erase actual binary values at selected cells, preserve route and FEFEFE bit-column flag",
+      "unknown_raster_positions_1": [
+        168,
+        192
+      ],
+      "unknown_URL_positions_1": [
+        168,
+        192
+      ],
+      "unknown_padding_slots": 0,
+      "distinct_URL_counts": {
+        "raster_only": 4,
+        "original_colors_only": 1,
+        "DBBI_only": 4,
+        "both_color_sequences": 1,
+        "both_and_known_domain_lowercase_path": 1
+      },
+      "distinct_binary_grid_counts_including_unconstrained_padding": {
+        "raster_only": 4,
+        "original_colors_only": 1,
+        "DBBI_only": 4,
+        "both_color_sequences": 1,
+        "both_and_known_domain_lowercase_path": 1
+      },
+      "fixed_bits_after_constraints": {
+        "both_color_sequences": [
+          168,
+          192
+        ],
+        "both_and_known_domain_lowercase_path": [
+          168,
+          192
+        ]
+      },
+      "possible_lowercase_URL_examples": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "whole_terminal_byte": {
+      "known_coordinate_model": "erase actual binary values at selected cells, preserve route and FEFEFE bit-column flag",
+      "unknown_raster_positions_1": [
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192
+      ],
+      "unknown_URL_positions_1": [
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192
+      ],
+      "unknown_padding_slots": 0,
+      "distinct_URL_counts": {
+        "raster_only": 256,
+        "original_colors_only": 128,
+        "DBBI_only": 256,
+        "both_color_sequences": 128,
+        "both_and_known_domain_lowercase_path": 13
+      },
+      "distinct_binary_grid_counts_including_unconstrained_padding": {
+        "raster_only": 256,
+        "original_colors_only": 128,
+        "DBBI_only": 256,
+        "both_color_sequences": 128,
+        "both_and_known_domain_lowercase_path": 13
+      },
+      "fixed_bits_after_constraints": {
+        "both_color_sequences": [
+          192
+        ],
+        "both_and_known_domain_lowercase_path": [
+          185,
+          186,
+          187,
+          192
+        ]
+      },
+      "possible_lowercase_URL_examples": [
+        "gsmg.io/theseedisplanteb",
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantef",
+        "gsmg.io/theseedisplanteh",
+        "gsmg.io/theseedisplantej",
+        "gsmg.io/theseedisplantel",
+        "gsmg.io/theseedisplanten",
+        "gsmg.io/theseedisplantep",
+        "gsmg.io/theseedisplanter",
+        "gsmg.io/theseedisplantet",
+        "gsmg.io/theseedisplantev",
+        "gsmg.io/theseedisplantex",
+        "gsmg.io/theseedisplantez"
+      ]
+    },
+    "whole_gray_byte_and_terminal_byte": {
+      "known_coordinate_model": "erase actual binary values at selected cells, preserve route and FEFEFE bit-column flag",
+      "unknown_raster_positions_1": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192
+      ],
+      "unknown_URL_positions_1": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192
+      ],
+      "unknown_padding_slots": 0,
+      "distinct_URL_counts": {
+        "raster_only": 65536,
+        "original_colors_only": 16384,
+        "DBBI_only": 65536,
+        "both_color_sequences": 16384,
+        "both_and_known_domain_lowercase_path": 169
+      },
+      "distinct_binary_grid_counts_including_unconstrained_padding": {
+        "raster_only": 65536,
+        "original_colors_only": 16384,
+        "DBBI_only": 65536,
+        "both_color_sequences": 16384,
+        "both_and_known_domain_lowercase_path": 169
+      },
+      "fixed_bits_after_constraints": {
+        "both_color_sequences": [
+          168,
+          192
+        ],
+        "both_and_known_domain_lowercase_path": [
+          161,
+          162,
+          163,
+          168,
+          185,
+          186,
+          187,
+          192
+        ]
+      },
+      "possible_lowercase_URL_examples": [
+        "gsmg.io/theseedisplabteb",
+        "gsmg.io/theseedisplabted",
+        "gsmg.io/theseedisplabtef",
+        "gsmg.io/theseedisplabteh",
+        "gsmg.io/theseedisplabtej",
+        "gsmg.io/theseedisplabtel",
+        "gsmg.io/theseedisplabten",
+        "gsmg.io/theseedisplabtep",
+        "gsmg.io/theseedisplabter",
+        "gsmg.io/theseedisplabtet",
+        "gsmg.io/theseedisplabtev",
+        "gsmg.io/theseedisplabtex",
+        "gsmg.io/theseedisplabtez",
+        "gsmg.io/theseedispladteb",
+        "gsmg.io/theseedispladted",
+        "gsmg.io/theseedispladtef"
+      ]
+    }
+  },
+  "controls": [
+    "The visible stroke pixels and every affected cell were measured again from the original PNG.",
+    "The original URL was accepted by all constraints for every erasure case."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests data recovery by colors; it makes no key derivation."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests data recovery by colors; it makes no key derivation."
+    }
+  }
+}

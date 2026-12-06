@@ -1,0 +1,96 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Place all 91 original DBBI glyphs on the 91 payload zeros in original spiral order. Distinguish the raw b used in 23 prime color tokens from the two ordinary b. Compare the latter with the gray flag and otherwise-unrepresented 24th marker. Compute the best two-point correspondence and an exact control over all possible pairs of ordinary slots; test every common offset and direction. Also compute a maximum bipartite matching at each horizontal/vertical distance for the 25 b sites versus all 24 original painted positions and gray flag. A count of 25 is a length identity, not proof of a correspondence.",
+  "two_ordinary_raw_b": [
+    {
+      "gray_flag": 9,
+      "last_painted_tile": 9,
+      "spiral_bit_1_based": 79,
+      "any_original_extra_tile": false,
+      "grid_coordinate_1_based": [
+        9,
+        13
+      ],
+      "raw_glyph_position_1_based": 33,
+      "decoded_position_1_based": 30
+    },
+    {
+      "gray_flag": 12,
+      "last_painted_tile": 8,
+      "spiral_bit_1_based": 124,
+      "any_original_extra_tile": false,
+      "grid_coordinate_1_based": [
+        3,
+        12
+      ],
+      "raw_glyph_position_1_based": 56,
+      "decoded_position_1_based": 52
+    }
+  ],
+  "against_candidate_targets": {
+    "Manhattan tile distance": {
+      "sum_for_actual_two_extra_b": 17,
+      "best_possible_for_any_two_ordinary_slots": 1,
+      "pairs_at_least_as_close_to_both_anchors": 1560,
+      "total_pairs": 1830
+    },
+    "distance in spiral positions": {
+      "sum_for_actual_two_extra_b": 153,
+      "best_possible_for_any_two_ordinary_slots": 3,
+      "pairs_at_least_as_close_to_both_anchors": 1008,
+      "total_pairs": 1830
+    }
+  },
+  "exact_common_offset_or_reversal_placing_extra_bs_on_both_targets": [],
+  "best_distance_over_offsets_to_both_targets": 2,
+  "matched_original_specials_under_order_preserving_pairing": {},
+  "order_preserving_total_distance": 250,
+  "area_matching_counts_by_maximum_manhattan_radius": {
+    "0": 2,
+    "1": 13,
+    "2": 18,
+    "3": 22,
+    "4": 25,
+    "5": 25,
+    "6": 25,
+    "7": 25,
+    "8": 25,
+    "9": 25,
+    "10": 25,
+    "11": 25,
+    "12": 25,
+    "13": 25,
+    "14": 25,
+    "15": 25,
+    "16": 25,
+    "17": 25,
+    "18": 25,
+    "19": 25,
+    "20": 25,
+    "21": 25,
+    "22": 25,
+    "23": 25,
+    "24": 25,
+    "25": 25,
+    "26": 25,
+    "27": 25,
+    "28": 25
+  },
+  "smallest_radius_allowing_full_assignment": 4,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a geometric correspondence and generates no private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a geometric correspondence and generates no private keys."
+    }
+  }
+}

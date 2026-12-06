@@ -1,0 +1,161 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Apply literal zeroing to the glyphs of the retained 16B/7Y stream, separately controlling the sixteen blue codes, the seven yellow b digits, the seven yellow e digits and the ordinary letters. Keep positions or omit the selected glyphs as a control. Use the actual original decimal whole-integer codec, allowing the raw header to be kept or ignored, forward/reverse order and keeping or omitting the final ordinary E. Check for recognizable text, checksum-carrying envelopes, and direct keys.",
+  "source_category_counts": {
+    "ordinary": 61,
+    "blue": 16,
+    "yellow-prefix": 7,
+    "yellow-companion": 7
+  },
+  "distinct_numeric_fields": 172,
+  "byte_length_histogram": {
+    "3": 2,
+    "6": 3,
+    "7": 1,
+    "9": 3,
+    "10": 3,
+    "12": 2,
+    "13": 2,
+    "24": 1,
+    "25": 5,
+    "26": 2,
+    "27": 4,
+    "28": 8,
+    "29": 4,
+    "30": 4,
+    "31": 6,
+    "32": 6,
+    "33": 9,
+    "34": 8,
+    "35": 12,
+    "36": 35,
+    "37": 16,
+    "38": 36
+  },
+  "recognizable_output": [],
+  "valid_double_sha256_checksum_formats": [],
+  "direct_candidate_scalars": 410,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 820,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 820,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 172,
+        "decryptions": 688,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 172,
+        "decryptions": 688,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 172,
+        "decryptions": 688,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

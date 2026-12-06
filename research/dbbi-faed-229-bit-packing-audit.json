@@ -1,0 +1,141 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Each exact native prime-selected FAED record has six radix-nine digits. Since the matched FAED color flag is from the low trit, try the 144 high trits as one numerical base-three payload. Also try the separate low plane. Put either together with a 23-bit DBBI readout and four remaining poster bits. All bit-field orders and four-bit values are checked, with poster zero nibble as the AES password control.",
+  "FAED_digit_count": 144,
+  "fixed_width_for_faed_trits": 229,
+  "native_poster_final_nibble": 0,
+  "field_widths": [
+    229,
+    23,
+    4
+  ],
+  "comparison_if_using_24_colors": 257,
+  "FAED_radix3_materials": 96,
+  "distinct_DBBl_bit_masks": 8,
+  "direct_candidate_scalars": 73728,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 147456,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 147456,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_for_native_zero_padding": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 4608,
+        "decryptions": 18432,
+        "valid_padding": 67,
+        "padding_1": 66,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.13,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 268,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 268,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 4608,
+        "decryptions": 18432,
+        "valid_padding": 69,
+        "padding_1": 69
+      },
+      "elapsed_seconds": 0.128,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 276,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 276,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 4608,
+        "decryptions": 18432,
+        "valid_padding": 58,
+        "padding_1": 58
+      },
+      "elapsed_seconds": 0.104,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

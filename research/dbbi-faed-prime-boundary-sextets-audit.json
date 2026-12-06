@@ -1,0 +1,838 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-neighbor-minimal-support-audit.json",
+    "research/dbbi-sextet-remainder-audit.json"
+  ],
+  "model": "Map six-glyph records to the 95 original zero cells, and retain the 24 prime-numbered records. Each of the 23 record boundaries provides six ordered adjacent glyph pairs, to be compared with the six non-OR bits from each corresponding poster boundary.",
+  "prime_indices_one_based": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89
+  ],
+  "matrix_shape": [
+    23,
+    6
+  ],
+  "lookups": [
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-False/within-reverse-False/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 110,
+      "pair_context_conflicts": 23,
+      "first_conflict": {
+        "key": [
+          "d",
+          "e"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            7
+          ],
+          "1": [
+            14
+          ]
+        }
+      },
+      "lane_specific_fit_max": 131,
+      "lane_specific_conflicts": 7,
+      "heldout_pair_lookup_matches": 38,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-False/within-reverse-False/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 110,
+      "pair_context_conflicts": 23,
+      "first_conflict": {
+        "key": [
+          "e",
+          "d"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            7
+          ],
+          "1": [
+            14
+          ]
+        }
+      },
+      "lane_specific_fit_max": 131,
+      "lane_specific_conflicts": 7,
+      "heldout_pair_lookup_matches": 38,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-False/within-reverse-True/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 111,
+      "pair_context_conflicts": 25,
+      "first_conflict": {
+        "key": [
+          "b",
+          "g"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            73
+          ],
+          "1": [
+            30
+          ]
+        }
+      },
+      "lane_specific_fit_max": 133,
+      "lane_specific_conflicts": 5,
+      "heldout_pair_lookup_matches": 36,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-False/within-reverse-True/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 111,
+      "pair_context_conflicts": 25,
+      "first_conflict": {
+        "key": [
+          "g",
+          "b"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            73
+          ],
+          "1": [
+            30
+          ]
+        }
+      },
+      "lane_specific_fit_max": 133,
+      "lane_specific_conflicts": 5,
+      "heldout_pair_lookup_matches": 36,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-True/within-reverse-False/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 102,
+      "pair_context_conflicts": 28,
+      "first_conflict": {
+        "key": [
+          "i",
+          "a"
+        ],
+        "positions_by_target_value": {
+          "1": [
+            2,
+            27
+          ],
+          "0": [
+            15
+          ]
+        }
+      },
+      "lane_specific_fit_max": 131,
+      "lane_specific_conflicts": 7,
+      "heldout_pair_lookup_matches": 39,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-True/within-reverse-False/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 102,
+      "pair_context_conflicts": 28,
+      "first_conflict": {
+        "key": [
+          "a",
+          "i"
+        ],
+        "positions_by_target_value": {
+          "1": [
+            2,
+            27
+          ],
+          "0": [
+            15
+          ]
+        }
+      },
+      "lane_specific_fit_max": 131,
+      "lane_specific_conflicts": 7,
+      "heldout_pair_lookup_matches": 39,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-True/within-reverse-True/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 109,
+      "pair_context_conflicts": 24,
+      "first_conflict": {
+        "key": [
+          "f",
+          "e"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            37,
+            107
+          ]
+        }
+      },
+      "lane_specific_fit_max": 134,
+      "lane_specific_conflicts": 4,
+      "heldout_pair_lookup_matches": 38,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-consecutive-glyphs/records-reverse-True/within-reverse-True/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 109,
+      "pair_context_conflicts": 24,
+      "first_conflict": {
+        "key": [
+          "e",
+          "f"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            37,
+            107
+          ]
+        }
+      },
+      "lane_specific_fit_max": 134,
+      "lane_specific_conflicts": 4,
+      "heldout_pair_lookup_matches": 38,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-False/within-reverse-False/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 103,
+      "pair_context_conflicts": 29,
+      "first_conflict": {
+        "key": [
+          "a",
+          "e"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            48,
+            71,
+            80
+          ]
+        }
+      },
+      "lane_specific_fit_max": 135,
+      "lane_specific_conflicts": 3,
+      "heldout_pair_lookup_matches": 35,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-False/within-reverse-False/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 103,
+      "pair_context_conflicts": 29,
+      "first_conflict": {
+        "key": [
+          "e",
+          "a"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            48,
+            71,
+            80
+          ]
+        }
+      },
+      "lane_specific_fit_max": 135,
+      "lane_specific_conflicts": 3,
+      "heldout_pair_lookup_matches": 35,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-False/within-reverse-True/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 104,
+      "pair_context_conflicts": 27,
+      "first_conflict": {
+        "key": [
+          "g",
+          "f"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            58,
+            117
+          ],
+          "1": [
+            5,
+            39,
+            126
+          ]
+        }
+      },
+      "lane_specific_fit_max": 135,
+      "lane_specific_conflicts": 3,
+      "heldout_pair_lookup_matches": 38,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-False/within-reverse-True/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 104,
+      "pair_context_conflicts": 27,
+      "first_conflict": {
+        "key": [
+          "f",
+          "g"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            58,
+            117
+          ],
+          "1": [
+            5,
+            39,
+            126
+          ]
+        }
+      },
+      "lane_specific_fit_max": 135,
+      "lane_specific_conflicts": 3,
+      "heldout_pair_lookup_matches": 38,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-True/within-reverse-False/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 100,
+      "pair_context_conflicts": 31,
+      "first_conflict": {
+        "key": [
+          "e",
+          "f"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            32
+          ],
+          "1": [
+            42
+          ]
+        }
+      },
+      "lane_specific_fit_max": 136,
+      "lane_specific_conflicts": 2,
+      "heldout_pair_lookup_matches": 34,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-True/within-reverse-False/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 100,
+      "pair_context_conflicts": 31,
+      "first_conflict": {
+        "key": [
+          "f",
+          "e"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            32
+          ],
+          "1": [
+            42
+          ]
+        }
+      },
+      "lane_specific_fit_max": 136,
+      "lane_specific_conflicts": 2,
+      "heldout_pair_lookup_matches": 34,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-True/within-reverse-True/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 105,
+      "pair_context_conflicts": 28,
+      "first_conflict": {
+        "key": [
+          "a",
+          "h"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            39
+          ]
+        }
+      },
+      "lane_specific_fit_max": 133,
+      "lane_specific_conflicts": 5,
+      "heldout_pair_lookup_matches": 33,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "six-readout-lanes/records-reverse-True/within-reverse-True/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 105,
+      "pair_context_conflicts": 28,
+      "first_conflict": {
+        "key": [
+          "h",
+          "a"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            39
+          ]
+        }
+      },
+      "lane_specific_fit_max": 133,
+      "lane_specific_conflicts": 5,
+      "heldout_pair_lookup_matches": 33,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-False/within-reverse-False/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 99,
+      "pair_context_conflicts": 32,
+      "first_conflict": {
+        "key": [
+          "g",
+          "e"
+        ],
+        "positions_by_target_value": {
+          "1": [
+            2,
+            39,
+            71
+          ],
+          "0": [
+            79,
+            115,
+            127
+          ]
+        }
+      },
+      "lane_specific_fit_max": 131,
+      "lane_specific_conflicts": 7,
+      "heldout_pair_lookup_matches": 32,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-False/within-reverse-False/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 99,
+      "pair_context_conflicts": 32,
+      "first_conflict": {
+        "key": [
+          "e",
+          "g"
+        ],
+        "positions_by_target_value": {
+          "1": [
+            2,
+            39,
+            71
+          ],
+          "0": [
+            79,
+            115,
+            127
+          ]
+        }
+      },
+      "lane_specific_fit_max": 131,
+      "lane_specific_conflicts": 7,
+      "heldout_pair_lookup_matches": 32,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-False/within-reverse-True/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 106,
+      "pair_context_conflicts": 27,
+      "first_conflict": {
+        "key": [
+          "g",
+          "d"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            4,
+            28,
+            129
+          ],
+          "1": [
+            89
+          ]
+        }
+      },
+      "lane_specific_fit_max": 136,
+      "lane_specific_conflicts": 2,
+      "heldout_pair_lookup_matches": 32,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-False/within-reverse-True/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 106,
+      "pair_context_conflicts": 27,
+      "first_conflict": {
+        "key": [
+          "d",
+          "g"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            4,
+            28,
+            129
+          ],
+          "1": [
+            89
+          ]
+        }
+      },
+      "lane_specific_fit_max": 136,
+      "lane_specific_conflicts": 2,
+      "heldout_pair_lookup_matches": 32,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-True/within-reverse-False/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 108,
+      "pair_context_conflicts": 24,
+      "first_conflict": {
+        "key": [
+          "c",
+          "e"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            65
+          ]
+        }
+      },
+      "lane_specific_fit_max": 132,
+      "lane_specific_conflicts": 6,
+      "heldout_pair_lookup_matches": 35,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-True/within-reverse-False/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 108,
+      "pair_context_conflicts": 24,
+      "first_conflict": {
+        "key": [
+          "e",
+          "c"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1
+          ],
+          "1": [
+            65
+          ]
+        }
+      },
+      "lane_specific_fit_max": 132,
+      "lane_specific_conflicts": 6,
+      "heldout_pair_lookup_matches": 35,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-True/within-reverse-True/swap-neighbor-False",
+      "all_records_fitted_lookup_max": 102,
+      "pair_context_conflicts": 30,
+      "first_conflict": {
+        "key": [
+          "i",
+          "f"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            57,
+            70
+          ],
+          "1": [
+            21
+          ]
+        }
+      },
+      "lane_specific_fit_max": 134,
+      "lane_specific_conflicts": 4,
+      "heldout_pair_lookup_matches": 31,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    },
+    {
+      "layout": "three-glyphs-from-each-half/records-reverse-True/within-reverse-True/swap-neighbor-True",
+      "all_records_fitted_lookup_max": 102,
+      "pair_context_conflicts": 30,
+      "first_conflict": {
+        "key": [
+          "f",
+          "i"
+        ],
+        "positions_by_target_value": {
+          "0": [
+            1,
+            57,
+            70
+          ],
+          "1": [
+            21
+          ]
+        }
+      },
+      "lane_specific_fit_max": 134,
+      "lane_specific_conflicts": 4,
+      "heldout_pair_lookup_matches": 31,
+      "heldout_total": 72,
+      "heldout_baseline": 37
+    }
+  ],
+  "exact_fixed_rule_matches": [],
+  "best_single_flag_lane_matches_DBBI_colors": 21,
+  "best_fitted_lookup_matches_of_138": 111,
+  "candidate_materials": 3788,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 7576,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 7576,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "literal": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 3788,
+        "decryptions": 15152,
+        "valid_padding": 54,
+        "padding_1": 54
+      },
+      "elapsed_seconds": 0.102,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 216,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 216,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 3788,
+        "decryptions": 15152,
+        "valid_padding": 56,
+        "padding_1": 55,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.1,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 224,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 224,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 3788,
+        "decryptions": 15152,
+        "valid_padding": 58,
+        "padding_1": 58
+      },
+      "elapsed_seconds": 0.081,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The six literal non-OR bits on every poster boundary reproduce the independently saved Base64-form alphabet labels.",
+    "An independent repeated-pair fixture verifies the fitted-lookup bound."
+  ],
+  "original_raster_alignment": {
+    "spiral_bit_1_positions": [
+      4,
+      5,
+      13,
+      17,
+      28,
+      33,
+      41,
+      46,
+      57,
+      72,
+      76,
+      85,
+      94,
+      100,
+      108,
+      119,
+      129,
+      134,
+      145,
+      153,
+      157,
+      169,
+      177,
+      189
+    ],
+    "records_per_URL_byte": {
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 2,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "17": 2,
+      "19": 1,
+      "20": 2,
+      "22": 1,
+      "23": 1,
+      "24": 1
+    },
+    "URL_bytes_without_any_prime_zero_record": [
+      7,
+      16,
+      18,
+      21
+    ]
+  }
+}

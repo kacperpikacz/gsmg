@@ -1,0 +1,275 @@
+{
+  "scope": "Test whether the 23 canonical DBBI colors describe movements through the 24 original painted fields. Freeze the original spiral ordering as the independent target. At each step compare the next mark with all unvisited marks. Test greedy choices of nearest vs farthest, nearest by destination color or a color change, both with and without flipping the byte marked by the near-white tile. Give ties full credit, test three standard distances, and separately compare fixed directions and movement towards or away from the flag. Test both traversal directions and sequences in either direction.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "painted_fields": 24,
+  "DBBI_decisions": 23,
+  "flag_on_byte_one_based": 21,
+  "native_near_blue_far_yellow_manhattan_compatible_edges": 3,
+  "overall": {
+    "trials": 328,
+    "best_matches": 18,
+    "longest_native_prefix": 8,
+    "full_matches": 0,
+    "best_cases": [
+      {
+        "method_and_options": [
+          "horizontal_forward",
+          "axis",
+          true,
+          true,
+          true,
+          "n/a"
+        ],
+        "first_failing_boundary": 6,
+        "all_failing_boundaries": [
+          6,
+          8,
+          13,
+          15,
+          18
+        ]
+      }
+    ]
+  },
+  "greedy_walks": {
+    "trials": 168,
+    "best_matches": 9,
+    "longest_native_prefix": 1,
+    "full_matches": 0,
+    "best_cases": [
+      {
+        "method_and_options": [
+          "closest_with_post_color",
+          "ordinary_paint",
+          false,
+          true,
+          true,
+          "manhattan"
+        ],
+        "first_failing_boundary": 2,
+        "all_failing_boundaries": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "method_and_options": [
+          "closest_with_opposite_post_color",
+          "ordinary_paint",
+          true,
+          true,
+          true,
+          "manhattan"
+        ],
+        "first_failing_boundary": 2,
+        "all_failing_boundaries": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "method_and_options": [
+          "closest_with_post_color",
+          "flag_byte_paint_flipped",
+          false,
+          true,
+          true,
+          "manhattan"
+        ],
+        "first_failing_boundary": 2,
+        "all_failing_boundaries": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "method_and_options": [
+          "closest_with_opposite_post_color",
+          "flag_byte_paint_flipped",
+          true,
+          true,
+          true,
+          "manhattan"
+        ],
+        "first_failing_boundary": 2,
+        "all_failing_boundaries": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18
+        ]
+      }
+    ]
+  },
+  "orientation_only": {
+    "trials": 64,
+    "best_matches": 18,
+    "longest_native_prefix": 8,
+    "full_matches": 0,
+    "best_cases": [
+      {
+        "method_and_options": [
+          "horizontal_forward",
+          "axis",
+          true,
+          true,
+          true,
+          "n/a"
+        ],
+        "first_failing_boundary": 6,
+        "all_failing_boundaries": [
+          6,
+          8,
+          13,
+          15,
+          18
+        ]
+      }
+    ]
+  },
+  "motion_relative_to_flag": {
+    "trials": 96,
+    "best_matches": 17,
+    "longest_native_prefix": 5,
+    "full_matches": 0,
+    "best_cases": [
+      {
+        "method_and_options": [
+          "towards_flag",
+          false,
+          true,
+          false,
+          false,
+          "chebyshev"
+        ],
+        "first_failing_boundary": 6,
+        "all_failing_boundaries": [
+          6,
+          9,
+          12,
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "method_and_options": [
+          "away_from_flag",
+          true,
+          false,
+          false,
+          false,
+          "chebyshev"
+        ],
+        "first_failing_boundary": 6,
+        "all_failing_boundaries": [
+          6,
+          9,
+          12,
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "method_and_options": [
+          "towards_flag",
+          true,
+          false,
+          true,
+          true,
+          "chebyshev"
+        ],
+        "first_failing_boundary": 4,
+        "all_failing_boundaries": [
+          4,
+          6,
+          8,
+          12,
+          15,
+          18
+        ]
+      },
+      {
+        "method_and_options": [
+          "away_from_flag",
+          false,
+          true,
+          true,
+          true,
+          "chebyshev"
+        ],
+        "first_failing_boundary": 4,
+        "all_failing_boundaries": [
+          4,
+          6,
+          8,
+          12,
+          15,
+          18
+        ]
+      }
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests path structure, without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests path structure, without deriving candidate private keys."
+    }
+  }
+}

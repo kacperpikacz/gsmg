@@ -1,0 +1,192 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-adjacent-byte-predicate-audit.json",
+    "research/dbbi-rabbit-erasure-audit.json",
+    "research/dbbi-raster-route-audit.json",
+    "research/dbbi-nearwhite-reflection-audit.json"
+  ],
+  "scope": "Retain the complete solved URL and vary only the two bytes selected independently by its gray and terminal marker geometry. Check all 256 values at each byte; try path, the raw domain+path string and the HTTPS-prefixed string. Hash input to try a raw scalar, or use raw/SHA-256-hex as legacy OpenSSL passwords.",
+  "positions_one_based": [
+    21,
+    24
+  ],
+  "variants": {
+    "all": 65536,
+    "preserve_original_marker_parity": 16384,
+    "lowercase": 676,
+    "lowercase_preserving_parity": 169
+  },
+  "SHA256_scalar_candidates_by_text_form": {
+    "path": 65536,
+    "raw-URL": 65536,
+    "https-prefixed-URL": 65536
+  },
+  "direct_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 393216,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 393216,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "direct_matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "attempts": 786432,
+        "valid_padding": 3069,
+        "padding-1": 3054,
+        "padding-2": 15
+      },
+      "addresses": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12276,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12276,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "attempts": 786432,
+        "valid_padding": 3076,
+        "padding-1": 3056,
+        "padding-2": 20
+      },
+      "addresses": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12304,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12304,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "attempts": 786432,
+        "valid_padding": 3188,
+        "padding-1": 3178,
+        "padding-2": 10
+      },
+      "addresses": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "AES_review_candidates": [],
+  "elapsed_seconds": 56.95,
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The literal URL is reproduced inside the same two-byte enumeration.",
+    "Only the byte containing FEFEFE and the terminal byte can change."
+  ],
+  "supplemental_source_models": {
+    "scope": "Remove the terminal byte and vary the gray byte, or toggle source bit 172 and vary the other two physical flags and terminal byte. Apply the same password and direct-hash conventions.",
+    "cases": {
+      "omit-terminal-byte-and-vary-gray-byte": {
+        "source_variants": 256,
+        "retaining_full_actual_DBBI_mask": 0,
+        "actual_counts": {
+          "direct_sha256_candidates": 768,
+          "AES/phase32-final": 3072,
+          "AES/salphaseion-inner": 3072,
+          "AES/cosmic-duality": 3072
+        }
+      },
+      "toggle-bit-172-with-gray-cell-and-mark-bit-controls": {
+        "source_variants": 1024,
+        "retaining_full_actual_DBBI_mask": 512,
+        "actual_counts": {
+          "direct_sha256_candidates": 3072,
+          "AES/phase32-final": 12288,
+          "AES/salphaseion-inner": 12288,
+          "AES/cosmic-duality": 12288
+        }
+      }
+    },
+    "direct_address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 7680,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 7680,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "AES_address_results": {
+      "phase32-final": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 272,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 272,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "salphaseion-inner": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 228,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 228,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "cosmic-duality": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "matches": [],
+    "controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ]
+  }
+}

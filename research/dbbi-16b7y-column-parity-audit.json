@@ -1,0 +1,443 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Compare parity of seven raw DBBI glyphs per column against the even or odd parity of the corresponding literal matrixsumlist character. Search all shared nonconstant binary glyph maps, optionally distinguishing the extra e of a yellow mark, and fixed grid orientations and prefix phases. Also compare the actual high-zero bits of the literal ASCII.",
+  "native_instruction_character_ones": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    4,
+    4,
+    5,
+    4
+  ],
+  "original_instruction_has_constant_even_parity": false,
+  "ordered_target_even_parity": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "distinct_parity_coefficient_layouts": 40,
+  "details": {
+    "(0, False, False, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(0, False, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(0, False, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(0, False, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(0, True, False, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(0, True, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(0, True, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(0, True, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(1, False, False, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(1, False, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(1, False, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(1, False, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(1, True, False, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(1, True, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(1, True, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(1, True, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(2, False, False, False, False)": {
+      "exact_parity_maps": {
+        "odd-check": [
+          {
+            "letters_set_to_one": "bcf",
+            "matches_expected_parity": "odd-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ],
+        "even-check": [
+          {
+            "letters_set_to_one": "adeghi",
+            "matches_expected_parity": "even-check",
+            "exact_literal_data_byte_count": 1
+          }
+        ]
+      },
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 13
+    },
+    "(2, False, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(2, False, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(2, False, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(2, True, False, False, False)": {
+      "exact_parity_maps": {
+        "odd-check": [
+          {
+            "letters_set_to_one": "bcf",
+            "matches_expected_parity": "odd-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ],
+        "even-check": [
+          {
+            "letters_set_to_one": "adeghiQ",
+            "matches_expected_parity": "even-check",
+            "exact_literal_data_byte_count": 1
+          }
+        ]
+      },
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 13
+    },
+    "(2, True, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(2, True, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(2, True, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(3, False, False, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(3, False, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(3, False, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(3, False, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(3, True, False, False, False)": {
+      "exact_parity_maps": {
+        "odd-check": [
+          {
+            "letters_set_to_one": "abcdefh",
+            "matches_expected_parity": "odd-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ],
+        "even-check": [
+          {
+            "letters_set_to_one": "giQ",
+            "matches_expected_parity": "even-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ]
+      },
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 13
+    },
+    "(3, True, False, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(3, True, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 1,
+      "max_even_matches": 12
+    },
+    "(3, True, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 1,
+      "max_even_matches": 11
+    },
+    "(4, False, False, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(4, False, False, False, True)": {
+      "exact_parity_maps": {
+        "even-check": [
+          {
+            "letters_set_to_one": "fgh",
+            "matches_expected_parity": "even-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ],
+        "odd-check": [
+          {
+            "letters_set_to_one": "abcdei",
+            "matches_expected_parity": "odd-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ]
+      },
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 13
+    },
+    "(4, False, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(4, False, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 11
+    },
+    "(4, True, False, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(4, True, False, False, True)": {
+      "exact_parity_maps": {
+        "even-check": [
+          {
+            "letters_set_to_one": "fgh",
+            "matches_expected_parity": "even-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ],
+        "odd-check": [
+          {
+            "letters_set_to_one": "abcdeiQ",
+            "matches_expected_parity": "odd-check",
+            "exact_literal_data_byte_count": 0
+          }
+        ]
+      },
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 13
+    },
+    "(4, True, True, False, False)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    },
+    "(4, True, True, False, True)": {
+      "exact_parity_maps": {},
+      "matching_actual_zero_high_bits_nonconstant": 0,
+      "max_even_matches": 12
+    }
+  },
+  "matched_candidate_data_lengths": {
+    "13": 6
+  },
+  "parity_mask_reference_counts": {
+    "6": {
+      "possible_masks_at_weight": 1716,
+      "exact_masks_achievable": 1589
+    },
+    "7": {
+      "possible_masks_at_weight": 1716,
+      "exact_masks_achievable": 1589
+    }
+  },
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 12,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 12,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 6,
+        "decryptions": 24
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 6,
+        "decryptions": 24
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 6,
+        "decryptions": 24
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

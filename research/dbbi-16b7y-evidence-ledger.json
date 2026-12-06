@@ -1,0 +1,888 @@
+{
+  "scope": "Inspect the retained 16B/7Y source reconstruction and audit local DBBI JSON reports for positive comparison counts and explicit successful results for either published prize address. This is a scoped archive audit, not a verification of every script action or completeness of the local export. Report-level counts may contain repeated checks; do not sum them as unique tests.",
+  "source_files": {
+    "src/primary-path/phase0/puzzle.png": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "research/dbbi-purpose-poster-blind-audit.json": "9be0b1384c6dac11de26c5f525b37466096693bcf83f1b34d92524d73c8315ec",
+    "research/dbbi-16b7y-forward-palette-reconstruction-audit.json": "b91cdde26eee37a488cb1558df5b857294d0a4f630c5631b3024fa4c00262edd",
+    "research/dbbi-16b7y-joint-palette-rules-audit.json": "1683aad45dea833ceb7bb7f1f969ba7353796ba702a2d9fbb549bcb912305b9c",
+    "output/dbbi.html": "b70393333f1fbbbbd81ad8798d4f0b3e273e3b4e14bbf29268a8c8384440c938"
+  },
+  "poster_check": {
+    "source_bytes": 24,
+    "boundary_colors": 23,
+    "counts": {
+      "B": 16,
+      "Y": 7
+    },
+    "FEFEFE_index_one_based": 164,
+    "exact_palette_reconstruction": true
+  },
+  "reports_per_number_of_addresses_with_positive_comparison_counts": {
+    "0": 122,
+    "2": 92
+  },
+  "reports_with_both_address_checks": 92,
+  "reports_with_one_only": 0,
+  "reports_without_positive_recorded_comparison_counts": 122,
+  "explicit_address_match_results_found": [],
+  "per_report_positive_record_count": {
+    "dbbi-11bit-marker-field-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 6,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 6
+    },
+    "dbbi-16b7y-affine-raster-margins-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-byte-erasure-census.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-codebook-prefix-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-column-witness-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-forward-flag-null-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-forward-palette-reconstruction-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-full-ordinary-base9-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-16b7y-glyph-recovery-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-group-width-sweep-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-joint-palette-rules-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-ordinary-ternary-lanes-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-16b7y-padding-boundary-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-painted-boundaries-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-palette-sweep-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-16b7y-remainder-color-rails-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-16b7y-seven-bit-author-words-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-16b7y-shared-grid-alphabet-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-16b7y-three-rgb-insertion-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-16x16-key-grid-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 5,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 5
+    },
+    "dbbi-26-margins-instruction-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-42-byte-remainder.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-42-color-sums-search.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-42-folds.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-42-prime-colors.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-42-question-test.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-4x21-results.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-adaptive-neighbor-null-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-adjacent-byte-null-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-adjacent-byte-predicate-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-all-23-prime-markers-removed.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-alternating-border-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 7,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 7
+    },
+    "dbbi-architect-index-count-controls-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-architect-order-census.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-architect-word-boundary-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-author-bit-neighbor-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-author-message-role-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-author-note-column-colors-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-author-note-signed-difference-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-author-reconstruction.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-balanced-perimeter-omissions-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-bifid-key-results.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-bifid-prefix-null.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-blind-source-intersection-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-border-exact-fit-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-border-marker-placement.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-border-pattern-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-boundary-nibbles-matrixsumlist-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-center-exclusion-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-checkerboard-periodic-map.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-checkerboard-sync.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-choice-endgame-search-2026-12-05.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 9,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 9
+    },
+    "dbbi-coded-checks-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-color-intent-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-color-lanes-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-color-phrase.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-colored-word-sum-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-column-independent-sources-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-column-sums-instruction-composition-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-completion-results.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-connected-theories-full-test.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-cosmic-block-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 5,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 5
+    },
+    "dbbi-cosmic-or-plane-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-cosmic-transposition-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-cosmic-yinyang-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-crc-delta-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-cross-source-or-inputs-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-cycle-opening-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-cyclic-closure-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-decimal-zero-restoration.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-dual-writer-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-enter-16b7y-fingerprint-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-enter-direct-selection-census.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-enter-half-pair-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-exact-grid-matches.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-229-bit-packing-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-23x24-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-aes-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-faed-archichoice-offsets-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-architect-anchor-census.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-arithmetic-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-auxiliary-columns-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-block-checks-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-column-sum-sort-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-column-witness-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-correlations.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-cosmic-start-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-digit-totals.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-four-unused-glyphs-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-faed-groups-salt-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-half-triples-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-marker-width-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 6,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 6
+    },
+    "dbbi-faed-neighbor-select-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-nonlinear-correlations.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-or-transfer-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-faed-padded-base64-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-faed-padding-null-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-prime-boundary-sextets-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-prime-dimensions-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-record-phase-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-recurrence-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-seven-row-partitions.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-substitution-sensitivity-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-ternary-cross-source-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-ternary-order-null-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-ternary-ordinary-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-ternary-prime-instruction-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-faed-ternary-source-null-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-ternary-transfer-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-width-grammar-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-faed-yellow-63-field-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-yellow-zero-row-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-faed-zero-ordinal-route-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-filled-matrix-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 6,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 6
+    },
+    "dbbi-filler-generation-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-first-hint-digest-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-first-party-instruction-census.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-five-puzzle-methods.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-fold-matrixsum-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-four-bit-role-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-four-rails-instruction-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-full-grammar-census.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-gap-letter-index-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-geometric-context-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-grid-alphabet-sweep-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-grid-geometry.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-hash-pattern-search.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-hexagon-sums.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-independent-halves.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-interleaved-actions-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 17,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 17
+    },
+    "dbbi-inverse-numeral-results.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-last-word-results.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-local-ordinary-code-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-marker-context.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-marker-significance.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-mask-null-bound.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-matrixsum-bit-plane-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-matrixsum-crib-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-matrixsum-global-bit-map-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-matrixsum-raster-mask-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-nearwhite-axis-fold-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-nearwhite-prefix-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-nearwhite-reflection-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-nearwhite-seed-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-nearwhite83-deeper.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-neighbor-affine-exclusion-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-neighbor-holdout-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-neighbor-minimal-support-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-neighbor-payload-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-neighborhood-counts.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-nonprime-ring-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-omission-prediction-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-one-anchor.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-or-collision-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-order-password-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-ordinary-prime-balance-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-original-24-markers.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-original-prime-positions.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-packet-boundary-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 5,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 5
+    },
+    "dbbi-pairwise14-results.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-phase-layout-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-phrase-cipher-checks.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-poster-cipher-key-checks.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-poster-margin-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-poster-pair-graph.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-poster-palette-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-poster-text-substitution.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-prefix-tail-theories.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-prime-lines-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-purpose-poster-blind-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-rabbit-erasure-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-rabbit-marker-location-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-raster-edit-comparison-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-raster-holdout-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-raster-route-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-raster-unrestricted-rule-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-raster-url-control-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-raw-stable-merge-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-remove-matching-prime-markers.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-residual-bit-payload-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-reverse-structure-results.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-salphaseion-literal-boundaries-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-salt-gap-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-seed-faed-key-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 9,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 9
+    },
+    "dbbi-select-anchor-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-seven-part-order.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-seven-row-order-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 5,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 5
+    },
+    "dbbi-sextet-remainder-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-signed-walk-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-single-envelope-aes-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-source-pair-shuffle-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-source-revisions-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-subsequence-witnesses.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-sum-design-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-sum-information-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-swap-instructions-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 21,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 21
+    },
+    "dbbi-ternary-residue-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-token-route-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-two-bit-border-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-two-byte-url-sweep-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 6,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 6
+    },
+    "dbbi-two-half-keys-search.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-two-source-32byte-assembly-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 6,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 6
+    },
+    "dbbi-url-roles-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-variable-width-scalar-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-verified-gate-component-weave-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-word-grid-combination-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-word-lookahead-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 1,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 1
+    },
+    "dbbi-writer-codec-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-yellow-row-expansion-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 2,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 2
+    },
+    "dbbi-yellow-row-password-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 4,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 4
+    },
+    "dbbi-zero-keypad.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi-zero-placement-audit.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 3,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 3
+    },
+    "dbbi-zero-restoration-validation.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    },
+    "dbbi60-structural-tests.json": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 0,
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 0
+    }
+  },
+  "completion_audit": "Poster role and count are reproducibly verified in a source model. The observed historical intent and the unknown subsequent operation are not independently authenticated."
+}

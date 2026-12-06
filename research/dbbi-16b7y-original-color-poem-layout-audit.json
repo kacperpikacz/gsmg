@@ -1,0 +1,201 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/sowut_messages.json",
+    "research/faed-thispassword-relation.json"
+  ],
+  "scope": "The original color instruction starts with lines of 24 and 29 ASCII letters after removing punctuation and spaces. Compare the 24-letter first line to the 23 poster boundaries using the native adjacent-byte rule or any two-input Boolean table. Read standard case and direction variants; the complete verse gives additional comparison windows. Independently test deterministic substitutions from the 29-letter second line to all 29 glyphs or just seven zero positions of the original thispassword source. Compare the early screenshot for capitalization and wording without using other solver content.",
+  "message": 1710,
+  "line_lengths_without_spacing": [
+    24,
+    29,
+    44,
+    77,
+    8
+  ],
+  "pre_edit_screenshot": {
+    "url": "https://raw.githubusercontent.com/Naddiseo/gsmgio-5btc-puzzle/f6468725bad55d41b0545d5f60a2bd0044b11736/hints/2020-01-14-roses-are-red.png",
+    "sha256": "7f4886a829a682012d9120f2fce923394accade39046e7283d41a3986fea3410",
+    "first_two_lines_match_current_exactly_on_visual_inspection": true
+  },
+  "first_line_and_full_24_character_windows": {
+    "first line only": {
+      "tested_24_byte_windows": 6,
+      "strict_native_OR_maximum": 15,
+      "best_any_gate": 18,
+      "exact_unrestricted_source_windows": 0
+    },
+    "whole poem": {
+      "tested_24_byte_windows": 806,
+      "strict_native_OR_maximum": 19,
+      "best_any_gate": 22,
+      "exact_unrestricted_source_windows": 0
+    }
+  },
+  "second_line_alignment_tests": [
+    {
+      "case": "literal",
+      "reverse": false,
+      "fixed_substitution_best": 19,
+      "source_letters_with_output_conflicts": 6,
+      "best_fixed_map_to_zero_positions": 24,
+      "source_letters_with_conflicting_zero_positions": 4
+    },
+    {
+      "case": "literal",
+      "reverse": true,
+      "fixed_substitution_best": 17,
+      "source_letters_with_output_conflicts": 7,
+      "best_fixed_map_to_zero_positions": 24,
+      "source_letters_with_conflicting_zero_positions": 5
+    },
+    {
+      "case": "upper",
+      "reverse": false,
+      "fixed_substitution_best": 18,
+      "source_letters_with_output_conflicts": 7,
+      "best_fixed_map_to_zero_positions": 23,
+      "source_letters_with_conflicting_zero_positions": 5
+    },
+    {
+      "case": "upper",
+      "reverse": true,
+      "fixed_substitution_best": 16,
+      "source_letters_with_output_conflicts": 8,
+      "best_fixed_map_to_zero_positions": 24,
+      "source_letters_with_conflicting_zero_positions": 5
+    },
+    {
+      "case": "lower",
+      "reverse": false,
+      "fixed_substitution_best": 18,
+      "source_letters_with_output_conflicts": 7,
+      "best_fixed_map_to_zero_positions": 23,
+      "source_letters_with_conflicting_zero_positions": 5
+    },
+    {
+      "case": "lower",
+      "reverse": true,
+      "fixed_substitution_best": 16,
+      "source_letters_with_output_conflicts": 8,
+      "best_fixed_map_to_zero_positions": 24,
+      "source_letters_with_conflicting_zero_positions": 5
+    }
+  ],
+  "tested_materials": 12,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 24,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 24,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 12,
+        "decryptions": 48
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 12,
+        "decryptions": 48
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 12,
+        "decryptions": 48
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

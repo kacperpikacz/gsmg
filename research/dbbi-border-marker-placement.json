@@ -1,0 +1,812 @@
+{
+  "sources": [
+    "research/dbbi-alternating-border-audit.json",
+    "research/dbbi-nonprime-ring-audit.json",
+    "output/original-grid.js",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "border_slots_continuing_poster_byte_phase": [
+    {
+      "spiral": 4,
+      "row": 4,
+      "column": 1,
+      "word": "the",
+      "color": "B"
+    },
+    {
+      "spiral": 12,
+      "row": 12,
+      "column": 1,
+      "word": "equation",
+      "color": "Y"
+    },
+    {
+      "spiral": 20,
+      "row": 16,
+      "column": 5,
+      "word": "you",
+      "color": "B"
+    },
+    {
+      "spiral": 28,
+      "row": 16,
+      "column": 13,
+      "word": "despite",
+      "color": "B"
+    },
+    {
+      "spiral": 36,
+      "row": 11,
+      "column": 16,
+      "word": "to",
+      "color": "B"
+    },
+    {
+      "spiral": 44,
+      "row": 3,
+      "column": 16,
+      "word": "of",
+      "color": "Y"
+    },
+    {
+      "spiral": 52,
+      "row": 1,
+      "column": 10,
+      "word": "to",
+      "color": "B"
+    },
+    {
+      "spiral": 60,
+      "row": 1,
+      "column": 2,
+      "word": "and",
+      "color": "Y"
+    }
+  ],
+  "last_two_border_slots_with_83_letter_reading": [
+    {
+      "spiral": 52,
+      "row": 1,
+      "column": 10,
+      "word": "to",
+      "color": "B",
+      "original": {
+        "spiral": 244,
+        "row": 10,
+        "column": 7,
+        "word": "hopefully"
+      }
+    },
+    {
+      "spiral": 60,
+      "row": 1,
+      "column": 2,
+      "word": "and",
+      "color": "Y",
+      "original": {
+        "spiral": 252,
+        "row": 7,
+        "column": 8,
+        "word": "you"
+      }
+    }
+  ],
+  "pairings_preserving_B_then_Y": [
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      44
+    ],
+    [
+      4,
+      60
+    ],
+    [
+      20,
+      44
+    ],
+    [
+      20,
+      60
+    ],
+    [
+      28,
+      44
+    ],
+    [
+      28,
+      60
+    ],
+    [
+      36,
+      44
+    ],
+    [
+      36,
+      60
+    ],
+    [
+      52,
+      60
+    ]
+  ],
+  "nearest_geometric_projections": {
+    "blue": [
+      {
+        "spiral": 10,
+        "row": 10,
+        "column": 1,
+        "word": "an",
+        "bit": 0
+      },
+      {
+        "spiral": 22,
+        "row": 16,
+        "column": 7,
+        "word": "the",
+        "bit": 0
+      }
+    ],
+    "yellow": [
+      {
+        "spiral": 54,
+        "row": 1,
+        "column": 8,
+        "word": "avoid",
+        "bit": 1
+      }
+    ]
+  },
+  "first_four_bits_before_full_border_bytes": "1011",
+  "seven_full_border_bytes_hex": "0841377dc209c0",
+  "recoloring_preserves_binary_grid": true,
+  "variants": {
+    "83-letter-relocation": {
+      "blue-4/yellow-12": {
+        "blue_border_slot": 4,
+        "yellow_border_slot": 12,
+        "selected_words": [
+          "the",
+          "equation",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-4/yellow-44": {
+        "blue_border_slot": 4,
+        "yellow_border_slot": 44,
+        "selected_words": [
+          "the",
+          "of",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-4/yellow-60": {
+        "blue_border_slot": 4,
+        "yellow_border_slot": 60,
+        "selected_words": [
+          "the",
+          "and",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-20/yellow-44": {
+        "blue_border_slot": 20,
+        "yellow_border_slot": 44,
+        "selected_words": [
+          "you",
+          "of",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 6
+      },
+      "blue-20/yellow-60": {
+        "blue_border_slot": 20,
+        "yellow_border_slot": 60,
+        "selected_words": [
+          "you",
+          "and",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 6
+      },
+      "blue-28/yellow-44": {
+        "blue_border_slot": 28,
+        "yellow_border_slot": 44,
+        "selected_words": [
+          "despite",
+          "of",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-28/yellow-60": {
+        "blue_border_slot": 28,
+        "yellow_border_slot": 60,
+        "selected_words": [
+          "despite",
+          "and",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-36/yellow-44": {
+        "blue_border_slot": 36,
+        "yellow_border_slot": 44,
+        "selected_words": [
+          "to",
+          "of",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-36/yellow-60": {
+        "blue_border_slot": 36,
+        "yellow_border_slot": 60,
+        "selected_words": [
+          "to",
+          "and",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-52/yellow-60": {
+        "blue_border_slot": 52,
+        "yellow_border_slot": 60,
+        "selected_words": [
+          "to",
+          "and",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing"
+        ],
+        "BIP39_occurrences": 5
+      }
+    },
+    "84-letter-relocation": {
+      "blue-None/yellow-12": {
+        "blue_border_slot": null,
+        "yellow_border_slot": 12,
+        "selected_words": [
+          "equation",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing",
+          "hopefully"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-None/yellow-44": {
+        "blue_border_slot": null,
+        "yellow_border_slot": 44,
+        "selected_words": [
+          "of",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing",
+          "hopefully"
+        ],
+        "BIP39_occurrences": 5
+      },
+      "blue-None/yellow-60": {
+        "blue_border_slot": null,
+        "yellow_border_slot": 60,
+        "selected_words": [
+          "and",
+          "which",
+          "havent",
+          "that",
+          "you",
+          "part",
+          "youve",
+          "heart",
+          "at",
+          "thats",
+          "to",
+          "us",
+          "lifetime",
+          "like",
+          "youve",
+          "the",
+          "bullshit",
+          "all",
+          "not",
+          "a",
+          "efficient",
+          "is",
+          "allowing",
+          "hopefully"
+        ],
+        "BIP39_occurrences": 5
+      }
+    }
+  },
+  "tested_derivations": {
+    "83-letter-relocation": {
+      "scalar_candidates": 61,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 122,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 122,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "encrypted": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 61,
+            "decryptions": 244,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 8,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 61,
+            "decryptions": 244,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 61,
+            "decryptions": 244,
+            "valid_padding": 3,
+            "padding_1": 3
+          },
+          "elapsed_seconds": 0.001,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    },
+    "84-letter-relocation": {
+      "scalar_candidates": 22,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 44,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 44,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "encrypted": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 22,
+            "decryptions": 88
+          },
+          "elapsed_seconds": 0.0,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 22,
+            "decryptions": 88
+          },
+          "elapsed_seconds": 0.0,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 22,
+            "decryptions": 88
+          },
+          "elapsed_seconds": 0.0,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The original 24-byte URL is unchanged by the proposed bit-preserving relocation"
+  ]
+}

@@ -1,0 +1,961 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-cosmic-or-plane-audit.json",
+    "research/sowut_messages.json"
+  ],
+  "invariant_rule": "For each pair of rows, count bit mismatches d and use min(d, width minus d). Column flips cancel in the comparison. A row flip exchanges d and width minus d. Row and column permutations preserve the histogram. Swap row with column for the second invariant.",
+  "source_plane_invariants": {
+    "rows/reverse-False/OR": {
+      "row_pairs": {
+        "7": 201,
+        "11": 270,
+        "9": 278,
+        "10": 282,
+        "8": 255,
+        "5": 83,
+        "6": 139,
+        "3": 6,
+        "2": 2,
+        "4": 24
+      },
+      "col_pairs": {
+        "21": 30,
+        "17": 19,
+        "18": 18,
+        "19": 19,
+        "12": 2,
+        "23": 19,
+        "20": 26,
+        "26": 16,
+        "14": 4,
+        "15": 3,
+        "22": 20,
+        "16": 6,
+        "24": 21,
+        "25": 23,
+        "27": 16,
+        "11": 1,
+        "28": 8,
+        "13": 2
+      }
+    },
+    "rows/reverse-False/XOR-control": {
+      "row_pairs": {
+        "11": 500,
+        "10": 456,
+        "7": 88,
+        "9": 272,
+        "8": 175,
+        "5": 16,
+        "6": 30,
+        "4": 3
+      },
+      "col_pairs": {
+        "27": 65,
+        "28": 31,
+        "22": 12,
+        "24": 36,
+        "25": 34,
+        "19": 4,
+        "20": 2,
+        "21": 7,
+        "26": 37,
+        "23": 22,
+        "16": 1,
+        "18": 2
+      }
+    },
+    "rows/reverse-True/OR": {
+      "row_pairs": {
+        "9": 262,
+        "10": 236,
+        "8": 281,
+        "5": 88,
+        "11": 197,
+        "7": 244,
+        "6": 169,
+        "3": 17,
+        "4": 44,
+        "2": 2
+      },
+      "col_pairs": {
+        "20": 24,
+        "17": 15,
+        "24": 22,
+        "19": 26,
+        "25": 16,
+        "21": 31,
+        "22": 26,
+        "16": 11,
+        "27": 6,
+        "23": 20,
+        "18": 20,
+        "12": 3,
+        "14": 11,
+        "15": 6,
+        "13": 3,
+        "11": 3,
+        "26": 6,
+        "28": 4
+      }
+    },
+    "rows/reverse-True/XOR-control": {
+      "row_pairs": {
+        "11": 495,
+        "10": 450,
+        "9": 272,
+        "8": 193,
+        "7": 74,
+        "5": 10,
+        "6": 41,
+        "4": 4,
+        "3": 1
+      },
+      "col_pairs": {
+        "28": 28,
+        "27": 54,
+        "25": 40,
+        "20": 6,
+        "24": 37,
+        "23": 26,
+        "26": 37,
+        "22": 14,
+        "21": 8,
+        "18": 1,
+        "19": 2
+      }
+    },
+    "byte-lanes/reverse-False/OR": {
+      "row_pairs": {
+        "8": 273,
+        "9": 281,
+        "4": 33,
+        "6": 151,
+        "10": 238,
+        "5": 72,
+        "7": 222,
+        "11": 260,
+        "3": 9,
+        "2": 1
+      },
+      "col_pairs": {
+        "20": 26,
+        "23": 25,
+        "18": 28,
+        "21": 31,
+        "19": 27,
+        "22": 25,
+        "24": 19,
+        "15": 6,
+        "17": 13,
+        "13": 1,
+        "16": 8,
+        "27": 8,
+        "26": 9,
+        "25": 19,
+        "28": 4,
+        "10": 1,
+        "14": 3
+      }
+    },
+    "byte-lanes/reverse-False/XOR-control": {
+      "row_pairs": {
+        "6": 36,
+        "8": 189,
+        "11": 492,
+        "9": 311,
+        "10": 403,
+        "7": 98,
+        "5": 6,
+        "3": 1,
+        "4": 4
+      },
+      "col_pairs": {
+        "27": 50,
+        "22": 20,
+        "25": 35,
+        "26": 53,
+        "28": 23,
+        "23": 32,
+        "24": 21,
+        "21": 14,
+        "20": 4,
+        "13": 1
+      }
+    },
+    "byte-lanes/reverse-True/OR": {
+      "row_pairs": {
+        "8": 264,
+        "7": 206,
+        "6": 121,
+        "10": 286,
+        "9": 288,
+        "11": 274,
+        "2": 2,
+        "5": 68,
+        "3": 9,
+        "4": 22
+      },
+      "col_pairs": {
+        "23": 35,
+        "18": 19,
+        "26": 13,
+        "21": 23,
+        "22": 34,
+        "25": 13,
+        "19": 32,
+        "16": 4,
+        "20": 22,
+        "27": 12,
+        "24": 20,
+        "28": 7,
+        "15": 5,
+        "13": 1,
+        "17": 9,
+        "14": 3,
+        "12": 1
+      }
+    },
+    "byte-lanes/reverse-True/XOR-control": {
+      "row_pairs": {
+        "10": 410,
+        "7": 91,
+        "9": 325,
+        "11": 493,
+        "8": 177,
+        "6": 34,
+        "4": 3,
+        "5": 7
+      },
+      "col_pairs": {
+        "23": 16,
+        "27": 52,
+        "24": 30,
+        "22": 11,
+        "25": 47,
+        "26": 40,
+        "28": 35,
+        "21": 13,
+        "20": 4,
+        "19": 3,
+        "18": 1,
+        "17": 1
+      }
+    }
+  },
+  "author_plane_invariants": {
+    "native/native-stream-rows": {
+      "row_pairs": {
+        "10": 382,
+        "6": 46,
+        "11": 449,
+        "3": 6,
+        "9": 285,
+        "7": 128,
+        "8": 207,
+        "5": 23,
+        "4": 13,
+        "1": 1
+      },
+      "col_pairs": {
+        "28": 18,
+        "24": 35,
+        "27": 37,
+        "25": 40,
+        "26": 39,
+        "18": 3,
+        "21": 17,
+        "15": 2,
+        "23": 23,
+        "16": 5,
+        "19": 8,
+        "22": 14,
+        "17": 2,
+        "20": 8,
+        "14": 1,
+        "13": 1
+      }
+    },
+    "native/native-stream-columns": {
+      "row_pairs": {
+        "0": 210,
+        "11": 340,
+        "7": 75,
+        "9": 220,
+        "10": 348,
+        "5": 70,
+        "8": 228,
+        "6": 46,
+        "4": 3
+      },
+      "col_pairs": {
+        "21": 17,
+        "19": 28,
+        "16": 33,
+        "20": 25,
+        "18": 25,
+        "15": 31,
+        "23": 5,
+        "22": 12,
+        "13": 9,
+        "14": 17,
+        "17": 29,
+        "11": 7,
+        "12": 6,
+        "9": 3,
+        "7": 2,
+        "10": 2,
+        "24": 1,
+        "1": 1
+      }
+    },
+    "native/eight-bit-planes-of-seven-23-byte-rows": {
+      "row_pairs": {
+        "0": 210,
+        "10": 327,
+        "11": 407,
+        "7": 104,
+        "9": 212,
+        "6": 95,
+        "5": 27,
+        "8": 157,
+        "4": 1
+      },
+      "col_pairs": {
+        "19": 29,
+        "16": 28,
+        "21": 11,
+        "15": 30,
+        "17": 37,
+        "11": 4,
+        "20": 34,
+        "22": 5,
+        "14": 18,
+        "18": 24,
+        "12": 10,
+        "13": 14,
+        "24": 1,
+        "23": 3,
+        "27": 1,
+        "10": 2,
+        "26": 1,
+        "9": 1
+      }
+    },
+    "reversed-inside-byte/native-stream-rows": {
+      "row_pairs": {
+        "10": 405,
+        "11": 447,
+        "8": 201,
+        "3": 6,
+        "9": 297,
+        "6": 56,
+        "7": 101,
+        "5": 18,
+        "2": 2,
+        "4": 7
+      },
+      "col_pairs": {
+        "21": 11,
+        "20": 8,
+        "24": 24,
+        "27": 51,
+        "25": 36,
+        "26": 36,
+        "22": 17,
+        "28": 27,
+        "14": 2,
+        "16": 1,
+        "23": 25,
+        "15": 2,
+        "18": 6,
+        "17": 4,
+        "19": 2,
+        "13": 1
+      }
+    },
+    "reversed-inside-byte/native-stream-columns": {
+      "row_pairs": {
+        "7": 75,
+        "11": 340,
+        "6": 46,
+        "10": 348,
+        "8": 228,
+        "9": 220,
+        "5": 70,
+        "0": 210,
+        "4": 3
+      },
+      "col_pairs": {
+        "21": 17,
+        "19": 28,
+        "16": 33,
+        "20": 25,
+        "18": 25,
+        "15": 31,
+        "23": 5,
+        "22": 12,
+        "13": 9,
+        "14": 17,
+        "17": 29,
+        "11": 7,
+        "12": 6,
+        "9": 3,
+        "7": 2,
+        "10": 2,
+        "24": 1,
+        "1": 1
+      }
+    },
+    "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows": {
+      "row_pairs": {
+        "10": 327,
+        "11": 407,
+        "9": 212,
+        "5": 27,
+        "8": 157,
+        "7": 104,
+        "6": 95,
+        "0": 210,
+        "4": 1
+      },
+      "col_pairs": {
+        "19": 29,
+        "16": 28,
+        "21": 11,
+        "15": 30,
+        "17": 37,
+        "11": 4,
+        "20": 34,
+        "22": 5,
+        "14": 18,
+        "18": 24,
+        "12": 10,
+        "13": 14,
+        "24": 1,
+        "23": 3,
+        "27": 1,
+        "10": 2,
+        "26": 1,
+        "9": 1
+      }
+    }
+  },
+  "plane_pairs": [
+    {
+      "source": "rows/reverse-False/OR",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 287,
+      "different_column_pair_bins_counting_multiplicity": 89
+    },
+    {
+      "source": "rows/reverse-False/OR",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 346,
+      "different_column_pair_bins_counting_multiplicity": 119
+    },
+    {
+      "source": "rows/reverse-False/OR",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 392,
+      "different_column_pair_bins_counting_multiplicity": 131
+    },
+    {
+      "source": "rows/reverse-False/OR",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 319,
+      "different_column_pair_bins_counting_multiplicity": 96
+    },
+    {
+      "source": "rows/reverse-False/OR",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 346,
+      "different_column_pair_bins_counting_multiplicity": 119
+    },
+    {
+      "source": "rows/reverse-False/OR",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 392,
+      "different_column_pair_bins_counting_multiplicity": 131
+    },
+    {
+      "source": "rows/reverse-False/XOR-control",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 125,
+      "different_column_pair_bins_counting_multiplicity": 42
+    },
+    {
+      "source": "rows/reverse-False/XOR-control",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 333,
+      "different_column_pair_bins_counting_multiplicity": 219
+    },
+    {
+      "source": "rows/reverse-False/XOR-control",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 302,
+      "different_column_pair_bins_counting_multiplicity": 226
+    },
+    {
+      "source": "rows/reverse-False/XOR-control",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 104,
+      "different_column_pair_bins_counting_multiplicity": 33
+    },
+    {
+      "source": "rows/reverse-False/XOR-control",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 333,
+      "different_column_pair_bins_counting_multiplicity": 219
+    },
+    {
+      "source": "rows/reverse-False/XOR-control",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 302,
+      "different_column_pair_bins_counting_multiplicity": 226
+    },
+    {
+      "source": "rows/reverse-True/OR",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 422,
+      "different_column_pair_bins_counting_multiplicity": 118
+    },
+    {
+      "source": "rows/reverse-True/OR",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 465,
+      "different_column_pair_bins_counting_multiplicity": 96
+    },
+    {
+      "source": "rows/reverse-True/OR",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 511,
+      "different_column_pair_bins_counting_multiplicity": 109
+    },
+    {
+      "source": "rows/reverse-True/OR",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 454,
+      "different_column_pair_bins_counting_multiplicity": 125
+    },
+    {
+      "source": "rows/reverse-True/OR",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 465,
+      "different_column_pair_bins_counting_multiplicity": 96
+    },
+    {
+      "source": "rows/reverse-True/OR",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 511,
+      "different_column_pair_bins_counting_multiplicity": 109
+    },
+    {
+      "source": "rows/reverse-True/XOR-control",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 114,
+      "different_column_pair_bins_counting_multiplicity": 32
+    },
+    {
+      "source": "rows/reverse-True/XOR-control",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 311,
+      "different_column_pair_bins_counting_multiplicity": 218
+    },
+    {
+      "source": "rows/reverse-True/XOR-control",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 311,
+      "different_column_pair_bins_counting_multiplicity": 225
+    },
+    {
+      "source": "rows/reverse-True/XOR-control",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 93,
+      "different_column_pair_bins_counting_multiplicity": 23
+    },
+    {
+      "source": "rows/reverse-True/XOR-control",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 311,
+      "different_column_pair_bins_counting_multiplicity": 218
+    },
+    {
+      "source": "rows/reverse-True/XOR-control",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 311,
+      "different_column_pair_bins_counting_multiplicity": 225
+    },
+    {
+      "source": "byte-lanes/reverse-False/OR",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 338,
+      "different_column_pair_bins_counting_multiplicity": 110
+    },
+    {
+      "source": "byte-lanes/reverse-False/OR",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 400,
+      "different_column_pair_bins_counting_multiplicity": 109
+    },
+    {
+      "source": "byte-lanes/reverse-False/OR",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 446,
+      "different_column_pair_bins_counting_multiplicity": 122
+    },
+    {
+      "source": "byte-lanes/reverse-False/OR",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 371,
+      "different_column_pair_bins_counting_multiplicity": 115
+    },
+    {
+      "source": "byte-lanes/reverse-False/OR",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 400,
+      "different_column_pair_bins_counting_multiplicity": 109
+    },
+    {
+      "source": "byte-lanes/reverse-False/OR",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 446,
+      "different_column_pair_bins_counting_multiplicity": 122
+    },
+    {
+      "source": "byte-lanes/reverse-False/XOR-control",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 90,
+      "different_column_pair_bins_counting_multiplicity": 47
+    },
+    {
+      "source": "byte-lanes/reverse-False/XOR-control",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 323,
+      "different_column_pair_bins_counting_multiplicity": 216
+    },
+    {
+      "source": "byte-lanes/reverse-False/XOR-control",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 296,
+      "different_column_pair_bins_counting_multiplicity": 226
+    },
+    {
+      "source": "byte-lanes/reverse-False/XOR-control",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 59,
+      "different_column_pair_bins_counting_multiplicity": 30
+    },
+    {
+      "source": "byte-lanes/reverse-False/XOR-control",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 323,
+      "different_column_pair_bins_counting_multiplicity": 216
+    },
+    {
+      "source": "byte-lanes/reverse-False/XOR-control",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 296,
+      "different_column_pair_bins_counting_multiplicity": 226
+    },
+    {
+      "source": "byte-lanes/reverse-True/OR",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 272,
+      "different_column_pair_bins_counting_multiplicity": 105
+    },
+    {
+      "source": "byte-lanes/reverse-True/OR",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 340,
+      "different_column_pair_bins_counting_multiplicity": 126
+    },
+    {
+      "source": "byte-lanes/reverse-True/OR",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 384,
+      "different_column_pair_bins_counting_multiplicity": 138
+    },
+    {
+      "source": "byte-lanes/reverse-True/OR",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 301,
+      "different_column_pair_bins_counting_multiplicity": 109
+    },
+    {
+      "source": "byte-lanes/reverse-True/OR",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 340,
+      "different_column_pair_bins_counting_multiplicity": 126
+    },
+    {
+      "source": "byte-lanes/reverse-True/OR",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 384,
+      "different_column_pair_bins_counting_multiplicity": 138
+    },
+    {
+      "source": "byte-lanes/reverse-True/XOR-control",
+      "target": "native/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 112,
+      "different_column_pair_bins_counting_multiplicity": 40
+    },
+    {
+      "source": "byte-lanes/reverse-True/XOR-control",
+      "target": "native/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 336,
+      "different_column_pair_bins_counting_multiplicity": 214
+    },
+    {
+      "source": "byte-lanes/reverse-True/XOR-control",
+      "target": "native/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 304,
+      "different_column_pair_bins_counting_multiplicity": 222
+    },
+    {
+      "source": "byte-lanes/reverse-True/XOR-control",
+      "target": "reversed-inside-byte/native-stream-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 79,
+      "different_column_pair_bins_counting_multiplicity": 33
+    },
+    {
+      "source": "byte-lanes/reverse-True/XOR-control",
+      "target": "reversed-inside-byte/native-stream-columns",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 336,
+      "different_column_pair_bins_counting_multiplicity": 214
+    },
+    {
+      "source": "byte-lanes/reverse-True/XOR-control",
+      "target": "reversed-inside-byte/eight-bit-planes-of-seven-23-byte-rows",
+      "row_invariants_equal": false,
+      "column_invariants_equal": false,
+      "different_row_pair_bins_counting_multiplicity": 304,
+      "different_column_pair_bins_counting_multiplicity": 222
+    }
+  ],
+  "pairs_surviving_both_invariants": 0,
+  "local_polarity_trial": {
+    "exact_matches_to_author": [],
+    "best_author_byte_matches_of_161": 4,
+    "materials": 4096,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 8192,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 8192,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 4096,
+          "decryptions": 16384,
+          "valid_padding": 55,
+          "padding_1": 55
+        },
+        "elapsed_seconds": 0.111,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 220,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 220,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 4096,
+          "decryptions": 16384,
+          "valid_padding": 69,
+          "padding_1": 69
+        },
+        "elapsed_seconds": 0.117,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 276,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 276,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 4096,
+          "decryptions": 16384,
+          "valid_padding": 77,
+          "padding_1": 76,
+          "padding_2": 1
+        },
+        "elapsed_seconds": 0.092,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The invariant survives planted independent row flips, column flips, and arbitrary row and column permutations.",
+    "The independently packed author message agrees byte-for-byte with the archived verified decode."
+  ]
+}

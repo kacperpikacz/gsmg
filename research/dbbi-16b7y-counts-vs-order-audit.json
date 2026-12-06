@@ -1,0 +1,198 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-joint-palette-rules-audit.json"
+  ],
+  "scope": "Keep 24 painted byte ends and the retained hypothesis. Generate all defined neighboring-byte Boolean check rules for each plausible route and binary palette. Test only the count of 23 outputs, then exactly 16 blue and 7 yellow, then all 23 colors in DBBI order. Between these levels count distinct readouts rather than treating duplicate rules as independent alternatives.",
+  "physically_framed_routes": 8,
+  "criteria": {
+    "any23": "No information about color counts or order.",
+    "counts16_7": "Require only the total number of blue and yellow outputs.",
+    "exact": "Require the exact full retained 16B/7Y sequence."
+  },
+  "result": {
+    "any_palette_or_table": {
+      "any23": {
+        "rule_applications": 262144,
+        "distinct_routes": 8,
+        "distinct_palettes": 32,
+        "distinct_byte_strings": 212,
+        "distinct_color_sequences": 3004,
+        "includes_original_URL": true
+      },
+      "counts16_7": {
+        "rule_applications": 4576,
+        "distinct_routes": 8,
+        "distinct_palettes": 20,
+        "distinct_byte_strings": 136,
+        "distinct_color_sequences": 138,
+        "includes_original_URL": true
+      },
+      "exact": {
+        "rule_applications": 8,
+        "distinct_routes": 1,
+        "distinct_palettes": 8,
+        "distinct_byte_strings": 8,
+        "distinct_color_sequences": 1,
+        "includes_original_URL": true
+      }
+    },
+    "original_blue_yellow_polarity": {
+      "any23": {
+        "rule_applications": 65536,
+        "distinct_routes": 8,
+        "distinct_palettes": 8,
+        "distinct_byte_strings": 56,
+        "distinct_color_sequences": 3004,
+        "includes_original_URL": true
+      },
+      "counts16_7": {
+        "rule_applications": 1160,
+        "distinct_routes": 8,
+        "distinct_palettes": 6,
+        "distinct_byte_strings": 36,
+        "distinct_color_sequences": 138,
+        "includes_original_URL": true
+      },
+      "exact": {
+        "rule_applications": 4,
+        "distinct_routes": 1,
+        "distinct_palettes": 4,
+        "distinct_byte_strings": 4,
+        "distinct_color_sequences": 1,
+        "includes_original_URL": true
+      }
+    },
+    "original_palette_free_table": {
+      "any23": {
+        "rule_applications": 8192,
+        "distinct_routes": 8,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 8,
+        "distinct_color_sequences": 2428,
+        "includes_original_URL": true
+      },
+      "counts16_7": {
+        "rule_applications": 206,
+        "distinct_routes": 8,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 8,
+        "distinct_color_sequences": 110,
+        "includes_original_URL": true
+      },
+      "exact": {
+        "rule_applications": 1,
+        "distinct_routes": 1,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 1,
+        "distinct_color_sequences": 1,
+        "includes_original_URL": true
+      }
+    },
+    "fixed_OR_any_input_offsets": {
+      "any23": {
+        "rule_applications": 512,
+        "distinct_routes": 8,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 8,
+        "distinct_color_sequences": 285,
+        "includes_original_URL": true
+      },
+      "counts16_7": {
+        "rule_applications": 22,
+        "distinct_routes": 8,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 8,
+        "distinct_color_sequences": 22,
+        "includes_original_URL": true
+      },
+      "exact": {
+        "rule_applications": 1,
+        "distinct_routes": 1,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 1,
+        "distinct_color_sequences": 1,
+        "includes_original_URL": true
+      }
+    },
+    "fixed_OR_left_end_any_right_offset": {
+      "any23": {
+        "rule_applications": 64,
+        "distinct_routes": 8,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 8,
+        "distinct_color_sequences": 43,
+        "includes_original_URL": true
+      },
+      "counts16_7": {
+        "rule_applications": 7,
+        "distinct_routes": 6,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 6,
+        "distinct_color_sequences": 7,
+        "includes_original_URL": true
+      },
+      "exact": {
+        "rule_applications": 1,
+        "distinct_routes": 1,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 1,
+        "distinct_color_sequences": 1,
+        "includes_original_URL": true
+      }
+    },
+    "fixed_OR_left_end_flagged_right": {
+      "any23": {
+        "rule_applications": 8,
+        "distinct_routes": 8,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 8,
+        "distinct_color_sequences": 8,
+        "includes_original_URL": true
+      },
+      "counts16_7": {
+        "rule_applications": 2,
+        "distinct_routes": 2,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 2,
+        "distinct_color_sequences": 2,
+        "includes_original_URL": true
+      },
+      "exact": {
+        "rule_applications": 1,
+        "distinct_routes": 1,
+        "distinct_palettes": 1,
+        "distinct_byte_strings": 1,
+        "distinct_color_sequences": 1,
+        "includes_original_URL": true
+      }
+    }
+  },
+  "flag_fixed_count_routes": [
+    {
+      "route": "spiral/0/false/0/false",
+      "URL_if_printable": "gsmg.io/theseedisplanted",
+      "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "exact": true
+    },
+    {
+      "route": "spiral/1/false/5/true",
+      "URL_if_printable": null,
+      "mask": "BYBBBBBBBYBBBYBBBBYBYYY",
+      "exact": false
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts geometrical and Boolean models without deriving private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts geometrical and Boolean models without deriving private scalars."
+    }
+  }
+}

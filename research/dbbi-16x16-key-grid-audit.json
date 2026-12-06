@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "research/dbbi-nonprime-ring-audit.json",
+    "output/original-grid.js"
+  ],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Inner 14\u00d714 from the overlay reproduces the exact solved 24-byte URL",
+    "AES-128 packed-key/IV path agrees with a separate openssl encryption fixture"
+  ],
+  "distinct_input_bit_grids": 36,
+  "families": {
+    "packed-border-and-poster": {
+      "password_materials": 1296,
+      "packed_32_byte_keys": 648,
+      "scalar_candidates": 1944,
+      "direct_address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 3888,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 3888,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "aes": {
+        "phase32-final": {
+          "openssl_password": {
+            "counts": {
+              "candidate_materials": 1296,
+              "decryptions": 5184,
+              "valid_padding": 19,
+              "padding_1": 19
+            },
+            "elapsed_seconds": 0.035,
+            "kdf_modes": [
+              "sha256",
+              "md5"
+            ],
+            "cipher_bits": [
+              256
+            ],
+            "password_transforms": [
+              "raw",
+              "sha256-hex"
+            ],
+            "review_candidates": [],
+            "address_results": {
+              "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+                "comparisons": 76,
+                "matches": 0,
+                "status": "no-match"
+              },
+              "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+                "comparisons": 76,
+                "matches": 0,
+                "status": "no-match"
+              }
+            }
+          },
+          "direct_grid_bytes": {
+            "counts": {
+              "attempts": 2592,
+              "padding_1": 8
+            },
+            "reviews": [],
+            "address_results": {
+              "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+                "comparisons": 32,
+                "matches": 0,
+                "status": "no-match"
+              },
+              "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+                "comparisons": 32,
+                "matches": 0,
+                "status": "no-match"
+              }
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "openssl_password": {
+            "counts": {
+              "candidate_materials": 1296,
+              "decryptions": 5184,
+              "valid_padding": 18,
+              "padding_1": 18
+            },
+            "elapsed_seconds": 0.035,
+            "kdf_modes": [
+              "sha256",
+              "md5"
+            ],
+            "cipher_bits": [
+              256
+            ],
+            "password_transforms": [
+              "raw",
+              "sha256-hex"
+            ],
+            "review_candidates": [],
+            "address_results": {
+              "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+                "comparisons": 72,
+                "matches": 0,
+                "status": "no-match"
+              },
+              "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+                "comparisons": 72,
+                "matches": 0,
+                "status": "no-match"
+              }
+            }
+          },
+          "direct_grid_bytes": {
+            "counts": {
+              "attempts": 2592,
+              "padding_1": 11
+            },
+            "reviews": [],
+            "address_results": {
+              "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+                "comparisons": 44,
+                "matches": 0,
+                "status": "no-match"
+              },
+              "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+                "comparisons": 44,
+                "matches": 0,
+                "status": "no-match"
+              }
+            }
+          }
+        },
+        "cosmic-duality": {
+          "openssl_password": {
+            "counts": {
+              "candidate_materials": 1296,
+              "decryptions": 5184,
+              "valid_padding": 14,
+              "padding_1": 14
+            },
+            "elapsed_seconds": 0.028,
+            "kdf_modes": [
+              "sha256",
+              "md5"
+            ],
+            "cipher_bits": [
+              256
+            ],
+            "password_transforms": [
+              "raw",
+              "sha256-hex"
+            ],
+            "review_candidates": [],
+            "address_results": {
+              "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+                "comparisons": 0,
+                "matches": 0,
+                "status": "not-run"
+              },
+              "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+                "comparisons": 0,
+                "matches": 0,
+                "status": "not-run"
+              }
+            }
+          },
+          "direct_grid_bytes": {
+            "counts": {
+              "attempts": 2592,
+              "padding_1": 4
+            },
+            "reviews": [],
+            "address_results": {
+              "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+                "comparisons": 0,
+                "matches": 0,
+                "status": "not-run"
+              },
+              "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+                "comparisons": 0,
+                "matches": 0,
+                "status": "not-run"
+              }
+            }
+          }
+        }
+      },
+      "material_labels_sha256": "6539edd8952406c3e35d251c9dc0e2617aa0a23d59898e5702b48f39e23ceb35",
+      "first_eight_material_labels": [
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/forward/as-read",
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/forward/as-read/hex",
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/forward/complement",
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/forward/complement/hex",
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/reverse-bytes/as-read",
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/reverse-bytes/as-read/hex",
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/reverse-bytes/complement",
+        "odd/A0/border-reverse=False/original-url-bits/extra-e=False/raster/reverse-bytes/complement/hex"
+      ]
+    }
+  },
+  "elapsed_seconds": 14.23,
+  "declared_input_rules": {
+    "border": [
+      "A=0 and A=1",
+      "parity and primality",
+      "source and reverse order"
+    ],
+    "inner_poster": [
+      "original URL bit mask",
+      "blue and yellow marker membership",
+      "yellow membership",
+      "optional final E value on near-white tile"
+    ],
+    "read_routes": [
+      "rows",
+      "columns",
+      "counterclockwise spiral"
+    ],
+    "binary_transformations": [
+      "as read",
+      "reverse byte order",
+      "reverse entire bit order",
+      "each of those three complemented"
+    ],
+    "raw_key_aes": [
+      "AES128 with left/right halves as key and IV",
+      "AES128 with right/left halves as key and IV",
+      "AES256 with zero IV",
+      "AES256 with the 8-byte envelope salt repeated twice as IV"
+    ],
+    "scope": "Counts are deduplicated within each family and may overlap across families."
+  }
+}

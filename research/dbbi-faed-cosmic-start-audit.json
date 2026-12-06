@@ -1,0 +1,397 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/sowut_messages.json",
+    "research/faed-dbbi-grammar-size-audit.json",
+    "research/dbbi-cosmic-or-plane-audit.json"
+  ],
+  "faithful_91_bit_filter_produces_same_56_FAED_symbols": true,
+  "selected_56_character_Faed_stream": "egcdgfgdbebfegbgegbggebaigcbfhgbacifgggihiaefbeididbggca",
+  "coordinate_role": "The 56 FAED prime symbols selected by 1s of matrixsumlist set the starts of the 56 Cosmic 24-byte records. The verified poster OR produces 23 bits from each record.",
+  "arbitrary_record_rotation_controls": [
+    {
+      "record_order": "consecutive-24-byte-records",
+      "author_layout": "author-native-bit-rows/reverse-octets-False",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 12,
+      "weight_compatible_pairs": 308
+    },
+    {
+      "record_order": "consecutive-24-byte-records",
+      "author_layout": "author-byte-planes/reverse-octets-False",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 20,
+      "weight_compatible_pairs": 380
+    },
+    {
+      "record_order": "consecutive-24-byte-records",
+      "author_layout": "author-bit-columns/reverse-octets-False",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 21,
+      "weight_compatible_pairs": 364
+    },
+    {
+      "record_order": "consecutive-24-byte-records",
+      "author_layout": "author-native-bit-rows/reverse-octets-True",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 15,
+      "weight_compatible_pairs": 331
+    },
+    {
+      "record_order": "consecutive-24-byte-records",
+      "author_layout": "author-byte-planes/reverse-octets-True",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 20,
+      "weight_compatible_pairs": 380
+    },
+    {
+      "record_order": "consecutive-24-byte-records",
+      "author_layout": "author-bit-columns/reverse-octets-True",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 21,
+      "weight_compatible_pairs": 364
+    },
+    {
+      "record_order": "56-position-byte-lanes",
+      "author_layout": "author-native-bit-rows/reverse-octets-False",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 10,
+      "weight_compatible_pairs": 148
+    },
+    {
+      "record_order": "56-position-byte-lanes",
+      "author_layout": "author-byte-planes/reverse-octets-False",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 2,
+      "exact_candidate_record_to_author_row_pairs": 22,
+      "max_rows_compatible_even_in_hamming_weight": 19,
+      "weight_compatible_pairs": 384
+    },
+    {
+      "record_order": "56-position-byte-lanes",
+      "author_layout": "author-bit-columns/reverse-octets-False",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 1,
+      "exact_candidate_record_to_author_row_pairs": 21,
+      "max_rows_compatible_even_in_hamming_weight": 20,
+      "weight_compatible_pairs": 350
+    },
+    {
+      "record_order": "56-position-byte-lanes",
+      "author_layout": "author-native-bit-rows/reverse-octets-True",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 0,
+      "exact_candidate_record_to_author_row_pairs": 0,
+      "max_rows_compatible_even_in_hamming_weight": 13,
+      "weight_compatible_pairs": 193
+    },
+    {
+      "record_order": "56-position-byte-lanes",
+      "author_layout": "author-byte-planes/reverse-octets-True",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 2,
+      "exact_candidate_record_to_author_row_pairs": 22,
+      "max_rows_compatible_even_in_hamming_weight": 19,
+      "weight_compatible_pairs": 384
+    },
+    {
+      "record_order": "56-position-byte-lanes",
+      "author_layout": "author-bit-columns/reverse-octets-True",
+      "max_exact_rows_even_with_any_order_rotation_reversal_or_complement": 1,
+      "exact_candidate_record_to_author_row_pairs": 21,
+      "max_rows_compatible_even_in_hamming_weight": 20,
+      "weight_compatible_pairs": 350
+    }
+  ],
+  "actual_faed_start_cases": [
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A0/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 17,
+      "mean_row_agreement_with_DBBI_mask": 13.517857142857142
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A0/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 14.017857142857142
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A0/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.625
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A0/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 17,
+      "mean_row_agreement_with_DBBI_mask": 13.803571428571429
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A1/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.428571428571429
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A1/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 17,
+      "mean_row_agreement_with_DBBI_mask": 14.053571428571429
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A1/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.285714285714286
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-False/A1/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 14.053571428571429
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A0/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 16,
+      "mean_row_agreement_with_DBBI_mask": 13.339285714285714
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A0/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 14.232142857142858
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A0/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 13.875
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A0/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 14.25
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A1/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 17,
+      "mean_row_agreement_with_DBBI_mask": 13.75
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A1/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 17,
+      "mean_row_agreement_with_DBBI_mask": 13.732142857142858
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A1/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 13.553571428571429
+    },
+    {
+      "model": "consecutive-24-byte-records/FAED-reverse-True/A1/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 14.0
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A0/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 13.964285714285714
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A0/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 20,
+      "mean_row_agreement_with_DBBI_mask": 14.053571428571429
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A0/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.946428571428571
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A0/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 13.964285714285714
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A1/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 14.482142857142858
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A1/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 20,
+      "mean_row_agreement_with_DBBI_mask": 13.75
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A1/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.964285714285714
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-False/A1/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 14.142857142857142
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A0/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.678571428571429
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A0/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 17,
+      "mean_row_agreement_with_DBBI_mask": 13.892857142857142
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A0/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 14.214285714285714
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A0/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.839285714285714
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A1/direction-1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.625
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A1/direction-1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.428571428571429
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A1/direction--1/reflect-False",
+      "best_row_agreement_with_DBBI_mask": 18,
+      "mean_row_agreement_with_DBBI_mask": 13.982142857142858
+    },
+    {
+      "model": "56-position-byte-lanes/FAED-reverse-True/A1/direction--1/reflect-True",
+      "best_row_agreement_with_DBBI_mask": 19,
+      "mean_row_agreement_with_DBBI_mask": 13.678571428571429
+    }
+  ],
+  "best_exact_byte_matches_of_161": 2,
+  "exact_matches": [],
+  "candidate_materials": 384,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 768,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 768,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 384,
+        "decryptions": 1536,
+        "valid_padding": 12,
+        "padding_1": 12
+      },
+      "elapsed_seconds": 0.014,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 48,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 48,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 384,
+        "decryptions": 1536,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.01,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 384,
+        "decryptions": 1536,
+        "valid_padding": 10,
+        "padding_1": 10
+      },
+      "elapsed_seconds": 0.009,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The original 104-bit instruction gives the same selected sequence as its 91-bit version when each zero and the corresponding FAED position are removed together.",
+    "The standalone OR truth table and exact bipartite matching were tested with independent fixtures."
+  ]
+}

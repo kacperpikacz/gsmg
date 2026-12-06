@@ -1,0 +1,89 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-count-ablation-audit.json"
+  ],
+  "scope": "Take the 16 geometric masks from the poster reconstruction that imposed neither observed DBBI colors nor Architect color totals. Independently parse the 91 original DBBI glyphs to the 84 slots supplied by the alternate rings. Test every ordered pair of distinct A1Z26 codes, both index origins, forward and reverse raw streams, both initial digit values for a, and either ordinary A\u2013I or A\u2013Z letters. Keep only the intersection of the independently generated poster masks and the exact DBBI grammars. This is a joint reconstruction conditional on the 84-slot geometry and decimal A1Z26 family, not a reconstruction of how the author designed the puzzle.",
+  "independent_geometry_masks": 16,
+  "raw_glyph_count": 91,
+  "decoded_slot_count": 84,
+  "ordered_pair_and_grammar_tests": 10400,
+  "exact_records_before_geometry": 6,
+  "distinct_84_slot_masks_before_geometry": 4,
+  "distinct_84_slot_results_before_geometry": 2,
+  "surviving_records": [
+    {
+      "glyphs_start_at": 1,
+      "reverse_raw_glyphs": false,
+      "prime_origin": 1,
+      "ordinary_maximum": 9,
+      "blue_value": 2,
+      "yellow_value": 25,
+      "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "is_compatible_with_unguided_poster_candidates": true
+    },
+    {
+      "glyphs_start_at": 1,
+      "reverse_raw_glyphs": false,
+      "prime_origin": 1,
+      "ordinary_maximum": 9,
+      "blue_value": 25,
+      "yellow_value": 2,
+      "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "mask": "YYYYBYYYBBYYYYBYYBBYYBY",
+      "is_compatible_with_unguided_poster_candidates": true
+    },
+    {
+      "glyphs_start_at": 1,
+      "reverse_raw_glyphs": false,
+      "prime_origin": 1,
+      "ordinary_maximum": 26,
+      "blue_value": 2,
+      "yellow_value": 25,
+      "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "is_compatible_with_unguided_poster_candidates": true
+    },
+    {
+      "glyphs_start_at": 1,
+      "reverse_raw_glyphs": false,
+      "prime_origin": 1,
+      "ordinary_maximum": 26,
+      "blue_value": 25,
+      "yellow_value": 2,
+      "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE",
+      "mask": "YYYYBYYYBBYYYYBYYBBYYBY",
+      "is_compatible_with_unguided_poster_candidates": true
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit verifies a textual codebook and derives no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit verifies a textual codebook and derives no private-key candidates."
+    }
+  },
+  "interpretation": {
+    "unique_after_compacting_equivalent_ordinary_value_ranges": {
+      "decoded_text_count": 1,
+      "numeric_code_pair_without_color_labels": [
+        2,
+        25
+      ],
+      "opposite_masks_differ_only_in_color_names": true
+    },
+    "independent_color_name_constraint": {
+      "creator_message": 1710,
+      "convention": "Use the initials B and Y with the same A=1 alphabet conversion being tested. This prefers B=2 and Y=25 without comparing either individual color count.",
+      "blue_count_after_assignment": 16,
+      "yellow_count_after_assignment": 7
+    }
+  }
+}

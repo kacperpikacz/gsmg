@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/faed-prime-half-audit.json",
+    "research/dbbi-bifid-key-results.json"
+  ],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Original 570-symbol FAED and known Bifid output reproduced exactly",
+    "Three synthetic four-row decryptions round-trip a coherent 285-letter plaintext",
+    "Every tested position-dependent transformation was reversed to its exact input"
+  ],
+  "ciphertext_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "bifid_key": "DBIFHCEGA",
+  "invariants": {
+    "alternating_rails_length": 285,
+    "companion_symbols": {
+      "B": 54,
+      "C": 90,
+      "E": 69,
+      "D": 72
+    },
+    "hypothetical_key_shape": [
+      4,
+      15
+    ],
+    "hypothetical_wide_rail_shape": [
+      19,
+      15
+    ],
+    "one_based_Z_position": 98
+  },
+  "held_out_literals": [
+    "THISPASSWORD",
+    "LASTWORDSBEFOREARCHICHOICE",
+    "MATRIXSUMLIST",
+    "YELLOWBLUEPRIMES",
+    "PRIVATEKEY",
+    "YINYANG",
+    "FOLLOWTHEWHITERABBIT"
+  ],
+  "hits_in_transformed_suffix": [],
+  "families": {
+    "companion-selects-four-key-rows": {
+      "outputs": 4608,
+      "scalar_candidates": 6912,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 13824,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 13824,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 6912,
+            "decryptions": 27648,
+            "valid_padding": 113,
+            "padding_1": 113
+          },
+          "elapsed_seconds": 0.216,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 452,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 452,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 6912,
+            "decryptions": 27648,
+            "valid_padding": 115,
+            "padding_1": 115
+          },
+          "elapsed_seconds": 0.213,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 460,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 460,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 6912,
+            "decryptions": 27648,
+            "valid_padding": 103,
+            "padding_1": 102,
+            "padding_2": 1
+          },
+          "elapsed_seconds": 0.169,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      },
+      "text_rank": {
+        "scored_candidates": 4608,
+        "scored_suffix_only": true,
+        "control_sets": 24,
+        "controls_at_least_as_high": 22,
+        "observed_maximum": -0.6985357656047663,
+        "control_median_maximum": -0.6670921853840901,
+        "top_readings": [
+          {
+            "recipe": "A=1/alternating/DBCE=(2, 0, 3, 1)/column-major/reverse=False/coordinates/sign=1/start=50",
+            "score": -0.6985357656047663,
+            "preview": "SLCDZLYADRFLYFUSEPRYMPXLOZTYSVYGOTYOQPMARHMOAASPSUUKPSMTTAZKUTCHKGMYRYUY"
+          },
+          {
+            "recipe": "A=1/alternating/DBCE=(2, 0, 3, 1)/column-major/reverse=False/coordinates/sign=1/start=4",
+            "score": -0.6985357656047663,
+            "preview": "SLCDZLYADRFLYFUSEPRYMPXLOZTYSVYGOTYOQPMARHMOAASPSUUKPSMTTAZKUTCHKGMYRYUY"
+          },
+          {
+            "recipe": "A=0/consecutive/DBCE=(3, 1, 2, 0)/column-major/reverse=True/coordinates/sign=-1/start=50",
+            "score": -0.704572012943195,
+            "preview": "NLDXUGQATORFURGOICEMAILGKNPTLTTENSTGPKCILYCEGINKMOOHAMEONITFONHYFILUQTPU"
+          }
+        ],
+        "reference": "Project Gutenberg Pride and Prejudice 1342, letters with J merged into I",
+        "reference_normalized_sha256": "ab5b0f9288513412e4db573bafbc597d8830183ca74d266f71025a20083c95ed"
+      }
+    },
+    "two-halves-shift-bifid-coordinates": {
+      "outputs": 128,
+      "scalar_candidates": 224,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 448,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 448,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 224,
+            "decryptions": 896,
+            "valid_padding": 7,
+            "padding_1": 7
+          },
+          "elapsed_seconds": 0.009,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 28,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 28,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 224,
+            "decryptions": 896,
+            "valid_padding": 4,
+            "padding_1": 4
+          },
+          "elapsed_seconds": 0.007,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 16,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 16,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 224,
+            "decryptions": 896,
+            "valid_padding": 3,
+            "padding_1": 3
+          },
+          "elapsed_seconds": 0.005,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      },
+      "text_rank": {
+        "scored_candidates": 128,
+        "scored_suffix_only": true,
+        "control_sets": 24,
+        "controls_at_least_as_high": 0,
+        "observed_maximum": -0.5560746410710148,
+        "control_median_maximum": -0.6663670949760641,
+        "top_readings": [
+          {
+            "recipe": "A=1/swap-halves=True/reverse-right=True/key-coordinate=0/sign=1/start=99/reset-key=True",
+            "score": -0.5560746410710148,
+            "preview": "GMENGHEHGTBPBXLCIZEUIXIKGTIXITGNGBGKEPISELIAEREPGGITGOGTIMIZGTBKBLEQGTEL"
+          },
+          {
+            "recipe": "A=1/swap-halves=True/reverse-right=True/key-coordinate=0/sign=1/start=8/reset-key=True",
+            "score": -0.6913647409314853,
+            "preview": "GMENGKBHGTBPBBECIZCQIXIKGTIXGOGNGBGPBPISELINIREPEAITGOGTIMGUGTBKBQBQGTEL"
+          },
+          {
+            "recipe": "A=0/swap-halves=False/reverse-right=True/key-coordinate=0/sign=1/start=99/reset-key=False",
+            "score": -0.692062457053843,
+            "preview": "GMENEHBHGXBPEIMKGZMUIWIKGYEXBOGNGBEKBPIWELGOGQMPNGISGOGYEMBUGTBKDLBQGXEL"
+          }
+        ],
+        "reference": "Project Gutenberg Pride and Prejudice 1342, letters with J merged into I",
+        "reference_normalized_sha256": "ab5b0f9288513412e4db573bafbc597d8830183ca74d266f71025a20083c95ed"
+      }
+    }
+  },
+  "elapsed_seconds": 9.719,
+  "key_order_controls": {
+    "headline": "Shuffle the key letters independently inside the two halves, preserve their counts, retain FAED unchanged, and repeat the same full coordinate-shift search.",
+    "test_sets": 199,
+    "variants_per_set": 128,
+    "scored_region": "After the sole Z",
+    "english_frequency": {
+      "observed": -0.5560746410710148,
+      "shuffle_max_at_least_observed": 28,
+      "shuffle_median": -0.6193620162532018,
+      "highest_shuffle": -0.42739009031528674
+    },
+    "unique_fourgrams_only": {
+      "observed": -0.5803372898211817,
+      "shuffle_max_at_least_observed": 44,
+      "shuffle_median": -0.625482627127455,
+      "highest_shuffle": -0.44864247202447277
+    },
+    "already_decoded_bifid_plain": -0.7131188712269063,
+    "reference": {
+      "source": "Project Gutenberg Pride and Prejudice 1342",
+      "normalized_sha256": "ab5b0f9288513412e4db573bafbc597d8830183ca74d266f71025a20083c95ed",
+      "test_window_first_472_letters": 3.8774008962200672
+    },
+    "best_output_repetition": [
+      [
+        "GMEN",
+        2
+      ],
+      [
+        "EEMA",
+        2
+      ],
+      [
+        "MENE",
+        2
+      ],
+      [
+        "ITMP",
+        2
+      ],
+      [
+        "TMPI",
+        2
+      ],
+      [
+        "SBAE",
+        2
+      ],
+      [
+        "BAEI",
+        2
+      ],
+      [
+        "MINE",
+        2
+      ],
+      [
+        "AEIE",
+        2
+      ],
+      [
+        "MENG",
+        1
+      ]
+    ],
+    "conclusion": "An English-frequency score is a screening heuristic. A supported decrypt requires a coherent message or independently verifiable key; the screened candidates supplied neither.",
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "The shuffled keys are controls, not proposed puzzle keys."
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "The shuffled keys are controls, not proposed puzzle keys."
+      }
+    }
+  }
+}

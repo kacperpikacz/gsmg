@@ -1,0 +1,1652 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-full-grammar-census.json"
+  ],
+  "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "numeric_symbol_count": 570,
+  "raw_one_based_prime_positions": 104,
+  "prime_number_104": 569,
+  "prime_number_91": 467,
+  "instruction": "matrixsumlist",
+  "instruction_bit_counts": {
+    "104": {
+      "0": 48,
+      "1": 56
+    },
+    "91": {
+      "1": 56,
+      "0": 35
+    }
+  },
+  "size_budgets": {
+    "104": {
+      "0": {
+        "reachable_output_length_min": 570,
+        "reachable_output_length_max": 570,
+        "min_double_symbol_tokens": 0,
+        "max_double_symbol_tokens": 0,
+        "min_raw_glyphs_if_B_short_Y_long_under_both_polarities": [
+          618,
+          626
+        ]
+      },
+      "1": {
+        "reachable_output_length_min": 569,
+        "reachable_output_length_max": 570,
+        "min_double_symbol_tokens": 0,
+        "max_double_symbol_tokens": 1,
+        "min_raw_glyphs_if_B_short_Y_long_under_both_polarities": [
+          617,
+          625
+        ]
+      }
+    },
+    "91": {
+      "0": {
+        "reachable_output_length_min": 468,
+        "reachable_output_length_max": 479,
+        "min_double_symbol_tokens": 91,
+        "max_double_symbol_tokens": 102,
+        "min_raw_glyphs_if_B_short_Y_long_under_both_polarities": [
+          503,
+          524
+        ]
+      },
+      "1": {
+        "reachable_output_length_min": 467,
+        "reachable_output_length_max": 478,
+        "min_double_symbol_tokens": 92,
+        "max_double_symbol_tokens": 103,
+        "min_raw_glyphs_if_B_short_Y_long_under_both_polarities": [
+          502,
+          523
+        ]
+      }
+    }
+  },
+  "specific_grammars": {
+    "forward": {
+      "max_disjoint_two_glyph_slots": 71,
+      "max_pairs_witness_one_based": [
+        2,
+        12,
+        14,
+        21,
+        36,
+        43,
+        45,
+        54,
+        59,
+        61,
+        71,
+        77,
+        80,
+        84,
+        86,
+        90,
+        93,
+        96,
+        105,
+        107,
+        114,
+        119,
+        125,
+        138,
+        154,
+        157,
+        160,
+        174,
+        182,
+        190,
+        193,
+        197,
+        216,
+        246,
+        264,
+        276,
+        286,
+        290,
+        293,
+        336,
+        343,
+        346,
+        352,
+        364,
+        371,
+        397,
+        399,
+        417,
+        429,
+        435,
+        439,
+        443,
+        468,
+        480,
+        486,
+        488,
+        494,
+        497,
+        503,
+        505,
+        517,
+        522,
+        524,
+        535,
+        539,
+        542,
+        550,
+        553,
+        556,
+        559,
+        564
+      ],
+      "min_decoded_letters": 499,
+      "min_prime_output_slots_by_origin": {
+        "0": 94,
+        "1": 95
+      },
+      "full_104_pattern_controls": [
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 5,
+                "code_for_1": 4,
+                "next_raw_digits": "75"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 5,
+                "code_for_1": 0,
+                "next_raw_digits": "47"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 5,
+                "code_for_1": 4,
+                "next_raw_digits": "75"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 5,
+                "code_for_1": 0,
+                "next_raw_digits": "47"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 1,
+                "code_for_1": 5,
+                "next_raw_digits": "77"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 15,
+                "code_for_1": 4,
+                "next_raw_digits": "75"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 1,
+                "code_for_1": 0,
+                "next_raw_digits": "54"
+              },
+              {
+                "raw_index_1": 4,
+                "code_for_0": 15,
+                "code_for_1": 0,
+                "next_raw_digits": "47"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 1,
+                "code_for_1": 5,
+                "next_raw_digits": "77"
+              },
+              {
+                "raw_index_1": 5,
+                "code_for_0": 10,
+                "code_for_1": 5,
+                "next_raw_digits": "77"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 15,
+                "code_for_1": 4,
+                "next_raw_digits": "75"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 1,
+                "code_for_1": 0,
+                "next_raw_digits": "54"
+              },
+              {
+                "raw_index_1": 3,
+                "code_for_0": 10,
+                "code_for_1": 0,
+                "next_raw_digits": "54"
+              },
+              {
+                "raw_index_1": 4,
+                "code_for_0": 15,
+                "code_for_1": 0,
+                "next_raw_digits": "47"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "reverse": {
+      "max_disjoint_two_glyph_slots": 73,
+      "max_pairs_witness_one_based": [
+        7,
+        12,
+        14,
+        20,
+        29,
+        36,
+        49,
+        53,
+        66,
+        71,
+        74,
+        76,
+        83,
+        91,
+        103,
+        127,
+        131,
+        136,
+        142,
+        154,
+        172,
+        174,
+        199,
+        207,
+        219,
+        225,
+        228,
+        230,
+        234,
+        259,
+        278,
+        281,
+        285,
+        290,
+        295,
+        307,
+        325,
+        355,
+        370,
+        374,
+        378,
+        381,
+        385,
+        389,
+        392,
+        396,
+        411,
+        414,
+        417,
+        428,
+        433,
+        446,
+        451,
+        457,
+        463,
+        466,
+        475,
+        477,
+        481,
+        485,
+        487,
+        490,
+        494,
+        509,
+        512,
+        517,
+        526,
+        528,
+        534,
+        550,
+        556,
+        559,
+        569
+      ],
+      "min_decoded_letters": 497,
+      "min_prime_output_slots_by_origin": {
+        "0": 94,
+        "1": 94
+      },
+      "full_104_pattern_controls": [
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 8,
+                "code_for_1": 9,
+                "next_raw_digits": "81"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 8,
+                "code_for_1": 0,
+                "next_raw_digits": "99"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 8,
+                "code_for_1": 9,
+                "next_raw_digits": "81"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 8,
+                "code_for_1": 0,
+                "next_raw_digits": "99"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 9,
+                "code_for_1": 8,
+                "next_raw_digits": "98"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 9,
+                "code_for_1": 0,
+                "next_raw_digits": "89"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 9,
+                "code_for_1": 8,
+                "next_raw_digits": "98"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 9,
+                "code_for_1": 0,
+                "next_raw_digits": "89"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "columns-width-19": {
+      "max_disjoint_two_glyph_slots": 63,
+      "max_pairs_witness_one_based": [
+        5,
+        16,
+        19,
+        31,
+        34,
+        39,
+        47,
+        60,
+        70,
+        80,
+        84,
+        87,
+        89,
+        94,
+        100,
+        109,
+        118,
+        123,
+        127,
+        136,
+        146,
+        148,
+        157,
+        174,
+        180,
+        183,
+        191,
+        194,
+        215,
+        219,
+        226,
+        240,
+        267,
+        275,
+        278,
+        284,
+        289,
+        299,
+        307,
+        310,
+        320,
+        323,
+        326,
+        355,
+        366,
+        386,
+        389,
+        391,
+        394,
+        408,
+        453,
+        482,
+        485,
+        501,
+        503,
+        512,
+        515,
+        523,
+        532,
+        550,
+        561,
+        566,
+        569
+      ],
+      "min_decoded_letters": 507,
+      "min_prime_output_slots_by_origin": {
+        "0": 96,
+        "1": 96
+      },
+      "full_104_pattern_controls": [
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 4,
+                "code_for_1": 8,
+                "next_raw_digits": "15"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 4,
+                "code_for_1": 0,
+                "next_raw_digits": "81"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 4,
+                "code_for_1": 8,
+                "next_raw_digits": "15"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 4,
+                "code_for_1": 0,
+                "next_raw_digits": "81"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 3,
+                "code_for_1": 4,
+                "next_raw_digits": "11"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 3,
+                "code_for_1": 0,
+                "next_raw_digits": "48"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 3,
+                "code_for_1": 4,
+                "next_raw_digits": "11"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 3,
+                "code_for_1": 0,
+                "next_raw_digits": "48"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "columns-width-19-reverse": {
+      "max_disjoint_two_glyph_slots": 70,
+      "max_pairs_witness_one_based": [
+        2,
+        5,
+        10,
+        21,
+        25,
+        32,
+        39,
+        56,
+        59,
+        68,
+        70,
+        77,
+        86,
+        89,
+        118,
+        163,
+        176,
+        180,
+        200,
+        205,
+        209,
+        216,
+        243,
+        245,
+        248,
+        251,
+        260,
+        264,
+        272,
+        281,
+        286,
+        293,
+        295,
+        303,
+        331,
+        344,
+        351,
+        356,
+        367,
+        379,
+        388,
+        391,
+        394,
+        399,
+        414,
+        423,
+        425,
+        435,
+        442,
+        444,
+        446,
+        448,
+        453,
+        462,
+        471,
+        476,
+        482,
+        484,
+        487,
+        491,
+        500,
+        511,
+        517,
+        532,
+        537,
+        539,
+        544,
+        552,
+        555,
+        565
+      ],
+      "min_decoded_letters": 500,
+      "min_prime_output_slots_by_origin": {
+        "0": 95,
+        "1": 95
+      },
+      "full_104_pattern_controls": [
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 4,
+                "code_for_1": 7,
+                "next_raw_digits": "85"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 4,
+                "code_for_1": 0,
+                "next_raw_digits": "71"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 4,
+                "code_for_1": 7,
+                "next_raw_digits": "85"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 4,
+                "code_for_1": 0,
+                "next_raw_digits": "71"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 2,
+                "code_for_1": 4,
+                "next_raw_digits": "18"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 24,
+                "code_for_1": 7,
+                "next_raw_digits": "85"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 2,
+                "code_for_1": 0,
+                "next_raw_digits": "47"
+              },
+              {
+                "raw_index_1": 4,
+                "code_for_0": 24,
+                "code_for_1": 0,
+                "next_raw_digits": "71"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 2,
+                "code_for_1": 4,
+                "next_raw_digits": "18"
+              },
+              {
+                "raw_index_1": 5,
+                "code_for_0": 20,
+                "code_for_1": 4,
+                "next_raw_digits": "18"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 24,
+                "code_for_1": 7,
+                "next_raw_digits": "85"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 2,
+                "code_for_1": 0,
+                "next_raw_digits": "47"
+              },
+              {
+                "raw_index_1": 3,
+                "code_for_0": 20,
+                "code_for_1": 0,
+                "next_raw_digits": "47"
+              },
+              {
+                "raw_index_1": 4,
+                "code_for_0": 24,
+                "code_for_1": 0,
+                "next_raw_digits": "71"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "columns-width-30": {
+      "max_disjoint_two_glyph_slots": 67,
+      "max_pairs_witness_one_based": [
+        3,
+        20,
+        22,
+        26,
+        38,
+        61,
+        63,
+        70,
+        81,
+        97,
+        99,
+        102,
+        104,
+        106,
+        112,
+        116,
+        126,
+        128,
+        132,
+        150,
+        152,
+        166,
+        177,
+        190,
+        193,
+        200,
+        202,
+        209,
+        222,
+        227,
+        230,
+        240,
+        247,
+        256,
+        264,
+        267,
+        270,
+        280,
+        283,
+        295,
+        297,
+        307,
+        311,
+        323,
+        327,
+        339,
+        361,
+        364,
+        371,
+        376,
+        381,
+        383,
+        411,
+        428,
+        439,
+        443,
+        452,
+        456,
+        462,
+        473,
+        478,
+        508,
+        534,
+        536,
+        538,
+        554,
+        567
+      ],
+      "min_decoded_letters": 503,
+      "min_prime_output_slots_by_origin": {
+        "0": 95,
+        "1": 96
+      },
+      "full_104_pattern_controls": [
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 7,
+          "prime_slots_reached": 3,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 8,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 8,
+                "code_for_0": 2,
+                "code_for_1": 3,
+                "next_raw_digits": "77"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 2,
+                "code_for_1": 0,
+                "next_raw_digits": "36"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 7,
+          "prime_slots_reached": 3,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 8,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 8,
+                "code_for_0": 2,
+                "code_for_1": 3,
+                "next_raw_digits": "77"
+              },
+              {
+                "raw_index_1": 8,
+                "code_for_0": 20,
+                "code_for_1": 3,
+                "next_raw_digits": "77"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 2,
+                "code_for_1": 0,
+                "next_raw_digits": "36"
+              },
+              {
+                "raw_index_1": 4,
+                "code_for_0": 20,
+                "code_for_1": 0,
+                "next_raw_digits": "36"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 7,
+                "code_for_1": 2,
+                "next_raw_digits": "63"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 7,
+                "code_for_1": 23,
+                "next_raw_digits": "37"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 7,
+                "code_for_1": 0,
+                "next_raw_digits": "23"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 7,
+                "code_for_1": 2,
+                "next_raw_digits": "63"
+              },
+              {
+                "raw_index_1": 5,
+                "code_for_0": 7,
+                "code_for_1": 20,
+                "next_raw_digits": "63"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 7,
+                "code_for_1": 23,
+                "next_raw_digits": "37"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 7,
+                "code_for_1": 0,
+                "next_raw_digits": "23"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "columns-width-30-reverse": {
+      "max_disjoint_two_glyph_slots": 69,
+      "max_pairs_witness_one_based": [
+        4,
+        16,
+        21,
+        35,
+        37,
+        63,
+        93,
+        97,
+        109,
+        115,
+        119,
+        125,
+        128,
+        130,
+        132,
+        138,
+        143,
+        148,
+        160,
+        184,
+        190,
+        193,
+        195,
+        200,
+        207,
+        210,
+        232,
+        243,
+        248,
+        250,
+        260,
+        263,
+        274,
+        276,
+        288,
+        290,
+        301,
+        303,
+        306,
+        315,
+        323,
+        331,
+        336,
+        341,
+        344,
+        349,
+        361,
+        368,
+        371,
+        393,
+        404,
+        419,
+        439,
+        443,
+        445,
+        455,
+        459,
+        464,
+        466,
+        468,
+        472,
+        474,
+        490,
+        501,
+        508,
+        533,
+        545,
+        549,
+        551
+      ],
+      "min_decoded_letters": 501,
+      "min_prime_output_slots_by_origin": {
+        "0": 95,
+        "1": 95
+      },
+      "full_104_pattern_controls": [
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 5,
+                "code_for_1": 1,
+                "next_raw_digits": "48"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 5,
+                "code_for_1": 0,
+                "next_raw_digits": "17"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 5,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 6,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 6,
+                "code_for_0": 5,
+                "code_for_1": 1,
+                "next_raw_digits": "48"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 5,
+                "code_for_1": 10,
+                "next_raw_digits": "48"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 0,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 0,
+          "reachable_last_slot": 3,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 4,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 4,
+                "code_for_0": 5,
+                "code_for_1": 0,
+                "next_raw_digits": "17"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 3,
+                "code_for_1": 5,
+                "next_raw_digits": "74"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 3,
+                "code_for_1": 5,
+                "next_raw_digits": "48"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": false,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 3,
+                "code_for_1": 0,
+                "next_raw_digits": "51"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": false,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 4,
+          "prime_slots_reached": 2,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 5,
+            "required_instruction_bit_at_that_slot": 1,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 5,
+                "code_for_0": 3,
+                "code_for_1": 5,
+                "next_raw_digits": "74"
+              },
+              {
+                "raw_index_1": 6,
+                "code_for_0": 3,
+                "code_for_1": 5,
+                "next_raw_digits": "48"
+              }
+            ]
+          }
+        },
+        {
+          "index_origin": 1,
+          "allow_zero_restoration": true,
+          "reverse_instruction_bits": true,
+          "double_glyph_budget": 1,
+          "reachable_last_slot": 2,
+          "prime_slots_reached": 1,
+          "obstruction": {
+            "first_unreachable_output_slot_1": 3,
+            "required_instruction_bit_at_that_slot": 0,
+            "previous_possible_states": [
+              {
+                "raw_index_1": 3,
+                "code_for_0": 3,
+                "code_for_1": 0,
+                "next_raw_digits": "51"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "scope": "Interpret the original alphabet a\u2013i as 1\u20139 and decode one- or two-glyph A1Z26 entries, as in DBBI. Contrast this with using the literal prime positions in the raw FAED stream. Restoring a zero changes 1 to 10 or 2 to 20 without consuming a second published glyph.",
+  "controls": [
+    "The maximum-pair recurrence is checked against small exhaustive fixtures.",
+    "Both instruction bit counts are recomputed from the original HTML."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The tested grammar cannot reproduce the required number and sequence of prime slots. It derives no private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The tested grammar cannot reproduce the required number and sequence of prime slots. It derives no private key."
+    }
+  }
+}

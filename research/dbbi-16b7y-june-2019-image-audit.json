@@ -1,0 +1,55 @@
+{
+  "scope": "Find the image URL inside the post metadata retained in the 2019 Reddit dataset. Compare the source bytes served at that URL and the Wayback CDX payload digest against the current poster. Compute the marker sequence directly from this image.",
+  "sources": {
+    "post": "https://www.reddit.com/r/bitcoinpuzzles/comments/bf7siz/gsmgio_5_btc_puzzle_challenge/",
+    "arctic_metadata": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=bf7siz",
+    "pullpush_metadata": "https://api.pullpush.io/reddit/search/submission/?ids=bf7siz",
+    "embedded_original_image": "https://i.redd.it/09jszg03cf231.png",
+    "image_CDX": "https://web.archive.org/cdx/search/cdx?url=i.redd.it%2F09jszg03cf231.png&matchType=exact&output=json",
+    "local_source": "src/primary-path/phase0/puzzle.png"
+  },
+  "post_id": "bf7siz",
+  "post_UTC_timestamps": {
+    "created_utc": "2019-04-20T03:06:06+00:00",
+    "edited": "2019-06-04T23:30:29+00:00",
+    "retrieved_on": "2019-06-14T21:43:33+00:00"
+  },
+  "metadata_fields_in_agreement": [
+    "created_utc",
+    "edited",
+    "retrieved_on"
+  ],
+  "image_SHA256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "image_bytes": 29931,
+  "byte_identical_with_local_official_poster": true,
+  "near_white_tile_row_column_one_based": [
+    8,
+    5
+  ],
+  "near_white_spiral_bit_one_based": 164,
+  "recomputed_DBBI": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "image_archive_index": [
+    {
+      "urlkey": "it,redd,i)/09jszg03cf231.png",
+      "timestamp": "20230611154304",
+      "original": "https://i.redd.it/09jszg03cf231.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+      "length": "21641"
+    }
+  ],
+  "limit": "Both API mirrors report the same June 14 archival retrieval, and the post was edited after its April publication. The June copy cannot establish the exact bytes in the original April Reddit post or on the official site at launch. The Wayback image capture itself is from 2023.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares original poster copies and derives no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares original poster copies and derives no private-key candidates."
+    }
+  }
+}

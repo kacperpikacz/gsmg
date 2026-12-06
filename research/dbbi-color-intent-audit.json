@@ -1,0 +1,98 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "output/salphaseion.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-omission-prediction-audit.json"
+  ],
+  "interpretation_test": {
+    "poster_one_bits": 101,
+    "readings": [
+      {
+        "letters": 83,
+        "counts": {
+          "B": 15,
+          "Y": 8
+        },
+        "last_prime": "Y",
+        "nonprime_slots": 60,
+        "signed_prime_sum": -74,
+        "ordinary_A1_sum": 336,
+        "signed_total": 262,
+        "differs_from_first_23_original_at": [
+          21,
+          23
+        ]
+      },
+      {
+        "letters": 84,
+        "counts": {
+          "B": 16,
+          "Y": 7
+        },
+        "last_prime": "B",
+        "nonprime_slots": 61,
+        "signed_prime_sum": -240,
+        "ordinary_A1_sum": 341,
+        "signed_total": 101,
+        "differs_from_first_23_original_at": [
+          21
+        ]
+      }
+    ],
+    "signed_rule_status": "Exploratory rule from earlier work. Agreement distinguishes readings under this rule."
+  },
+  "whole_string_checksum_test": {
+    "format": "Canonical 36-byte big-endian unsigned integer, four-byte double-SHA256 prefix of 32-byte payload stored at either end.",
+    "DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "permutations_per_direction": 362880,
+    "lengths_by_direction": {
+      "forward": {
+        "36": 267120,
+        "37": 95760
+      },
+      "reverse": {
+        "36": 265680,
+        "37": 97200
+      }
+    },
+    "base9_checksum_tests": 1065600,
+    "literal_maps": {
+      "base10_forward_A1": {
+        "bytes": 38,
+        "format_checks": 0
+      },
+      "base10_reverse_A1": {
+        "bytes": 38,
+        "format_checks": 0
+      },
+      "base16_forward_A1": {
+        "bytes": 46,
+        "format_checks": 0
+      },
+      "base16_reverse_A1": {
+        "bytes": 46,
+        "format_checks": 0
+      }
+    },
+    "positive_controls": {
+      "payload_then_check": true,
+      "check_then_payload": true
+    },
+    "max_base9_bits": 289,
+    "version_0x80_at_37_bytes_required_bits": 296,
+    "checksum_matches": [],
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "checked": 0,
+        "matches": [],
+        "reason": "No 32-byte payload passed the checksum."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "checked": 0,
+        "matches": [],
+        "reason": "No 32-byte payload passed the checksum."
+      }
+    }
+  }
+}

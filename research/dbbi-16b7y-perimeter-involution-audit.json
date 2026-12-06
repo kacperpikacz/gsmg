@@ -1,0 +1,476 @@
+{
+  "scope": "Take the first 60 ordinary letters of the canonical 84-slot DBBI reading around the perimeter of 16x16. Test whether partners of each letter are consistent under 180-degree rotation or four square reflections. Fit every involution on A-I, including fixed letters, through exact maximum-weight pairing of glyph types. Relax to every possible reflection of the cyclic tape, and compare the five actual square symmetries against histogram-preserving shuffles with the same model fitting. A valid symmetry must match all unordered cell pairs, including any fixed cells.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "ordinary_letters_total": 61,
+  "perimeter_length": 60,
+  "square_geometry": {
+    "half_turn": {
+      "counterparts": 30,
+      "max_matched_by_any_involution": 8,
+      "A_to_I_numeric_complement_matches": 2,
+      "best_involution_pairs": [
+        [
+          "a",
+          "i"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "d",
+          "d"
+        ],
+        [
+          "e",
+          "e"
+        ],
+        [
+          "f",
+          "h"
+        ],
+        [
+          "g",
+          "g"
+        ]
+      ],
+      "conflicting_assignments": {
+        "a": [
+          "c",
+          "e",
+          "f"
+        ],
+        "b": [
+          "c",
+          "g"
+        ],
+        "c": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "g",
+          "h"
+        ],
+        "d": [
+          "c",
+          "d",
+          "e"
+        ],
+        "e": [
+          "a",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h"
+        ],
+        "f": [
+          "a",
+          "e",
+          "f",
+          "h",
+          "i"
+        ],
+        "g": [
+          "b",
+          "c",
+          "e",
+          "g",
+          "h",
+          "i"
+        ],
+        "h": [
+          "c",
+          "e",
+          "f",
+          "g",
+          "i"
+        ],
+        "i": [
+          "f",
+          "g",
+          "h"
+        ]
+      }
+    },
+    "vertical_mirror": {
+      "counterparts": 30,
+      "max_matched_by_any_involution": 10,
+      "A_to_I_numeric_complement_matches": 5,
+      "best_involution_pairs": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c",
+          "g"
+        ],
+        [
+          "d",
+          "e"
+        ],
+        [
+          "f",
+          "h"
+        ],
+        [
+          "i",
+          "i"
+        ]
+      ],
+      "conflicting_assignments": {
+        "a": [
+          "b",
+          "e",
+          "g"
+        ],
+        "b": [
+          "a",
+          "h"
+        ],
+        "c": [
+          "c",
+          "e",
+          "g",
+          "i"
+        ],
+        "d": [
+          "e",
+          "g"
+        ],
+        "e": [
+          "a",
+          "c",
+          "d",
+          "e",
+          "f"
+        ],
+        "f": [
+          "e",
+          "f",
+          "g",
+          "h",
+          "i"
+        ],
+        "g": [
+          "a",
+          "c",
+          "d",
+          "f",
+          "h",
+          "i"
+        ],
+        "h": [
+          "b",
+          "f",
+          "g",
+          "h"
+        ],
+        "i": [
+          "c",
+          "f",
+          "g",
+          "i"
+        ]
+      }
+    },
+    "horizontal_mirror": {
+      "counterparts": 30,
+      "max_matched_by_any_involution": 9,
+      "A_to_I_numeric_complement_matches": 3,
+      "best_involution_pairs": [
+        [
+          "a",
+          "c"
+        ],
+        [
+          "b",
+          "b"
+        ],
+        [
+          "d",
+          "g"
+        ],
+        [
+          "e",
+          "f"
+        ],
+        [
+          "h",
+          "i"
+        ]
+      ],
+      "conflicting_assignments": {
+        "a": [
+          "c",
+          "e",
+          "g"
+        ],
+        "b": [
+          "c",
+          "g"
+        ],
+        "c": [
+          "a",
+          "b",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h"
+        ],
+        "d": [
+          "c",
+          "f",
+          "g"
+        ],
+        "e": [
+          "a",
+          "c",
+          "e",
+          "f",
+          "g"
+        ],
+        "f": [
+          "c",
+          "d",
+          "e",
+          "f",
+          "h"
+        ],
+        "g": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "h",
+          "i"
+        ],
+        "h": [
+          "c",
+          "f",
+          "g",
+          "i"
+        ],
+        "i": [
+          "g",
+          "h"
+        ]
+      }
+    },
+    "main_diagonal": {
+      "counterparts": 31,
+      "max_matched_by_any_involution": 10,
+      "A_to_I_numeric_complement_matches": 3,
+      "best_involution_pairs": [
+        [
+          "a",
+          "i"
+        ],
+        [
+          "b",
+          "e"
+        ],
+        [
+          "c",
+          "h"
+        ],
+        [
+          "d",
+          "d"
+        ],
+        [
+          "f",
+          "f"
+        ],
+        [
+          "g",
+          "g"
+        ]
+      ],
+      "conflicting_assignments": {
+        "a": [
+          "f",
+          "i"
+        ],
+        "b": [
+          "e",
+          "g"
+        ],
+        "c": [
+          "e",
+          "g",
+          "h",
+          "i"
+        ],
+        "d": [
+          "d",
+          "h",
+          "i"
+        ],
+        "e": [
+          "b",
+          "c",
+          "f",
+          "g",
+          "h",
+          "i"
+        ],
+        "f": [
+          "a",
+          "e",
+          "f",
+          "h",
+          "i"
+        ],
+        "g": [
+          "b",
+          "c",
+          "e",
+          "g"
+        ],
+        "h": [
+          "c",
+          "d",
+          "e",
+          "f"
+        ],
+        "i": [
+          "a",
+          "c",
+          "d",
+          "e",
+          "f"
+        ]
+      }
+    },
+    "other_diagonal": {
+      "counterparts": 31,
+      "max_matched_by_any_involution": 8,
+      "A_to_I_numeric_complement_matches": 3,
+      "best_involution_pairs": [
+        [
+          "a",
+          "i"
+        ],
+        [
+          "b",
+          "b"
+        ],
+        [
+          "c",
+          "h"
+        ],
+        [
+          "d",
+          "d"
+        ],
+        [
+          "e",
+          "g"
+        ],
+        [
+          "f",
+          "f"
+        ]
+      ],
+      "conflicting_assignments": {
+        "a": [
+          "e",
+          "f",
+          "h"
+        ],
+        "b": [
+          "e",
+          "g"
+        ],
+        "c": [
+          "e",
+          "f",
+          "g",
+          "h",
+          "i"
+        ],
+        "d": [
+          "d",
+          "f",
+          "i"
+        ],
+        "e": [
+          "a",
+          "b",
+          "c",
+          "f",
+          "g",
+          "i"
+        ],
+        "f": [
+          "a",
+          "c",
+          "d",
+          "e",
+          "f",
+          "h",
+          "i"
+        ],
+        "g": [
+          "b",
+          "c",
+          "e",
+          "g",
+          "h"
+        ],
+        "h": [
+          "a",
+          "c",
+          "f",
+          "g",
+          "h",
+          "i"
+        ],
+        "i": [
+          "c",
+          "d",
+          "e",
+          "f",
+          "h"
+        ]
+      }
+    }
+  },
+  "number_of_cyclic_half_turn_or_reflected_pairings": 61,
+  "max_matches_any_cyclic_pairing": 13,
+  "any_exact_involution_cyclic": 0,
+  "ordinary_histogram_shuffle_controls": {
+    "count": 1200,
+    "at_or_above_square_best": 1137,
+    "histogram": {
+      "9": 63,
+      "10": 350,
+      "11": 444,
+      "12": 240,
+      "13": 82,
+      "14": 16,
+      "15": 5
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests positional symmetry and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests positional symmetry and derives no private key candidates."
+    }
+  }
+}

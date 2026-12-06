@@ -1,0 +1,156 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "The 104 literal matrixsumlist bits plus 23 DBBI colors and one 0/1 completion fit one 16-byte block. Compare both field orders, completion positions, bit directions and polarity variations. Use either the literal command or the 104 ordered FAED prime glyphs with any binary alphabet map for exact original block comparisons. For AES and address checks restrict FAED to standard parity and the two prime-convention maps and their complements. Combine candidates with the header, first encrypted block, or last encrypted block of each archived remaining envelope, as well as trying SHA-256 and deterministic repeats.",
+  "native_color_bits_and_zero_completion": "f73d9a",
+  "native_instruction_then_colors": "6d617472697873756d6c697374f73d9a",
+  "original_block_count": 548,
+  "known_block_comparison_count": 65664,
+  "literal_block_matches": [],
+  "distinct_candidates_used": 896,
+  "scalar_count": 18816,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 37632,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 37632,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "direct_AES_decryptions_by_envelope": {
+    "phase32-final": 3584,
+    "salphaseion-inner": 3584,
+    "cosmic-duality": 3584
+  },
+  "direct_AES_output_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 80,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 80,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "direct_AES_readable_results": [],
+  "password_AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 896,
+        "decryptions": 7168,
+        "valid_padding": 30,
+        "padding_1": 30
+      },
+      "elapsed_seconds": 0.047,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        128,
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 120,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 896,
+        "decryptions": 7168,
+        "valid_padding": 25,
+        "padding_1": 25
+      },
+      "elapsed_seconds": 0.043,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        128,
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 100,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 100,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 896,
+        "decryptions": 7168,
+        "valid_padding": 28,
+        "padding_1": 28
+      },
+      "elapsed_seconds": 0.035,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        128,
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

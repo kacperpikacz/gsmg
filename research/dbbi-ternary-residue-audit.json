@@ -1,0 +1,219 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-neighbor-minimal-support-audit.json",
+    "src/assets/bip39-english.txt"
+  ],
+  "observed_pair_type_counts": {
+    "00": 7,
+    "01": 1,
+    "10": 10,
+    "11": 5
+  },
+  "lossless_reconstruction": "Every yellow output fixes its pair to 00. Every blue output has exactly three possibilities. A 16-trit number in 26 bits identifies the blue pairs and all remaining grid cells are retained.",
+  "frame_bits": {
+    "ordinary_URL": 146,
+    "DBBI": 23,
+    "blue_pairs": 26,
+    "border": 60,
+    "flag": 1
+  },
+  "plain_8_symbol_ternary_residue_spellings": {
+    "HEEIEFHB": "011011/reverse-False/swap-False",
+    "FEEIEHFD": "011011/reverse-False/swap-True",
+    "DFHEIEEF": "011011/reverse-True/swap-False",
+    "BHFEIEEH": "011011/reverse-True/swap-True",
+    "FIIEIHFC": "011110/reverse-False/swap-False",
+    "HIIEIFHG": "011110/reverse-False/swap-True",
+    "GHFIEIIH": "011110/reverse-True/swap-False",
+    "CFHIEIIF": "011110/reverse-True/swap-True",
+    "GAAIACGD": "100111/reverse-False/swap-False",
+    "CAAIAGCB": "100111/reverse-False/swap-True",
+    "BCGAIAAC": "100111/reverse-True/swap-False",
+    "DGCAIAAG": "100111/reverse-True/swap-True",
+    "DAAEABDG": "101101/reverse-False/swap-False",
+    "BAAEADBC": "101101/reverse-False/swap-True",
+    "CBDAEAAB": "101101/reverse-True/swap-False",
+    "GDBAEAAD": "101101/reverse-True/swap-True",
+    "CIIAIGCF": "110110/reverse-False/swap-False",
+    "GIIAICGH": "110110/reverse-False/swap-True",
+    "HGCIAIIG": "110110/reverse-True/swap-False",
+    "FCGIAIIC": "110110/reverse-True/swap-True",
+    "BEEAEDBH": "111001/reverse-False/swap-False",
+    "DEEAEBDF": "111001/reverse-False/swap-True",
+    "FDBEAEED": "111001/reverse-True/swap-False",
+    "HBDEAEEB": "111001/reverse-True/swap-True"
+  },
+  "plain_8_symbol_matches_inside_DBBI_ordinary": [],
+  "best_fit_of_blue_dictionary_index_mod3": 10,
+  "blue_dictionary_trit_checks": [
+    {
+      "encoding": "011011",
+      "denominator": 1,
+      "reverse_words": false,
+      "same_trits": 7
+    },
+    {
+      "encoding": "011011",
+      "denominator": 1,
+      "reverse_words": true,
+      "same_trits": 7
+    },
+    {
+      "encoding": "011011",
+      "denominator": 2,
+      "reverse_words": false,
+      "same_trits": 2
+    },
+    {
+      "encoding": "011011",
+      "denominator": 2,
+      "reverse_words": true,
+      "same_trits": 2
+    },
+    {
+      "encoding": "011110",
+      "denominator": 1,
+      "reverse_words": false,
+      "same_trits": 2
+    },
+    {
+      "encoding": "011110",
+      "denominator": 1,
+      "reverse_words": true,
+      "same_trits": 2
+    },
+    {
+      "encoding": "011110",
+      "denominator": 2,
+      "reverse_words": false,
+      "same_trits": 7
+    },
+    {
+      "encoding": "011110",
+      "denominator": 2,
+      "reverse_words": true,
+      "same_trits": 7
+    },
+    {
+      "encoding": "100111",
+      "denominator": 1,
+      "reverse_words": false,
+      "same_trits": 4
+    },
+    {
+      "encoding": "100111",
+      "denominator": 1,
+      "reverse_words": true,
+      "same_trits": 4
+    },
+    {
+      "encoding": "100111",
+      "denominator": 2,
+      "reverse_words": false,
+      "same_trits": 5
+    },
+    {
+      "encoding": "100111",
+      "denominator": 2,
+      "reverse_words": true,
+      "same_trits": 5
+    },
+    {
+      "encoding": "101101",
+      "denominator": 1,
+      "reverse_words": false,
+      "same_trits": 5
+    },
+    {
+      "encoding": "101101",
+      "denominator": 1,
+      "reverse_words": true,
+      "same_trits": 5
+    },
+    {
+      "encoding": "101101",
+      "denominator": 2,
+      "reverse_words": false,
+      "same_trits": 4
+    },
+    {
+      "encoding": "101101",
+      "denominator": 2,
+      "reverse_words": true,
+      "same_trits": 4
+    },
+    {
+      "encoding": "110110",
+      "denominator": 1,
+      "reverse_words": false,
+      "same_trits": 4
+    },
+    {
+      "encoding": "110110",
+      "denominator": 1,
+      "reverse_words": true,
+      "same_trits": 4
+    },
+    {
+      "encoding": "110110",
+      "denominator": 2,
+      "reverse_words": false,
+      "same_trits": 10
+    },
+    {
+      "encoding": "110110",
+      "denominator": 2,
+      "reverse_words": true,
+      "same_trits": 10
+    },
+    {
+      "encoding": "111001",
+      "denominator": 1,
+      "reverse_words": false,
+      "same_trits": 10
+    },
+    {
+      "encoding": "111001",
+      "denominator": 1,
+      "reverse_words": true,
+      "same_trits": 10
+    },
+    {
+      "encoding": "111001",
+      "denominator": 2,
+      "reverse_words": false,
+      "same_trits": 4
+    },
+    {
+      "encoding": "111001",
+      "denominator": 2,
+      "reverse_words": true,
+      "same_trits": 4
+    }
+  ],
+  "distinct_256_bit_raw_candidates": 57600,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 115200,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 115200,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "All six trit encodings reconstruct the full original URL 192-bit stream exactly."
+  ],
+  "interpretation_limit": "The dimensions depend on a fixed-width conditional-radix encoding and a chosen 60-bit representation of the ordinary letters. A 256-bit result is a tested construction, not evidence that the author used it."
+}

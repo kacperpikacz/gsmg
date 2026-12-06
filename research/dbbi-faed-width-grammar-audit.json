@@ -1,0 +1,4693 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/faed-author-codec-comparison.json"
+  ],
+  "source_FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "shape": [
+    19,
+    30
+  ],
+  "double_tokens": 133,
+  "total_tokens": 437,
+  "configurations": 184,
+  "scope": "Both fills, reversed glyph rows, both directions and all cyclic starts of the 23-token DBBI schedule. Decimal layer allows every fixed permutation of digits 1\u20139, optionally one independent permutation per row. The two-prefix checkerboard layer additionally allows every suffix value after either prefix, so its score upper-bounds any concrete two-prefix table with the same width schedule.",
+  "method": "For A1Z26 a double must start with 1 or 2. A 1-prefix can end in any 1\u20139 digit; a 2-prefix can end only in 1\u20136. After selecting glyphs for 1 and 2, the four biggest remaining suffix counts obtain the exact optimum. In the checkerboard model, a single must avoid both prefixes and a double must start with one.",
+  "verification": {
+    "native_row_major_brute_force_numeral_maps": 362880,
+    "native_row_major_brute_force_optimum": 45
+  },
+  "native_no_shift_views": [
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "a",
+          "f",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "d",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    }
+  ],
+  "maxima": {
+    "literal_A1Z26_double_valid": 28,
+    "best_relabelled_A1Z26_double_valid": 53,
+    "best_row_local_relabelled_A1Z26_double_valid": 85,
+    "best_relaxed_two_prefix_checker_tokens_valid": 306
+  },
+  "results": [
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "a",
+          "f",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "e",
+          "c",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "c",
+          "b",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 85,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "d",
+          "h",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "e"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 26,
+      "best_relabelled_A1Z26_double_valid": 38,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "a",
+          "i",
+          "h",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "h",
+          "e",
+          "d",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "d",
+          "c",
+          "e",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "f",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 274,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 52,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "c",
+          "d",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 82,
+      "best_relaxed_two_prefix_checker_tokens_valid": 279,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 27,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "e",
+          "a",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "c",
+        "digits_three_to_six": [
+          "d",
+          "b",
+          "e",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 13,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 52,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "d",
+          "h",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 85,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "e",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 26,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "a",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "e",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 52,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "d",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "a",
+          "h",
+          "d",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "c",
+          "e",
+          "f",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "h",
+          "i",
+          "d",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "c",
+        "digits_three_to_six": [
+          "e",
+          "b",
+          "i",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 275,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "f",
+          "d",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 278,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "c",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "d",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "c",
+          "f",
+          "h",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "f",
+          "c",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 293,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 25,
+      "best_relabelled_A1Z26_double_valid": 38,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "i",
+          "c",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "i",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 49,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "a",
+          "h",
+          "f",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 49,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "c",
+          "f",
+          "d",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 274,
+      "one_optimal_checker_prefix_pair": [
+        "e",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 47,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "h",
+          "d",
+          "a",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 81,
+      "best_relaxed_two_prefix_checker_tokens_valid": 279,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "f",
+          "a",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "e",
+        "two": "g",
+        "digits_three_to_six": [
+          "b",
+          "i",
+          "f",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 47,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "d",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 82,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "e"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "d",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 39,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "b",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 47,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "d",
+          "h",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 48,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "b",
+          "f",
+          "e",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 83,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "c",
+          "f",
+          "e",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 82,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 25,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "a",
+          "f",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "a",
+          "f",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "c",
+          "f",
+          "d",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 81,
+      "best_relaxed_two_prefix_checker_tokens_valid": 277,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 48,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "h",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 274,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 39,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "i",
+          "a",
+          "h",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 72,
+      "best_relaxed_two_prefix_checker_tokens_valid": 279,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 27,
+      "best_relabelled_A1Z26_double_valid": 38,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "a",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "e",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 13,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "b",
+        "digits_three_to_six": [
+          "h",
+          "f",
+          "i",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 296,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "c",
+          "e",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 51,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "c",
+          "b",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 48,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "h",
+          "f",
+          "a",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "h",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "e",
+          "b",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 293,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 27,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "c",
+          "b",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 292,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "b",
+          "a",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 47,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 276,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "c"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 12,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "c",
+          "a",
+          "h",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 81,
+      "best_relaxed_two_prefix_checker_tokens_valid": 277,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "f",
+          "c",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "i",
+          "b",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 28,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "a",
+        "digits_three_to_six": [
+          "f",
+          "d",
+          "b",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 82,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 49,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "b",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 83,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "d",
+          "h",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 277,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 38,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "i",
+          "d",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 291,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "b",
+          "d",
+          "a",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 27,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "b",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 83,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "d",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "e",
+          "c",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "d",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "a",
+          "e",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "d",
+          "i",
+          "c",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "c",
+          "h",
+          "e",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 292,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 38,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "a",
+        "digits_three_to_six": [
+          "e",
+          "i",
+          "d",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 72,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 27,
+      "best_relabelled_A1Z26_double_valid": 38,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "b",
+          "i",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 291,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "b",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "c",
+          "a",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 291,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 26,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "b",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 82,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 13,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "i",
+          "b",
+          "a",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "c",
+          "h",
+          "f",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 278,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 22,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 25,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "a",
+        "two": "g",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "e",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 81,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "e",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "e",
+          "d",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 28,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "a",
+        "two": "g",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "d",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 27,
+      "best_relabelled_A1Z26_double_valid": 34,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "a",
+        "digits_three_to_six": [
+          "f",
+          "d",
+          "b",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 52,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "a",
+          "h",
+          "b",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 85,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "h",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 13,
+      "best_relabelled_A1Z26_double_valid": 39,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "i",
+          "d",
+          "h",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "c",
+        "digits_three_to_six": [
+          "i",
+          "f",
+          "e",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 292,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "f",
+        "two": "g",
+        "digits_three_to_six": [
+          "d",
+          "i",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 39,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "a",
+          "e",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "c",
+          "a",
+          "h",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 272,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "f"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "b",
+          "a",
+          "i",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "b",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 47,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "a",
+          "e",
+          "c",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "e",
+        "two": "g",
+        "digits_three_to_six": [
+          "c",
+          "h",
+          "d",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 13,
+      "best_relabelled_A1Z26_double_valid": 47,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 85,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "e"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "d",
+          "e",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "i"
+      ]
+    },
+    {
+      "layout": "row-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "i",
+          "c",
+          "b",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "d",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "f",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "c",
+          "f",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 85,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "d",
+        "digits_three_to_six": [
+          "a",
+          "h",
+          "b",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 293,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "f",
+          "a",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "f",
+          "c",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "c",
+          "b",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 39,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "d",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "h",
+          "i",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "e",
+        "digits_three_to_six": [
+          "h",
+          "g",
+          "f",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 36,
+      "one_optimal_A1Z26_mapping": {
+        "one": "b",
+        "two": "i",
+        "digits_three_to_six": [
+          "g",
+          "h",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 291,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 48,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "b",
+          "i",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 50,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "f",
+          "h",
+          "d",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "e",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "e",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "i",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "e",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "b",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "b",
+          "i",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 51,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "d",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 279,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "h",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 278,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "b",
+        "digits_three_to_six": [
+          "f",
+          "h",
+          "d",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 301,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "d",
+          "h",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 279,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 12,
+      "best_relabelled_A1Z26_double_valid": 49,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "i",
+          "h",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 292,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "e"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "f",
+          "a",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 13,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "f",
+          "a",
+          "i",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "e",
+        "two": "i",
+        "digits_three_to_six": [
+          "g",
+          "c",
+          "f",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "e"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "h",
+          "b",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 49,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "c",
+          "f",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "h",
+          "i",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 292,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "e",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "i",
+          "h",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "b",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 297,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "b",
+          "i",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "d",
+        "digits_three_to_six": [
+          "b",
+          "a",
+          "c",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 72,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "f",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "e",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "i",
+          "a",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 72,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "c",
+          "b",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "c",
+          "d",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 53,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "i",
+          "a",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "f",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "b",
+        "digits_three_to_six": [
+          "a",
+          "f",
+          "h",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 296,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "b",
+          "h",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 83,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 14,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "d",
+          "f",
+          "i",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "d",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "c",
+          "b",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 279,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "e",
+        "two": "g",
+        "digits_three_to_six": [
+          "c",
+          "i",
+          "f",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": false,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 50,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "a",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "g"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 51,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "e",
+          "c",
+          "i",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 80,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "g"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "c",
+          "h",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 277,
+      "one_optimal_checker_prefix_pair": [
+        "g",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "b",
+          "e",
+          "h",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 276,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 22,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "d",
+          "c",
+          "f",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "d",
+          "h",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "e",
+          "i",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 297,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "e",
+          "d",
+          "c",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 83,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "h",
+          "a",
+          "f",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "b",
+          "d",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "h",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "h",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "a",
+          "i",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 25,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "f",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "f",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 72,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 22,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "b",
+          "c",
+          "e",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "e",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "f",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 278,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "c",
+        "digits_three_to_six": [
+          "i",
+          "d",
+          "f",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 35,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "c",
+          "b",
+          "f",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 48,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "e",
+          "f",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 306,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 46,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "f",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 48,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 288,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 22,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "h",
+          "e",
+          "f",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 22,
+      "best_relabelled_A1Z26_double_valid": 39,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "i",
+          "c",
+          "d",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 65,
+      "best_relaxed_two_prefix_checker_tokens_valid": 290,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": false,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 16,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "f",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "e"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 0,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "f",
+          "c",
+          "a",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 285,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 1,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "f",
+          "e",
+          "c",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 2,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "f",
+          "d",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 282,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 3,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "b",
+        "digits_three_to_six": [
+          "g",
+          "f",
+          "e",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 293,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 4,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 22,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "h",
+        "digits_three_to_six": [
+          "g",
+          "d",
+          "c",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 69,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 5,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 39,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "h",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 6,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "f",
+          "e",
+          "d",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 7,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 25,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "e",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 286,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 8,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 22,
+      "best_relabelled_A1Z26_double_valid": 43,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "a",
+          "e",
+          "h",
+          "b"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 70,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 9,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 20,
+      "best_relabelled_A1Z26_double_valid": 52,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "f",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "e",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 10,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "e",
+          "c",
+          "i",
+          "h"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 289,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 11,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 50,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "e",
+        "digits_three_to_six": [
+          "i",
+          "h",
+          "f",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 79,
+      "best_relaxed_two_prefix_checker_tokens_valid": 274,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "g"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 12,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 26,
+      "best_relabelled_A1Z26_double_valid": 37,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "h",
+          "e",
+          "f",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 13,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 47,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "b",
+          "e",
+          "c",
+          "d"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 287,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 14,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 15,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "b",
+          "c",
+          "d",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 283,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "d"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 15,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 41,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "e",
+          "d",
+          "c",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 73,
+      "best_relaxed_two_prefix_checker_tokens_valid": 281,
+      "one_optimal_checker_prefix_pair": [
+        "f",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 16,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 23,
+      "best_relabelled_A1Z26_double_valid": 48,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "f",
+          "h",
+          "d",
+          "a"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 71,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 17,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 18,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "h",
+        "two": "g",
+        "digits_three_to_six": [
+          "i",
+          "e",
+          "a",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 74,
+      "best_relaxed_two_prefix_checker_tokens_valid": 277,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 18,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 40,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "h",
+          "c",
+          "b",
+          "e"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 75,
+      "best_relaxed_two_prefix_checker_tokens_valid": 280,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 19,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 17,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "f",
+        "digits_three_to_six": [
+          "e",
+          "h",
+          "c",
+          "i"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 78,
+      "best_relaxed_two_prefix_checker_tokens_valid": 294,
+      "one_optimal_checker_prefix_pair": [
+        "d",
+        "f"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 20,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 21,
+      "best_relabelled_A1Z26_double_valid": 45,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "h",
+        "digits_three_to_six": [
+          "d",
+          "f",
+          "e",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 85,
+      "best_relaxed_two_prefix_checker_tokens_valid": 291,
+      "one_optimal_checker_prefix_pair": [
+        "a",
+        "h"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 21,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 19,
+      "best_relabelled_A1Z26_double_valid": 44,
+      "one_optimal_A1Z26_mapping": {
+        "one": "i",
+        "two": "g",
+        "digits_three_to_six": [
+          "h",
+          "e",
+          "a",
+          "f"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 76,
+      "best_relaxed_two_prefix_checker_tokens_valid": 279,
+      "one_optimal_checker_prefix_pair": [
+        "c",
+        "i"
+      ]
+    },
+    {
+      "layout": "column-major",
+      "mirrored_glyph_rows": true,
+      "reversed_schedule": true,
+      "cyclic_token_offset": 22,
+      "number_of_distinct_double_token_starts": 9,
+      "literal_A1Z26_double_valid": 24,
+      "best_relabelled_A1Z26_double_valid": 42,
+      "one_optimal_A1Z26_mapping": {
+        "one": "g",
+        "two": "i",
+        "digits_three_to_six": [
+          "e",
+          "d",
+          "b",
+          "c"
+        ]
+      },
+      "best_row_local_relabelled_A1Z26_double_valid": 77,
+      "best_relaxed_two_prefix_checker_tokens_valid": 284,
+      "one_optimal_checker_prefix_pair": [
+        "b",
+        "i"
+      ]
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Every tested grammar fails to parse the source. No candidate private scalar is derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Every tested grammar fails to parse the source. No candidate private scalar is derived here."
+    }
+  }
+}

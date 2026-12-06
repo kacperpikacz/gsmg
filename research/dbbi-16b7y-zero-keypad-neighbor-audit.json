@@ -1,0 +1,178 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Place the 91 raw DBBI glyphs on the 91 zero bits in the original poster\u2019s 24 URL bytes. Treat A through I as directions to one of the nine cells in a 3\u00d73 compass including the center. Test all eight geometric orientations, both traversal directions, off-grid white or black, all nonconstant two-tone palette maps and all orientation/polarity versions of the 91 data bits of the original instruction. For the relaxed comparison, solve the exact weighted assignment over all 9! letter-to-direction bijections. Verify only the fixed geometric keypad with four declared natural palette interpretations downstream. Raw matches use hashes of the extracted bit material.",
+  "zero_positions": 91,
+  "results": {
+    "fixed_keypad": {
+      "max_bits": 62,
+      "trials": 7680,
+      "exact": 0,
+      "best_recipe": {
+        "reverse_track": false,
+        "edge": 0,
+        "palette": 3,
+        "layout": [
+          false,
+          false,
+          false
+        ],
+        "instruction_orientation": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "any_bijective_keypad": {
+      "max_bits": 73,
+      "trials": 960,
+      "exact": 0,
+      "best_recipe": {
+        "reverse_track": false,
+        "edge": 1,
+        "palette": 2,
+        "mapping": [
+          6,
+          3,
+          8,
+          4,
+          7,
+          2,
+          0,
+          1,
+          5
+        ],
+        "instruction_orientation": [
+          false,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  "geometry_material_count": 245,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 490,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 490,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 245,
+        "decryptions": 980,
+        "valid_padding": 6,
+        "padding_1": 6
+      },
+      "elapsed_seconds": 0.008,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 24,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 24,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 245,
+        "decryptions": 980,
+        "valid_padding": 5,
+        "padding_1": 5
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 245,
+        "decryptions": 980,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

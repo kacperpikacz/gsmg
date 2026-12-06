@@ -1,0 +1,177 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Keep the original host and slash fixed and split the given path into four lowercase English words. Test either all whole-word permutations or every stable interleaving preserving the letters of each word. Deduplicate identical letter strings with a subset automaton. Compare the retained 16B/7Y rule, with or without the actual painted endpoint bits. Only paths satisfying both are checked as candidate hashes or AES password materials. No network access to possible URLs.",
+  "path_words": [
+    "the",
+    "seed",
+    "is",
+    "planted"
+  ],
+  "whole_word_permutations": 24,
+  "labeled_stable_path_interleavings": 14414400,
+  "fits_by_requiring_painted_bits": {
+    "False": {
+      "whole_word_permutations_passing": [
+        "theseedisplanted"
+      ],
+      "labeled_letter_interleavings_passing": 1612,
+      "distinct_paths_passing": 399,
+      "example_paths": [
+        "plainstedtheedes",
+        "plainsteedhested",
+        "plainsteehdested",
+        "plainsteetdeshed",
+        "plainsteetheedds",
+        "plainsteethesded",
+        "plainstestdeehed",
+        "plainstestheeded",
+        "plainttesdheedes",
+        "plaintteshdeedes"
+      ]
+    },
+    "True": {
+      "whole_word_permutations_passing": [
+        "theseedisplanted"
+      ],
+      "labeled_letter_interleavings_passing": 158,
+      "distinct_paths_passing": 106,
+      "example_paths": [
+        "plaisenesthedted",
+        "plaisetesdhented",
+        "plaiseteshdented",
+        "plaiseteshnedted",
+        "plaisetesnhedted",
+        "plaissneethedted",
+        "plaissteedhented",
+        "plaissteehdented",
+        "plaissteehnedted",
+        "plaissteenhedted"
+      ]
+    }
+  },
+  "candidate_materials": 212,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 424,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 424,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 212,
+        "decryptions": 848,
+        "valid_padding": 3,
+        "padding_1": 3
+      },
+      "elapsed_seconds": 0.008,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 212,
+        "decryptions": 848,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 212,
+        "decryptions": 848,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

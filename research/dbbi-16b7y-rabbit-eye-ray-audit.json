@@ -1,0 +1,113 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-rabbit-marker-location-audit.json",
+    "research/dbbi-16b7y-forward-palette-reconstruction-audit.json"
+  ],
+  "scope": "Inspect the visible black strokes on the sampled original grid. Measure the isolated pixel-art eye and trace horizontal rays through the nominal grid shades. The illustrative distinction between head and tail is a visual interpretation, not a decoded creator instruction.",
+  "small_15_by_30_rectangles": [
+    {
+      "min_y": 615,
+      "max_y": 644,
+      "min_x": 510,
+      "max_x": 524,
+      "pixels": 450,
+      "width": 15,
+      "height": 30
+    },
+    {
+      "min_y": 540,
+      "max_y": 569,
+      "min_x": 525,
+      "max_x": 539,
+      "pixels": 450,
+      "width": 15,
+      "height": 30
+    }
+  ],
+  "selected_eye_component": {
+    "min_y": 540,
+    "max_y": 569,
+    "min_x": 525,
+    "max_x": 539,
+    "pixels": 450,
+    "width": 15,
+    "height": 30
+  },
+  "eye_grid_cell_one_based": [
+    8,
+    8
+  ],
+  "nearwhite_grid_cell_one_based": [
+    8,
+    5
+  ],
+  "horizontal_rays_until_first_nonwhite": {
+    "left": [
+      {
+        "row": 8,
+        "column": 7,
+        "shade": "0"
+      },
+      {
+        "row": 8,
+        "column": 6,
+        "shade": "0"
+      },
+      {
+        "row": 8,
+        "column": 5,
+        "shade": "4"
+      }
+    ],
+    "right": [
+      {
+        "row": 8,
+        "column": 9,
+        "shade": "0"
+      },
+      {
+        "row": 8,
+        "column": 10,
+        "shade": "0"
+      },
+      {
+        "row": 8,
+        "column": 11,
+        "shade": "1"
+      }
+    ]
+  },
+  "against_the_other_local_candidate": [
+    {
+      "URL_byte_one_based": 21,
+      "ASCII": "n",
+      "required_to_be_white_bit": 0,
+      "spiral_position_one_based": 164,
+      "row_one_based": 8,
+      "col_one_based": 5
+    },
+    {
+      "URL_byte_one_based": 22,
+      "ASCII": "t",
+      "required_to_be_white_bit": 1,
+      "spiral_position_one_based": 172,
+      "row_one_based": 9,
+      "col_one_based": 10
+    }
+  ],
+  "limits": "The eye row geometrically favors the actual cell over the possible position in the next byte. It does not show that the author intended a left-neighbor OR on every marker. The rabbit is already part of the composed poster.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed visual-geometric comparison and derives no private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed visual-geometric comparison and derives no private scalar."
+    }
+  }
+}

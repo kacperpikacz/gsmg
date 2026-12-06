@@ -1,0 +1,4666 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Compare the previously declared numeric readings of the 24 prime FAED records against all possible strictly backward anchor boundaries in the verified Architect transcript. Fixed +0/+1 offsets clipped to minimum one. Compare distinct overlap with the actual 16 and 7 prime groups, not isolated dictionary membership. Run direct SHA-256 address and AES-password checks for six text-motivated anchors and every sequence tied for the best overlap anywhere.",
+  "possible_anchors": 334,
+  "tested_word_offset_vectors": 1654,
+  "valid_anchor_recipe_pairs_tested": 392964,
+  "earliest_boundary_with_all_23_words_available": 331,
+  "earliest_all_words_boundary_excerpt": [
+    "youre",
+    "the",
+    "one",
+    "ciao",
+    "bella",
+    "o"
+  ],
+  "named_anchors": {
+    "before-select": {
+      "prefix_ends_at_word_count": 256,
+      "results": {
+        "max_distinct_target_words": 6,
+        "first_best_recipe": [
+          [
+            "two-A0-glyphs-base9",
+            0,
+            1
+          ],
+          false,
+          "sum-adjacent",
+          1
+        ],
+        "target_words_in_prefix": 17
+      }
+    },
+    "before-cipher-options": {
+      "prefix_ends_at_word_count": 262,
+      "results": {
+        "max_distinct_target_words": 6,
+        "first_best_recipe": [
+          [
+            "two-A0-glyphs-base9",
+            2,
+            0
+          ],
+          false,
+          "sum-adjacent",
+          1
+        ],
+        "target_words_in_prefix": 18
+      }
+    },
+    "after-password-options": {
+      "prefix_ends_at_word_count": 269,
+      "results": {
+        "max_distinct_target_words": 5,
+        "first_best_recipe": [
+          [
+            "all",
+            0,
+            "threes-ternary-sum"
+          ],
+          false,
+          "record-values-cumulative",
+          1
+        ],
+        "target_words_in_prefix": 18
+      }
+    },
+    "after-private-key": {
+      "prefix_ends_at_word_count": 275,
+      "results": {
+        "max_distinct_target_words": 6,
+        "first_best_recipe": [
+          [
+            "two-A0-glyphs-base9",
+            1,
+            3
+          ],
+          false,
+          "sum-adjacent",
+          1
+        ],
+        "target_words_in_prefix": 19
+      }
+    },
+    "after-concluding-one": {
+      "prefix_ends_at_word_count": 331,
+      "results": {
+        "max_distinct_target_words": 5,
+        "first_best_recipe": [
+          [
+            "all",
+            0,
+            "sum"
+          ],
+          false,
+          "sum-adjacent",
+          2
+        ],
+        "target_words_in_prefix": 23
+      }
+    },
+    "end-of-message": {
+      "prefix_ends_at_word_count": 334,
+      "results": {
+        "max_distinct_target_words": 5,
+        "first_best_recipe": [
+          "prime-index+0",
+          false,
+          "record-values",
+          2
+        ],
+        "target_words_in_prefix": 23
+      }
+    }
+  },
+  "all_boundaries": {
+    "1": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "2": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "3": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "4": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "5": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "6": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "7": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "8": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "9": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "10": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "11": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "12": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "13": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "14": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "15": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "16": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "17": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "18": {
+      "max_distinct_target_words": null,
+      "first_best_recipe": null,
+      "target_words_in_prefix": 0
+    },
+    "19": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "20": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "21": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 1
+    },
+    "22": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "23": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 1
+    },
+    "24": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "25": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 1
+    },
+    "26": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "27": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "28": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "29": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 1
+    },
+    "30": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "31": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "32": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "33": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 1
+    },
+    "34": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "35": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 1
+    },
+    "36": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "37": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "eight-common-yellow-group-sums",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "38": {
+      "max_distinct_target_words": 1,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 1
+    },
+    "39": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "40": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "41": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "42": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "eight-common-yellow-group-sums",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "43": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "44": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "45": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "46": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "XOR"
+        ],
+        false,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "47": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "sum"
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "48": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "49": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "50": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "51": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "52": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "53": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "54": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "55": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "56": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "57": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "58": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "59": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "60": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "61": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "62": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "63": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "sum"
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 2
+    },
+    "64": {
+      "max_distinct_target_words": 2,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "sum"
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 2
+    },
+    "65": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 3
+    },
+    "66": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 3
+    },
+    "67": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 4
+    },
+    "68": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          4
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 4
+    },
+    "69": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 4
+    },
+    "70": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "71": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "72": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          4
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 4
+    },
+    "73": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          4
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "74": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "75": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "76": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 4
+    },
+    "77": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 4
+    },
+    "78": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "79": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "sum"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "80": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          4,
+          3
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 4
+    },
+    "81": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          4,
+          3
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 4
+    },
+    "82": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          4,
+          2
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "83": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "84": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "XOR"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "85": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "XOR"
+        ],
+        true,
+        "eight-common-yellow-group-sums",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "86": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "87": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "88": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "89": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          2
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "90": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          2
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "91": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          4,
+          5
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "92": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "93": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "94": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          2
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "95": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          2
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "96": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "97": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "98": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "99": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        "prime-index+1",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "100": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "101": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "102": {
+      "max_distinct_target_words": 3,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "103": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "104": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "105": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 5
+    },
+    "106": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 5
+    },
+    "107": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          0
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 6
+    },
+    "108": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 6
+    },
+    "109": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "110": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "111": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 6
+    },
+    "112": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "113": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "114": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 6
+    },
+    "115": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "116": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 6
+    },
+    "117": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 6
+    },
+    "118": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 6
+    },
+    "119": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "120": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "121": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        "prime-index+1",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 6
+    },
+    "122": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "123": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "124": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "125": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "126": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          5
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "127": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          5
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "128": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "129": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "130": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "131": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "132": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "133": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "134": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "135": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "136": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "137": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "138": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "139": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "140": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          1
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "141": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "142": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "143": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 7
+    },
+    "144": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "145": {
+      "max_distinct_target_words": 4,
+      "first_best_recipe": [
+        "prime-index+1",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 7
+    },
+    "146": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 8
+    },
+    "147": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 9
+    },
+    "148": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 9
+    },
+    "149": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          0
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "150": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          0
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "151": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "152": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "153": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "154": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "mod-three-flag-count"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "155": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "156": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "157": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "158": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "159": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "160": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "161": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "162": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "163": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          2
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "164": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          2
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "165": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "166": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 10
+    },
+    "167": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "168": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 10
+    },
+    "169": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 11
+    },
+    "170": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 11
+    },
+    "171": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 11
+    },
+    "172": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 11
+    },
+    "173": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 11
+    },
+    "174": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          3
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 11
+    },
+    "175": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 11
+    },
+    "176": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 11
+    },
+    "177": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 11
+    },
+    "178": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 12
+    },
+    "179": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 12
+    },
+    "180": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 12
+    },
+    "181": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 12
+    },
+    "182": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          4
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 13
+    },
+    "183": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          4
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 13
+    },
+    "184": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 14
+    },
+    "185": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 14
+    },
+    "186": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 14
+    },
+    "187": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 14
+    },
+    "188": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          4,
+          0
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 14
+    },
+    "189": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          5
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 14
+    },
+    "190": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 15
+    },
+    "191": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 15
+    },
+    "192": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 15
+    },
+    "193": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          1
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 15
+    },
+    "194": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          2
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 15
+    },
+    "195": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 15
+    },
+    "196": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 15
+    },
+    "197": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 16
+    },
+    "198": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 16
+    },
+    "199": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          3
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 16
+    },
+    "200": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          3
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 16
+    },
+    "201": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          1
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 16
+    },
+    "202": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          1
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 16
+    },
+    "203": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          2
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 16
+    },
+    "204": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        "prime-index+1",
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 16
+    },
+    "205": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 16
+    },
+    "206": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 16
+    },
+    "207": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          1
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 16
+    },
+    "208": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          2
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "209": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          2
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "210": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "211": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "212": {
+      "max_distinct_target_words": 8,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "213": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "214": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          3
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "215": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "216": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "217": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          4
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "218": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "219": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "220": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "221": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "222": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          5
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "223": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          5
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "224": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "225": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          4
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "226": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          4
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "227": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "228": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "229": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          5
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "230": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          5
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "231": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "232": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "233": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "234": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "235": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "236": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "237": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          1,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "238": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "239": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "240": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          4,
+          3
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "241": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "242": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "243": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          4
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "244": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          4
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "245": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "246": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "247": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "248": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "249": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "250": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "251": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "252": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "253": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "254": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          2
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "255": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "256": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "257": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          1
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "258": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "259": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 17
+    },
+    "260": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 17
+    },
+    "261": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 18
+    },
+    "262": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          2,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 18
+    },
+    "263": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 18
+    },
+    "264": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first3",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 18
+    },
+    "265": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 18
+    },
+    "266": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 18
+    },
+    "267": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          5
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 18
+    },
+    "268": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          0,
+          5
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 18
+    },
+    "269": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 18
+    },
+    "270": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 18
+    },
+    "271": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 18
+    },
+    "272": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          2
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 18
+    },
+    "273": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          2
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 19
+    },
+    "274": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 19
+    },
+    "275": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          3
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 19
+    },
+    "276": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          3
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 19
+    },
+    "277": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 19
+    },
+    "278": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 20
+    },
+    "279": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 20
+    },
+    "280": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 20
+    },
+    "281": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 20
+    },
+    "282": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "first2",
+          1,
+          "sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 20
+    },
+    "283": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 20
+    },
+    "284": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 20
+    },
+    "285": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          5,
+          0
+        ],
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 20
+    },
+    "286": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 20
+    },
+    "287": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 20
+    },
+    "288": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 20
+    },
+    "289": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 21
+    },
+    "290": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 21
+    },
+    "291": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "difference-halves"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "292": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "293": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "294": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "295": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "296": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "297": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "298": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        "prime-index+1",
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "299": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "300": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "difference-halves"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "301": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "302": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          2
+        ],
+        false,
+        "difference-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "303": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          3,
+          2
+        ],
+        false,
+        "difference-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "304": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "305": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "306": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "307": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "308": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "309": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "310": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "311": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "312": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "313": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "sum"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "314": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "first2",
+          0,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "315": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "316": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          0,
+          "XOR"
+        ],
+        true,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "317": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "318": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "remaining4",
+          0,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "319": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "units-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "320": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "321": {
+      "max_distinct_target_words": 7,
+      "first_best_recipe": [
+        [
+          "first3",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "322": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "323": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "324": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "XOR"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "325": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "326": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        "prime-index+1",
+        false,
+        "sum-adjacent",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "327": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        "prime-index+1",
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "328": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "last3",
+          1,
+          "threes-ternary-sum"
+        ],
+        true,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "329": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        1
+      ],
+      "target_words_in_prefix": 22
+    },
+    "330": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "all",
+          1,
+          "threes-ternary-sum"
+        ],
+        false,
+        "record-values-cumulative",
+        2
+      ],
+      "target_words_in_prefix": 22
+    },
+    "331": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        [
+          "all",
+          0,
+          "sum"
+        ],
+        false,
+        "sum-adjacent",
+        2
+      ],
+      "target_words_in_prefix": 23
+    },
+    "332": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          4
+        ],
+        false,
+        "record-values",
+        1
+      ],
+      "target_words_in_prefix": 23
+    },
+    "333": {
+      "max_distinct_target_words": 6,
+      "first_best_recipe": [
+        [
+          "two-A0-glyphs-base9",
+          1,
+          4
+        ],
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 23
+    },
+    "334": {
+      "max_distinct_target_words": 5,
+      "first_best_recipe": [
+        "prime-index+0",
+        false,
+        "record-values",
+        2
+      ],
+      "target_words_in_prefix": 23
+    }
+  },
+  "best_overall_distinct_target_words": 8,
+  "distinct_sequences_tied_best": 8,
+  "hashed_material_count": 17242,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 34484,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 34484,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 17242,
+        "decryptions": 68968,
+        "valid_padding": 240,
+        "padding_1": 239,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.475,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 960,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 960,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 17242,
+        "decryptions": 68968,
+        "valid_padding": 277,
+        "padding_1": 276,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.485,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1108,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1108,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 17242,
+        "decryptions": 68968,
+        "valid_padding": 270,
+        "padding_1": 270
+      },
+      "elapsed_seconds": 0.398,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

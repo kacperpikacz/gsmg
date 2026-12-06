@@ -1,0 +1,215 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-raster-route-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-rabbit-erasure-audit.json"
+  ],
+  "scope": "Same full geometry family as the raster checker, including cycles with FEFEFE outside the 192-bit readout in the URL-only control. URL checks are offline shape constraints, not evidence that any alternate URL exists. Physical painted byte ends are recorded separately. For the rabbit erasures, retain the original coordinate inventory and try every binary assignment to known stroke cells.",
+  "url_syntax": "Case-sensitive lower-case domain containing a dot, alphabetical suffix with at least two characters, slash, and an alphanumeric or underscore/hyphen path segment. A separate exact-host filter limits the path to lowercase letters.",
+  "distinct_physical_routes": 9408,
+  "streams_without_exclusions": 37632,
+  "visible_stroke_erasure_cells_flat_index": [
+    107,
+    118,
+    106,
+    90,
+    104,
+    105,
+    91
+  ],
+  "erasure_assignments_enumerated": 4537984,
+  "direct": {
+    "all": {
+      "routes_or_assignments": 37632,
+      "distinct_byte_streams": 37632,
+      "routes_or_assignments_also_markers_at_ends": 16,
+      "distinct_also_markers_at_ends": 16,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 36864,
+      "distinct_also_FEFEFE_in_payload": 36864,
+      "includes_original_URL": true
+    },
+    "at_least_20_printable_ascii": {
+      "routes_or_assignments": 332,
+      "distinct_byte_streams": 332,
+      "routes_or_assignments_also_markers_at_ends": 4,
+      "distinct_also_markers_at_ends": 4,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 324,
+      "distinct_also_FEFEFE_in_payload": 324,
+      "includes_original_URL": true
+    },
+    "printable_ascii": {
+      "routes_or_assignments": 14,
+      "distinct_byte_streams": 14,
+      "routes_or_assignments_also_markers_at_ends": 2,
+      "distinct_also_markers_at_ends": 2,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 14,
+      "distinct_also_FEFEFE_in_payload": 14,
+      "includes_original_URL": true
+    },
+    "ascii_word_separators": {
+      "routes_or_assignments": 2,
+      "distinct_byte_streams": 2,
+      "routes_or_assignments_also_markers_at_ends": 2,
+      "distinct_also_markers_at_ends": 2,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 2,
+      "distinct_also_FEFEFE_in_payload": 2,
+      "includes_original_URL": true
+    },
+    "host_slash_slug": {
+      "routes_or_assignments": 1,
+      "distinct_byte_streams": 1,
+      "routes_or_assignments_also_markers_at_ends": 1,
+      "distinct_also_markers_at_ends": 1,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 1,
+      "distinct_also_FEFEFE_in_payload": 1,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "same_host_nonempty_slug": {
+      "routes_or_assignments": 1,
+      "distinct_byte_streams": 1,
+      "routes_or_assignments_also_markers_at_ends": 1,
+      "distinct_also_markers_at_ends": 1,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 1,
+      "distinct_also_FEFEFE_in_payload": 1,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "same_host_lowercase_slug": {
+      "routes_or_assignments": 1,
+      "distinct_byte_streams": 1,
+      "routes_or_assignments_also_markers_at_ends": 1,
+      "distinct_also_markers_at_ends": 1,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 1,
+      "distinct_also_FEFEFE_in_payload": 1,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted"
+      ]
+    }
+  },
+  "color_checks": {
+    "base": {
+      "routes_or_assignments": 1,
+      "distinct_byte_streams": 1,
+      "routes_or_assignments_also_markers_at_ends": 1,
+      "distinct_also_markers_at_ends": 1,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 1,
+      "distinct_also_FEFEFE_in_payload": 1,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "syntax": {
+      "routes_or_assignments": 1,
+      "distinct_byte_streams": 1,
+      "routes_or_assignments_also_markers_at_ends": 1,
+      "distinct_also_markers_at_ends": 1,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 1,
+      "distinct_also_FEFEFE_in_payload": 1,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted"
+      ]
+    }
+  },
+  "visible_rabbit_stroke_erasure": {
+    "host_slash_slug": {
+      "routes_or_assignments": 20,
+      "distinct_byte_streams": 20,
+      "routes_or_assignments_also_markers_at_ends": 2,
+      "distinct_also_markers_at_ends": 2,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 20,
+      "distinct_also_FEFEFE_in_payload": 20,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "g.io/theseedisplanted6w6",
+        "g.io/theseedisplantedfw6",
+        "g.io/theseedisplantedvw6",
+        "g.io/theseedisplantet6w6",
+        "g.io/theseedisplantetfw6",
+        "g.io/theseedisplantetvw6",
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantet",
+        "mg.io/theseedisplanted6w",
+        "mg.io/theseedisplantedfw",
+        "mg.io/theseedisplantedvw",
+        "mg.io/theseedisplantet6w",
+        "mg.io/theseedisplantetfw",
+        "mg.io/theseedisplantetvw",
+        "smg.io/theseedisplanted6",
+        "smg.io/theseedisplantedf"
+      ]
+    },
+    "same_host_lowercase_slug": {
+      "routes_or_assignments": 2,
+      "distinct_byte_streams": 2,
+      "routes_or_assignments_also_markers_at_ends": 2,
+      "distinct_also_markers_at_ends": 2,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 2,
+      "distinct_also_FEFEFE_in_payload": 2,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantet"
+      ]
+    },
+    "host_with_DBBI": {
+      "routes_or_assignments": 2,
+      "distinct_byte_streams": 2,
+      "routes_or_assignments_also_markers_at_ends": 2,
+      "distinct_also_markers_at_ends": 2,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 2,
+      "distinct_also_FEFEFE_in_payload": 2,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantet"
+      ]
+    },
+    "exact_host_with_DBBI": {
+      "routes_or_assignments": 2,
+      "distinct_byte_streams": 2,
+      "routes_or_assignments_also_markers_at_ends": 2,
+      "distinct_also_markers_at_ends": 2,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 2,
+      "distinct_also_FEFEFE_in_payload": 2,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantet"
+      ]
+    },
+    "native": {
+      "routes_or_assignments": 2,
+      "distinct_byte_streams": 2,
+      "routes_or_assignments_also_markers_at_ends": 2,
+      "distinct_also_markers_at_ends": 2,
+      "routes_or_assignments_also_with_FEFEFE_in_payload": 2,
+      "distinct_also_FEFEFE_in_payload": 2,
+      "includes_original_URL": true,
+      "literal_examples": [
+        "gsmg.io/theseedisplanted",
+        "gsmg.io/theseedisplantet"
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Offline route and URL syntax discrimination only. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Offline route and URL syntax discrimination only. No private scalar was derived."
+    }
+  }
+}

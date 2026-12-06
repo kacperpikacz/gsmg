@@ -1,0 +1,208 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/sowut_messages.json",
+    "research/dbbi-16b7y-rabbit-eye-ray-audit.json",
+    "research/dbbi-16b7y-poster-gate-inference-audit.json"
+  ],
+  "scope": "Decode the original 161-letter creator message 8446 and recognize the phrase in front of your eyes. Provisionally read it as an instruction to select the front side of the actual left-facing rabbit on the original poster. Compare the two independently obtained gray-anchor candidates when the byte-column direction is not assumed. Test literal materials from the ray and its selected byte, and select words from the closing prose by the DBBI colors after up to two omitted words. Separately test native byte OR and all right bit columns on character or word-length features of 24-word versions of that prose. Author may use the eye phrase figuratively; the tested physical candidates cover only this interpretation.",
+  "visual_position_control": {
+    "all_possible_anchors_on_the_eye_line_including_mirrored_byte_columns": [
+      {
+        "cell": 164,
+        "file_coordinate": [
+          8,
+          5
+        ],
+        "on_measured_eye_row": true,
+        "anchor_in_payload": true,
+        "swapped_operand_roles": false,
+        "mirrored_bit_column": false,
+        "byte_gate": 14,
+        "geometric_gate": 14,
+        "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+      },
+      {
+        "cell": 173,
+        "file_coordinate": [
+          8,
+          10
+        ],
+        "on_measured_eye_row": true,
+        "anchor_in_payload": true,
+        "swapped_operand_roles": false,
+        "mirrored_bit_column": true,
+        "byte_gate": 14,
+        "geometric_gate": 14,
+        "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+      }
+    ],
+    "left_facing_direction_picks": {
+      "cell": 164,
+      "file_coordinate": [
+        8,
+        5
+      ],
+      "on_measured_eye_row": true,
+      "anchor_in_payload": true,
+      "swapped_operand_roles": false,
+      "mirrored_bit_column": false,
+      "byte_gate": 14,
+      "geometric_gate": 14,
+      "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    "eye_source_row_and_column": [
+      8,
+      8
+    ]
+  },
+  "spoken_prose_boundaries": {
+    "ordinary": {
+      "distinct_binary_comparisons": 547,
+      "max_matches": 20,
+      "exact": false,
+      "best_example": {
+        "deleted_positions": [
+          1
+        ],
+        "reverse": false,
+        "feature": "last letter",
+        "tap": 2
+      }
+    },
+    "joined give-away at first occurrence": {
+      "distinct_binary_comparisons": 51,
+      "max_matches": 19,
+      "exact": false,
+      "best_example": {
+        "deleted_positions": [],
+        "reverse": false,
+        "feature": "last letter",
+        "tap": 2
+      }
+    }
+  },
+  "checked_materials": 5705,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 11410,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 11410,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 5705,
+        "decryptions": 22820,
+        "valid_padding": 78,
+        "padding_1": 78
+      },
+      "elapsed_seconds": 0.151,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 312,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 312,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 5705,
+        "decryptions": 22820,
+        "valid_padding": 84,
+        "padding_1": 84
+      },
+      "elapsed_seconds": 0.123,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 5705,
+        "decryptions": 22820,
+        "valid_padding": 100,
+        "padding_1": 100
+      },
+      "elapsed_seconds": 0.162,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 400,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 400,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

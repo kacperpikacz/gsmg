@@ -41,8 +41,8 @@ subset enumeration identifies all blue-only subsets summing to 5.
 Test the unmasked matrix and those exact balancing masks. Use each
 marker's prime, its prime-weighted row and column sums and backward
 Architect lookups derived from the same operands. Test the bounded
-letter windows and intervals anchored by the verified offsets, the
-original 256/77 split and the published `matrixsumlist` instruction.
+letter windows and intervals anchored by the verified offsets and the
+published `matrixsumlist` instruction.
 
 Independently count exact 24-index segmentations of the complete S91
 digit stream. Test canonical decimal, the inherited zero-based
@@ -79,9 +79,9 @@ modulo-26 S91/checkerboard correspondence before using either structure.
 Treat each retained even position as a pair of source locations. Test
 affine one-bit combinations of the two rows and six column bits, plus
 fixed pair comparisons. Retain alignment with those original positions.
-Test each value alone and in XOR with four literal 256-bit Architect
-prefix masks or with the first 256 bits of the 24-word suffix in speech
-order. Test row and column order for the 16×16 representation, its
+Test each value alone and in XOR with the first 256 bits of the
+24-word suffix in speech order. Test row and column order for the
+16×16 representation, its
 reversal and its complement. No global permutation search is implied.
 Use both original addresses and the reported checkpoint, and evaluate
 the same original envelopes under the established password convention.
@@ -113,23 +113,9 @@ the same verified gates.
 Also use the colors to choose whole words between the prefix and suffix
 at each corresponding slot, then test the resulting text and indices.
 
-## Alignment control
-
-Use an order-sensitive check before interpreting the 256-by-256
-alignment. Test whether the original 256 Architect prefix positions
-predict the even-channel letter at the same retained position,
-conditional on the aligned B/C/D/E symbol. Test the four prefix masks
-and the 256-bit suffix input already declared. Use one Pearson statistic
-over the selector/letter cells and 10,000 fixed-seed shuffles for each
-mask, exchanging bits only within the same 16-position row and odd-symbol
-class. This preserves both sources' coarse row structure. Use the
-five-test Bonferroni threshold 0.01 to select any follow-up. Separately
-recompute the published order statistic before and after the sole Z
-while keeping original row labels.
-
 ## Source-half localization
 
-After the alignment check, locate the reproduced post-Z row signal in
+Locate the reproduced post-Z row signal in
 the two original source spans. Use the left and right source column
 coordinates as two tests, retaining original 16-position row labels.
 Shuffle complete column pairs within each original B/C/D/E class, so

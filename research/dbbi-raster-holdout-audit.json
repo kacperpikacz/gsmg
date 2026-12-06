@@ -1,0 +1,2360 @@
+{
+  "firstPrefix": {
+    "flagged_OR": 19,
+    "free_right_bit_OR": null,
+    "free_boolean_full_framing": null
+  },
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json",
+    "research/dbbi-raster-unrestricted-rule-audit.json"
+  ],
+  "distinct_physical_routes": 9408,
+  "physical_byte_streams": 36864,
+  "held_out_masks": {
+    "none": 0,
+    "boundary21": 1048576,
+    "boundary23": 4194304,
+    "boundaries21and23": 5242880,
+    "finalThree": 7340032,
+    "prefix1": 8388606,
+    "prefix2": 8388604,
+    "prefix3": 8388600,
+    "prefix4": 8388592,
+    "prefix5": 8388576,
+    "prefix6": 8388544,
+    "prefix7": 8388480,
+    "prefix8": 8388352,
+    "prefix9": 8388096,
+    "prefix10": 8387584,
+    "prefix11": 8386560,
+    "prefix12": 8384512,
+    "prefix13": 8380416,
+    "prefix14": 8372224,
+    "prefix15": 8355840,
+    "prefix16": 8323072,
+    "prefix17": 8257536,
+    "prefix18": 8126464,
+    "prefix19": 7864320,
+    "prefix20": 7340032
+  },
+  "counts": {
+    "none": {
+      "flagged_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          ""
+        ],
+        "held_out_color_patterns": [
+          ""
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          ""
+        ],
+        "held_out_color_patterns": [
+          ""
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_boolean": {
+        "routes": 16,
+        "distinct": 16,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          ""
+        ],
+        "held_out_color_patterns": [
+          ""
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      }
+    },
+    "boundary21": {
+      "flagged_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "B"
+        ],
+        "held_out_color_patterns": [
+          "B"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 4,
+        "distinct": 4,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "B",
+          "Y"
+        ],
+        "held_out_color_patterns": [
+          "B",
+          "Y"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 64,
+        "distinct": 64,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "B",
+          "Y"
+        ],
+        "held_out_color_patterns": [
+          "B",
+          "Y"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "boundary23": {
+      "flagged_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "B"
+        ],
+        "held_out_color_patterns": [
+          "B"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "B"
+        ],
+        "held_out_color_patterns": [
+          "B"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_boolean": {
+        "routes": 16,
+        "distinct": 16,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "B"
+        ],
+        "held_out_color_patterns": [
+          "B"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      }
+    },
+    "boundaries21and23": {
+      "flagged_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BB"
+        ],
+        "held_out_color_patterns": [
+          "BB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 4,
+        "distinct": 4,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BB",
+          "YB"
+        ],
+        "held_out_color_patterns": [
+          "BB",
+          "YB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 64,
+        "distinct": 64,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BB",
+          "YB"
+        ],
+        "held_out_color_patterns": [
+          "BB",
+          "YB",
+          "YY"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "finalThree": {
+      "flagged_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BYB"
+        ],
+        "held_out_color_patterns": [
+          "BYB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 4,
+        "distinct": 4,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYB",
+          "YYB"
+        ],
+        "held_out_color_patterns": [
+          "BYB",
+          "YYB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 64,
+        "distinct": 64,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYB",
+          "YYB"
+        ],
+        "held_out_color_patterns": [
+          "BYB",
+          "YYB",
+          "YYY"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix1": {
+      "flagged_OR": {
+        "routes": 27711,
+        "distinct": 27711,
+        "paintedRoutes": 13,
+        "painted": 13,
+        "paintedOriginalPolarity": 6,
+        "original_route_predictions": [
+          "BBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 36800,
+        "distinct": 36800,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBBYBBBBBBBBYBBYBB",
+          "BBBYBBBYBBBBBYBBBYBBBB",
+          "BBBYBBBYYBBBBYBBYYBBYB",
+          "BBBYBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBBYBBBBBBBBYBBYBB",
+          "BBBYBBBYBBBBBYBBBYBBBB",
+          "BBBYBBBYYBBBBYBBYYBBYB",
+          "BBBYBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      },
+      "free_boolean": {
+        "routes": 36864,
+        "distinct": 36864,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBBBBYBBBBYBBBBYB",
+          "BBBBBBBBBYBBBBYBBBBBBB",
+          "BBBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBBBYBBBBBBBYBBYYB",
+          "BBBBBBBBYBYBBBYYBBBBBB",
+          "BBBBBBBYBBBBBBBBYBBYBB",
+          "BBBBBBBYBBBBBBBYBBBBBB",
+          "BBBBBBBYBBBBBBBYYBBBBB",
+          "BBBBBBBYBBBBYBBBYBYBBY",
+          "BBBBBBBYBYBBBYYBBYBBBB",
+          "BBBBBBBYYBBYYYBBYYBBYY",
+          "BBBBBBYBBBBBBBBBBBBBBB",
+          "BBBBBBYBBBBBBBBBBBBYBB",
+          "BBBBBBYBBBBBBBYBBBBYBB",
+          "BBBBBYBBBBBBBBBBBBBBBB",
+          "BBBBYBBBBBBBBBYBBBYBBB",
+          "BBBBYBBYBBBBBYBBYBYBBB",
+          "BBBYBBBBBBBBBBBBBBBBBB",
+          "BBBYBBBBBBBBBBYBBYBBBB",
+          "BBBYBBBBYBBBBYBBBYBBYB",
+          "BBBYBBBYBBBBBYBBBYBBBB",
+          "BBBYBBBYBBBBBYBBYBBBBB",
+          "BBBYBBBYYBBBBYBBYYBBYB",
+          "BBBYBBBYYBBBBYBBYYBYYB",
+          "BBBYBBYBBBBBBBBBBBBBBB",
+          "BBBYBBYBYBBBBBBBBYBYBB",
+          "BBBYBBYBYBBYYYBBBYBYBY",
+          "BBBYBBYYBBBYYYBBBYBYYY",
+          "BBBYYBYYBBBYYYYBBYYYYY",
+          "BBBYYYBBBBBBBBBBBBBBBB",
+          "BBYBBBBBBBBBBBBBBBBBBB",
+          "BBYBBBBYBBBBYBBYYBYBBY",
+          "BBYBBBBYBBBBYBBYYBYYBY",
+          "BBYBBBYBBBBBBBBYBBBYBB",
+          "BBYBBBYBBBBBYBBBBBYYBY",
+          "BBYBBBYBBBBBYBBYBBYBBY",
+          "BBYBBBYYBBBBYBBBBBBYBY",
+          "BBYBBBYYBBBBYBBYYBYYBY",
+          "BBYBBYBBBBBBBBBBBBBBBB",
+          "BBYYBBBYBBBBYBBYYBYYBY",
+          "BBYYBBYBYBBBYYBYBYYBYY",
+          "BBYYBBYYBBBBYBBYYBYYBY",
+          "BBYYBBYYYBBBYYBYYYYYYY",
+          "BBYYBYBYBBBBBYBBBBBBBB",
+          "BBYYBYBYYBBBBYBBYYBYYB",
+          "BBYYBYBYYBYBBYYYBBBBBB",
+          "BBYYBYYBBBBBBBBBBBBBBB",
+          "BBYYYYBBBBBBBYBBBBYBBB",
+          "BBYYYYBBBBYBBYBYBBYBYB",
+          "BYBBBBBBYYBYYBYBBYBBYY",
+          "BYBBBBYBYBBBBBYBBYBYBB",
+          "BYBBYBBBBYBBBBYBBBYBBB",
+          "BYBBYBBBYBBYYBBBYBYBYY",
+          "BYBBYBBBYYBYBYYBBYBBYB",
+          "BYBBYBBYYBBYYYBBYYYBYY",
+          "BYBBYBBYYYBYYYYBYYYBYY",
+          "BYBBYYBBBBBBBBYBBBBBBB",
+          "BYBBYYYBYBBBBBBBBBBYBB",
+          "BYBYYBYBYBBBBBYBBYBYBB",
+          "BYBYYYBBYBBBBBBBBYBBBB",
+          "BYBYYYBBYBBBBBYBBYBBBB",
+          "BYBYYYYBYBBBBBYBBYBYBB",
+          "BYYBBYYBBBBYYBBBBBBYYY",
+          "BYYBBYYBBBBYYBYYBBBYYY",
+          "BYYBYBYBYYBYBYYYBYBYYB",
+          "BYYBYBYYYYBYYYYYYYYYYY",
+          "BYYBYYBYYYBYYYYBYYYBYY",
+          "BYYBYYYBYBBYYBBBBBYYBY",
+          "BYYBYYYYYBBYYBBYBBYYBY",
+          "BYYYBYBYBBBYYYBBBYBBYY",
+          "BYYYBYBYBBBYYYYYBYBBYY",
+          "BYYYYBYBYBBBBBYBBYBYBB",
+          "BYYYYYBBYBBYYYBBBYYBBY",
+          "BYYYYYBBYBBYYYBYBYYBBY",
+          "BYYYYYBYYBBBYBYYYYYBBY",
+          "BYYYYYYBYBBBBBYBBYBYBB",
+          "BYYYYYYYYBBBYBYYYYYYBY",
+          "YBBBBBBBBBYBBBBBBBBBYB",
+          "YBBBBBBBBBYBBBBBYBBBYB",
+          "YBBBBBBBYBYBBBBYYBBBBB",
+          "YBBBBBBYBBBBBBBBYBBBBB",
+          "YBBBBBBYBBYBBBBBYBBBYB",
+          "YBBBBBBYBBYBBBBYYBBBYB",
+          "YBBBBBBYBBYYYYBYYBBBYY",
+          "YBBBBBBYYBYYYYBYYYBYYY",
+          "YBBBBBYBBBYYYBBYBBBBBY",
+          "YBBBYBBBBBBBBBBBYBYBBB",
+          "YBBBYBBBYBYBBBBBYBYBBB",
+          "YBBBYBBBYBYBBBYBBBBBBB",
+          "YBBBYBBBYBYBBBYYYBYBBB",
+          "YBBYBBYBBBYBBBBYBBBYBB",
+          "YBBYBBYYYBYYYYBYYYBYYY",
+          "YBBYYBYYYBYYYYYYYYYYYY",
+          "YBYBBBBBBBYYYBBBYBYBYY",
+          "YBYBBBBYBBBBBYBBYBYBBB",
+          "YBYBBBBYBBYYYYBBYBYBYY",
+          "YBYBBBYBBBYBYBBBBBYYYY",
+          "YBYBBBYYBBYBYBBYYBYYYY",
+          "YBYBBBYYBBYYYYYBYBYYYY",
+          "YBYBBYBYBBYBBBBYYBBBYB",
+          "YBYBBYYBBBYBBBBBBBBYBB",
+          "YBYBBYYYBYYBBYYBBYBYBB",
+          "YBYBYBYYYBYBYBYBBBBYBY",
+          "YBYBYBYYYBYBYBYYYBYYBY",
+          "YBYBYYBBBBBBBBBBBBYBBB",
+          "YBYBYYBBYBBBBBBBBYYYYB",
+          "YBYBYYBBYBYBBBYYYBYBBB",
+          "YBYBYYBYBBBBBYBBYBYBBB",
+          "YBYBYYYYBBBBBYBBYBYBBB",
+          "YBYYBBBBBBYYYBYBYYYBYY",
+          "YBYYBYBBBBBBBBBBBBBBBB",
+          "YBYYBYBBBBYBBBBBBBBBBB",
+          "YBYYBYBBBYYBBBYBBBBBBB",
+          "YBYYYYBYBBBBBYBBYBYBBB",
+          "YBYYYYBYBBYBBYBYYBYBYB",
+          "YBYYYYBYYBBBBYBBYYYYYB",
+          "YBYYYYBYYBYBBYYYYBYBBB",
+          "YBYYYYYYBBBBBYBBYBYBBB",
+          "YYBBYYBYBBYYYYYYYBBBYY",
+          "YYBYYBYBBYYBBBYYBBYYBB",
+          "YYBYYBYYYYYYYYYYYYYYYY",
+          "YYBYYYYYYBYYYYYYYYBYYY",
+          "YYYBBBYYYBBBBYYBYYYYBB",
+          "YYYBYYBBBBYYYBBBBBYBBY",
+          "YYYBYYBBBBYYYBBBBBYYBY",
+          "YYYBYYBBYBYYYBBBYBYYYY",
+          "YYYBYYBYYBYYYYBBYYYBYY",
+          "YYYBYYYBBBYYYBBBBBYBBY",
+          "YYYBYYYBYBYYYBBBYBYYYY",
+          "YYYBYYYBYBYYYBYYYBYYYY",
+          "YYYBYYYYYBYYYBBYYBYYYY",
+          "YYYBYYYYYBYYYYBBYYYBYY",
+          "YYYBYYYYYYYYYYYBYYYYYY",
+          "YYYYBYBBYYBYYBYBBYBBYY",
+          "YYYYYYBBYBYYYBBBYBYYYY",
+          "YYYYYYBYYBYYYYBBYYYBYY",
+          "YYYYYYBYYBYYYYBBYYYYYY",
+          "YYYYYYBYYBYYYYBYYYYBYY",
+          "YYYYYYBYYBYYYYYYYYYBYY",
+          "YYYYYYBYYYBYYYYBYYYBYY",
+          "YYYYYYBYYYYYYYYBYYYBYY",
+          "YYYYYYYBYBYYYBBBYBYYYY",
+          "YYYYYYYBYBYYYBYBYYYYYY",
+          "YYYYYYYYBBYYYYBBBYYBBY",
+          "YYYYYYYYYBBBBYYBYYYYBB",
+          "YYYYYYYYYBYYYYBBYYYBYY",
+          "YYYYYYYYYBYYYYBBYYYYYY",
+          "YYYYYYYYYBYYYYYBYYYYYY"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBBBBYBBBBYBBBBYB",
+          "BBBBBBBBBYBBBBYBBBBBBB",
+          "BBBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBBBYBBBBBBBYBBYYB",
+          "BBBBBBBBYBYBBBYYBBBBBB",
+          "BBBBBBBYBBBBBBBBYBBYBB",
+          "BBBBBBBYBBBBBBBYBBBBBB",
+          "BBBBBBBYBBBBBBBYYBBBBB",
+          "BBBBBBBYBBBBYBBBYBYBBY",
+          "BBBBBBBYBYBBBYYBBYBBBB",
+          "BBBBBBBYYBBYYYBBYYBBYY",
+          "BBBBBBYBBBBBBBBBBBBBBB",
+          "BBBBBBYBBBBBBBBBBBBYBB",
+          "BBBBBBYBBBBBBBYBBBBYBB",
+          "BBBBBYBBBBBBBBBBBBBBBB",
+          "BBBBYBBBBBBBBBYBBBYBBB",
+          "BBBBYBBYBBBBBYBBYBYBBB",
+          "BBBYBBBBBBBBBBBBBBBBBB",
+          "BBBYBBBBBBBBBBYBBYBBBB",
+          "BBBYBBBBYBBBBYBBBYBBYB",
+          "BBBYBBBYBBBBBYBBBYBBBB",
+          "BBBYBBBYBBBBBYBBYBBBBB",
+          "BBBYBBBYYBBBBYBBYYBBYB",
+          "BBBYBBBYYBBBBYBBYYBYYB",
+          "BBBYBBYBBBBBBBBBBBBBBB",
+          "BBBYBBYBYBBBBBBBBYBYBB",
+          "BBBYBBYBYBBYYYBBBYBYBY",
+          "BBBYBBYYBBBYYYBBBYBYYY",
+          "BBBYYBYYBBBYYYYBBYYYYY",
+          "BBBYYYBBBBBBBBBBBBBBBB",
+          "BBYBBBBBBBBBBBBBBBBBBB",
+          "BBYBBBBYBBBBYBBYYBYBBY",
+          "BBYBBBBYBBBBYBBYYBYYBY",
+          "BBYBBBYBBBBBBBBYBBBYBB",
+          "BBYBBBYBBBBBYBBBBBYYBY",
+          "BBYBBBYBBBBBYBBYBBYBBY",
+          "BBYBBBYYBBBBYBBBBBBYBY",
+          "BBYBBBYYBBBBYBBYYBYYBY",
+          "BBYBBYBBBBBBBBBBBBBBBB",
+          "BBYYBBBYBBBBYBBYYBYYBY",
+          "BBYYBBYBYBBBYYBYBYYBYY",
+          "BBYYBBYYBBBBYBBYYBYYBY",
+          "BBYYBBYYYBBBYYBYYYYYYY",
+          "BBYYBYBYBBBBBYBBBBBBBB",
+          "BBYYBYBYYBBBBYBBYYBYYB",
+          "BBYYBYBYYBYBBYYYBBBBBB",
+          "BBYYBYYBBBBBBBBBBBBBBB",
+          "BBYYYYBBBBBBBYBBBBYBBB",
+          "BBYYYYBBBBYBBYBYBBYBYB",
+          "BYBBBBBBYYBYYBYBBYBBYY",
+          "BYBBBBYBYBBBBBYBBYBYBB",
+          "BYBBYBBBBYBBBBYBBBYBBB",
+          "BYBBYBBBYBBYYBBBYBYBYY",
+          "BYBBYBBBYYBYBYYBBYBBYB",
+          "BYBBYBBYYBBYYYBBYYYBYY",
+          "BYBBYBBYYYBYYYYBYYYBYY",
+          "BYBBYYBBBBBBBBYBBBBBBB",
+          "BYBBYYYBYBBBBBBBBBBYBB",
+          "BYBYYBYBYBBBBBYBBYBYBB",
+          "BYBYYYBBYBBBBBBBBYBBBB",
+          "BYBYYYBBYBBBBBYBBYBBBB",
+          "BYBYYYYBYBBBBBYBBYBYBB",
+          "BYYBBYYBBBBYYBBBBBBYYY",
+          "BYYBBYYBBBBYYBYYBBBYYY",
+          "BYYBYBYBYYBYBYYYBYBYYB",
+          "BYYBYBYYYYBYYYYYYYYYYY",
+          "BYYBYYBYYYBYYYYBYYYBYY",
+          "BYYBYYYBYBBYYBBBBBYYBY",
+          "BYYBYYYYYBBYYBBYBBYYBY",
+          "BYYYBYBYBBBYYYBBBYBBYY",
+          "BYYYBYBYBBBYYYYYBYBBYY",
+          "BYYYYBYBYBBBBBYBBYBYBB",
+          "BYYYYYBBYBBYYYBBBYYBBY",
+          "BYYYYYBBYBBYYYBYBYYBBY",
+          "BYYYYYBYYBBBYBYYYYYBBY",
+          "BYYYYYYBYBBBBBYBBYBYBB",
+          "BYYYYYYYYBBBYBYYYYYYBY",
+          "YBBBBBBBBBYBBBBBBBBBYB",
+          "YBBBBBBBBBYBBBBBYBBBYB",
+          "YBBBBBBBYBYBBBBYYBBBBB",
+          "YBBBBBBYBBBBBBBBYBBBBB",
+          "YBBBBBBYBBYBBBBBYBBBYB",
+          "YBBBBBBYBBYBBBBYYBBBYB",
+          "YBBBBBBYBBYYYYBYYBBBYY",
+          "YBBBBBBYYBYYYYBYYYBYYY",
+          "YBBBBBYBBBYYYBBYBBBBBY",
+          "YBBBYBBBBBBBBBBBYBYBBB",
+          "YBBBYBBBYBYBBBBBYBYBBB",
+          "YBBBYBBBYBYBBBYBBBBBBB",
+          "YBBBYBBBYBYBBBYYYBYBBB",
+          "YBBYBBYBBBYBBBBYBBBYBB",
+          "YBBYBBYYYBYYYYBYYYBYYY",
+          "YBBYYBYYYBYYYYYYYYYYYY",
+          "YBYBBBBBBBYYYBBBYBYBYY",
+          "YBYBBBBYBBBBBYBBYBYBBB",
+          "YBYBBBBYBBYYYYBBYBYBYY",
+          "YBYBBBYBBBYBYBBBBBYYYY",
+          "YBYBBBYYBBYBYBBYYBYYYY",
+          "YBYBBBYYBBYYYYYBYBYYYY",
+          "YBYBBYBYBBYBBBBYYBBBYB",
+          "YBYBBYYBBBYBBBBBBBBYBB",
+          "YBYBBYYYBYYBBYYBBYBYBB",
+          "YBYBYBYYYBYBYBYBBBBYBY",
+          "YBYBYBYYYBYBYBYYYBYYBY",
+          "YBYBYYBBBBBBBBBBBBYBBB",
+          "YBYBYYBBYBBBBBBBBYYYYB",
+          "YBYBYYBBYBYBBBYYYBYBBB",
+          "YBYBYYBYBBBBBYBBYBYBBB",
+          "YBYBYYYYBBBBBYBBYBYBBB",
+          "YBYYBBBBBBYYYBYBYYYBYY",
+          "YBYYBYBBBBBBBBBBBBBBBB",
+          "YBYYBYBBBBYBBBBBBBBBBB",
+          "YBYYBYBBBYYBBBYBBBBBBB",
+          "YBYYYYBYBBBBBYBBYBYBBB",
+          "YBYYYYBYBBYBBYBYYBYBYB",
+          "YBYYYYBYYBBBBYBBYYYYYB",
+          "YBYYYYBYYBYBBYYYYBYBBB",
+          "YBYYYYYYBBBBBYBBYBYBBB",
+          "YYBBYYBYBBYYYYYYYBBBYY",
+          "YYBYYBYBBYYBBBYYBBYYBB",
+          "YYBYYBYYYYYYYYYYYYYYYY",
+          "YYBYYYYYYBYYYYYYYYBYYY",
+          "YYYBBBYYYBBBBYYBYYYYBB",
+          "YYYBYYBBBBYYYBBBBBYBBY",
+          "YYYBYYBBBBYYYBBBBBYYBY",
+          "YYYBYYBBYBYYYBBBYBYYYY",
+          "YYYBYYBYYBYYYYBBYYYBYY",
+          "YYYBYYYBBBYYYBBBBBYBBY",
+          "YYYBYYYBYBYYYBBBYBYYYY",
+          "YYYBYYYBYBYYYBYYYBYYYY",
+          "YYYBYYYYYBYYYBBYYBYYYY",
+          "YYYBYYYYYBYYYYBBYYYBYY",
+          "YYYBYYYYYYYYYYYBYYYYYY",
+          "YYYYBYBBYYBYYBYBBYBBYY",
+          "YYYYYYBBYBYYYBBBYBYYYY",
+          "YYYYYYBYYBYYYYBBYYYBYY",
+          "YYYYYYBYYBYYYYBBYYYYYY",
+          "YYYYYYBYYBYYYYBYYYYBYY",
+          "YYYYYYBYYBYYYYYYYYYBYY",
+          "YYYYYYBYYYBYYYYBYYYBYY",
+          "YYYYYYBYYYYYYYYBYYYBYY",
+          "YYYYYYYBYBYYYBBBYBYYYY",
+          "YYYYYYYBYBYYYBYBYYYYYY",
+          "YYYYYYYYBBYYYYBBBYYBBY",
+          "YYYYYYYYYBBBBYYBYYYYBB",
+          "YYYYYYYYYBYYYYBBYYYBYY",
+          "YYYYYYYYYBYYYYBBYYYYYY",
+          "YYYYYYYYYBYYYYYBYYYYYY"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix2": {
+      "flagged_OR": {
+        "routes": 21357,
+        "distinct": 21357,
+        "paintedRoutes": 9,
+        "painted": 9,
+        "paintedOriginalPolarity": 3,
+        "original_route_predictions": [
+          "BBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 35847,
+        "distinct": 35847,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBYBBBBBBBBYBBYBB",
+          "BBYBBBYBBBBBYBBBYBBBB",
+          "BBYBBBYYBBBBYBBYYBBYB",
+          "BBYBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBYBBBBBBBBYBBYBB",
+          "BBYBBBYBBBBBYBBBYBBBB",
+          "BBYBBBYYBBBBYBBYYBBYB",
+          "BBYBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      },
+      "free_boolean": {
+        "routes": 36864,
+        "distinct": 36864,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBBBYBBBBYBBBBYB",
+          "BBBBBBBBYBBBBYBBBBBBB",
+          "BBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBBYBBBBBBBYBBYYB",
+          "BBBBBBBYBYBBBYYBBBBBB",
+          "BBBBBBYBBBBBBBBYBBYBB",
+          "BBBBBBYBBBBBBBYBBBBBB",
+          "BBBBBBYBBBBBBBYYBBBBB",
+          "BBBBBBYBBBBYBBBYBYBBY",
+          "BBBBBBYBYBBBYYBBYBBBB",
+          "BBBBBBYYBBYYYBBYYBBYY",
+          "BBBBBYBBBBBBBBBBBBBBB",
+          "BBBBBYBBBBBBBBBBBBYBB",
+          "BBBBBYBBBBBBBYBBBBYBB",
+          "BBBBYBBBBBBBBBBBBBBBB",
+          "BBBYBBBBBBBBBYBBBYBBB",
+          "BBBYBBYBBBBBYBBYBYBBB",
+          "BBYBBBBBBBBBBBBBBBBBB",
+          "BBYBBBBBBBBBBYBBYBBBB",
+          "BBYBBBBYBBBBYBBBYBBYB",
+          "BBYBBBYBBBBBYBBBYBBBB",
+          "BBYBBBYBBBBBYBBYBBBBB",
+          "BBYBBBYYBBBBYBBYYBBYB",
+          "BBYBBBYYBBBBYBBYYBYYB",
+          "BBYBBYBBBBBBBBBBBBBBB",
+          "BBYBBYBYBBBBBBBBYBYBB",
+          "BBYBBYBYBBYYYBBBYBYBY",
+          "BBYBBYYBBBYYYBBBYBYYY",
+          "BBYYBYYBBBYYYYBBYYYYY",
+          "BBYYYBBBBBBBBBBBBBBBB",
+          "BYBBBBBBBBBBBBBBBBBBB",
+          "BYBBBBYBBBBYBBYYBYBBY",
+          "BYBBBBYBBBBYBBYYBYYBY",
+          "BYBBBYBBBBBBBBYBBBYBB",
+          "BYBBBYBBBBBYBBBBBYYBY",
+          "BYBBBYBBBBBYBBYBBYBBY",
+          "BYBBBYYBBBBYBBBBBBYBY",
+          "BYBBBYYBBBBYBBYYBYYBY",
+          "BYBBYBBBBBBBBBBBBBBBB",
+          "BYYBBBYBBBBYBBYYBYYBY",
+          "BYYBBYBYBBBYYBYBYYBYY",
+          "BYYBBYYBBBBYBBYYBYYBY",
+          "BYYBBYYYBBBYYBYYYYYYY",
+          "BYYBYBYBBBBBYBBBBBBBB",
+          "BYYBYBYYBBBBYBBYYBYYB",
+          "BYYBYBYYBYBBYYYBBBBBB",
+          "BYYBYYBBBBBBBBBBBBBBB",
+          "BYYYYBBBBBBBYBBBBYBBB",
+          "BYYYYBBBBYBBYBYBBYBYB",
+          "YBBBBBBYYBYYBYBBYBBYY",
+          "YBBBBYBYBBBBBYBBYBYBB",
+          "YBBYBBBBYBBBBYBBBYBBB",
+          "YBBYBBBYBBYYBBBYBYBYY",
+          "YBBYBBBYYBYBYYBBYBBYB",
+          "YBBYBBYYBBYYYBBYYYBYY",
+          "YBBYBBYYYBYYYYBYYYBYY",
+          "YBBYYBBBBBBBBYBBBBBBB",
+          "YBBYYYBYBBBBBBBBBBYBB",
+          "YBYYBYBYBBBBBYBBYBYBB",
+          "YBYYYBBYBBBBBBBBYBBBB",
+          "YBYYYBBYBBBBBYBBYBBBB",
+          "YBYYYYBYBBBBBYBBYBYBB",
+          "YYBBYYBBBBYYBBBBBBYYY",
+          "YYBBYYBBBBYYBYYBBBYYY",
+          "YYBYBYBYYBYBYYYBYBYYB",
+          "YYBYBYYYYBYYYYYYYYYYY",
+          "YYBYYBYYYBYYYYBYYYBYY",
+          "YYBYYYBYBBYYBBBBBYYBY",
+          "YYBYYYYYBBYYBBYBBYYBY",
+          "YYYBYBYBBBYYYBBBYBBYY",
+          "YYYBYBYBBBYYYYYBYBBYY",
+          "YYYYBYBYBBBBBYBBYBYBB",
+          "YYYYYBBYBBYYYBBBYYBBY",
+          "YYYYYBBYBBYYYBYBYYBBY",
+          "YYYYYBYYBBBYBYYYYYBBY",
+          "YYYYYYBYBBBBBYBBYBYBB",
+          "YYYYYYYYBBBYBYYYYYYBY"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBBBYBBBBYBBBBYB",
+          "BBBBBBBBYBBBBYBBBBBBB",
+          "BBBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBBYBBBBBBBYBBYYB",
+          "BBBBBBBYBYBBBYYBBBBBB",
+          "BBBBBBYBBBBBBBBYBBYBB",
+          "BBBBBBYBBBBBBBYBBBBBB",
+          "BBBBBBYBBBBBBBYYBBBBB",
+          "BBBBBBYBBBBYBBBYBYBBY",
+          "BBBBBBYBYBBBYYBBYBBBB",
+          "BBBBBBYYBBYYYBBYYBBYY",
+          "BBBBBYBBBBBBBBBBBBBBB",
+          "BBBBBYBBBBBBBBBBBBYBB",
+          "BBBBBYBBBBBBBYBBBBYBB",
+          "BBBBYBBBBBBBBBBBBBBBB",
+          "BBBYBBBBBBBBBYBBBYBBB",
+          "BBBYBBYBBBBBYBBYBYBBB",
+          "BBYBBBBBBBBBBBBBBBBBB",
+          "BBYBBBBBBBBBBYBBYBBBB",
+          "BBYBBBBYBBBBYBBBYBBYB",
+          "BBYBBBYBBBBBYBBBYBBBB",
+          "BBYBBBYBBBBBYBBYBBBBB",
+          "BBYBBBYYBBBBYBBYYBBYB",
+          "BBYBBBYYBBBBYBBYYBYYB",
+          "BBYBBYBBBBBBBBBBBBBBB",
+          "BBYBBYBYBBBBBBBBYBYBB",
+          "BBYBBYBYBBYYYBBBYBYBY",
+          "BBYBBYYBBBYYYBBBYBYYY",
+          "BBYYBYYBBBYYYYBBYYYYY",
+          "BBYYYBBBBBBBBBBBBBBBB",
+          "BYBBBBBBBBBBBBBBBBBBB",
+          "BYBBBBYBBBBYBBYYBYBBY",
+          "BYBBBBYBBBBYBBYYBYYBY",
+          "BYBBBYBBBBBBBBYBBBYBB",
+          "BYBBBYBBBBBYBBBBBYYBY",
+          "BYBBBYBBBBBYBBYBBYBBY",
+          "BYBBBYYBBBBYBBBBBBYBY",
+          "BYBBBYYBBBBYBBYYBYYBY",
+          "BYBBYBBBBBBBBBBBBBBBB",
+          "BYYBBBYBBBBYBBYYBYYBY",
+          "BYYBBYBYBBBYYBYBYYBYY",
+          "BYYBBYYBBBBYBBYYBYYBY",
+          "BYYBBYYYBBBYYBYYYYYYY",
+          "BYYBYBYBBBBBYBBBBBBBB",
+          "BYYBYBYYBBBBYBBYYBYYB",
+          "BYYBYBYYBYBBYYYBBBBBB",
+          "BYYBYYBBBBBBBBBBBBBBB",
+          "BYYYYBBBBBBBYBBBBYBBB",
+          "BYYYYBBBBYBBYBYBBYBYB",
+          "YBBBBBBYYBYYBYBBYBBYY",
+          "YBBBBYBYBBBBBYBBYBYBB",
+          "YBBYBBBBYBBBBYBBBYBBB",
+          "YBBYBBBYBBYYBBBYBYBYY",
+          "YBBYBBBYYBYBYYBBYBBYB",
+          "YBBYBBYYBBYYYBBYYYBYY",
+          "YBBYBBYYYBYYYYBYYYBYY",
+          "YBBYYBBBBBBBBYBBBBBBB",
+          "YBBYYYBYBBBBBBBBBBYBB",
+          "YBYYBYBYBBBBBYBBYBYBB",
+          "YBYYYBBYBBBBBBBBYBBBB",
+          "YBYYYBBYBBBBBYBBYBBBB",
+          "YBYYYYBYBBBBBYBBYBYBB",
+          "YYBBYYBBBBYYBBBBBBYYY",
+          "YYBBYYBBBBYYBYYBBBYYY",
+          "YYBYBYBYYBYBYYYBYBYYB",
+          "YYBYBYYYYBYYYYYYYYYYY",
+          "YYBYYBYYYBYYYYBYYYBYY",
+          "YYBYYYBYBBYYBBBBBYYBY",
+          "YYBYYYYYBBYYBBYBBYYBY",
+          "YYYBYBYBBBYYYBBBYBBYY",
+          "YYYBYBYBBBYYYYYBYBBYY",
+          "YYYYBYBYBBBBBYBBYBYBB",
+          "YYYYYBBYBBYYYBBBYYBBY",
+          "YYYYYBBYBBYYYBYBYYBBY",
+          "YYYYYBYYBBBYBYYYYYBBY",
+          "YYYYYYBYBBBBBYBBYBYBB",
+          "YYYYYYYYBBBYBYYYYYYBY"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix3": {
+      "flagged_OR": {
+        "routes": 16499,
+        "distinct": 16499,
+        "paintedRoutes": 8,
+        "painted": 8,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BYBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 34279,
+        "distinct": 34279,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBYBBBBBBBBYBYYB",
+          "BBBBBYBBBBBBBBYBBYBB",
+          "BYBBBYBBBBBYBBBYBBBB",
+          "BYBBBYYBBBBYBBYYBBYB",
+          "BYBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBYBBBBBBBBYBYYB",
+          "BBBBBYBBBBBBBBYBBYBB",
+          "BYBBBYBBBBBYBBBYBBBB",
+          "BYBBBYYBBBBYBBYYBBYB",
+          "BYBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      },
+      "free_boolean": {
+        "routes": 36864,
+        "distinct": 36864,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBBYBBBBYBBBBYB",
+          "BBBBBBBYBBBBYBBBBBBB",
+          "BBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBYBBBBBBBYBBYYB",
+          "BBBBBBYBYBBBYYBBBBBB",
+          "BBBBBYBBBBBBBBYBBYBB",
+          "BBBBBYBBBBBBBYBBBBBB",
+          "BBBBBYBBBBBBBYYBBBBB",
+          "BBBBBYBBBBYBBBYBYBBY",
+          "BBBBBYBYBBBYYBBYBBBB",
+          "BBBBBYYBBYYYBBYYBBYY",
+          "BBBBYBBBBBBBBBBBBBBB",
+          "BBBBYBBBBBBBBBBBBYBB",
+          "BBBBYBBBBBBBYBBBBYBB",
+          "BBBYBBBBBBBBBBBBBBBB",
+          "BBYBBBBBBBBBYBBBYBBB",
+          "BBYBBYBBBBBYBBYBYBBB",
+          "BYBBBBBBBBBBBBBBBBBB",
+          "BYBBBBBBBBBBYBBYBBBB",
+          "BYBBBBYBBBBYBBBYBBYB",
+          "BYBBBYBBBBBYBBBYBBBB",
+          "BYBBBYBBBBBYBBYBBBBB",
+          "BYBBBYYBBBBYBBYYBBYB",
+          "BYBBBYYBBBBYBBYYBYYB",
+          "BYBBYBBBBBBBBBBBBBBB",
+          "BYBBYBYBBBBBBBBYBYBB",
+          "BYBBYBYBBYYYBBBYBYBY",
+          "BYBBYYBBBYYYBBBYBYYY",
+          "BYYBYYBBBYYYYBBYYYYY",
+          "BYYYBBBBBBBBBBBBBBBB",
+          "YBBBBBBBBBBBBBBBBBBB",
+          "YBBBBYBBBBYBBYYBYBBY",
+          "YBBBBYBBBBYBBYYBYYBY",
+          "YBBBYBBBBBBBBYBBBYBB",
+          "YBBBYBBBBBYBBBBBYYBY",
+          "YBBBYBBBBBYBBYBBYBBY",
+          "YBBBYYBBBBYBBBBBBYBY",
+          "YBBBYYBBBBYBBYYBYYBY",
+          "YBBYBBBBBBBBBBBBBBBB",
+          "YYBBBYBBBBYBBYYBYYBY",
+          "YYBBYBYBBBYYBYBYYBYY",
+          "YYBBYYBBBBYBBYYBYYBY",
+          "YYBBYYYBBBYYBYYYYYYY",
+          "YYBYBYBBBBBYBBBBBBBB",
+          "YYBYBYYBBBBYBBYYBYYB",
+          "YYBYBYYBYBBYYYBBBBBB",
+          "YYBYYBBBBBBBBBBBBBBB",
+          "YYYYBBBBBBBYBBBBYBBB",
+          "YYYYBBBBYBBYBYBBYBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBBYBBBBYBBBBYB",
+          "BBBBBBBYBBBBYBBBBBBB",
+          "BBBBBBYBBBBBBBBYBYYB",
+          "BBBBBBYBBBBBBBYBBYYB",
+          "BBBBBBYBYBBBYYBBBBBB",
+          "BBBBBYBBBBBBBBYBBYBB",
+          "BBBBBYBBBBBBBYBBBBBB",
+          "BBBBBYBBBBBBBYYBBBBB",
+          "BBBBBYBBBBYBBBYBYBBY",
+          "BBBBBYBYBBBYYBBYBBBB",
+          "BBBBBYYBBYYYBBYYBBYY",
+          "BBBBYBBBBBBBBBBBBBBB",
+          "BBBBYBBBBBBBBBBBBYBB",
+          "BBBBYBBBBBBBYBBBBYBB",
+          "BBBYBBBBBBBBBBBBBBBB",
+          "BBYBBBBBBBBBYBBBYBBB",
+          "BBYBBYBBBBBYBBYBYBBB",
+          "BYBBBBBBBBBBBBBBBBBB",
+          "BYBBBBBBBBBBYBBYBBBB",
+          "BYBBBBYBBBBYBBBYBBYB",
+          "BYBBBYBBBBBYBBBYBBBB",
+          "BYBBBYBBBBBYBBYBBBBB",
+          "BYBBBYYBBBBYBBYYBBYB",
+          "BYBBBYYBBBBYBBYYBYYB",
+          "BYBBYBBBBBBBBBBBBBBB",
+          "BYBBYBYBBBBBBBBYBYBB",
+          "BYBBYBYBBYYYBBBYBYBY",
+          "BYBBYYBBBYYYBBBYBYYY",
+          "BYYBYYBBBYYYYBBYYYYY",
+          "BYYYBBBBBBBBBBBBBBBB",
+          "YBBBBBBBBBBBBBBBBBBB",
+          "YBBBBYBBBBYBBYYBYBBY",
+          "YBBBBYBBBBYBBYYBYYBY",
+          "YBBBYBBBBBBBBYBBBYBB",
+          "YBBBYBBBBBYBBBBBYYBY",
+          "YBBBYBBBBBYBBYBBYBBY",
+          "YBBBYYBBBBYBBBBBBYBY",
+          "YBBBYYBBBBYBBYYBYYBY",
+          "YBBYBBBBBBBBBBBBBBBB",
+          "YYBBBYBBBBYBBYYBYYBY",
+          "YYBBYBYBBBYYBYBYYBYY",
+          "YYBBYYBBBBYBBYYBYYBY",
+          "YYBBYYYBBBYYBYYYYYYY",
+          "YYBYBYBBBBBYBBBBBBBB",
+          "YYBYBYYBBBBYBBYYBYYB",
+          "YYBYBYYBYBBYYYBBBBBB",
+          "YYBYYBBBBBBBBBBBBBBB",
+          "YYYYBBBBBBBYBBBBYBBB",
+          "YYYYBBBBYBBYBYBBYBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix4": {
+      "flagged_OR": {
+        "routes": 12829,
+        "distinct": 12829,
+        "paintedRoutes": 7,
+        "painted": 7,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 32060,
+        "distinct": 32060,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBB",
+          "BBBBBYBBBBBBBBYBYYB",
+          "BBBBYBBBBBBBBYBBYBB",
+          "YBBBYBBBBBYBBBYBBBB",
+          "YBBBYYBBBBYBBYYBBYB",
+          "YBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBB",
+          "BBBBBYBBBBBBBBYBYYB",
+          "BBBBYBBBBBBBBYBBYBB",
+          "YBBBYBBBBBYBBBYBBBB",
+          "YBBBYYBBBBYBBYYBBYB",
+          "YBBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      },
+      "free_boolean": {
+        "routes": 36864,
+        "distinct": 36864,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBYBBBBYBBBBYB",
+          "BBBBBBYBBBBYBBBBBBB",
+          "BBBBBYBBBBBBBBYBYYB",
+          "BBBBBYBBBBBBBYBBYYB",
+          "BBBBBYBYBBBYYBBBBBB",
+          "BBBBYBBBBBBBBYBBYBB",
+          "BBBBYBBBBBBBYBBBBBB",
+          "BBBBYBBBBBBBYYBBBBB",
+          "BBBBYBBBBYBBBYBYBBY",
+          "BBBBYBYBBBYYBBYBBBB",
+          "BBBBYYBBYYYBBYYBBYY",
+          "BBBYBBBBBBBBBBBBBBB",
+          "BBBYBBBBBBBBBBBBYBB",
+          "BBBYBBBBBBBYBBBBYBB",
+          "BBYBBBBBBBBBBBBBBBB",
+          "BYBBBBBBBBBYBBBYBBB",
+          "BYBBYBBBBBYBBYBYBBB",
+          "YBBBBBBBBBBBBBBBBBB",
+          "YBBBBBBBBBBYBBYBBBB",
+          "YBBBBYBBBBYBBBYBBYB",
+          "YBBBYBBBBBYBBBYBBBB",
+          "YBBBYBBBBBYBBYBBBBB",
+          "YBBBYYBBBBYBBYYBBYB",
+          "YBBBYYBBBBYBBYYBYYB",
+          "YBBYBBBBBBBBBBBBBBB",
+          "YBBYBYBBBBBBBBYBYBB",
+          "YBBYBYBBYYYBBBYBYBY",
+          "YBBYYBBBYYYBBBYBYYY",
+          "YYBYYBBBYYYYBBYYYYY",
+          "YYYBBBBBBBBBBBBBBBB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBBBBBBBYBB",
+          "BBBBBBBBBBBBYBBBBBB",
+          "BBBBBBBBBBBBYYBYBBB",
+          "BBBBBBBBBBBYYBBBBBB",
+          "BBBBBBBYBBBBYBBBBYB",
+          "BBBBBBYBBBBYBBBBBBB",
+          "BBBBBYBBBBBBBBYBYYB",
+          "BBBBBYBBBBBBBYBBYYB",
+          "BBBBBYBYBBBYYBBBBBB",
+          "BBBBYBBBBBBBBYBBYBB",
+          "BBBBYBBBBBBBYBBBBBB",
+          "BBBBYBBBBBBBYYBBBBB",
+          "BBBBYBBBBYBBBYBYBBY",
+          "BBBBYBYBBBYYBBYBBBB",
+          "BBBBYYBBYYYBBYYBBYY",
+          "BBBYBBBBBBBBBBBBBBB",
+          "BBBYBBBBBBBBBBBBYBB",
+          "BBBYBBBBBBBYBBBBYBB",
+          "BBYBBBBBBBBBBBBBBBB",
+          "BYBBBBBBBBBYBBBYBBB",
+          "BYBBYBBBBBYBBYBYBBB",
+          "YBBBBBBBBBBBBBBBBBB",
+          "YBBBBBBBBBBYBBYBBBB",
+          "YBBBBYBBBBYBBBYBBYB",
+          "YBBBYBBBBBYBBBYBBBB",
+          "YBBBYBBBBBYBBYBBBBB",
+          "YBBBYYBBBBYBBYYBBYB",
+          "YBBBYYBBBBYBBYYBYYB",
+          "YBBYBBBBBBBBBBBBBBB",
+          "YBBYBYBBBBBBBBYBYBB",
+          "YBBYBYBBYYYBBBYBYBY",
+          "YBBYYBBBYYYBBBYBYYY",
+          "YYBYYBBBYYYYBBYYYYY",
+          "YYYBBBBBBBBBBBBBBBB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix5": {
+      "flagged_OR": {
+        "routes": 2830,
+        "distinct": 2830,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 11238,
+        "distinct": 11238,
+        "paintedRoutes": 6,
+        "painted": 6,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBBYBBBBBYBBBYBBBB",
+          "BBBYYBBBBYBBYYBBYB",
+          "BBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBYBBBBBYBBBYBBBB",
+          "BBBYYBBBBYBBYYBBYB",
+          "BBBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 36676,
+        "distinct": 36676,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBYBBYBBBB",
+          "BBBBYBBBBYBBBYBBYB",
+          "BBBYBBBBBYBBBYBBBB",
+          "BBBYBBBBBYBBYBBBBB",
+          "BBBYYBBBBYBBYYBBYB",
+          "BBBYYBBBBYBBYYBYYB",
+          "BBYBBBBBBBBBBBBBBB",
+          "BBYBYBBBBBBBBYBYBB",
+          "BBYBYBBYYYBBBYBYBY",
+          "BBYYBBBYYYBBBYBYYY",
+          "YBYYBBBYYYYBBYYYYY",
+          "YYBBBBBBBBBBBBBBBB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBBYBBYBBBB",
+          "BBBBYBBBBYBBBYBBYB",
+          "BBBYBBBBBYBBBYBBBB",
+          "BBBYBBBBBYBBYBBBBB",
+          "BBBYYBBBBYBBYYBBYB",
+          "BBBYYBBBBYBBYYBYYB",
+          "BBYBBBBBBBBBBBBBBB",
+          "BBYBYBBBBBBBBYBYBB",
+          "BBYBYBBYYYBBBYBYBY",
+          "BBYYBBBYYYBBBYBYYY",
+          "YBYYBBBYYYYBBYYYYY",
+          "YYBBBBBBBBBBBBBBBB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix6": {
+      "flagged_OR": {
+        "routes": 2019,
+        "distinct": 2019,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 9366,
+        "distinct": 9366,
+        "paintedRoutes": 6,
+        "painted": 6,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYBBBBBYBBBYBBBB",
+          "BBYYBBBBYBBYYBBYB",
+          "BBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYBBBBBYBBBYBBBB",
+          "BBYYBBBBYBBYYBBYB",
+          "BBYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 36444,
+        "distinct": 36444,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBYBBYBBBB",
+          "BBBYBBBBYBBBYBBYB",
+          "BBYBBBBBYBBBYBBBB",
+          "BBYBBBBBYBBYBBBBB",
+          "BBYYBBBBYBBYYBBYB",
+          "BBYYBBBBYBBYYBYYB",
+          "BYBBBBBBBBBBBBBBB",
+          "BYBYBBBBBBBBYBYBB",
+          "BYBYBBYYYBBBYBYBY",
+          "BYYBBBYYYBBBYBYYY"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBBB",
+          "BBBBBBBBBYBBYBBBB",
+          "BBBYBBBBYBBBYBBYB",
+          "BBYBBBBBYBBBYBBBB",
+          "BBYBBBBBYBBYBBBBB",
+          "BBYYBBBBYBBYYBBYB",
+          "BBYYBBBBYBBYYBYYB",
+          "BYBBBBBBBBBBBBBBB",
+          "BYBYBBBBBBBBYBYBB",
+          "BYBYBBYYYBBBYBYBY",
+          "BYYBBBYYYBBBYBYYY"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix7": {
+      "flagged_OR": {
+        "routes": 1556,
+        "distinct": 1556,
+        "paintedRoutes": 3,
+        "painted": 3,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BYYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 7691,
+        "distinct": 7691,
+        "paintedRoutes": 5,
+        "painted": 5,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYBBBBBYBBBYBBBB",
+          "BYYBBBBYBBYYBBYB",
+          "BYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BYBBBBBYBBBYBBBB",
+          "BYYBBBBYBBYYBBYB",
+          "BYYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 36224,
+        "distinct": 36224,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBBB",
+          "BBBBBBBBYBBYBBBB",
+          "BBYBBBBYBBBYBBYB",
+          "BYBBBBBYBBBYBBBB",
+          "BYBBBBBYBBYBBBBB",
+          "BYYBBBBYBBYYBBYB",
+          "BYYBBBBYBBYYBYYB",
+          "YBBBBBBBBBBBBBBB",
+          "YBYBBBBBBBBYBYBB",
+          "YBYBBYYYBBBYBYBY",
+          "YYBBBYYYBBBYBYYY"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBBB",
+          "BBBBBBBBYBBYBBBB",
+          "BBYBBBBYBBBYBBYB",
+          "BYBBBBBYBBBYBBBB",
+          "BYBBBBBYBBYBBBBB",
+          "BYYBBBBYBBYYBBYB",
+          "BYYBBBBYBBYYBYYB",
+          "YBBBBBBBBBBBBBBB",
+          "YBYBBBBBBBBYBYBB",
+          "YBYBBYYYBBBYBYBY",
+          "YYBBBYYYBBBYBYYY"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix8": {
+      "flagged_OR": {
+        "routes": 1204,
+        "distinct": 1204,
+        "paintedRoutes": 3,
+        "painted": 3,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "YYBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 6376,
+        "distinct": 6376,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YBBBBBYBBBYBBBB",
+          "YYBBBBYBBYYBBYB",
+          "YYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBBBBYBBBYBBBB",
+          "YYBBBBYBBYYBBYB",
+          "YYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 35784,
+        "distinct": 35784,
+        "paintedRoutes": 16,
+        "painted": 16,
+        "paintedOriginalPolarity": 8,
+        "original_route_predictions": [
+          "BBBBBBBBBBBBBBB",
+          "BBBBBBBYBBYBBBB",
+          "BYBBBBYBBBYBBYB",
+          "YBBBBBYBBBYBBBB",
+          "YBBBBBYBBYBBBBB",
+          "YYBBBBYBBYYBBYB",
+          "YYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBBBBBBBBBBB",
+          "BBBBBBBYBBYBBBB",
+          "BYBBBBYBBBYBBYB",
+          "YBBBBBYBBBYBBBB",
+          "YBBBBBYBBYBBBBB",
+          "YYBBBBYBBYYBBYB",
+          "YYBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89",
+          "e8340b073b0428ec242c9c6eeaf48b41f6982b37e309b465072801b224994879",
+          "c94efa2c7de19114c8ca96b394471342c6702922649f27db64667f893c12558d",
+          "88ae3b8913896a0a93357adae4492f6ac7cc322458cb96b5648595e5e96355a0",
+          "e05b5153387dab00b5d637df1756f15db319792cae74d3b15914ddbb513247d0"
+        ]
+      }
+    },
+    "prefix9": {
+      "flagged_OR": {
+        "routes": 226,
+        "distinct": 226,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 1453,
+        "distinct": 1453,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBBBBYBBBYBBBB",
+          "YBBBBYBBYYBBYB",
+          "YBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBYBBBYBBBB",
+          "YBBBBYBBYYBBYB",
+          "YBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 25708,
+        "distinct": 25708,
+        "paintedRoutes": 8,
+        "painted": 8,
+        "paintedOriginalPolarity": 4,
+        "original_route_predictions": [
+          "BBBBBYBBBYBBBB",
+          "BBBBBYBBYBBBBB",
+          "YBBBBYBBYYBBYB",
+          "YBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBBYBBBYBBBB",
+          "BBBBBYBBYBBBBB",
+          "YBBBBYBBYYBBYB",
+          "YBBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8",
+          "33b66c0cdaa8fc39617dea13c848a134cded29495469fe26b73ef1f7d99d7f43",
+          "09febf1802705df1e90cbc0bbd11c1bd2dbe06bd1c971a0062e335fd1da42f89"
+        ]
+      }
+    },
+    "prefix10": {
+      "flagged_OR": {
+        "routes": 47,
+        "distinct": 47,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 378,
+        "distinct": 378,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBBBYBBYYBBYB",
+          "BBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBYBBYYBBYB",
+          "BBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 10800,
+        "distinct": 10800,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBBBYBBYYBBYB",
+          "BBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBBYBBYYBBYB",
+          "BBBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix11": {
+      "flagged_OR": {
+        "routes": 33,
+        "distinct": 33,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 280,
+        "distinct": 280,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBBYBBYYBBYB",
+          "BBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBYBBYYBBYB",
+          "BBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 7536,
+        "distinct": 7536,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBBYBBYYBBYB",
+          "BBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBBYBBYYBBYB",
+          "BBBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix12": {
+      "flagged_OR": {
+        "routes": 22,
+        "distinct": 22,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BBYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 206,
+        "distinct": 206,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYBBYYBBYB",
+          "BBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYBBYYBBYB",
+          "BBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 5364,
+        "distinct": 5364,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYBBYYBBYB",
+          "BBYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYBBYYBBYB",
+          "BBYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix13": {
+      "flagged_OR": {
+        "routes": 16,
+        "distinct": 16,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BYBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BYBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 162,
+        "distinct": 162,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYBBYYBBYB",
+          "BYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BYBBYYBBYB",
+          "BYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 4152,
+        "distinct": 4152,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYBBYYBBYB",
+          "BYBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BYBBYYBBYB",
+          "BYBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix14": {
+      "flagged_OR": {
+        "routes": 13,
+        "distinct": 13,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "YBBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 123,
+        "distinct": 123,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YBBYYBBYB",
+          "YBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBYYBBYB",
+          "YBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 3216,
+        "distinct": 3216,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YBBYYBBYB",
+          "YBBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBYYBBYB",
+          "YBBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix15": {
+      "flagged_OR": {
+        "routes": 7,
+        "distinct": 7,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BBYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 44,
+        "distinct": 44,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYYBBYB",
+          "BBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYYBBYB",
+          "BBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 1148,
+        "distinct": 1148,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYYBBYB",
+          "BBYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYYBBYB",
+          "BBYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix16": {
+      "flagged_OR": {
+        "routes": 6,
+        "distinct": 6,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BYYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "BYYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 30,
+        "distinct": 30,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYYBBYB",
+          "BYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BYYBBYB",
+          "BYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 852,
+        "distinct": 852,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYYBBYB",
+          "BYYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "BYYBBYB",
+          "BYYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix17": {
+      "flagged_OR": {
+        "routes": 5,
+        "distinct": 5,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "YYBBYB"
+        ],
+        "held_out_color_patterns": [
+          "YYBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 20,
+        "distinct": 20,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YYBBYB",
+          "YYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "YYBBYB",
+          "YYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 568,
+        "distinct": 568,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YYBBYB",
+          "YYBYYB"
+        ],
+        "held_out_color_patterns": [
+          "YYBBYB",
+          "YYBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix18": {
+      "flagged_OR": {
+        "routes": 3,
+        "distinct": 3,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "YBBYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 9,
+        "distinct": 9,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YBBYB",
+          "YBYYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBYB",
+          "YBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 256,
+        "distinct": 256,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "YBBYB",
+          "YBYYB"
+        ],
+        "held_out_color_patterns": [
+          "YBBYB",
+          "YBYYB"
+        ],
+        "held_out_color_patterns_scope": "original byte stream only",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix19": {
+      "flagged_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BBYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 4,
+        "distinct": 4,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYB",
+          "BYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYB",
+          "BYYB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 88,
+        "distinct": 88,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BBYB",
+          "BYYB"
+        ],
+        "held_out_color_patterns": [
+          "BBYB",
+          "BYYB",
+          "BYYY",
+          "YBBB",
+          "YBBY"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    },
+    "prefix20": {
+      "flagged_OR": {
+        "routes": 1,
+        "distinct": 1,
+        "paintedRoutes": 1,
+        "painted": 1,
+        "paintedOriginalPolarity": 1,
+        "original_route_predictions": [
+          "BYB"
+        ],
+        "held_out_color_patterns": [
+          "BYB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9"
+        ]
+      },
+      "free_right_bit_OR": {
+        "routes": 4,
+        "distinct": 4,
+        "paintedRoutes": 2,
+        "painted": 2,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYB",
+          "YYB"
+        ],
+        "held_out_color_patterns": [
+          "BYB",
+          "YYB"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      },
+      "free_boolean": {
+        "routes": 64,
+        "distinct": 64,
+        "paintedRoutes": 4,
+        "painted": 4,
+        "paintedOriginalPolarity": 2,
+        "original_route_predictions": [
+          "BYB",
+          "YYB"
+        ],
+        "held_out_color_patterns": [
+          "BYB",
+          "YYB",
+          "YYY"
+        ],
+        "held_out_color_patterns_scope": "all surviving streams",
+        "paintedOriginalPolarityHashes": [
+          "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+          "2eb31c87dd48a5ff3747d8aa9a2027470edf6bdd3b1460156afcbf638423bec8"
+        ]
+      }
+    }
+  },
+  "scope": "Route choices are identical to the full raster census. Do not filter by ASCII, URL shape or known bytes. A separate count applies the full 24 painted-end requirement and then original polarity. Byte-level predictions are evaluated against the surviving rule set even where held-out positions were ambiguous.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Geometry and held-out predictions only. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Geometry and held-out predictions only. No private scalar was derived."
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "The retained 16B/7Y rule ORs the low bits of two adjacent nibbles. Treat each of the 23 boundaries as one nibble output. Compare the original 26 matrixsumlist nibbles, allowing three arbitrary insertions. Test fixed common local formulas, and explicit choices of one formula for blue and one for yellow, with standard directions and within-byte orientations. Check also a weaker unordered multiset match.",
+  "native_instruction_nibbles": [
+    6,
+    13,
+    6,
+    1,
+    7,
+    4,
+    7,
+    2,
+    6,
+    9,
+    7,
+    8,
+    7,
+    3,
+    7,
+    5,
+    6,
+    13,
+    6,
+    12,
+    6,
+    9,
+    7,
+    3,
+    7,
+    4
+  ],
+  "instruction_orientations": 8,
+  "results": {
+    "same_formula_all_boundaries": {
+      "tested_output_nibble_sequences": 220,
+      "best_ordered_matches": 12,
+      "best_unordered_agreement": 16,
+      "exact_ordered": [],
+      "best_recipe": {
+        "formula": [
+          false,
+          4,
+          4,
+          "OR",
+          0,
+          0
+        ],
+        "instruction_orientation": [
+          false,
+          false,
+          true
+        ],
+        "selected_values": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          6,
+          7,
+          7,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7,
+          6,
+          6,
+          7,
+          7,
+          6
+        ]
+      }
+    },
+    "separate_formula_by_DBBl_color": {
+      "tested_output_nibble_sequences": 23112,
+      "best_ordered_matches": 13,
+      "best_unordered_agreement": 19,
+      "exact_ordered": [],
+      "best_recipe": {
+        "formula": [
+          [
+            false,
+            4,
+            4,
+            "OR",
+            0,
+            0
+          ],
+          [
+            false,
+            0,
+            0,
+            "right",
+            0,
+            0
+          ]
+        ],
+        "instruction_orientation": [
+          false,
+          false,
+          true
+        ],
+        "selected_values": [
+          7,
+          7,
+          6,
+          6,
+          9,
+          6,
+          6,
+          7,
+          8,
+          5,
+          7,
+          7,
+          6,
+          6,
+          9,
+          7,
+          7,
+          12,
+          1,
+          6,
+          7,
+          5,
+          6
+        ]
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed instruction correspondence check and does not derive private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed instruction correspondence check and does not derive private scalars."
+    }
+  }
+}

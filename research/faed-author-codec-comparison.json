@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "source": "src/secondary-path/phase.html",
+  "checkerboard": {
+    "row_prefixes": "14",
+    "controls": "The fixed table reproduces the authenticated 149-digit message.",
+    "missing_digit_in_raw_FAED": "o",
+    "zeros_in_known_149_digit_ciphertext": 4,
+    "trial_decodes": [
+      {
+        "mapping": "a=1",
+        "order": "source",
+        "tokens_read": 482,
+        "parse_error_position": null,
+        "tokens_from_verified_149_digit_message": 452,
+        "preview_using_only_verified_tokens": "DI?OCC?BUVURROOBHBDC?OD?UOAOLC?OANIBOROOBVARCRKUKAOBCADOUDOCDOYDEADGIOCTOUUCGDOOCCOONUTODB",
+        "whole_decoded_text_is_a_known_instruction": false
+      },
+      {
+        "mapping": "a=1",
+        "order": "reversed",
+        "tokens_read": 482,
+        "parse_error_position": null,
+        "tokens_from_verified_149_digit_message": 452,
+        "preview_using_only_verified_tokens": "BARAARNR?KEBPAUUAUAAURRTBUORCUDA?ARBAACUOGOALDOAORCC??UDUAAU?UDUIBRCBUBUOOADDYDOCRDOOA?HO?",
+        "whole_decoded_text_is_a_known_instruction": false
+      },
+      {
+        "mapping": "a=0",
+        "order": "source",
+        "tokens_read": 469,
+        "parse_error_position": null,
+        "tokens_from_verified_149_digit_message": 429,
+        "preview_using_only_verified_tokens": "CFSDD?BCUTFGODDUFBUCSBDCBDNRDFFSDDRFCFPDODDUBFRO?FO?ORDU?CDID?DFRCFKCFDF?MUDLMDCDD?DDFC?UD",
+        "whole_decoded_text_is_a_known_instruction": false
+      },
+      {
+        "mapping": "a=0",
+        "order": "reversed",
+        "tokens_read": 469,
+        "parse_error_position": null,
+        "tokens_from_verified_149_digit_message": 433,
+        "preview_using_only_verified_tokens": "URORROFCOBRFOFEBKLRKRGOFUUNOVCRB?OURRVDFDDRFFCDRDO?BSCIKRTVC?POPENDRCCFRCD?CDDRBOFBDBCRU??",
+        "whole_decoded_text_is_a_known_instruction": false
+      }
+    ]
+  },
+  "interpretation": "The known table is a control for what the author has used elsewhere. Its unused codewords have no independently verified assignment. The direct FAED previews are not coherent, so this test does not establish a shared checkerboard.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "No verified material was derived by the direct codebook check."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "No verified material was derived by the direct codebook check."
+    }
+  }
+}

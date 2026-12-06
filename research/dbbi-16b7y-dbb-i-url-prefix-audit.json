@@ -1,0 +1,200 @@
+{
+  "scope": "Treat the four original glyphs DBBI as four decoded slots: D is a one-based flagged bit selection, the two prime B slots require blue boundaries using the fixed OR rule, and ordinary I=9 is provisionally read as the one-based location at which the URL path begins. Use only these four glyphs and count whether they select the actual URL without the rest of the DBBI field. Test fully painted low-bit framing and authentic polarity separately, and compare the added effect of ordinary URL syntax. The I reading is post hoc. The byte-order and route families are the established original-grid controls.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "glyphs_first_four": "dbbi",
+  "D_one_based_tap": 4,
+  "I_one_based_path_start": 9,
+  "first_two_corresponding_output_bits": [
+    1,
+    1
+  ],
+  "original_url_held_out": "gsmg.io/theseedisplanted",
+  "original_url_first_path_character": "t",
+  "physical_routes": 9408,
+  "results": {
+    "starting_pool": {
+      "distinct_byte_streams": 36864,
+      "native_survives": true,
+      "distinct_physical_interpretations": 36864,
+      "examples": [
+        "00065770f5282f7ebeae5dbc0b43a93ee0b70bfc10eea2fa",
+        "0007a174afc847e77fb5a2bbc3a052c0bffd3f904350f4fa",
+        "000900bff1be2e14e43fbed722d40d2e06a0521711cf57eb",
+        "000900feb57cf111752a0062e0dd422d7be3fe4142ebef1b",
+        "0009807fb59e1741272d00a38375a1588fef3f05a16bbcef",
+        "0009e0f73dd685a0fcf7f11a85aec1c500b4e482e879adfe"
+      ]
+    },
+    "D": {
+      "distinct_byte_streams": 4608,
+      "native_survives": true,
+      "distinct_physical_interpretations": 4608,
+      "examples": [
+        "00065770f5282f7ebeae5dbc0b43a93ee0b70bfc10eea2fa",
+        "002403fad5f3c445d4a8018b837508b5ef8ff9050bafbc6f",
+        "002a5744479f56bf8048007ec7beba1413fe3ef5a215d83a",
+        "0041c29d7a29f173ff4b62fba1852a01ffdbfe0410e517be",
+        "004800ff56bcf441725a0062e0d7428d78fbfe5042eb1efb",
+        "004880bf569f4744572a00a3835d215aefe33f41a1eb7bec"
+      ]
+    },
+    "D_BB": {
+      "distinct_byte_streams": 2553,
+      "native_survives": true,
+      "distinct_physical_interpretations": 2553,
+      "examples": [
+        "005a7241f4bc56ff004800bfefb12e04e5bf8fd728740d2e",
+        "00b49d045e7ad5fe002401fbef1ae8414ffbe3d6285d60e8",
+        "00fed57a5e049db4008c0ed685623dbeff1484aef1be1f40",
+        "00ff56bcf441725a0062e0d7428d78fbfe5042eb1efbf004",
+        "0113cdc56cb031644f4d2cdd54170b53e7a7dfd69cced2cc",
+        "019167466c1b184de564697655d1a195cfcbf6d672e69667"
+      ]
+    },
+    "D_BB_I": {
+      "distinct_byte_streams": 11,
+      "native_survives": true,
+      "distinct_physical_interpretations": 11,
+      "examples": [
+        "3f8c7bee2ce7142f89368a615aa6248bcea9813e71068ea0",
+        "3fbb1decee4e732f1116c18a65a724a51721a997c8067710",
+        "3fbfb8ccee4e732f1368818a65a724a4e8a1a993e8067208",
+        "3fde31ee2ce7142f6d118a615aa62473d1a9817c710604f1",
+        "63f8bb200ecc912fb0722e9aa44ccb308a2d921ee59ce6ce",
+        "67736d672e696f2f746865736565646973706c616e746564"
+      ]
+    },
+    "paint_and_original_polarity": {
+      "distinct_byte_streams": 8,
+      "native_survives": true,
+      "distinct_physical_interpretations": 8,
+      "examples": [
+        "05646e7463706c6165656469772f74686573e7736d672e69",
+        "0d2ce9cd6d9dcf9d4c2c5de9dd2c4d4d4d0c6c1d8c5cec4d",
+        "4dec5c8c1d6c0c4d4d4d2cdde95d2c4c9dcf9d6dcde92c0d",
+        "6465746e616c707369646565736568742f6f692e676d7367",
+        "67736d672e696f2f746865736565646973706c616e746564",
+        "692e676d73e7736568742f7769646565616c7063746e6405"
+      ]
+    },
+    "paint_and_original_polarity_plus_D": {
+      "distinct_byte_streams": 8,
+      "native_survives": true,
+      "distinct_physical_interpretations": 8,
+      "examples": [
+        "05646e7463706c6165656469772f74686573e7736d672e69",
+        "0d2ce9cd6d9dcf9d4c2c5de9dd2c4d4d4d0c6c1d8c5cec4d",
+        "4dec5c8c1d6c0c4d4d4d2cdde95d2c4c9dcf9d6dcde92c0d",
+        "6465746e616c707369646565736568742f6f692e676d7367",
+        "67736d672e696f2f746865736565646973706c616e746564",
+        "692e676d73e7736568742f7769646565616c7063746e6405"
+      ]
+    },
+    "paint_and_original_polarity_plus_D_BB": {
+      "distinct_byte_streams": 3,
+      "native_survives": true,
+      "distinct_physical_interpretations": 3,
+      "examples": [
+        "4dec5c8c1d6c0c4d4d4d2cdde95d2c4c9dcf9d6dcde92c0d",
+        "67736d672e696f2f746865736565646973706c616e746564",
+        "9d6dcde92cede95d2c4c9d4d4d4d2c9d1d6c0ced5c4c4dc0"
+      ],
+      "first_slash_positions": [
+        null,
+        8,
+        null
+      ]
+    },
+    "paint_and_original_polarity_plus_D_BB_I": {
+      "distinct_byte_streams": 1,
+      "native_survives": true,
+      "distinct_physical_interpretations": 1,
+      "examples": [
+        "67736d672e696f2f746865736565646973706c616e746564"
+      ]
+    },
+    "paint_and_original_polarity_plus_URL_syntax": {
+      "distinct_byte_streams": 1,
+      "native_survives": true,
+      "distinct_physical_interpretations": 1,
+      "examples": [
+        "67736d672e696f2f746865736565646973706c616e746564"
+      ]
+    },
+    "paint_and_original_polarity_plus_D_BB_I_and_URL_syntax": {
+      "distinct_byte_streams": 1,
+      "native_survives": true,
+      "distinct_physical_interpretations": 1,
+      "examples": [
+        "67736d672e696f2f746865736565646973706c616e746564"
+      ]
+    }
+  },
+  "alternative_path_start_glyphs": {
+    "2": {
+      "distinct_byte_streams": 0,
+      "native_survives": false,
+      "distinct_physical_interpretations": 0,
+      "examples": []
+    },
+    "3": {
+      "distinct_byte_streams": 0,
+      "native_survives": false,
+      "distinct_physical_interpretations": 0,
+      "examples": []
+    },
+    "4": {
+      "distinct_byte_streams": 0,
+      "native_survives": false,
+      "distinct_physical_interpretations": 0,
+      "examples": []
+    },
+    "5": {
+      "distinct_byte_streams": 0,
+      "native_survives": false,
+      "distinct_physical_interpretations": 0,
+      "examples": []
+    },
+    "6": {
+      "distinct_byte_streams": 0,
+      "native_survives": false,
+      "distinct_physical_interpretations": 0,
+      "examples": []
+    },
+    "7": {
+      "distinct_byte_streams": 0,
+      "native_survives": false,
+      "distinct_physical_interpretations": 0,
+      "examples": []
+    },
+    "8": {
+      "distinct_byte_streams": 0,
+      "native_survives": false,
+      "distinct_physical_interpretations": 0,
+      "examples": []
+    },
+    "9": {
+      "distinct_byte_streams": 1,
+      "native_survives": true,
+      "distinct_physical_interpretations": 1,
+      "examples": [
+        "67736d672e696f2f746865736565646973706c616e746564"
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage route selection and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage route selection and derives no private key candidates."
+    }
+  }
+}

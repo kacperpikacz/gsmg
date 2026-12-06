@@ -1,0 +1,330 @@
+{
+  "scope": "Use the original near-white cell or arbitrary cells as the starting point of a square or diamond expansion, skipping cells beyond the original 14x14 rectangle. Compare orientations and both directions, five splits of four exterior buffer cells and the known physical padding control, plus both intra-byte directions and near-white values. Score ordinary URL syntax, original painted low-bit framing and the full 23-color DBBI mask using the fixed fourth bit or the flag\u2019s position within a candidate group. Native spiral readout is the positive control.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "flag_row_column_one_based": [
+    8,
+    5
+  ],
+  "results": {
+    "nearwhite": {
+      "routes": 32,
+      "distinct_strings": 512,
+      "best_printable_ascii_bytes": 15,
+      "maximum_painted_ends": 7,
+      "physically_framed_reads": 0,
+      "max_DBBI_matches": 19,
+      "URL_syntax_matches": 0,
+      "original_URL_matches": 0,
+      "complete_fingerprint_or_URL_hits": [],
+      "examples_of_maximum_DBBI_fit": [
+        {
+          "route": [
+            "square",
+            5,
+            false,
+            [
+              7,
+              4
+            ]
+          ],
+          "buffer": "buffer_front_2",
+          "nearwhite_as_one": false,
+          "reverse_bytes": true,
+          "match": 19,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "square",
+            5,
+            false,
+            [
+              7,
+              4
+            ]
+          ],
+          "buffer": "buffer_front_2",
+          "nearwhite_as_one": true,
+          "reverse_bytes": true,
+          "match": 19,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "square",
+            7,
+            false,
+            [
+              7,
+              4
+            ]
+          ],
+          "buffer": "buffer_front_0",
+          "nearwhite_as_one": false,
+          "reverse_bytes": false,
+          "match": 19,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "square",
+            7,
+            false,
+            [
+              7,
+              4
+            ]
+          ],
+          "buffer": "buffer_front_0",
+          "nearwhite_as_one": true,
+          "reverse_bytes": false,
+          "match": 19,
+          "within_right_bit_from_LSB": 4
+        }
+      ]
+    },
+    "rabbit_eye": {
+      "routes": 32,
+      "distinct_strings": 752,
+      "best_printable_ascii_bytes": 15,
+      "maximum_painted_ends": 10,
+      "physically_framed_reads": 0,
+      "max_DBBI_matches": 21,
+      "URL_syntax_matches": 0,
+      "original_URL_matches": 0,
+      "complete_fingerprint_or_URL_hits": [],
+      "examples_of_maximum_DBBI_fit": [
+        {
+          "route": [
+            "square",
+            3,
+            true,
+            [
+              7,
+              7
+            ]
+          ],
+          "buffer": "buffer_front_3",
+          "nearwhite_as_one": false,
+          "reverse_bytes": true,
+          "match": 21,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "square",
+            3,
+            true,
+            [
+              7,
+              7
+            ]
+          ],
+          "buffer": "buffer_front_3",
+          "nearwhite_as_one": true,
+          "reverse_bytes": true,
+          "match": 21,
+          "within_right_bit_from_LSB": 4
+        }
+      ]
+    },
+    "other_cells": {
+      "routes": 5752,
+      "distinct_strings": 137320,
+      "best_printable_ascii_bytes": 23,
+      "maximum_painted_ends": 21,
+      "physically_framed_reads": 0,
+      "max_DBBI_matches": 22,
+      "URL_syntax_matches": 0,
+      "original_URL_matches": 0,
+      "complete_fingerprint_or_URL_hits": [],
+      "examples_of_maximum_DBBI_fit": [
+        {
+          "route": [
+            "diamond",
+            5,
+            false,
+            [
+              9,
+              2
+            ]
+          ],
+          "buffer": "buffer_front_3",
+          "nearwhite_as_one": true,
+          "reverse_bytes": true,
+          "match": 22,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "square",
+            5,
+            true,
+            [
+              2,
+              5
+            ]
+          ],
+          "buffer": "buffer_front_2",
+          "nearwhite_as_one": false,
+          "reverse_bytes": false,
+          "match": 22,
+          "within_right_bit_from_LSB": 2
+        },
+        {
+          "route": [
+            "square",
+            5,
+            true,
+            [
+              2,
+              5
+            ]
+          ],
+          "buffer": "buffer_front_2",
+          "nearwhite_as_one": true,
+          "reverse_bytes": false,
+          "match": 22,
+          "within_right_bit_from_LSB": 2
+        }
+      ]
+    },
+    "native_control": {
+      "routes": 1,
+      "distinct_strings": 20,
+      "best_printable_ascii_bytes": 24,
+      "maximum_painted_ends": 24,
+      "physically_framed_reads": 4,
+      "max_DBBI_matches": 23,
+      "URL_syntax_matches": 2,
+      "original_URL_matches": 2,
+      "complete_fingerprint_or_URL_hits": [
+        [
+          [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "original_four_padding_tiles",
+          false,
+          0,
+          24,
+          23,
+          "67736d672e696f2f746865736565646973706c616e746564"
+        ],
+        [
+          [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "original_four_padding_tiles",
+          false,
+          1,
+          24,
+          23,
+          "67736d672e696f2f746865736565646973706c617e746564"
+        ],
+        [
+          [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "buffer_front_0",
+          false,
+          0,
+          24,
+          23,
+          "67736d672e696f2f746865736565646973706c616e746564"
+        ],
+        [
+          [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "buffer_front_0",
+          false,
+          1,
+          24,
+          23,
+          "67736d672e696f2f746865736565646973706c617e746564"
+        ]
+      ],
+      "examples_of_maximum_DBBI_fit": [
+        {
+          "route": [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "buffer": "original_four_padding_tiles",
+          "nearwhite_as_one": false,
+          "reverse_bytes": false,
+          "match": 23,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "buffer": "original_four_padding_tiles",
+          "nearwhite_as_one": true,
+          "reverse_bytes": false,
+          "match": 23,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "buffer": "buffer_front_0",
+          "nearwhite_as_one": false,
+          "reverse_bytes": false,
+          "match": 23,
+          "within_right_bit_from_LSB": 4
+        },
+        {
+          "route": [
+            "native",
+            0,
+            false,
+            null
+          ],
+          "buffer": "buffer_front_0",
+          "nearwhite_as_one": true,
+          "reverse_bytes": false,
+          "match": 23,
+          "within_right_bit_from_LSB": 4
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage route and URL structure without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage route and URL structure without deriving candidate private keys."
+    }
+  }
+}

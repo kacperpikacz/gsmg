@@ -1,0 +1,416 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Try interpreting the literal DBBI prefix as a four-glyph header under any two distinct standard A1Z26 color values, either numeric origin or read direction, and optional removal of embedded decimal zeros. Compare removing it entirely with retaining its first four positional slots implicitly. For FAED, isolating four leading glyphs leaves 566, which fits five 95-glyph lanes plus one 91-glyph lane. Treat the first four glyphs as the marked padding records of the short lane. Test whether any lane reproduces the original DBBI glyphs, raw prime locations, or 91 ASCII data bits of the original matrixsumlist command under a shared symbol map.",
+  "DBBI_glyph_treatment": {
+    "keep_original_source": {
+      "removed_prefix_glyphs": 0,
+      "first_slot_index_origin_relative": 0,
+      "slots_in_payload": 84,
+      "palette_colors_scored": 23,
+      "successful_code_and_direction_counts": {
+        "(1, False, 1, False, 2, 25)": 1,
+        "(1, False, 1, True, 2, 25)": 32,
+        "(1, False, 1, True, 20, 25)": 32
+      }
+    },
+    "drop_four_and_restart_indexing": {
+      "removed_prefix_glyphs": 4,
+      "first_slot_index_origin_relative": 0,
+      "slots_in_payload": 84,
+      "palette_colors_scored": 23,
+      "successful_code_and_direction_counts": {}
+    },
+    "drop_four_but_keep_their_slot_numbers": {
+      "removed_prefix_glyphs": 4,
+      "first_slot_index_origin_relative": 4,
+      "slots_in_payload": 80,
+      "palette_colors_scored": 21,
+      "successful_code_and_direction_counts": {
+        "(1, False, 1, False, 2, 25)": 1,
+        "(1, False, 1, True, 2, 25)": 32,
+        "(1, False, 1, True, 20, 25)": 32
+      }
+    }
+  },
+  "DBBI_unrestricted_layout_lower_bound_with_canonical_codes": {
+    "minimum_decoded_slots_for_23_one_based_primes": 83,
+    "extra_yellow_digits": 7,
+    "minimum_glyphs_with_canonical_labels": 90,
+    "remaining_if_first_four_are_separate": 87
+  },
+  "FAED_hypothesis": {
+    "full_length": 570,
+    "prefix_length": 4,
+    "remaining_length": 566,
+    "wide_lanes_count": 5,
+    "wide_lane_length": 95,
+    "short_lane_length": 91,
+    "distinct_lanes_tested": 24,
+    "best_matches": {
+      "raw_DBBI_max_shared_letter_map_agreement": 34,
+      "raw_plain_literal_matches": 15,
+      "matrixsumlist_data_max_uniform_alphabet_map_matches": 65,
+      "raw_prime_placement_max_uniform_alphabet_map_matches": 68
+    },
+    "exact_matches": {
+      "raw_DBBI_max_shared_letter_map_agreement": 0,
+      "raw_plain_literal_matches": 0,
+      "matrixsumlist_data_max_uniform_alphabet_map_matches": 0,
+      "raw_prime_placement_max_uniform_alphabet_map_matches": 0
+    },
+    "per_lane": [
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": false,
+          "read_lane": 1,
+          "is_short_lane": true,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 31,
+        "raw_plain_literal_matches": 13,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 60,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": false,
+          "read_lane": 2,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 32,
+        "raw_plain_literal_matches": 6,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 58,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": false,
+          "read_lane": 3,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 31,
+        "raw_plain_literal_matches": 13,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 56,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 64
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": false,
+          "read_lane": 4,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 32,
+        "raw_plain_literal_matches": 8,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 61,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 61
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": false,
+          "read_lane": 5,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 32,
+        "raw_plain_literal_matches": 10,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 59,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 65
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": false,
+          "read_lane": 6,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 31,
+        "raw_plain_literal_matches": 8,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 65,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 68
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": true,
+          "read_lane": 1,
+          "is_short_lane": true,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 31,
+        "raw_plain_literal_matches": 9,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 61,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": true,
+          "read_lane": 2,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 30,
+        "raw_plain_literal_matches": 13,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 57,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 61
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": true,
+          "read_lane": 3,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 29,
+        "raw_plain_literal_matches": 15,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 62,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 64
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": true,
+          "read_lane": 4,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 34,
+        "raw_plain_literal_matches": 8,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 61,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 64
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": true,
+          "read_lane": 5,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 32,
+        "raw_plain_literal_matches": 10,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 59,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 64
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": false,
+          "reverse_lane": true,
+          "read_lane": 6,
+          "is_short_lane": false,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 32,
+        "raw_plain_literal_matches": 13,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 58,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 61
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": false,
+          "read_lane": 2,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 27,
+        "raw_plain_literal_matches": 10,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 58,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": false,
+          "read_lane": 3,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 33,
+        "raw_plain_literal_matches": 6,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 61,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": false,
+          "read_lane": 4,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 30,
+        "raw_plain_literal_matches": 13,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 57,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": false,
+          "read_lane": 5,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 30,
+        "raw_plain_literal_matches": 9,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 57,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 63
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": true,
+          "read_lane": 2,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 28,
+        "raw_plain_literal_matches": 8,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 56,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 61
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": true,
+          "read_lane": 3,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 34,
+        "raw_plain_literal_matches": 6,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 57,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": true,
+          "read_lane": 4,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 30,
+        "raw_plain_literal_matches": 9,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 58,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 66
+      },
+      {
+        "source": {
+          "short_lane": 1,
+          "reverse_FAED": true,
+          "reverse_lane": true,
+          "read_lane": 5,
+          "is_short_lane": false,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 29,
+        "raw_plain_literal_matches": 8,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 60,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 64
+      },
+      {
+        "source": {
+          "short_lane": 6,
+          "reverse_FAED": false,
+          "reverse_lane": false,
+          "read_lane": 6,
+          "is_short_lane": true,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 33,
+        "raw_plain_literal_matches": 12,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 64,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 64
+      },
+      {
+        "source": {
+          "short_lane": 6,
+          "reverse_FAED": false,
+          "reverse_lane": true,
+          "read_lane": 6,
+          "is_short_lane": true,
+          "four_padding_glyphs": "faed"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 26,
+        "raw_plain_literal_matches": 7,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 60,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 61
+      },
+      {
+        "source": {
+          "short_lane": 6,
+          "reverse_FAED": true,
+          "reverse_lane": false,
+          "read_lane": 6,
+          "is_short_lane": true,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 31,
+        "raw_plain_literal_matches": 6,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 58,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 62
+      },
+      {
+        "source": {
+          "short_lane": 6,
+          "reverse_FAED": true,
+          "reverse_lane": true,
+          "read_lane": 6,
+          "is_short_lane": true,
+          "four_padding_glyphs": "cihi"
+        },
+        "raw_DBBI_max_shared_letter_map_agreement": 31,
+        "raw_plain_literal_matches": 7,
+        "matrixsumlist_data_max_uniform_alphabet_map_matches": 63,
+        "raw_prime_placement_max_uniform_alphabet_map_matches": 61
+      }
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical source formatting and produced no candidate private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical source formatting and produced no candidate private scalar."
+    }
+  }
+}

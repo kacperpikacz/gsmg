@@ -1,0 +1,77 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Read each of the 16 blue Cosmic Duality blocks as an independent 16-byte ciphertext. Use its own Architect word, the only yellow word in its row, concatenation in both orders or letter weaving. Use SHA-256 directly for AES-256 and its first 16 bytes for AES-128. The IV is zero, the yellow block, or the previous packet block. Keep all four one-yellow-per-row phases, two packet directions, corresponding/no rotation of the packet, and alphabetical versus chronological order within each word group. Use no padding removal for key extraction. Check adjacent decrypted block pairs and any aligned textual 64-hex-nibble private value against both prize addresses.",
+  "blue_blocks_per_row": {
+    "1": [
+      5,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "2": [
+      4,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "3": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "4": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ]
+  },
+  "tested_complete_streams": 1008,
+  "distinct_block_decryptions": 10872,
+  "streams_by_number_of_printable_records": {
+    "0": 1008
+  },
+  "streams_by_padded_printable_records": {
+    "0": 1008
+  },
+  "recognized_or_readable_streams": [],
+  "scalar_count": 10956,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 21912,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 21912,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The NIST AES-256 block fixture validates the CBC implementation with zero IV."
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "scope": "Compare current official PNG and earliest successful official PNG capture byte for byte with the local source and the pinned April 2020 mirror. Check index records for bare, www and alpha domains. Separate contemporary reports of the PNG transition from independently recoverable pixels.",
+  "local_source": "src/primary-path/phase0/puzzle.png",
+  "current_official": {
+    "url": "https://gsmg.io/puzzle",
+    "http_status": 200,
+    "sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830"
+  },
+  "earliest_official_PNG_replay": {
+    "url": "https://web.archive.org/web/20201112011308id_/https://gsmg.io/puzzle",
+    "http_status": 200,
+    "sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "near_white_row_column_one_based": [
+      8,
+      5
+    ]
+  },
+  "earliest_verified_copy": {
+    "mirror": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/c4b6a20e8bff6ae1df1e8b1819b6fd1d27d361df/puzzle.png",
+    "commit_date": "2020-04-26T00:13:50Z",
+    "sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830"
+  },
+  "wayback": {
+    "bare_cdx": "https://web.archive.org/cdx/search/cdx?url=gsmg.io%2Fpuzzle&matchType=exact&output=json",
+    "identical_index_for_www": true,
+    "alpha_records": 0,
+    "records": [
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20201109085204",
+        "original": "https://gsmg.io/Puzzle",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "WWVGAGLHFA6D4PBGBE54FLAF46L46E23",
+        "length": "6518"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20201112011308",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "image/png",
+        "statuscode": "200",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "22435"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20230108062522",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "image/png",
+        "statuscode": "200",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "23621"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20240910160918",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "XDJSAYMZ47WIDXTJ6IDRG2HZBGEAQDXO",
+        "length": "1723"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20250817175043",
+        "original": "http://gsmg.io/puzzle",
+        "mimetype": "unk",
+        "statuscode": "301",
+        "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+        "length": "405"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20260104233716",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "image/png",
+        "statuscode": "200",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "22679"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20260306213327",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "text/html",
+        "statuscode": "404",
+        "digest": "CZ6DYBDBQKPVZLOVRMRVDQDGPQYBSHSY",
+        "length": "2748"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20260418153911",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "image/png",
+        "statuscode": "200",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "22712"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20260819124642",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "698"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20260825232142",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "656"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20260923185943",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "664"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20260925144816",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "661"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261001115222",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "663"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261001115244",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "image/png",
+        "statuscode": "200",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "22057"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261017150236",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "658"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261027235504",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "663"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261029203602",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "664"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261029203612",
+        "original": "https://gsmg.io/Puzzle",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "DC2EF4WLAIHSK6PAG5D6VHSSDXVKVRG4",
+        "length": "1516"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261102000613",
+        "original": "https://gsmg.io/puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+        "length": "702"
+      },
+      {
+        "urlkey": "io,gsmg)/puzzle",
+        "timestamp": "20261115184632",
+        "original": "https://gsmg.io/Puzzle",
+        "mimetype": "warc/revisit",
+        "statuscode": "-",
+        "digest": "DC2EF4WLAIHSK6PAG5D6VHSSDXVKVRG4",
+        "length": "674"
+      }
+    ],
+    "same_digest_count": 14,
+    "PNG_digest_in_index": "3L3FK2TTD6NM25PIFB4TOXFYZUPLZ4MW",
+    "2024_revisit_nonmatching_digest_replay": {
+      "url": "https://web.archive.org/web/20240910160918id_/https://gsmg.io/puzzle",
+      "http_status": 404
+    }
+  },
+  "historical_reports": {
+    "2019_reddit_format_transition": {
+      "date_as_reported": "2019-06-05",
+      "source": "https://www.reddit.com/r/bitcoinpuzzles/comments/bf7siz/gsmgio_5_btc_puzzle_challenge/",
+      "observation": "The repost records a change to PNG to preserve hidden details. No June image bytes were available from this post."
+    },
+    "creator_posts": [
+      {
+        "id": 1537,
+        "date": "2019-10-13T18:38:53+00:00",
+        "observation": "Shares the original /puzzle link. The local export provides no original image bytes with this message."
+      },
+      {
+        "id": 1710,
+        "date": "2020-01-14T10:38:06+00:00",
+        "observation": "Refers back to the first puzzle piece and explicitly assigns numbers to both colors."
+      }
+    ]
+  },
+  "limit": "The earliest verified flagged image remains 2020-04-26. The files before or at the June 2019 format transition are unverified. Wayback coverage and a report of conversion are insufficient to date the flagged tile itself to 2019.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares poster bytes and archival metadata and generates no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares poster bytes and archival metadata and generates no private-key candidates."
+    }
+  },
+  "followup": {
+    "earliest_traced_copy": "2019-06-14 Reddit archival dataset",
+    "result": "The archived post provides a link to a byte-identical PNG, extending verified provenance beyond the April 2020 mirror.",
+    "report": "research/dbbi-16b7y-june-2019-image-audit.json"
+  }
+}

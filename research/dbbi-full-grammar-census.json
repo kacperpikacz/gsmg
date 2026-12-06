@@ -1,0 +1,457 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "poster_colors": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "grammar": "One-digit or two-digit A1Z26 ordinary values. At prime positions allow exactly two values, both used at least once. When restoring zeros, codes 10 and 20 can be spelled as 1 or 2 in the source. All raw symbols must be consumed.",
+  "census": {
+    "forward/origin-0/restore-zero-False": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [],
+      "all_completed_parses_by_number_of_prime_slots": {},
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {},
+      "complete_parses_without_restore": []
+    },
+    "forward/origin-1/restore-zero-False": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [
+        {
+          "codes": [
+            2,
+            25
+          ],
+          "lengths": {
+            "84": 2,
+            "83": 2
+          }
+        }
+      ],
+      "all_completed_parses_by_number_of_prime_slots": {
+        "23": 4
+      },
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {
+        "unchanged-prefix": 0,
+        "nearwhite-byte-flipped": 1,
+        "nearwhite-added": 1
+      },
+      "complete_parses_without_restore": [
+        {
+          "codes": [
+            2,
+            25
+          ],
+          "decoded_length": 84,
+          "marker_count": 23,
+          "marker_colors": "BBBBYBBBYYBBBBBBBYYBBYB",
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+        },
+        {
+          "codes": [
+            2,
+            25
+          ],
+          "decoded_length": 83,
+          "marker_count": 23,
+          "marker_colors": "BBBBYBBBYYBBBBBBBYYBBYY",
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHBEFFCDBZCCCGBFYEGGECYDCIBFBFFGIGYEEAY"
+        },
+        {
+          "codes": [
+            2,
+            25
+          ],
+          "decoded_length": 84,
+          "marker_count": 23,
+          "marker_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE"
+        },
+        {
+          "codes": [
+            2,
+            25
+          ],
+          "decoded_length": 83,
+          "marker_count": 23,
+          "marker_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+          "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEAY"
+        }
+      ]
+    },
+    "forward/origin-0/restore-zero-True": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [],
+      "all_completed_parses_by_number_of_prime_slots": {},
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {},
+      "complete_parses_without_restore": []
+    },
+    "forward/origin-1/restore-zero-True": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [
+        {
+          "codes": [
+            2,
+            25
+          ],
+          "lengths": {
+            "84": 48,
+            "83": 48
+          }
+        },
+        {
+          "codes": [
+            20,
+            25
+          ],
+          "lengths": {
+            "84": 48,
+            "83": 48
+          }
+        }
+      ],
+      "all_completed_parses_by_number_of_prime_slots": {
+        "23": 192
+      },
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {
+        "unchanged-prefix": 0,
+        "nearwhite-byte-flipped": 64,
+        "nearwhite-added": 64
+      },
+      "complete_parses_without_restore": []
+    },
+    "reverse/origin-0/restore-zero-False": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [],
+      "all_completed_parses_by_number_of_prime_slots": {},
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {},
+      "complete_parses_without_restore": []
+    },
+    "reverse/origin-1/restore-zero-False": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [],
+      "all_completed_parses_by_number_of_prime_slots": {},
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {},
+      "complete_parses_without_restore": []
+    },
+    "reverse/origin-0/restore-zero-True": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [],
+      "all_completed_parses_by_number_of_prime_slots": {},
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {},
+      "complete_parses_without_restore": []
+    },
+    "reverse/origin-1/restore-zero-True": {
+      "unordered_code_pairs_tested": 325,
+      "pairs_with_complete_parse": [],
+      "all_completed_parses_by_number_of_prime_slots": {},
+      "poster_exact_24": [],
+      "poster_23_prefix_comparisons": {},
+      "complete_parses_without_restore": []
+    }
+  },
+  "independent_24_marker_budget": {
+    "forward/origin-0": {
+      "extra_digits_available": 1,
+      "reachable_by_slot": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "states_at_final_reachable_slot": [
+        {
+          "raw_digits_consumed": 8,
+          "permitted_prime_values": [
+            2,
+            9
+          ],
+          "next_raw_digits": "33",
+          "remaining_double_tokens": 0
+        }
+      ],
+      "last_successful_slot": 7
+    },
+    "forward/origin-1": {
+      "extra_digits_available": 2,
+      "reachable_by_slot": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "states_at_final_reachable_slot": [
+        {
+          "raw_digits_consumed": 38,
+          "permitted_prime_values": [
+            2,
+            25
+          ],
+          "next_raw_digits": "52",
+          "remaining_double_tokens": 0
+        }
+      ],
+      "last_successful_slot": 36
+    },
+    "reverse/origin-0": {
+      "extra_digits_available": 1,
+      "reachable_by_slot": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        0
+      ],
+      "states_at_final_reachable_slot": [
+        {
+          "raw_digits_consumed": 7,
+          "permitted_prime_values": [
+            1,
+            5
+          ],
+          "next_raw_digits": "79",
+          "remaining_double_tokens": 1
+        },
+        {
+          "raw_digits_consumed": 8,
+          "permitted_prime_values": [
+            2,
+            5
+          ],
+          "next_raw_digits": "97",
+          "remaining_double_tokens": 0
+        }
+      ],
+      "last_successful_slot": 7
+    },
+    "reverse/origin-1": {
+      "extra_digits_available": 2,
+      "reachable_by_slot": [
+        1,
+        2,
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "states_at_final_reachable_slot": [
+        {
+          "raw_digits_consumed": 7,
+          "permitted_prime_values": [
+            5,
+            21
+          ],
+          "next_raw_digits": "79",
+          "remaining_double_tokens": 1
+        }
+      ],
+      "last_successful_slot": 6
+    }
+  },
+  "restored_zero_variants": {
+    "2/25": {
+      "zero_counts": {
+        "0": 4,
+        "1": 18,
+        "2": 32,
+        "3": 28,
+        "4": 12,
+        "5": 2
+      },
+      "color_masks": {
+        "BBBBYBBBYYBBBBBBBYYBBYB": 16,
+        "BBBBYBBBYYBBBBBBBYYBBYY": 16,
+        "BBBBYBBBYYBBBBYBBYYBBYB": 32,
+        "BBBBYBBBYYBBBBYBBYYBBYY": 32
+      }
+    },
+    "20/25": {
+      "zero_counts": {
+        "17": 20,
+        "16": 7,
+        "18": 30,
+        "15": 1,
+        "19": 25,
+        "20": 11,
+        "21": 2
+      },
+      "color_masks": {
+        "BBBBYBBBYYBBBBBBBYYBBYB": 16,
+        "BBBBYBBBYYBBBBBBBYYBBYY": 16,
+        "BBBBYBBBYYBBBBYBBYYBBYB": 32,
+        "BBBBYBBBYYBBBBYBBYYBBYY": 32
+      }
+    }
+  },
+  "materials_from_all_complete_parses": 584,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 1168,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 1168,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 584,
+        "decryptions": 2336,
+        "valid_padding": 10,
+        "padding_1": 10
+      },
+      "elapsed_seconds": 0.017,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 40,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 40,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 584,
+        "decryptions": 2336,
+        "valid_padding": 10,
+        "padding_1": 10
+      },
+      "elapsed_seconds": 0.016,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 40,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 40,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 584,
+        "decryptions": 2336,
+        "valid_padding": 15,
+        "padding_1": 14,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.013,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Synthetic A,B,Y,J fixture matched the same known schedule both with literal zero and with the zero removed."
+  ]
+}

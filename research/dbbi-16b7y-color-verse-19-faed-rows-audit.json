@@ -1,0 +1,48 @@
+{
+  "scope": "Remove the explicit color words from the second line of the creator\u2019s color clue, leaving nineteen letters. The thirty raw prime-role glyphs of canonical DBBI define 30 columns, giving a 19x30 FAED frame. Compare row sums over all columns or fixed classes of DBBI token positions to the nineteen letters. Allow both matrix fills and directions, all column shifts, target reversal, a common additive bias, and every possible fixed numerical value per glyph modulo 26. Solve exact consistency modulo 2 and 13, then train separately on 12 rows and score the seven remaining rows only when the fitted arithmetic determines their outputs.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/sowut_messages.json"
+  ],
+  "inner_second_line": "hasanumberandsodoes",
+  "raw_marker_glyphs": "BBBBYeBBBYeYeBBBBYeBBYeYeBBYeB",
+  "distinct_row_count_matrices": 964,
+  "comparisons": 1928,
+  "best_fixed_A1Z26_sum_with_sign_and_bias": 6,
+  "any_nine_fixed_glyph_weights_exact": [],
+  "fits_training_12_rows": 0,
+  "most_holdout_rows_with_prediction": 0,
+  "most_correct_holdout_rows": 0,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a literal row-sum hint and produces no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a literal row-sum hint and produces no private key candidates."
+    }
+  },
+  "literal_color_aggregation": {
+    "scope": "Sum blue and yellow token columns separately; apply AND, OR or XOR to each pair of sums and read residues modulo 26. The color intervals, index bases and number orientations are predeclared.",
+    "results": {
+      "AND": {
+        "comparisons": 8640,
+        "best_matches": 5,
+        "exact": 0
+      },
+      "OR": {
+        "comparisons": 8640,
+        "best_matches": 4,
+        "exact": 0
+      },
+      "XOR": {
+        "comparisons": 8640,
+        "best_matches": 6,
+        "exact": 0
+      }
+    }
+  }
+}

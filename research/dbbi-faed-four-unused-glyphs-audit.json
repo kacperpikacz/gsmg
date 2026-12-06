@@ -1,0 +1,261 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Freeze the 24 zero-based prime records selected by the 15B/8Y fit. Reserve the first and second glyph columns for the OR colors. Test the other four as two ternary digits per glyph, 24 packed byte-like values or one 192-bit flag stream. The latter can replace the 192 URL bits in the measured-60 plus 1 plus 3 projection.",
+  "prime_records_in_exact_FAED_order": [
+    89,
+    83,
+    79,
+    73,
+    71,
+    67,
+    61,
+    59,
+    53,
+    47,
+    43,
+    41,
+    37,
+    31,
+    29,
+    23,
+    19,
+    17,
+    13,
+    11,
+    7,
+    5,
+    3,
+    2
+  ],
+  "literal_24_byte_certificate_mod257": {
+    "poster_URL": {
+      "coefficient_rank": 9,
+      "augmented_rank": 10
+    },
+    "poster_URL_reversed": {
+      "coefficient_rank": 9,
+      "augmented_rank": 10
+    }
+  },
+  "best_constant_shift_comparisons": {
+    "native": {
+      "matches": 5,
+      "offset": 39,
+      "column_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "ternary_axes": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "reversed": {
+      "matches": 5,
+      "offset": 42,
+      "column_order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "ternary_axes": [
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "best_affine_mod256_comparisons": {
+    "native": {
+      "matches": 6,
+      "offset": 117,
+      "multiplier": 255,
+      "column_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "ternary_axes": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "reversed": {
+      "matches": 5,
+      "offset": 108,
+      "multiplier": 193,
+      "column_order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "ternary_axes": [
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "flag_projection_count": 108,
+  "raw_256_bit_candidates": 20736,
+  "hashed_inputs": 178,
+  "raw_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 41472,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 41472,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "hash_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 356,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 356,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "raw_matches": [],
+  "hash_matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 178,
+        "decryptions": 712,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 178,
+        "decryptions": 712,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 178,
+        "decryptions": 712,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "independent_poster_color_recovery_from_192_bit_flag_projections": {
+    "best_of_23_by_reading": {
+      "84": 19,
+      "83": 19
+    },
+    "exact_verification_matches": {
+      "84": [],
+      "83": []
+    },
+    "tested_bit_positions": "The native poster left LSB plus any of eight right byte bit positions."
+  }
+}

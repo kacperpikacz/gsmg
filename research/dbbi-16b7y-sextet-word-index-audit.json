@@ -1,0 +1,243 @@
+{
+  "scope": "For each of 23 independently reconstructed poster boundaries remove the two OR inputs and read the other six bits of their two nibbles. Compare to the 11-bit Architect word indices selected by canonical DBBI. Fit the best constant assignment of six distinct index bit lanes, with independent inversion allowed, in either word direction and the three index-origin conventions. A second test replaces any six lanes of every index with the six exact poster bits, allowing nibble reversals, swaps and inversion, and completes the resulting 253 bits using actual low bits of the marked byte or the monochrome extremes. Verify every distinct raw 32-byte value against both prize addresses.",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/assets/bip39-english.txt"
+  ],
+  "number_of_boundaries": 23,
+  "physical_sextets": [
+    "011011",
+    "001011",
+    "110011",
+    "011001",
+    "111011",
+    "100011",
+    "111001",
+    "111011",
+    "010011",
+    "100011",
+    "010011",
+    "001011",
+    "010011",
+    "010011",
+    "010011",
+    "100011",
+    "001011",
+    "000011",
+    "110011",
+    "000011",
+    "111011",
+    "010011",
+    "010011"
+  ],
+  "bit_subset_matches": {
+    "zero:False": {
+      "matching_bits_at_most": 96,
+      "of": 138,
+      "matching_lane_assignment": [
+        [
+          7,
+          false
+        ],
+        [
+          9,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          11,
+          false
+        ],
+        [
+          10,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ]
+    },
+    "zero:True": {
+      "matching_bits_at_most": 94,
+      "of": 138,
+      "matching_lane_assignment": [
+        [
+          8,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          7,
+          false
+        ],
+        [
+          11,
+          false
+        ],
+        [
+          5,
+          false
+        ],
+        [
+          10,
+          false
+        ]
+      ]
+    },
+    "one:False": {
+      "matching_bits_at_most": 93,
+      "of": 138,
+      "matching_lane_assignment": [
+        [
+          4,
+          true
+        ],
+        [
+          9,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          11,
+          true
+        ],
+        [
+          7,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ]
+    },
+    "one:True": {
+      "matching_bits_at_most": 95,
+      "of": 138,
+      "matching_lane_assignment": [
+        [
+          4,
+          true
+        ],
+        [
+          8,
+          false
+        ],
+        [
+          9,
+          true
+        ],
+        [
+          11,
+          true
+        ],
+        [
+          5,
+          false
+        ],
+        [
+          7,
+          false
+        ]
+      ]
+    },
+    "mixed:False": {
+      "matching_bits_at_most": 103,
+      "of": 138,
+      "matching_lane_assignment": [
+        [
+          7,
+          false
+        ],
+        [
+          9,
+          false
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          11,
+          true
+        ],
+        [
+          10,
+          false
+        ],
+        [
+          5,
+          false
+        ]
+      ]
+    },
+    "mixed:True": {
+      "matching_bits_at_most": 101,
+      "of": 138,
+      "matching_lane_assignment": [
+        [
+          8,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          7,
+          false
+        ],
+        [
+          11,
+          true
+        ],
+        [
+          5,
+          false
+        ],
+        [
+          10,
+          false
+        ]
+      ]
+    }
+  },
+  "distinct_replacement_scalars": 108288,
+  "direct_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 216576,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 216576,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "intact_sextet_order_control": {
+    "trials": 500,
+    "score_at_or_above_native": 216,
+    "native_maximum": 103,
+    "scope": "Shuffle all 23 sextets intact, then refit every bit-lane map and convention allowed by the original equality test."
+  },
+  "synthetic_bit_mapping_control": "The exact fit recovers all 138 bits under a known injective signed mapping."
+}

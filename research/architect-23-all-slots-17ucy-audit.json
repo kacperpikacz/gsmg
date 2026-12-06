@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-03",
+  "hypothesis": "Insert every BIP39 word at every slot 1..24 (including slot 21) for the 10 canonical 23-word Architect/DBBI prefixes and check all checksum-valid mnemonics against both prize addresses.",
+  "canonical_labels": [
+    "interleave/dbbi84/speech",
+    "interleave/dbbi84/speech/rev_all",
+    "interleave/dbbi84/speech_rev",
+    "interleave/dbbi84/dict",
+    "interleave/dbbi84_rev/speech",
+    "interleave/dbbi83/speech",
+    "combined/speech",
+    "combined/speech_rev",
+    "concat/B_then_Y/speech",
+    "after_select/drop_21"
+  ],
+  "paths_checked": [
+    "m",
+    "m/44'/0'/0'/0/0",
+    "m/44'/0'/0'/0/1",
+    "m/44'/0'/0'/1/0",
+    "m/0'/0/0",
+    "m/0'/0'/0'",
+    "m/0/0",
+    "m/0",
+    "m/49'/0'/0'/0/0",
+    "m/84'/0'/0'/0/0"
+  ],
+  "elapsed_seconds": 22.03,
+  "stats": {
+    "canonical_prefixes": 10,
+    "slot_word_trials": 491520,
+    "checksum_valid_mnemonics": 1896,
+    "keys_derived": 26544,
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": true,
+        "comparisons": 53088,
+        "matches": []
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": true,
+        "comparisons": 53088,
+        "matches": []
+      }
+    }
+  }
+}

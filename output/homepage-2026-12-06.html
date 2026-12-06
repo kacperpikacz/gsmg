@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GSMG homepage update · 6 December 2026</title>
+<style>
+:root {color-scheme:dark;background:#0b1117;color:#eff5fa;font:16px/1.55 system-ui,sans-serif}
+body {margin:0}
+main {max-width:52rem;margin:auto;padding:clamp(1rem,5vw,3rem)}
+a {color:#a4d5ff;text-underline-offset:.2em}
+h1 {font-size:clamp(2rem,6vw,3.3rem);line-height:1.08;margin:1.5rem 0 .75rem}
+h2 {font-size:1.35rem}
+section {border-top:1px solid #263a4a;margin-top:1.5rem}
+figure {margin:1rem 0}
+canvas {display:block;width:min(100%,246px);height:auto;image-rendering:pixelated;background:#fff}
+figcaption {margin-top:.5rem}
+code,td,th {overflow-wrap:anywhere}
+table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td {padding:.45rem .5rem .45rem 0;text-align:left;border-bottom:1px solid #263a4a}
+th:last-child,td:last-child {text-align:right}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">GSMG Puzzle Research</a></nav>
+<h1>The QR code in the new homepage</h1>
+<p>On 6 December 2026, the homepage displayed a Matrix-style animation and a confirmed Bitcoin balance. Its HTTP <code>Last-Modified</code> header reported 01:33:38 Amsterdam time. The QR in the animation, the signed HTML comment, and the balance feed all point to the same Bitcoin address. <a href="https://gsmg.io/">GSMG homepage</a></p>
+<section>
+<h2>Decode the animation</h2>
+<p>The homepage fetches 73 Unicode characters from <code>/adr</code>. Subtract 19,968 (<code>0x4E00</code>) from each character code and read each as 15 bits, most significant bit first. The first 1,089 bits supply a 33 × 33 QR in row order. A set bit is a dark module on the reconstructed white background. The final six bits are zero. <a href="https://gsmg.io/adr">Homepage QR data</a></p>
+<p>The response is 219 UTF-8 bytes. The reconstructed symbol is a version 4 QR with error correction level L. Its decoded payload consists of the 34-character Bitcoin address.</p>
+<figure>
+<canvas id="qr" width="246" height="246" role="img" aria-label="Reconstructed QR code for Bitcoin address 1Hzv9X65FWxDJw43UBq1xU54CBah3FqyLh"></canvas>
+<figcaption>QR payload <code>1Hzv9X65FWxDJw43UBq1xU54CBah3FqyLh</code></figcaption>
+</figure>
+</section>
+<section>
+<h2>Verify the signature</h2>
+<p>The HTML comment leaves its <code>Address__</code> field blank. The compact Bitcoin message signature verifies for the QR address when the message is the exact uppercase, space-separated hexadecimal string below. The string decodes to <code>funds@gsmg.io</code>. Verifying the decoded ASCII instead gives a different address, <code>18z9p842CWmZx67nVfT8feRpXkeKrP6DH7</code>.</p>
+<p><strong>Message</strong> <code>66 75 6E 64 73 40 67 73 6D 67 2E 69 6F</code></p>
+<p><strong>Signature</strong> <code>H3SWD18mRLJwsl/zSRumFYeBZE1vZgqF4Fv2NlRhDppKawUJfRqEaX1Z36EWIEXzbcSh8A7T6L8rWYhOU71Aw8w=</code></p>
+</section>
+<section>
+<h2>Compare the on-chain balances</h2>
+<p>The homepage feed reported 73.03612164 BTC received and 73.03581953 BTC sent. Both totals match the QR address’s confirmed on-chain history. <a href="https://gsmg.io/btc">Homepage balance feed</a></p>
+<table>
+<thead><tr><th scope="col">Address checked</th><th scope="col">Confirmed BTC</th></tr></thead>
+<tbody>
+<tr><td><a href="https://mempool.space/address/1Hzv9X65FWxDJw43UBq1xU54CBah3FqyLh">Homepage QR address</a></td><td>0.00030211</td></tr>
+<tr><td><a href="https://mempool.space/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe">1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe</a></td><td>1.25659880</td></tr>
+<tr><td><a href="https://mempool.space/address/17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa">17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa</a></td><td>3.75057193</td></tr>
+</tbody>
+</table>
+<p>I compared all 426 confirmed transaction IDs for the QR address with all 139 for <code>1GSMG…</code> and all 46 for <code>17ucy…</code>. Neither comparison found a shared transaction.</p>
+<p>I also compared the 426 QR-wallet transactions with all 30 confirmed transactions for <code>3GSMG24TujqfMJG1kQoBX18DzJHQLeJYMK</code>, an address that puzzle researchers attribute to the author. The histories share zero transaction IDs. <a href="https://blockstream.info/address/3GSMG24TujqfMJG1kQoBX18DzJHQLeJYMK">Address history</a></p>
+<p>Three payments on 6 December added 28,351 sats to the QR address after its last recorded activity in April 2021. The payments added 2,140 and 656 sats in block 978,960 and 25,555 sats in block 979,016. <a href="https://mempool.space/tx/4e97ff3c6caa792c199f94070e2edc072e44a4073b4901437c8c6c4bff347c46">2,140 sats</a> · <a href="https://mempool.space/tx/3ee533e059d98bd45cbcf91e0e75ef4940273d07c6b84b98f8e03c237075b565">656 sats</a> · <a href="https://mempool.space/tx/a3bfdc3a6f7014a54629ae1216b173b5db906c4389240c2d400cd896f247e24b">25,555 sats</a></p>
+</section>
+<section>
+<h2>Trace the prize funding</h2>
+<p>The original 5 BTC deposit to <code>1GSMG…</code> in block 571,497 spent seven inputs, all from <code>1EtbTvVB8QTGN4mduSdy7n4cZQm4iYTpQ1</code>. None of the seven transactions that created those inputs spent from the QR address. I then compared the 317 distinct transactions that funded those seven parents with all 426 confirmed transactions involving the QR wallet. The histories share zero transaction IDs. A comparison with all 50 confirmed transactions for <code>1Etb…</code> also found zero shared transactions. Earlier ancestry was outside this trace. <a href="https://mempool.space/tx/73e48ff571a7e9a4387574a50cf2fcb7b21b6ea5702c777a035664df57cbce02">Original 5 BTC deposit</a></p>
+<p>The 2.5 BTC and 1.25 BTC halving deposits to <code>17ucy…</code> spent inputs exclusively from <code>1GSMG…</code>. Neither transfer spent from the QR address. <a href="https://blockstream.info/tx/2aa9a4a90be819d5122d70c993280785a0508f163521e7b38debb4db0b071b13">2020 transfer</a> · <a href="https://blockstream.info/tx/88cdb3cdca12b471551b1b26188508a14ca5fd8a415223ffb7c190381c9b9df3">2024 transfer</a></p>
+</section>
+<section>
+<h2>Domain ownership and puzzle continuity</h2>
+<p>Dynadot’s WHOIS server reported a registration date of 3 July 2017, a record update on 18 November 2026, and an expiration date of 3 July 2027. The registrant is private. Dynadot was also the registrar in a 2024 WHOIS snapshot. A 2026 snapshot shows parking nameservers, and live DNS now uses Dynadot’s nameservers. This establishes a DNS change, while any change of registrant remains unverified. <a href="https://w3stats.com/results/gsmg.io/">2024 WHOIS snapshot</a> · <a href="https://www.scamadviser.com/check-website/gsmg.io">2026 parking snapshot</a></p>
+<p>On 6 December the live puzzle image matched the original image byte for byte. The live Seed, Phase 2, and SalPhaseIon pages also matched the saved 18 October copies byte for byte. All four live responses carried the same 5 December modification time. The homepage signature establishes a link to the QR wallet. Attribution to the original puzzle author remains open. <a href="https://gsmg.io/puzzle">Original puzzle image</a> · <a href="../research/live-source-audit/audit.json">October capture record</a></p>
+</section>
+<section>
+<h2>Capture fingerprints</h2>
+<p>SHA-256 of homepage HTML <code>f880150703c736d232d07089e6e21c6b4a7d566ffcaa6e17b8ef98fc9888a51f</code></p>
+<p>SHA-256 of <code>/adr</code> <code>487df8e558b92c2f7646d9bd2229d1719a4b20d7392cb7507a5cfd78967b9877</code></p>
+</section>
+</main>
+<script>
+const packed = "촠롏옭辡兴삜ꕮꠗ壭뚽屝轓쀨淪ꍕ찀孧踾쭠뭗猆ꛣ襬媅釟拯榇麺떭揨댛趟枖웖Ꞑꮶꘒ膈澫釪괆输꽊詴徸綕浆젏杧痎妯宬鉵ꚬ叴习롣췫辥漄ꂝ镮갗鷥뢽伭ꭳ삙嘬뤈ꟽ备벀";
+const side = 33;
+const quietZone = 4;
+const scale = 6;
+const canvas = document.querySelector("#qr");
+const context = canvas.getContext("2d");
+context.fillStyle = "#fff";
+context.fillRect(0, 0, canvas.width, canvas.height);
+context.fillStyle = "#000";
+for (let index = 0; index < side * side; index++) {
+  const value = packed.charCodeAt(Math.floor(index / 15)) - 0x4e00;
+  if ((value >> (14 - index % 15)) & 1) {
+    const x = index % side + quietZone;
+    const y = Math.floor(index / side) + quietZone;
+    context.fillRect(x * scale, y * scale, scale, scale);
+  }
+}
+</script>
+</body>
+</html>

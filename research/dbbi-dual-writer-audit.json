@@ -1,0 +1,2949 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Implement a writer placing the two given schedules into 83 or 84 A1Z26 output positions and writing any common 60-letter A-I stream outside primes. At position 83 write Y as raw be, or write B at 83 followed by ordinary E at 84. No competing format, missing mark, or glyph substitution is required. The filler trials hold the literal dbbi prefix and the exact colors fixed.",
+  "strict_real_parse_counts": {
+    "83": 1,
+    "84": 1
+  },
+  "relaxed_real_parse_counts": {
+    "83": 2,
+    "84": 2
+  },
+  "common_writer_input_length": 60,
+  "original_round_trip_bitwise_equal": true,
+  "place_of_ambiguity": {
+    "prime_output_slot": 83,
+    "naive_suffix": "be",
+    "ordinary_slot_on_long_read": 84
+  },
+  "number_of_painted_colors_required_for_construction": 23,
+  "filler_trials": {
+    "literal-A-I-uniform": {
+      "trial_count": 4000,
+      "outcomes": {
+        "strict-2/relaxed-10": 124,
+        "strict-2/relaxed-100": 5,
+        "strict-2/relaxed-102": 1,
+        "strict-2/relaxed-104": 2,
+        "strict-2/relaxed-105": 1,
+        "strict-2/relaxed-108": 18,
+        "strict-2/relaxed-11": 3,
+        "strict-2/relaxed-110": 1,
+        "strict-2/relaxed-112": 6,
+        "strict-2/relaxed-12": 333,
+        "strict-2/relaxed-120": 38,
+        "strict-2/relaxed-125": 1,
+        "strict-2/relaxed-126": 3,
+        "strict-2/relaxed-128": 15,
+        "strict-2/relaxed-1296": 1,
+        "strict-2/relaxed-13": 1,
+        "strict-2/relaxed-130": 1,
+        "strict-2/relaxed-132": 5,
+        "strict-2/relaxed-135": 4,
+        "strict-2/relaxed-14": 10,
+        "strict-2/relaxed-144": 23,
+        "strict-2/relaxed-148": 1,
+        "strict-2/relaxed-15": 37,
+        "strict-2/relaxed-150": 2,
+        "strict-2/relaxed-154": 1,
+        "strict-2/relaxed-156": 1,
+        "strict-2/relaxed-16": 290,
+        "strict-2/relaxed-160": 13,
+        "strict-2/relaxed-162": 2,
+        "strict-2/relaxed-168": 2,
+        "strict-2/relaxed-17": 1,
+        "strict-2/relaxed-171": 1,
+        "strict-2/relaxed-18": 61,
+        "strict-2/relaxed-180": 26,
+        "strict-2/relaxed-184": 1,
+        "strict-2/relaxed-19": 1,
+        "strict-2/relaxed-192": 11,
+        "strict-2/relaxed-2": 85,
+        "strict-2/relaxed-20": 144,
+        "strict-2/relaxed-200": 2,
+        "strict-2/relaxed-208": 1,
+        "strict-2/relaxed-21": 1,
+        "strict-2/relaxed-210": 1,
+        "strict-2/relaxed-216": 5,
+        "strict-2/relaxed-22": 6,
+        "strict-2/relaxed-224": 5,
+        "strict-2/relaxed-225": 1,
+        "strict-2/relaxed-23": 1,
+        "strict-2/relaxed-234": 1,
+        "strict-2/relaxed-24": 258,
+        "strict-2/relaxed-240": 9,
+        "strict-2/relaxed-243": 1,
+        "strict-2/relaxed-248": 1,
+        "strict-2/relaxed-25": 5,
+        "strict-2/relaxed-250": 1,
+        "strict-2/relaxed-252": 1,
+        "strict-2/relaxed-256": 1,
+        "strict-2/relaxed-2565": 1,
+        "strict-2/relaxed-26": 1,
+        "strict-2/relaxed-264": 5,
+        "strict-2/relaxed-27": 1,
+        "strict-2/relaxed-270": 3,
+        "strict-2/relaxed-28": 24,
+        "strict-2/relaxed-280": 1,
+        "strict-2/relaxed-288": 4,
+        "strict-2/relaxed-29": 1,
+        "strict-2/relaxed-297": 1,
+        "strict-2/relaxed-30": 113,
+        "strict-2/relaxed-300": 2,
+        "strict-2/relaxed-304": 1,
+        "strict-2/relaxed-32": 115,
+        "strict-2/relaxed-320": 3,
+        "strict-2/relaxed-322": 1,
+        "strict-2/relaxed-324": 2,
+        "strict-2/relaxed-33": 5,
+        "strict-2/relaxed-330": 1,
+        "strict-2/relaxed-3300": 1,
+        "strict-2/relaxed-336": 4,
+        "strict-2/relaxed-348": 1,
+        "strict-2/relaxed-349": 1,
+        "strict-2/relaxed-352": 1,
+        "strict-2/relaxed-36": 107,
+        "strict-2/relaxed-360": 2,
+        "strict-2/relaxed-3744": 1,
+        "strict-2/relaxed-378": 1,
+        "strict-2/relaxed-39": 2,
+        "strict-2/relaxed-396": 1,
+        "strict-2/relaxed-4": 322,
+        "strict-2/relaxed-40": 123,
+        "strict-2/relaxed-400": 1,
+        "strict-2/relaxed-42": 11,
+        "strict-2/relaxed-432": 1,
+        "strict-2/relaxed-44": 6,
+        "strict-2/relaxed-45": 14,
+        "strict-2/relaxed-450": 1,
+        "strict-2/relaxed-48": 147,
+        "strict-2/relaxed-480": 8,
+        "strict-2/relaxed-5": 44,
+        "strict-2/relaxed-50": 6,
+        "strict-2/relaxed-500": 1,
+        "strict-2/relaxed-51": 1,
+        "strict-2/relaxed-52": 4,
+        "strict-2/relaxed-54": 10,
+        "strict-2/relaxed-540": 3,
+        "strict-2/relaxed-55": 2,
+        "strict-2/relaxed-56": 14,
+        "strict-2/relaxed-57": 1,
+        "strict-2/relaxed-576": 1,
+        "strict-2/relaxed-6": 116,
+        "strict-2/relaxed-60": 73,
+        "strict-2/relaxed-63": 1,
+        "strict-2/relaxed-64": 48,
+        "strict-2/relaxed-640": 1,
+        "strict-2/relaxed-66": 6,
+        "strict-2/relaxed-68": 2,
+        "strict-2/relaxed-7": 4,
+        "strict-2/relaxed-70": 3,
+        "strict-2/relaxed-72": 81,
+        "strict-2/relaxed-720": 2,
+        "strict-2/relaxed-75": 2,
+        "strict-2/relaxed-76": 2,
+        "strict-2/relaxed-768": 1,
+        "strict-2/relaxed-8": 379,
+        "strict-2/relaxed-80": 45,
+        "strict-2/relaxed-800": 1,
+        "strict-2/relaxed-81": 1,
+        "strict-2/relaxed-810": 1,
+        "strict-2/relaxed-84": 9,
+        "strict-2/relaxed-864": 1,
+        "strict-2/relaxed-88": 4,
+        "strict-2/relaxed-9": 2,
+        "strict-2/relaxed-90": 26,
+        "strict-2/relaxed-96": 39,
+        "strict-2/relaxed-992": 1,
+        "strict-3/relaxed-11": 1,
+        "strict-3/relaxed-112": 5,
+        "strict-3/relaxed-12": 17,
+        "strict-3/relaxed-120": 4,
+        "strict-3/relaxed-126": 3,
+        "strict-3/relaxed-128": 6,
+        "strict-3/relaxed-132": 2,
+        "strict-3/relaxed-1344": 1,
+        "strict-3/relaxed-14": 8,
+        "strict-3/relaxed-140": 2,
+        "strict-3/relaxed-144": 7,
+        "strict-3/relaxed-152": 1,
+        "strict-3/relaxed-16": 56,
+        "strict-3/relaxed-160": 4,
+        "strict-3/relaxed-168": 4,
+        "strict-3/relaxed-184": 1,
+        "strict-3/relaxed-189": 1,
+        "strict-3/relaxed-192": 4,
+        "strict-3/relaxed-198": 2,
+        "strict-3/relaxed-20": 6,
+        "strict-3/relaxed-21": 3,
+        "strict-3/relaxed-216": 4,
+        "strict-3/relaxed-22": 1,
+        "strict-3/relaxed-2358": 1,
+        "strict-3/relaxed-24": 29,
+        "strict-3/relaxed-240": 2,
+        "strict-3/relaxed-252": 1,
+        "strict-3/relaxed-256": 1,
+        "strict-3/relaxed-26": 2,
+        "strict-3/relaxed-264": 1,
+        "strict-3/relaxed-270": 1,
+        "strict-3/relaxed-28": 18,
+        "strict-3/relaxed-288": 1,
+        "strict-3/relaxed-297": 1,
+        "strict-3/relaxed-32": 30,
+        "strict-3/relaxed-33": 1,
+        "strict-3/relaxed-352": 2,
+        "strict-3/relaxed-36": 10,
+        "strict-3/relaxed-360": 2,
+        "strict-3/relaxed-378": 1,
+        "strict-3/relaxed-4": 11,
+        "strict-3/relaxed-40": 4,
+        "strict-3/relaxed-42": 4,
+        "strict-3/relaxed-432": 1,
+        "strict-3/relaxed-44": 2,
+        "strict-3/relaxed-48": 34,
+        "strict-3/relaxed-49": 1,
+        "strict-3/relaxed-50": 1,
+        "strict-3/relaxed-52": 1,
+        "strict-3/relaxed-528": 1,
+        "strict-3/relaxed-54": 2,
+        "strict-3/relaxed-540": 1,
+        "strict-3/relaxed-56": 4,
+        "strict-3/relaxed-576": 1,
+        "strict-3/relaxed-6": 1,
+        "strict-3/relaxed-60": 4,
+        "strict-3/relaxed-63": 1,
+        "strict-3/relaxed-64": 14,
+        "strict-3/relaxed-66": 2,
+        "strict-3/relaxed-672": 1,
+        "strict-3/relaxed-7": 3,
+        "strict-3/relaxed-70": 1,
+        "strict-3/relaxed-72": 15,
+        "strict-3/relaxed-8": 49,
+        "strict-3/relaxed-80": 4,
+        "strict-3/relaxed-84": 13,
+        "strict-3/relaxed-88": 1,
+        "strict-3/relaxed-90": 1,
+        "strict-3/relaxed-92": 1,
+        "strict-3/relaxed-96": 17,
+        "strict-3/relaxed-960": 1
+      },
+      "exactly_the_intended_two_strict_parses": 3556,
+      "same_count_pattern_as_original": 322
+    },
+    "observed-frequency-shuffle": {
+      "trial_count": 4000,
+      "outcomes": {
+        "strict-2/relaxed-10": 221,
+        "strict-2/relaxed-11": 1,
+        "strict-2/relaxed-12": 138,
+        "strict-2/relaxed-14": 4,
+        "strict-2/relaxed-15": 24,
+        "strict-2/relaxed-16": 126,
+        "strict-2/relaxed-18": 11,
+        "strict-2/relaxed-2": 848,
+        "strict-2/relaxed-20": 70,
+        "strict-2/relaxed-22": 1,
+        "strict-2/relaxed-23": 1,
+        "strict-2/relaxed-24": 18,
+        "strict-2/relaxed-3": 5,
+        "strict-2/relaxed-30": 7,
+        "strict-2/relaxed-32": 7,
+        "strict-2/relaxed-4": 1286,
+        "strict-2/relaxed-40": 9,
+        "strict-2/relaxed-5": 178,
+        "strict-2/relaxed-6": 220,
+        "strict-2/relaxed-8": 685,
+        "strict-2/relaxed-9": 1,
+        "strict-3/relaxed-11": 1,
+        "strict-3/relaxed-12": 6,
+        "strict-3/relaxed-14": 3,
+        "strict-3/relaxed-16": 24,
+        "strict-3/relaxed-24": 6,
+        "strict-3/relaxed-28": 3,
+        "strict-3/relaxed-4": 38,
+        "strict-3/relaxed-48": 2,
+        "strict-3/relaxed-7": 4,
+        "strict-3/relaxed-8": 52
+      },
+      "exactly_the_intended_two_strict_parses": 3861,
+      "same_count_pattern_as_original": 1286
+    },
+    "strong-control-no-ordinary-E": {
+      "trial_count": 4000,
+      "outcomes": {
+        "strict-2/relaxed-10": 94,
+        "strict-2/relaxed-100": 11,
+        "strict-2/relaxed-102": 4,
+        "strict-2/relaxed-104": 1,
+        "strict-2/relaxed-105": 3,
+        "strict-2/relaxed-108": 23,
+        "strict-2/relaxed-1088": 1,
+        "strict-2/relaxed-1104": 1,
+        "strict-2/relaxed-112": 2,
+        "strict-2/relaxed-114": 1,
+        "strict-2/relaxed-12": 282,
+        "strict-2/relaxed-120": 56,
+        "strict-2/relaxed-125": 1,
+        "strict-2/relaxed-126": 4,
+        "strict-2/relaxed-128": 12,
+        "strict-2/relaxed-13": 1,
+        "strict-2/relaxed-132": 4,
+        "strict-2/relaxed-135": 8,
+        "strict-2/relaxed-138": 1,
+        "strict-2/relaxed-14": 4,
+        "strict-2/relaxed-140": 3,
+        "strict-2/relaxed-144": 35,
+        "strict-2/relaxed-148": 1,
+        "strict-2/relaxed-15": 33,
+        "strict-2/relaxed-150": 5,
+        "strict-2/relaxed-1512": 1,
+        "strict-2/relaxed-153": 1,
+        "strict-2/relaxed-156": 1,
+        "strict-2/relaxed-16": 231,
+        "strict-2/relaxed-160": 14,
+        "strict-2/relaxed-162": 4,
+        "strict-2/relaxed-1620": 1,
+        "strict-2/relaxed-168": 4,
+        "strict-2/relaxed-170": 1,
+        "strict-2/relaxed-1752": 1,
+        "strict-2/relaxed-18": 61,
+        "strict-2/relaxed-180": 27,
+        "strict-2/relaxed-184": 1,
+        "strict-2/relaxed-188": 1,
+        "strict-2/relaxed-189": 2,
+        "strict-2/relaxed-192": 11,
+        "strict-2/relaxed-198": 1,
+        "strict-2/relaxed-2": 75,
+        "strict-2/relaxed-20": 158,
+        "strict-2/relaxed-204": 2,
+        "strict-2/relaxed-21": 4,
+        "strict-2/relaxed-210": 1,
+        "strict-2/relaxed-216": 10,
+        "strict-2/relaxed-22": 2,
+        "strict-2/relaxed-220": 1,
+        "strict-2/relaxed-2205": 1,
+        "strict-2/relaxed-224": 4,
+        "strict-2/relaxed-228": 2,
+        "strict-2/relaxed-232": 1,
+        "strict-2/relaxed-24": 295,
+        "strict-2/relaxed-240": 16,
+        "strict-2/relaxed-248": 1,
+        "strict-2/relaxed-25": 4,
+        "strict-2/relaxed-252": 3,
+        "strict-2/relaxed-26": 2,
+        "strict-2/relaxed-264": 2,
+        "strict-2/relaxed-266": 1,
+        "strict-2/relaxed-2688": 1,
+        "strict-2/relaxed-27": 1,
+        "strict-2/relaxed-270": 5,
+        "strict-2/relaxed-2700": 1,
+        "strict-2/relaxed-28": 11,
+        "strict-2/relaxed-280": 1,
+        "strict-2/relaxed-288": 9,
+        "strict-2/relaxed-3": 2,
+        "strict-2/relaxed-30": 115,
+        "strict-2/relaxed-300": 1,
+        "strict-2/relaxed-315": 1,
+        "strict-2/relaxed-32": 128,
+        "strict-2/relaxed-320": 6,
+        "strict-2/relaxed-324": 2,
+        "strict-2/relaxed-328": 1,
+        "strict-2/relaxed-33": 1,
+        "strict-2/relaxed-330": 1,
+        "strict-2/relaxed-333": 1,
+        "strict-2/relaxed-336": 1,
+        "strict-2/relaxed-34": 2,
+        "strict-2/relaxed-35": 2,
+        "strict-2/relaxed-36": 98,
+        "strict-2/relaxed-360": 12,
+        "strict-2/relaxed-37": 1,
+        "strict-2/relaxed-384": 2,
+        "strict-2/relaxed-4": 255,
+        "strict-2/relaxed-40": 108,
+        "strict-2/relaxed-405": 1,
+        "strict-2/relaxed-408": 1,
+        "strict-2/relaxed-418": 1,
+        "strict-2/relaxed-42": 9,
+        "strict-2/relaxed-420": 1,
+        "strict-2/relaxed-432": 2,
+        "strict-2/relaxed-44": 7,
+        "strict-2/relaxed-45": 21,
+        "strict-2/relaxed-450": 1,
+        "strict-2/relaxed-46": 2,
+        "strict-2/relaxed-468": 1,
+        "strict-2/relaxed-476": 1,
+        "strict-2/relaxed-48": 145,
+        "strict-2/relaxed-480": 4,
+        "strict-2/relaxed-486": 1,
+        "strict-2/relaxed-5": 30,
+        "strict-2/relaxed-50": 14,
+        "strict-2/relaxed-504": 1,
+        "strict-2/relaxed-512": 2,
+        "strict-2/relaxed-52": 1,
+        "strict-2/relaxed-54": 20,
+        "strict-2/relaxed-540": 3,
+        "strict-2/relaxed-55": 1,
+        "strict-2/relaxed-56": 9,
+        "strict-2/relaxed-570": 1,
+        "strict-2/relaxed-576": 3,
+        "strict-2/relaxed-6": 91,
+        "strict-2/relaxed-60": 134,
+        "strict-2/relaxed-624": 2,
+        "strict-2/relaxed-63": 1,
+        "strict-2/relaxed-64": 37,
+        "strict-2/relaxed-640": 1,
+        "strict-2/relaxed-66": 4,
+        "strict-2/relaxed-675": 2,
+        "strict-2/relaxed-68": 1,
+        "strict-2/relaxed-7": 1,
+        "strict-2/relaxed-70": 7,
+        "strict-2/relaxed-72": 73,
+        "strict-2/relaxed-744": 1,
+        "strict-2/relaxed-75": 5,
+        "strict-2/relaxed-76": 2,
+        "strict-2/relaxed-78": 1,
+        "strict-2/relaxed-8": 348,
+        "strict-2/relaxed-80": 51,
+        "strict-2/relaxed-81": 4,
+        "strict-2/relaxed-84": 9,
+        "strict-2/relaxed-864": 1,
+        "strict-2/relaxed-9": 1,
+        "strict-2/relaxed-90": 42,
+        "strict-2/relaxed-94": 1,
+        "strict-2/relaxed-96": 61,
+        "strict-2/relaxed-98": 1,
+        "strict-3/relaxed-100": 1,
+        "strict-3/relaxed-105": 1,
+        "strict-3/relaxed-108": 3,
+        "strict-3/relaxed-11": 1,
+        "strict-3/relaxed-110": 1,
+        "strict-3/relaxed-112": 6,
+        "strict-3/relaxed-1152": 1,
+        "strict-3/relaxed-116": 1,
+        "strict-3/relaxed-12": 18,
+        "strict-3/relaxed-120": 2,
+        "strict-3/relaxed-126": 2,
+        "strict-3/relaxed-128": 8,
+        "strict-3/relaxed-132": 2,
+        "strict-3/relaxed-14": 8,
+        "strict-3/relaxed-144": 14,
+        "strict-3/relaxed-1512": 1,
+        "strict-3/relaxed-154": 1,
+        "strict-3/relaxed-16": 49,
+        "strict-3/relaxed-160": 1,
+        "strict-3/relaxed-168": 7,
+        "strict-3/relaxed-189": 1,
+        "strict-3/relaxed-192": 8,
+        "strict-3/relaxed-196": 2,
+        "strict-3/relaxed-198": 2,
+        "strict-3/relaxed-20": 3,
+        "strict-3/relaxed-200": 1,
+        "strict-3/relaxed-21": 5,
+        "strict-3/relaxed-216": 3,
+        "strict-3/relaxed-22": 5,
+        "strict-3/relaxed-224": 3,
+        "strict-3/relaxed-24": 30,
+        "strict-3/relaxed-240": 2,
+        "strict-3/relaxed-252": 2,
+        "strict-3/relaxed-256": 2,
+        "strict-3/relaxed-264": 1,
+        "strict-3/relaxed-28": 12,
+        "strict-3/relaxed-280": 2,
+        "strict-3/relaxed-288": 3,
+        "strict-3/relaxed-30": 1,
+        "strict-3/relaxed-32": 47,
+        "strict-3/relaxed-320": 2,
+        "strict-3/relaxed-33": 1,
+        "strict-3/relaxed-336": 2,
+        "strict-3/relaxed-36": 17,
+        "strict-3/relaxed-360": 2,
+        "strict-3/relaxed-378": 1,
+        "strict-3/relaxed-38": 1,
+        "strict-3/relaxed-384": 2,
+        "strict-3/relaxed-39": 1,
+        "strict-3/relaxed-396": 2,
+        "strict-3/relaxed-4": 10,
+        "strict-3/relaxed-40": 3,
+        "strict-3/relaxed-42": 9,
+        "strict-3/relaxed-44": 5,
+        "strict-3/relaxed-441": 1,
+        "strict-3/relaxed-456": 1,
+        "strict-3/relaxed-48": 30,
+        "strict-3/relaxed-50": 1,
+        "strict-3/relaxed-504": 3,
+        "strict-3/relaxed-54": 1,
+        "strict-3/relaxed-540": 1,
+        "strict-3/relaxed-56": 16,
+        "strict-3/relaxed-576": 1,
+        "strict-3/relaxed-588": 1,
+        "strict-3/relaxed-60": 5,
+        "strict-3/relaxed-62": 1,
+        "strict-3/relaxed-63": 5,
+        "strict-3/relaxed-64": 26,
+        "strict-3/relaxed-648": 1,
+        "strict-3/relaxed-66": 2,
+        "strict-3/relaxed-7": 4,
+        "strict-3/relaxed-72": 11,
+        "strict-3/relaxed-76": 3,
+        "strict-3/relaxed-768": 1,
+        "strict-3/relaxed-8": 38,
+        "strict-3/relaxed-80": 7,
+        "strict-3/relaxed-84": 13,
+        "strict-3/relaxed-840": 1,
+        "strict-3/relaxed-88": 3,
+        "strict-3/relaxed-90": 1,
+        "strict-3/relaxed-96": 28
+      },
+      "exactly_the_intended_two_strict_parses": 3473,
+      "same_count_pattern_as_original": 255
+    }
+  },
+  "one_filler_per_available_parse_count_pattern": {
+    "strict-2/relaxed-16": {
+      "raw": "dbbibcbbhebedbhhhbebbdabebiahgbehbcgefcbbbfbgbcicbeeeaggbebbiibebeddbgfbebdebgbiieidbefbgbe",
+      "ordinary_sample": "DICBHEDHHHEBDABIAHGHCGEFCBBFGCICEEAGGEBBIIEDDBGFBDEGIIEIDFBG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 8,
+        "84": 8
+      }
+    },
+    "strict-2/relaxed-8": {
+      "raw": "dbbibibcfbbeibchabcbdchbefaddfbecbbiabcbehgbibabbbehfbfhbccbhcbibeggfgfbeehabhbhgedhbehegbe",
+      "ordinary_sample": "DIICFBICHACDCHFADDFCBIABCEHGIABBHFBFHCCBHCIGGFGFEHAHHGEDHHEG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 4,
+        "84": 4
+      }
+    },
+    "strict-2/relaxed-120": {
+      "raw": "dbbibdbbgbbehbhbbbfbfaebebbbdabeibcfbfebhidbibiagbeffdfbbgdghfbhbeebeafbeahbbgbggfcabeeacbe",
+      "ordinary_sample": "DIDBGBHHBBFFAEBBBDAICFBFEHIDIIAGFFDFBGDGHFHEBEAFAHBGGGFCAEAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 24,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-480": {
+      "raw": "dbbibabhdcbefbcahbdbiaebeaeedibebbeidihbdffbdbicibecbbhebcehcibhbefagbfbegdhbdbeggabbebafbe",
+      "ordinary_sample": "DIAHDCFCAHDIAEAEEDIBEIDIHDFFDICICBBHECEHCIHFAGBFGDHDEGGABBAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 96,
+        "82": 240,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-6": {
+      "raw": "dbbibdbcigbeabeaibhbfggbeccdecbebbhcdifbgcgbbbabfbecgicabcfiaabgbebhbacbeedhbfbbcbcabegcgbe",
+      "ordinary_sample": "DIDCIGAEAIHFGGCCDECBHCDIFGCGBABFCGICACFIAAGBHBACEDHFBCBCAGCG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 3,
+        "84": 3
+      }
+    },
+    "strict-2/relaxed-349": {
+      "raw": "dbbibfbdihbeababibibaeabedbgegbehbeffbhbhefbabehabeebaedbdbeebbibebiaccbebbbbhbaabefbeeafbe",
+      "ordinary_sample": "DIFDIHAABIIAEADBGEGHEFFBHHEFAEHAEBAEDDBEEBIBIACCBBBHAABEFEAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "78": 37,
+        "79": 111,
+        "80": 111,
+        "82": 18,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-48": {
+      "raw": "dbbibdbfbhbehbhhibibfagbeeabdbbegbcddibbgehbdbfafbecdiihbaggggbhbeabadgbeeaibhbdaegabeciibe",
+      "ordinary_sample": "DIDFBHHHHIIFAGEABDBGCDDIBGEHDFAFCDIIHAGGGGHABADGEAIHDAEGACII",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-192": {
+      "raw": "dbbibebeiibecbgagbibicibeghabibeabeibggbafibabdbibehgafdbahgfhbbbeihebebeababebehhgebebdabe",
+      "ordinary_sample": "DIEEIICGAGIICIGHABIAEIBGGAFIADBIHGAFDAHGFHBIHEBEABAEEHHGEBDA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 96,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-56": {
+      "raw": "dbbibfbhgcbeibbhgbfbhbhbebhbdabedbfeahhbeidbcbifabehfdaabaceffbhbebahfbbeffbbfbihcegbebhfbe",
+      "ordinary_sample": "DIFHGCIBHGFHBHBHBDADFEAHHEIDCIFAHFDAAACEFFHBAHFBFFBFIHCEGBHF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 28,
+        "84": 28
+      }
+    },
+    "strict-2/relaxed-240": {
+      "raw": "dbbibebbcebebbfcdbcbebfbebgeacbebbbbiddbfcdbebihhbehcffabaebccbhbehgigibebbbbdbedidcbedaabe",
+      "ordinary_sample": "DIEBCEBFCDCEBFBGEACBBBIDDFCDEIHHHCFFAAEBCCHHGIGIBBBDEDIDCDAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 48,
+        "83": 96,
+        "84": 96
+      }
+    },
+    "strict-2/relaxed-20": {
+      "raw": "dbbibfbdegbecbegcbabcigbeififdbeibcfhgfbfdcbbbggdbegbbhebddaedbgbefdibfbeeidbgbgeghcbecafbe",
+      "ordinary_sample": "DIFDEGCEGCACIGIFIFDICFHGFFDCBGGDGBBHEDDAEDGFDIBFEIDGGEGHCCAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 4,
+        "83": 8,
+        "84": 8
+      }
+    },
+    "strict-2/relaxed-30": {
+      "raw": "dbbibibcchbegbcfdbgbeaebefdbghbeebbaddhbihfbibedbbecgbbdbfceedbfbehciaebeicabcbabciabedafbe",
+      "ordinary_sample": "DIICCHGCFDGEAEFDBGHEBADDHIHFIEDBCGBBDFCEEDFHCIAEICACABCIADAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 6,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-24": {
+      "raw": "dbbibibcfebefbhgbbhbdfhbegieagbeabcfaegbibfbfbiaabeficadbfffbbbabeaadihbebgebgbacdbgbecdgbe",
+      "ordinary_sample": "DIICFEFHGBHDFHGIEAGACFAEGIBFFIAAFICADFFFBBAAADIHBGEGACDBGCDG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-12": {
+      "raw": "dbbibdbcebbefbeicbdbeacbebidegbeabeeccgbibhbfbbicbecacgbbfgefababeibfhabehifbhbhbighbeggibe",
+      "ordinary_sample": "DIDCEBFEICDEACBIDEGAEECCGIBHFBICCACGBFGEFAAIBFHAHIFHHBIGHGGI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-64": {
+      "raw": "dbbibfbadabebbbaebdbbhabeehgdibebbbhgddbdgabcbcfibefbdeibafecdbfbedgbcibedhibibcdfccbecegbe",
+      "ordinary_sample": "DIFADABBAEDBHAEHGDIBBHGDDDGACCFIFBDEIAFECDFDGBCIDHIICDFCCCEG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 32,
+        "84": 32
+      }
+    },
+    "strict-2/relaxed-4": {
+      "raw": "dbbibfbbffbedbbegbhbbihbegfgiabefbggagebbbgbbbhcdbeagiegbhidcdbdbebghcgbeeiibabdiaegbeiecbe",
+      "ordinary_sample": "DIFBFFDBEGHBIHGFGIAFGGAGEBBGBHCDAGIEGHIDCDDBGHCGEIIADIAEGIEC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 2,
+        "84": 2
+      }
+    },
+    "strict-2/relaxed-2": {
+      "raw": "dbbibabcbhbegbfabbabiafbefhbhgbeabdchehbddhbdbbffbecgcccbdididbfbeiggdfbeccgbhbhheibbechibe",
+      "ordinary_sample": "DIACBHGFABAIAFFHBHGADCHEHDDHDBFFCGCCCDIDIDFIGGDFCCGHHHEIBCHI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 1,
+        "84": 1
+      }
+    },
+    "strict-2/relaxed-18": {
+      "raw": "dbbibfbcbibecbiaebebfiabegfbagbecbcgedabhhabhbffdbehghdcbheghfbibeibfbabeccgbbbgecagbegidbe",
+      "ordinary_sample": "DIFCBICIAEEFIAGFBAGCCGEDAHHAHFFDHGHDCHEGHFIIBFBACCGBGECAGGID",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 9,
+        "84": 9
+      }
+    },
+    "strict-2/relaxed-36": {
+      "raw": "dbbibebchbbebbfcabgbhigbecgicfbehbfhfcibddcbgbfefbechbbcbgadafbibeaeagabefcfbfbhadifbeccebe",
+      "ordinary_sample": "DIECHBBFCAGHIGCGICFHFHFCIDDCGFEFCHBBCGADAFIAEAGAFCFFHADIFCCE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 18,
+        "84": 18
+      }
+    },
+    "strict-2/relaxed-40": {
+      "raw": "dbbibibbhgbeibfchbfbhiibefeieibebbaagcibbeabgbefhbebhaehbhgfdhbbbeeiehibeffhbhbbhhcgbehbcbe",
+      "ordinary_sample": "DIIBHGIFCHFHIIFEIEIBAAGCIBEAGEFHBHAEHHGFDHBEIEHIFFHHBHHCGHBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 8,
+        "83": 16,
+        "84": 16
+      }
+    },
+    "strict-2/relaxed-128": {
+      "raw": "dbbibebbchbefbgghbgbhgcbeabaddbebbgbcebbahababdhfbeaddigbddceibfbecdccdbeacabhbhdaidbeghfbe",
+      "ordinary_sample": "DIEBCHFGGHGHGCABADDBGBCEBAHAADHFADDIGDDCEIFCDCCDACAHHDAIDGHF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 64,
+        "84": 64
+      }
+    },
+    "strict-2/relaxed-60": {
+      "raw": "dbbibebaiibehbhdibgbdiibeicbhgbehbahbhhbaggbabbfbbecedaebdfhcebebebbhadbeibcbcbhaeihbeibcbe",
+      "ordinary_sample": "DIEAIIHHDIGDIIICBHGHAHBHHAGGABFBCEDAEDFHCEEBBHADIBCCHAEIHIBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 12,
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-11": {
+      "raw": "dbbibfbabhbehbcfhbibeidbefbhcibeibhchfgbdibbdbgifbefefbibdfegcbebecefdebegcfbebehacbbeebabe",
+      "ordinary_sample": "DIFABHHCFHIEIDFBHCIIHCHFGDIBDGIFFEFBIDFEGCECEFDEGCFEEHACBEBA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 4,
+        "82": 3,
+        "83": 2,
+        "84": 2
+      }
+    },
+    "strict-2/relaxed-32": {
+      "raw": "dbbibibcdibeebgihbibghcbedbcfgbecbhdahebdahbibcfebeeifdfbgddifbhbeihdacbeccabdbibdafbebfgbe",
+      "ordinary_sample": "DIICDIEGIHIGHCDBCFGCHDAHEDAHICFEEIFDFGDDIFHIHDACCCADIBDAFBFG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 16,
+        "83": 8,
+        "84": 8
+      }
+    },
+    "strict-2/relaxed-10": {
+      "raw": "dbbibfbcbhbecbhcababddhbeefgeabehbgiebebbehbbbbbcbehhefebidecebebeiigahbeceebabedaigbeeacbe",
+      "ordinary_sample": "DIFCBHCHCAADDHEFGEAHGIEBEBEHBBBCHHEFEIDECEEIIGAHCEEAEDAIGEAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 2,
+        "83": 4,
+        "84": 4
+      }
+    },
+    "strict-2/relaxed-180": {
+      "raw": "dbbibhbacdbeabdcebgbicfbedaibdbegbbefgcbhbbbcbgfhbeaafdbbffbaibibebbbbfbefdabcbheicbbehdfbe",
+      "ordinary_sample": "DIHACDADCEGICFDAIBDGBEFGCHBBCGFHAAFDBFFBAIIBBBBFFDACHEICBHDF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 90,
+        "84": 90
+      }
+    },
+    "strict-2/relaxed-14": {
+      "raw": "dbbibfbcbdbeibihbbdbcfhbebbidgbegbdfiifbdgcbbbgecbeiddbhbhbcadbdbedcfgabefafbabdbdbgbebhibe",
+      "ordinary_sample": "DIFCBDIIHBDCFHBBIDGGDFIIFDGCBGECIDDBHHBCADDDCFGAFAFADBDBGBHI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 6,
+        "83": 4,
+        "84": 4
+      }
+    },
+    "strict-2/relaxed-96": {
+      "raw": "dbbibfbcedbeibdfbbebdehbefbfaebebbeaeagbhfabibhgfbeeafgdbhdafebfbehegicbeeacbhbabcbhbecffbe",
+      "ordinary_sample": "DIFCEDIDFBEDEHFBFAEBEAEAGHFAIHGFEAFGDHDAFEFHEGICEACHABCBHCFF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-80": {
+      "raw": "dbbibibgdhbehbchfbhbeefbeafbiabeabifgdcbaaibebechbecbhabbgaabibebebciffbechabbbfhhgdbedadbe",
+      "ordinary_sample": "DIIGDHHCHFHEEFAFBIAAIFGDCAAIEECHCBHABGAABIEBCIFFCHABFHHGDDAD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 16,
+        "83": 32,
+        "84": 32
+      }
+    },
+    "strict-2/relaxed-72": {
+      "raw": "dbbibibbbhbeabigdbbbeicbegfdaabeibgibafbefgbhbbgcbehheddbbadbabebeaaiidbebbhbabheicbbeadabe",
+      "ordinary_sample": "DIIBBHAIGDBEICGFDAAIGIBAFEFGHBGCHHEDDBADBAEAAIIDBBHAHEICBADA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 24,
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-50": {
+      "raw": "dbbibfbcdebefbbcbbhbifebehiaffbeabgahbabehibibhfbbebgabbbfdeaebcbeddchbbecddbhbggbaebehbcbe",
+      "ordinary_sample": "DIFCDEFBCBHIFEHIAFFAGAHBAEHIIHFBBGABBFDEAECDDCHBCDDHGGBAEHBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 10,
+        "83": 20,
+        "84": 20
+      }
+    },
+    "strict-2/relaxed-90": {
+      "raw": "dbbibebieibegbhihbibafgbehaaecbebbeafggbghhbfbeiibecighdbifcbebfbeagecfbeihgbgbchiaibeaghbe",
+      "ordinary_sample": "DIEIEIGHIHIAFGHAAECBEAFGGGHHFEIICIGHDIFCBEFAGECFIHGGCHIAIAGH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 18,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-5": {
+      "raw": "dbbibibidgbeibiibbhbfeebebhieibeebfggadbcehbdbabcbecchcibfhigcbbbegefibbeceebebcefdebegbdbe",
+      "ordinary_sample": "DIIIDGIIIBHFEEBHIEIEFGGADCEHDABCCCHCIFHIGCBGEFIBCEEECEFDEGBD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 1,
+        "83": 2,
+        "84": 2
+      }
+    },
+    "strict-2/relaxed-126": {
+      "raw": "dbbibababgbehbbbdbcbcbcbebaegbbegbeebhibbdcbhbfcbbeedcfgbhhdgcbabeaafhcbebbbbbbaaffbbeggebe",
+      "ordinary_sample": "DIAABGHBBDCCBCBAEGBGEEBHIBDCHFCBEDCFGHHDGCAAAFHCBBBBAAFFBGGE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 63,
+        "84": 63
+      }
+    },
+    "strict-2/relaxed-160": {
+      "raw": "dbbibbbbifbeebbhcbhbacdbebeigfbedbggbiibddcbfbbehbecdcabbicbafbabegaggabefaebdbhedibbegaibe",
+      "ordinary_sample": "DIBBIFEBHCHACDBEIGFDGGBIIDDCFBEHCDCABICBAFAGAGGAFAEDHEDIBGAI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 32,
+        "83": 64,
+        "84": 64
+      }
+    },
+    "strict-2/relaxed-224": {
+      "raw": "dbbibabddbbebbaaebhbiedbecaidfbeabgddafbbcgbhbcebbefhfhgbaifeibebeeedhhbedbdbdbeaaegbebbgbe",
+      "ordinary_sample": "DIADDBBAAEHIEDCAIDFAGDDAFBCGHCEBFHFHGAIFEIEEEDHHDBDDEAAEGBBG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 32,
+        "82": 128,
+        "83": 32,
+        "84": 32
+      }
+    },
+    "strict-2/relaxed-144": {
+      "raw": "dbbibbbbddbebbehibebcigbefacbcbecbgfheabfhabgbicbbeccdhbbbdecibcbefcbehbeaicbgbiibghbeddcbe",
+      "ordinary_sample": "DIBBDDBEHIECIGFACBCCGFHEAFHAGICBCCDHBBDECICFCBEHAICGIIBGHDDC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-84": {
+      "raw": "dbbibfbafabefbhgibgbddgbeeebagbehbageegbdfibhbidibehcagabhiabhbabeadagbbefaibdbgcbghbeffdbe",
+      "ordinary_sample": "DIFAFAFHGIGDDGEEBAGHAGEEGDFIHIDIHCAGAHIABHAADAGBFAIDGCBGHFFD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 42,
+        "84": 42
+      }
+    },
+    "strict-2/relaxed-112": {
+      "raw": "dbbibfbddfbeibdccbebeibbefcfaebedbehgehbcdhbcbehibegecbcbdiaiabcbeiafffbeiegbhbdbbgabebbdbe",
+      "ordinary_sample": "DIFDDFIDCCEEIBFCFAEDEHGEHCDHCEHIGECBCDIAIACIAFFFIEGHDBBGABBD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 16,
+        "82": 48,
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-264": {
+      "raw": "dbbibcbfbfbebbfdfbebcdibefgabdbeebhdicebgidbbbaddbebhaiebiacbabgbefhcehbeadebebahihbbebegbe",
+      "ordinary_sample": "DICFBFBFDFECDIFGABDEHDICEGIDBADDBHAIEIACBAGFHCEHADEEAHIHBBEG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 48,
+        "82": 120,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-216": {
+      "raw": "dbbibfbffebehbaidbabhcgbeifbaebeabdcgagbfhibbbgdabecabidbdicddbcbeafbdcbehfbbcbcegcgbeahabe",
+      "ordinary_sample": "DIFFFEHAIDAHCGIFBAEADCGAGFHIBGDACABIDDICDDCAFBDCHFBCCEGCGAHA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 72,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-23": {
+      "raw": "dbbibgbidfbedbgbfbbbfhdbeheedcbedbfccefbdcbbcbdfdbedeffcbhfgcabfbeihhfdbehfabebabhbbbedbebe",
+      "ordinary_sample": "DIGIDFDGBFBFHDHEEDCDFCCEFDCBCDFDDEFFCHFGCAFIHHFDHFAEABHBBDBE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 1,
+        "80": 5,
+        "81": 8,
+        "82": 5,
+        "83": 2,
+        "84": 2
+      }
+    },
+    "strict-2/relaxed-304": {
+      "raw": "dbbibbbhcbbeebahibibcefbegecaabedbfdhefbbbcbhbdbbbeaabcibehieebhbeahfgdbeibibebehaffbebbcbe",
+      "ordinary_sample": "DIBHCBEAHIICEFGECAADFDHEFBBCHDBBAABCIEHIEEHAHFGDIBIEEHAFFBBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 64,
+        "82": 144,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-108": {
+      "raw": "dbbibabbehbeibfgfbgbeibbedgahgbegbebghbbbdibibgcdbecacahbeddicbhbebchbabefabbcbaecadbeeffbe",
+      "ordinary_sample": "DIABEHIFGFGEIBDGAHGGEBGHBBDIIGCDCACAHEDDICHBCHBAFABCAECADEFF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 54,
+        "84": 54
+      }
+    },
+    "strict-2/relaxed-33": {
+      "raw": "dbbibfbafabebbbfdbcbfefbeeggdcbefbfbhefbiccbcbhffbedhefgbbhcdhbbbeeigfebehgibebeibgabebeibe",
+      "ordinary_sample": "DIFAFABBFDCFEFEGGDCFFBHEFICCCHFFDHEFGBHCDHBEIGFEHGIEEIBGABEI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 6,
+        "82": 15,
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-42": {
+      "raw": "dbbibbbdhebebbgcfbabahebeaaeehbedbehfhdbccebdbbehbehgdghbgedbcbabehiebcbegeebcbehiaabeebfbe",
+      "ordinary_sample": "DIBDHEBGCFAAHEAAEEHDEHFHDCCEDBEHHGDGHGEDBCAHIEBCGEECEHIAAEBF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 6,
+        "82": 12,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-22": {
+      "raw": "dbbibcbgccbedbggcbhbicebehdgacbehbdgiiibfaababaihbeicidebibhbebgbedgcfbbecfhbhbgafecbebafbe",
+      "ordinary_sample": "DICGCCDGGCHICEHDGACHDGIIIFAAAAIHICIDEIBHBEGDGCFBCFHHGAFECBAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 2,
+        "82": 8,
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-324": {
+      "raw": "dbbibhbbcdbehbbhcbfbgecbebghbbbegbchibbbhfibebahbbeebbeibdaiefbhbeifdbfbebbebgbaehabbebfebe",
+      "ordinary_sample": "DIHBCDHBHCFGECBGHBBGCHIBBHFIEAHBEBBEIDAIEFHIFDBFBBEGAEHABBFE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 180,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-15": {
+      "raw": "dbbibdbdgabehbadfbdbehibebcbdebeibiidbfbggebebafhbechfcdbifcgebgbeifehbbeehibbbbihghbeaegbe",
+      "ordinary_sample": "DIDDGAHADFDEHIBCBDEIIIDBFGGEEAFHCHFCDIFCGEGIFEHBEHIBBIHGHAEG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 3,
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-28": {
+      "raw": "dbbibfbaadbebbifcbhbagibeigagfbegbhciibbgddbbbgddbecbgfabibfbibgbehaicabeiiabgbgaabgbebffbe",
+      "ordinary_sample": "DIFAADBIFCHAGIIGAGFGHCIIBGDDBGDDCBGFAIBFBIGHAICAIIAGGAABGBFF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 12,
+        "83": 8,
+        "84": 8
+      }
+    },
+    "strict-2/relaxed-7": {
+      "raw": "dbbibibbcdbefbbidbebgifbeccgdhbeabhcaddbcghbbbfdibehhfigbbbhcgbebegedggbegiabcbbfbdbbebhdbe",
+      "ordinary_sample": "DIIBCDFBIDEGIFCCGDHAHCADDCGHBFDIHHFIGBBHCGEGEDGGGIACBFBDBBHD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 5,
+        "83": 1,
+        "84": 1
+      }
+    },
+    "strict-2/relaxed-88": {
+      "raw": "dbbibhbdacbedbgacbhbeiibeiihhibehbdfbiibfbcbcbdgcbeeebfhbiaegibfbeffacibedfbbabhiaffbebacbe",
+      "ordinary_sample": "DIHDACDGACHEIIIIHHIHDFBIIFBCCDGCEEBFHIAEGIFFFACIDFBAHIAFFBAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 8,
+        "82": 32,
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-3300": {
+      "raw": "dbbibebbcdbeabfdfbibifabehdbabbebbbihcbbedfbibghgbebaeidbgggbbbdbechcadbeacabdbeafbgbebagbe",
+      "ordinary_sample": "DIEBCDAFDFIIFAHDBABBBIHCBEDFIGHGBAEIDGGGBBDCHCADACADEAFBGBAG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "78": 264,
+        "79": 396,
+        "80": 396,
+        "81": 396,
+        "82": 1056,
+        "83": 396,
+        "84": 396
+      }
+    },
+    "strict-2/relaxed-44": {
+      "raw": "dbbibdbhfebehbfcbbcbgchbefeehibefbgebbhbicfbcbedhbefgfeebhegbgbebebficgbedgbbfbhbfhibebagbe",
+      "ordinary_sample": "DIDHFEHFCBCGCHFEEHIFGEBBHICFCEDHFGFEEHEGBGEBFICGDGBFHBFHIBAG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 4,
+        "82": 16,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-45": {
+      "raw": "dbbibdbhghbefbiacbebehebehebacbefbfeefhbaiababbiabebfiaabdadaabbbeddfhabeifbbhbfafhcbeaecbe",
+      "ordinary_sample": "DIDHGHFIACEEHEHEBACFFEEFHAIAABIABFIAADADAABDDFHAIFBHFAFHCAEC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 9,
+        "83": 18,
+        "84": 18
+      }
+    },
+    "strict-2/relaxed-66": {
+      "raw": "dbbibbbeifbefbdfgbgbeaabegigahbefbfefhabgabbhbhhabeebiddbigifibfbegfdhdbehbbbfbacighbebafbe",
+      "ordinary_sample": "DIBEIFFDFGGEAAGIGAHFFEFHAGABHHHAEBIDDIGIFIFGFDHDHBBFACIGHBAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 6,
+        "82": 24,
+        "83": 18,
+        "84": 18
+      }
+    },
+    "strict-2/relaxed-2565": {
+      "raw": "dbbibabeadbefbgcbbgbagabeahaibbebbdaabfbaicbbbdbhbeebfagbegihebbbeifaaibeabcbhbfegdhbeahfbe",
+      "ordinary_sample": "DIAEADFGCBGAGAAHAIBBDAABFAICBDBHEBFAGEGIHEBIFAAIABCHFEGDHAHF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 513,
+        "83": 1026,
+        "84": 1026
+      }
+    },
+    "strict-2/relaxed-135": {
+      "raw": "dbbibabgcdbebbfafbebaeebehacbbbeabffedbbdhabhbadhbebbcefbcihbabdbeefcffbehgdbabciidbbeacibe",
+      "ordinary_sample": "DIAGCDBFAFEAEEHACBBAFFEDBDHAHADHBBCEFCIHBADEFCFFHGDACIIDBACI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 27,
+        "83": 54,
+        "84": 54
+      }
+    },
+    "strict-2/relaxed-280": {
+      "raw": "dbbibhbgiibeibhfbbbbgiibeccgfbbebbchaiebhacbcbeddbegacchbhbebgbfbedcdidbecbfbebchbdbbebahbe",
+      "ordinary_sample": "DIHGIIIHFBBGIICCGFBBCHAIEHACCEDDGACCHHBEBGFDCDIDCBFECHBDBBAH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 40,
+        "82": 120,
+        "83": 60,
+        "84": 60
+      }
+    },
+    "strict-2/relaxed-100": {
+      "raw": "dbbibdbgcdbeabdedbhbbbibebcbgfbegbedcihbbhcbfbgcabeggiabbeiabfbibegdhihbebfcbdbgccibbehacbe",
+      "ordinary_sample": "DIDGCDADEDHBBIBCBGFGEDCIHBHCFGCAGGIABEIABFIGDHIHBFCDGCCIBHAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 20,
+        "83": 40,
+        "84": 40
+      }
+    },
+    "strict-2/relaxed-54": {
+      "raw": "dbbibcbdegbedbgfabgbcfdbeaggdebeebadehibdaebabiaabeffbaibbeedfbebeddeehbeichbdbahbfabeebdbe",
+      "ordinary_sample": "DICDEGDGFAGCFDAGGDEEADEHIDAEAIAAFFBAIBEEDFEDDEEHICHDAHBFAEBD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 12,
+        "82": 18,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-992": {
+      "raw": "dbbibibgccbedbfdfbhbgadbeebfbibedbfcbebbhecbebdigbebbiffbcdcccbbbedaabfbebeababibbbbbeaegbe",
+      "ordinary_sample": "DIIGCCDFDFHGADEBFBIDFCBEBHECEDIGBBIFFCDCCCBDAABFBEAAIBBBBAEG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "77": 20,
+        "78": 100,
+        "79": 356,
+        "80": 356,
+        "82": 32,
+        "83": 64,
+        "84": 64
+      }
+    },
+    "strict-2/relaxed-208": {
+      "raw": "dbbibibfedbedbdabbibbhgbegcbbibehbddaabbafgbabddgbeehagebcbidabcbehgbfhbegacbebbabdibedbdbe",
+      "ordinary_sample": "DIIFEDDDABIBHGGCBBIHDDAABAFGADDGEHAGECBIDACHGBFHGACEBABDIDBD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 8,
+        "80": 8,
+        "81": 56,
+        "82": 72,
+        "83": 32,
+        "84": 32
+      }
+    },
+    "strict-2/relaxed-288": {
+      "raw": "dbbibhbiigbeibaihbabdicbefafhibegbegehbbibfbfbhegbeiifebbdiaeababedbaahbeacdbibgcigebebfabe",
+      "ordinary_sample": "DIHIIGIAIHADICFAFHIGEGEHBIBFFHEGIIFEBDIAEAADBAAHACDIGCIGEBFA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 96,
+        "83": 96,
+        "84": 96
+      }
+    },
+    "strict-2/relaxed-25": {
+      "raw": "dbbibhbaibbefbgebbibghcbefgcggbeabbhfibbbcbbfbcchbeffbidbfbaahbdbeefgbbbeachbdbbbdihbefacbe",
+      "ordinary_sample": "DIHAIBFGEBIGHCFGCGGABHFIBBCBFCCHFFBIDFBAAHDEFGBBACHDBBDIHFAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 5,
+        "83": 10,
+        "84": 10
+      }
+    },
+    "strict-2/relaxed-171": {
+      "raw": "dbbibgbeghbegbeadbebccbbedhfgcbebbbdhfebaeabfbdbdbedhiabbeeedebebehehigbeagbbebbccafbebgfbe",
+      "ordinary_sample": "DIGEGHGEADECCBDHFGCBBDHFEAEAFDBDDHIABEEEDEEHEHIGAGBEBCCAFBGF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 117,
+        "83": 27,
+        "84": 27
+      }
+    },
+    "strict-2/relaxed-400": {
+      "raw": "dbbibhbfcabeebegebhbahdbeedadebebbcbeabbcgcbdbehgbeigcbdbhieggbcbecaihabedaabgbddigfbeaghbe",
+      "ordinary_sample": "DIHFCAEEGEHAHDEDADEBCBEABCGCDEHGIGCBDHIEGGCCAIHADAAGDDIGFAGH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 80,
+        "83": 160,
+        "84": 160
+      }
+    },
+    "strict-2/relaxed-210": {
+      "raw": "dbbibbbhgbbefbffhbhbehabecbbehbeibcdcidbhdcbebecgbecacgebbbeicbgbebdagbbehhbbebfaacebeafibe",
+      "ordinary_sample": "DIBHGBFFFHHEHACBBEHICDCIDHDCEECGCACGEBBEICGBDAGBHHBEFAACEAFI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 42,
+        "83": 84,
+        "84": 84
+      }
+    },
+    "strict-2/relaxed-76": {
+      "raw": "dbbibgbfhcbebbbiebgbghcbegeaidbeabddfggbadhbabhecbehcbhcbdigefbcbeiefhebecbcbdbfbeafbegacbe",
+      "ordinary_sample": "DIGFHCBBIEGGHCGEAIDADDFGGADHAHECHCBHCDIGEFCIEFHECBCDFBEAFGAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "78": 4,
+        "79": 16,
+        "80": 16,
+        "82": 8,
+        "83": 16,
+        "84": 16
+      }
+    },
+    "strict-2/relaxed-148": {
+      "raw": "dbbibbbfgdbegbicgbhbhecbeghdeabefbaabhebaccbdbcdibegcbegbhdgiabcbecadggbebdebbbabdfgbebafbe",
+      "ordinary_sample": "DIBFGDGICGHHECGHDEAFAABHEACCDCDIGCBEGHDGIACCADGGBDEBABDFGBAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 28,
+        "82": 72,
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-500": {
+      "raw": "dbbibabgicbeabhggbebcgibecgeafbefbhgacfbfbgbcbbddbeabbaebfggcibabedgcbbbehgdbibbbfcbbebaabe",
+      "ordinary_sample": "DIAGICAHGGECGICGEAFFHGACFFBGCBDDABBAEFGGCIADGCBBHGDIBBFCBBAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 80,
+        "82": 300,
+        "83": 60,
+        "84": 60
+      }
+    },
+    "strict-2/relaxed-768": {
+      "raw": "dbbibfbahabeibcdfbebahfbefiaddbebbebgfdbcgdbgbdiibeabbfgbecgidbgbedbfagbegadbgbadeagbeaahbe",
+      "ordinary_sample": "DIFAHAICDFEAHFFIADDBEBGFDCGDGDIIABBFGECGIDGDBFAGGADGADEAGAAH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 192,
+        "83": 288,
+        "84": 288
+      }
+    },
+    "strict-2/relaxed-132": {
+      "raw": "dbbibibdbdbebbfahbebgdbbegcaihbeebeiggabbbhbgbgfebeiiddbbhbegcbbbegehehbehfebbbabgiebebaebe",
+      "ordinary_sample": "DIIDBDBFAHEGDBGCAIHEEIGGABBHGGFEIIDDBHBEGCBGEHEHHFEBABGIEBAE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 12,
+        "82": 48,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-270": {
+      "raw": "dbbibdbgcgbehbgfhbgbgdebebfhacbeebcefcdbecdbdbiagbeabhbdbiccedbhbebehefbebaababhdbeabeaffbe",
+      "ordinary_sample": "DIDGCGHGFHGGDEBFHACECEFCDECDDIAGABHBDICCEDHBEHEFBAAAHDBEAAFF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 54,
+        "83": 108,
+        "84": 108
+      }
+    },
+    "strict-2/relaxed-800": {
+      "raw": "dbbibfbhiebebbcffbabciabeiaiiabeibcehahbbcibgbdigbefdachbhaadbbabeebbfabefbabbbfbibfbeghgbe",
+      "ordinary_sample": "DIFHIEBCFFACIAIAIIAICEHAHBCIGDIGFDACHHAADBAEBBFAFBABFBIBFGHG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 352,
+        "80": 352,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-360": {
+      "raw": "dbbibdbfhcbefbghdbabfeebeeebahbebbfdgcgbfffbdbhicbedhhgbbbbafdbcbegcbbdbebdibabagihfbeffibe",
+      "ordinary_sample": "DIDFHCFGHDAFEEEEBAHBFDGCGFFFDHICDHHGBBBAFDCGCBBDBDIAAGIHFFFI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 180,
+        "84": 180
+      }
+    },
+    "strict-2/relaxed-168": {
+      "raw": "dbbibgbbdgbedbfefbfbicebefahbebeabihaafbaecbcbebibedbciabahafbbebeabgdgbebcibdbeacagbeacfbe",
+      "ordinary_sample": "DIGBDGDFEFFICEFAHBEAIHAAFAECCEBIDBCIAAHAFBEABGDGBCIDEACAGACF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 24,
+        "80": 24,
+        "82": 24,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-29": {
+      "raw": "dbbibcbgbcbecbfdhbibiahbecefgcbehbgdiabbcdgbcbgchbefhcffbihbcibibeaibfibebefbbbibebhbebgdbe",
+      "ordinary_sample": "DICGBCCFDHIIAHCEFGCHGDIABCDGCGCHFHCFFIHBCIIAIBFIBEFBIBEBHBGD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 17,
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-70": {
+      "raw": "dbbibibagabegbeeebbbheabehbehgbegbbdebcbcbdbdbchhbeeegcibfbaacbbbebacebbeaeibebfidigbehbebe",
+      "ordinary_sample": "DIIAGAGEEEBHEAHBEHGGBDEBCCBDDCHHEEGCIFBAACBBACEBAEIEFIDIGHBE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 14,
+        "83": 28,
+        "84": 28
+      }
+    },
+    "strict-2/relaxed-336": {
+      "raw": "dbbibfbdgdbehbacibgbahdbecegahbeebbifdfbadfbbbceebeihaiabcegbbbbbeiibafbegadbebcgbbfbebbebe",
+      "ordinary_sample": "DIFDGDHACIGAHDCEGAHEBIFDFADFBCEEIHAIACEGBBBIIBAFGADECGBBFBBE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 48,
+        "82": 144,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-640": {
+      "raw": "dbbibfbgbhbebbcdcbfbhhdbecbefhbebbaaahhbdeibfbaadbebeaafbeggigbibegbdfgbebdibgbcdfdibeedgbe",
+      "ordinary_sample": "DIFGBHBCDCFHHDCBEFHBAAAHHDEIFAADBEAAFEGGIGIGBDFGBDIGCDFDIEDG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 320,
+        "84": 320
+      }
+    },
+    "strict-2/relaxed-162": {
+      "raw": "dbbibdbcbabegbcecbbbcefbebbeifbeabcgaghbdihbebhdibefadbbbhbgdgbebeihebbbefcibcbgchcebeaaabe",
+      "ordinary_sample": "DIDCBAGCECBCEFBBEIFACGAGHDIHEHDIFADBBHBGDGEIHEBBFCICGCHCEAAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 54,
+        "83": 54,
+        "84": 54
+      }
+    },
+    "strict-2/relaxed-297": {
+      "raw": "dbbibhbffabeabigcbbbdeabehabcabehbahcgebbchbhbdbbbecaedgbbbbadbcbeaebfbbecbgbhbgbhfabebeebe",
+      "ordinary_sample": "DIHFFAAIGCBDEAHABCAHAHCGEBCHHDBBCAEDGBBBADCAEBFBCBGHGBHFABEE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 69,
+        "82": 156,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-540": {
+      "raw": "dbbibfbidibebbdacbibihdbebhhbfbebbcdeagbcigbgbgiibebdaegbbfabcbhbeahbhgbeeeebcbhbgbebegaabe",
+      "ordinary_sample": "DIFIDIBDACIIHDBHHBFBCDEAGCIGGGIIBDAEGBFABCHAHBHGEEECHBGBEGAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 108,
+        "83": 216,
+        "84": 216
+      }
+    },
+    "strict-2/relaxed-3744": {
+      "raw": "dbbibfbceabeibiihbhbfiabebcfidbebbbehaebeggbhbdeabeccbaabehhcgbdbeaebdgbehbbbbbdacghbebaibe",
+      "ordinary_sample": "DIFCEAIIIHHFIABCFIDBBEHAEEGGHDEACCBAAEHHCGDAEBDGHBBBDACGHBAI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 288,
+        "82": 1296,
+        "83": 1080,
+        "84": 1080
+      }
+    },
+    "strict-2/relaxed-320": {
+      "raw": "dbbibhbahdbebbhbdbcbcccbedeaghbeabdchfdbhbibebabgbeciibdbhhfbfbfbeiaeiebeebbbbbfgfhibeeagbe",
+      "ordinary_sample": "DIHAHDBHBDCCCCDEAGHADCHFDHBIEABGCIIBDHHFBFFIAEIEEBBBFGFHIEAG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 64,
+        "83": 128,
+        "84": 128
+      }
+    },
+    "strict-2/relaxed-150": {
+      "raw": "dbbibbbbfcbefbaicbabgigbeageehbedbfhfdcbeibbbbgbgbebgbbabhbhccbebeabhhbbegadbgbchaihbeadgbe",
+      "ordinary_sample": "DIBBFCFAICAGIGAGEEHDFHFDCEIBBGBGBGBBAHBHCCEABHHBGADGCHAIHADG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 30,
+        "83": 60,
+        "84": 60
+      }
+    },
+    "strict-2/relaxed-105": {
+      "raw": "dbbibebbcbbeebhcdbdbhadbeeaagbbeebhfadfbiaebebfiibecfaebbcabchbcbedcfeibeiifbebeigagbegbcbe",
+      "ordinary_sample": "DIEBCBEHCDDHADEAAGBEHFADFIAEEFIICFAEBCABCHCDCFEIIIFEEIGAGGBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 15,
+        "82": 30,
+        "83": 30,
+        "84": 30
+      }
+    },
+    "strict-2/relaxed-17": {
+      "raw": "dbbibabeifbedbicgbcbccabeecgdebedbibgecbacebbbaihbehhgccbhghifbibedbifbbeafcbdbcbbiebecbcbe",
+      "ordinary_sample": "DIAEIFDICGCCCAECGDEDIBGECACEBAIHHHGCCHGHIFIDBIFBAFCDCBBIECBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 1,
+        "82": 4,
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-576": {
+      "raw": "dbbibgbbfabebbiaebbbfegbebahddbebbfecgbbchcbfbbhebeagfiabheeeebebeahbbfbebcebbbhcbfabegcdbe",
+      "ordinary_sample": "DIGBFABIAEBFEGBAHDDBFECGBCHCFBHEAGFIAHEEEEEAHBBFBCEBHCBFAGCD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 288,
+        "84": 288
+      }
+    },
+    "strict-2/relaxed-200": {
+      "raw": "dbbibhbfchbebbhdbbdbfbgbeaicfbbebbdbgiibhibbebhghbecdgfibdadegbcbeibfehbegbcbbbdaefibefbabe",
+      "ordinary_sample": "DIHFCHBHDBDFBGAICFBBDBGIIHIBEHGHCDGFIDADEGCIBFEHGBCBDAEFIFBA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 40,
+        "83": 80,
+        "84": 80
+      }
+    },
+    "strict-2/relaxed-720": {
+      "raw": "dbbibabbhfbebbcfibhbebfbefbhfibebbfadfebhefbgbgafbeaehcbbecabcbgbeeafchbecahbibfeffcbebeabe",
+      "ordinary_sample": "DIABHFBCFIHEBFFBHFIBFADFEHEFGGAFAEHCBECABCGEAFCHCAHIFEFFCBEA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 240,
+        "83": 240,
+        "84": 240
+      }
+    },
+    "strict-2/relaxed-810": {
+      "raw": "dbbibdbbdcbeibbgbbbbbdibebbehdbebbhbaffbcaebabefbbebgbcdbibgiebibecifabbeafbbfbdcegibefacbe",
+      "ordinary_sample": "DIDBDCIBGBBBDIBBEHDBHBAFFCAEAEFBBGBCDIBGIEICIFABAFBFDCEGIFAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 162,
+        "83": 324,
+        "84": 324
+      }
+    },
+    "strict-2/relaxed-55": {
+      "raw": "dbbibebhafbeibfebbebgbabeabaagbeebfhhfhbcgdbbbchabeggdegbciffcbebeghecfbeefebcbbhaaebebedbe",
+      "ordinary_sample": "DIEHAFIFEBEGBAABAAGEFHHFHCGDBCHAGGDEGCIFFCEGHECFEFECBHAAEBED",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 10,
+        "82": 25,
+        "83": 10,
+        "84": 10
+      }
+    },
+    "strict-2/relaxed-52": {
+      "raw": "dbbibdbdffbeabbbcbabicdbefifhgbeebhbbfebedfbgbhbgbeggdgebfeaiibibeacddibebibbfbbcbgibebafbe",
+      "ordinary_sample": "DIDDFFABBCAICDFIFHGEHBBFEEDFGHBGGGDGEFEAIIIACDDIBIBFBCBGIBAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 4,
+        "80": 4,
+        "81": 4,
+        "82": 16,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-68": {
+      "raw": "dbbibbbfcgbedbadabbbeccbegdcgfbeebdhbcibiegbibfggbefgeihbgiehbbfbeffbedbecgbbfbaadfebebbabe",
+      "ordinary_sample": "DIBFCGDADABECCGDCGFEDHBCIIEGIFGGFGEIHGIEHBFFFBEDCGBFAADFEBBA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 8,
+        "82": 36,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-102": {
+      "raw": "dbbibabcagbefbbeabgbgcebeadgeibebbgcdiabcbcbfbfidbehebbfbiiheibfbedhdihbecgbbbbhfbebbehaebe",
+      "ordinary_sample": "DIACAGFBEAGGCEADGEIBGCDIACBCFFIDHEBBFIIHEIFDHDIHCGBBHFBEBHAE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 18,
+        "83": 42,
+        "84": 42
+      }
+    },
+    "strict-2/relaxed-125": {
+      "raw": "dbbibdbhbibedbeifbdbiihbedicdbbebbdbcgdbdghbebhgebeiafdbbbafchbdbefghgabecffbebbdhddbefafbe",
+      "ordinary_sample": "DIDHBIDEIFDIIHDICDBBDBCGDDGHEHGEIAFDBBAFCHDFGHGACFFEBDHDDFAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 25,
+        "83": 50,
+        "84": 50
+      }
+    },
+    "strict-2/relaxed-27": {
+      "raw": "dbbibibdbdbedbfehbcbbchbeigddibeabaiddabgihbfbahhbefaebfbeihhbbibebffaabehecbdbbhgaibebifbe",
+      "ordinary_sample": "DIIDBDDFEHCBCHIGDDIAAIDDAGIHFAHHFAEBFEIHHBIBFFAAHECDBHGAIBIF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 9,
+        "83": 9,
+        "84": 9
+      }
+    },
+    "strict-2/relaxed-250": {
+      "raw": "dbbibibfebbeibedbbbbdhcbeibchbbebbgcbcabbbhbhbgebbeddabhbaicegbcbegeafbbeadgbebiiihhbebcibe",
+      "ordinary_sample": "DIIFEBIEDBBDHCIBCHBBGCBCABBHHGEBDDABHAICEGCGEAFBADGEIIIHHBCI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 50,
+        "83": 100,
+        "84": 100
+      }
+    },
+    "strict-2/relaxed-225": {
+      "raw": "dbbibdbggcbebbfacbebhcebedggcfbecbfcachbhihbhbffabecfbbfbfbdggbhbeccbfbbegbabdbaiecdbedacbe",
+      "ordinary_sample": "DIDGGCBFACEHCEDGGCFCFCACHHIHHFFACFBBFFBDGGHCCBFBGBADAIECDDAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 45,
+        "83": 90,
+        "84": 90
+      }
+    },
+    "strict-2/relaxed-184": {
+      "raw": "dbbibhbggabebbhidbibgbbbecaihdbeabegfcabdbabcbgdcbefaeeibidfagbabeiidghbeaaabbbabcbfbefbgbe",
+      "ordinary_sample": "DIHGGABHIDIGBBCAIHDAEGFCADBACGDCFAEEIIDFAGAIIDGHAAABABCBFFBG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 80,
+        "82": 80,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-1296": {
+      "raw": "dbbibbbfhibefbicibbbacgbeahbbdbebbbdeghbhigbibifhbefacbfbggaiabgbebagcabedhbbdbggacdbebchbe",
+      "ordinary_sample": "DIBFHIFICIBACGAHBBDBBDEGHHIGIIFHFACBFGGAIAGBAGCADHBDGGACDBCH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 432,
+        "83": 432,
+        "84": 432
+      }
+    },
+    "strict-2/relaxed-104": {
+      "raw": "dbbibebdebbeabacdbfbacdbegabiibeabdedafbaafbabbhibefedaebdadaebabecacefbedidbebebaehbebffbe",
+      "ordinary_sample": "DIEDEBAACDFACDGABIIADEDAFAAFABHIFEDAEDADAEACACEFDIDEEBAEHBFF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 8,
+        "80": 8,
+        "82": 56,
+        "83": 16,
+        "84": 16
+      }
+    },
+    "strict-2/relaxed-130": {
+      "raw": "dbbibabcebbehbbiabbbiebbegcfcbbebbdagdfbefbbhbbecbeeifccbcdgbabibegdagebefgfbabebdaibeaaabe",
+      "ordinary_sample": "DIACEBHBIABIEBGCFCBBDAGDFEFBHBECEIFCCCDGBAIGDAGEFGFAEBDAIAAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 20,
+        "80": 20,
+        "82": 30,
+        "83": 30,
+        "84": 30
+      }
+    },
+    "strict-2/relaxed-243": {
+      "raw": "dbbibibhecbeibfedbabhfcbeaieafbehbaidebbeegbfbdfebeafebcbgddgibcbeedabfbecehbbbaacebbebfebe",
+      "ordinary_sample": "DIIHECIFEDAHFCAIEAFHAIDEBEEGFDFEAFEBCGDDGICEDABFCEHBAACEBBFE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 135,
+        "83": 54,
+        "84": 54
+      }
+    },
+    "strict-2/relaxed-75": {
+      "raw": "dbbibcbbbgbecbichbbbbiibeidgghbeabafiafbgiibabfchbedaiaibgfaffbgbehdgabbeibfbgbcdicabecaabe",
+      "ordinary_sample": "DICBBGCICHBBIIIDGGHAAFIAFGIIAFCHDAIAIGFAFFGHDGABIBFGCDICACAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 15,
+        "83": 30,
+        "84": 30
+      }
+    },
+    "strict-2/relaxed-252": {
+      "raw": "dbbibebihabebbaggbbbddibedhecdbebbcfeaibgdebibdidbeiebdabegdibbabehcghcbebfhbfbdbhadbeahabe",
+      "ordinary_sample": "DIEIHABAGGBDDIDHECDBCFEAIGDEIDIDIEBDAEGDIBAHCGHCBFHFDBHADAHA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 18,
+        "80": 18,
+        "82": 72,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-63": {
+      "raw": "dbbibabhidbedbcfabgbbfebeaafhdbehbeadegbabebbbbddbeaiiadbefbaebibedcicfbeffgbdbhadcabebdgbe",
+      "ordinary_sample": "DIAHIDDCFAGBFEAAFHDHEADEGABEBBDDAIIADEFBAEIDCICFFFGDHADCABDG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 27,
+        "83": 18,
+        "84": 18
+      }
+    },
+    "strict-2/relaxed-322": {
+      "raw": "dbbibhbfebbefbbiabebcgfbeeifbebebbihcbibbcgbgbfibbecfigabfffhibibeaefbbbebfgbebeeaibbebagbe",
+      "ordinary_sample": "DIHFEBFBIAECGFEIFBEBIHCBIBCGGFIBCFIGAFFFHIIAEFBBBFGEEEAIBBAG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 70,
+        "82": 168,
+        "83": 42,
+        "84": 42
+      }
+    },
+    "strict-2/relaxed-9": {
+      "raw": "dbbibdbgcebeibeahbgbegdbehfdggbeabigifgbfhabgbcaebeicaafbfhcegbfbeihhbibefhhbebiddahbebhfbe",
+      "ordinary_sample": "DIDGCEIEAHGEGDHFDGGAIGIFGFHAGCAEICAAFFHCEGFIHHBIFHHEIDDAHBHF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 3,
+        "83": 3,
+        "84": 3
+      }
+    },
+    "strict-2/relaxed-39": {
+      "raw": "dbbibebgibbefbbeibibgbabebaghebedbehagabibhbibffcbebhfdebhghbbbcbeiibiibeeeibibiaihhbebaabe",
+      "ordinary_sample": "DIEGIBFBEIIGBABAGHEDEHAGAIBHIFFCBHFDEHGHBBCIIBIIEEIIIAIHHBAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 3,
+        "82": 18,
+        "83": 9,
+        "84": 9
+      }
+    },
+    "strict-2/relaxed-864": {
+      "raw": "dbbibfbdfabebbhcgbibiggbedbaigbebbbbbbebbhfbgbhifbehaihdbdaacdbdbeebfafbeegebbbfcbbhbebedbe",
+      "ordinary_sample": "DIFDFABHCGIIGGDBAIGBBBBBEBHFGHIFHAIHDDAACDDEBFAFEGEBFCBBHBED",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 108,
+        "82": 324,
+        "83": 216,
+        "84": 216
+      }
+    },
+    "strict-2/relaxed-81": {
+      "raw": "dbbibhbiiabedbegabcbcdfbedadaabeebbiaebbicdbibhihbegbacgbbhgddbfbefihiebehcgbfbecbebbefbdbe",
+      "ordinary_sample": "DIHIIADEGACCDFDADAAEBIAEBICDIHIHGBACGBHGDDFFIHIEHCGFECBEBFBD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 18,
+        "82": 27,
+        "83": 18,
+        "84": 18
+      }
+    },
+    "strict-2/relaxed-348": {
+      "raw": "dbbibfbgicbeebeigbhbdhfbeabaegbecbceefgbgbcbhbeadbeahcbebhggfabcbefchhdbebicbebbfcabbebacbe",
+      "ordinary_sample": "DIFGICEEIGHDHFABAEGCCEEFGGBCHEADAHCBEHGGFACFCHHDBICEBFCABBAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 84,
+        "82": 192,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-154": {
+      "raw": "dbbibfbaecbecbhfcbbbdiabefcgabbebbcfgcbbbcibibdfibedddfibefahdbgbegfahfbeecibgbahefbbebfgbe",
+      "ordinary_sample": "DIFAECCHFCBDIAFCGABBCFGCBBCIIDFIDDDFIEFAHDGGFAHFECIGAHEFBBFG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 66,
+        "83": 44,
+        "84": 44
+      }
+    },
+    "strict-2/relaxed-432": {
+      "raw": "dbbibibbigbeibdbdbdbdhabedigadbedbceeifbiahbebfigbebcaaibdghhcbbbefahaibebaebebeeghfbebcgbe",
+      "ordinary_sample": "DIIBIGIDBDDDHADIGADDCEEIFIAHEFIGBCAAIDGHHCBFAHAIBAEEEEGHFBCG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 144,
+        "83": 144,
+        "84": 144
+      }
+    },
+    "strict-2/relaxed-26": {
+      "raw": "dbbibebgecbedbfgabibiiibedgfffbegbcgdehbhegbbbchcbefdcgfbeehgfbgbecafdfbeeacbcbdbebcbebgfbe",
+      "ordinary_sample": "DIEGECDFGAIIIIDGFFFGCGDEHHEGBCHCFDCGFEEHGFGCAFDFEACCDBEBCBGF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 2,
+        "80": 2,
+        "82": 14,
+        "83": 4,
+        "84": 4
+      }
+    },
+    "strict-2/relaxed-234": {
+      "raw": "dbbibebggabeabgdhbgbifibecefdfbehbegcddbfacbebhfdbebbcffbiiedbbbbebfihdbehbdbababbhhbebbcbe",
+      "ordinary_sample": "DIEGGAAGDHGIFICEFDFHEGCDDFACEHFDBBCFFIIEDBBBFIHDHBDAABBHHBBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 12,
+        "80": 12,
+        "81": 42,
+        "82": 96,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-110": {
+      "raw": "dbbibfbgdhbegbigfbgbficbeddhadbeibdfcafbddabfbcahbegddiibfcbdcbfbeihadbbeghbbbbdhgbebeiaebe",
+      "ordinary_sample": "DIFGDHGIGFGFICDDHADIDFCAFDDAFCAHGDDIIFCBDCFIHADBGHBBDHGBEIAE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 22,
+        "83": 44,
+        "84": 44
+      }
+    },
+    "strict-2/relaxed-300": {
+      "raw": "dbbibcbhicbedbdeebbbhgdbeadihgbebbchcfbbcbbbabccdbedccfbbbhdhgbbbebfhbabechhbcbghgfebeiadbe",
+      "ordinary_sample": "DICHICDDEEBHGDADIHGBCHCFBCBBACCDDCCFBBHDHGBBFHBACHHCGHGFEIAD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 60,
+        "83": 120,
+        "84": 120
+      }
+    },
+    "strict-2/relaxed-21": {
+      "raw": "dbbibbbgdibecbfcgbebiadbeihcehbebbhhehabbhibcbdaabebggcababgcebhbeeaaegbeeicbibadbeibeibdbe",
+      "ordinary_sample": "DIBGDICFCGEIADIHCEHBHHEHABHICDAABGGCAABGCEHEAAEGEICIADBEIIBD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 3,
+        "82": 6,
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-378": {
+      "raw": "dbbibibhggbebbcacbfbdbibeedgggbeibhhehdbgdbbbbhicbeaegagbfebhfbgbeagdbbbeeagbdbcacffbebcebe",
+      "ordinary_sample": "DIIHGGBCACFDBIEDGGGIHHEHDGDBBHICAEGAGFEBHFGAGDBBEAGDCACFFBCE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 126,
+        "83": 126,
+        "84": 126
+      }
+    },
+    "strict-2/relaxed-13": {
+      "raw": "dbbibfbdbfbeabfaabhbedhbeegdhfbedbefecfbcfgbdbgihbeiebhfbfaaehbabefdghfbeeeibebdbdafbedbcbe",
+      "ordinary_sample": "DIFDBFAFAAHEDHEGDHFDEFECFCFGDGIHIEBHFFAAEHAFDGHFEEIEDBDAFDBC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 1,
+        "80": 1,
+        "81": 3,
+        "82": 4,
+        "83": 2,
+        "84": 2
+      }
+    },
+    "strict-2/relaxed-19": {
+      "raw": "dbbibfbgeibeibicibdbcbhbefccfdbeabhdfacbdcebdbhbibedcfdhbbicegbcbefgchfbeiebbabbfgihbebeebe",
+      "ordinary_sample": "DIFGEIIICIDCBHFCCFDAHDFACDCEDHBIDCFDHBICEGCFGCHFIEBABFGIHBEE",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 3,
+        "82": 8,
+        "83": 4,
+        "84": 4
+      }
+    },
+    "strict-2/relaxed-396": {
+      "raw": "dbbibhbccfbebbcgebcbgfbbeabcfbbefbfdbdgbbgfbgbbbhbehgdiabibfbabfbebecbdbeifbbcbcbfgabebeibe",
+      "ordinary_sample": "DIHCCFBCGECGFBABCFBFFDBDGBGFGBBHHGDIAIBFBAFBECBDIFBCCBFGABEI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 72,
+        "82": 180,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-156": {
+      "raw": "dbbibibcfhbedbbfabcbcdhbebhbcebeebefbhebcgcbibdiibeiebahbcbafhbgbeidebfbeggbbebbfcifbebcfbe",
+      "ordinary_sample": "DIICFHDBFACCDHBHBCEEEFBHECGCIDIIIEBAHCBAFHGIDEBFGGBEBFCIFBCF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 60,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-352": {
+      "raw": "dbbibhbgbgbeebegbbabcghbehhighbebbdbebdbibibbbdacbeabaehbdiaecbgbeeiiicbebdibdbchhahbebacbe",
+      "ordinary_sample": "DIHGBGEEGBACGHHHIGHBDBEBDIBIBDACABAEHDIAECGEIIICBDIDCHHAHBAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 32,
+        "82": 128,
+        "83": 96,
+        "84": 96
+      }
+    },
+    "strict-2/relaxed-57": {
+      "raw": "dbbibibhbdbeibbaebfbacibeibaebbecbhihggbifdbgbeddbedghdbbhchhebebebagbdbeacgbhbibeebbechfbe",
+      "ordinary_sample": "DIIHBDIBAEFACIIBAEBCHIHGGIFDGEDDDGHDBHCHHEEBAGBDACGHIBEEBCHF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "78": 3,
+        "79": 3,
+        "80": 3,
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-450": {
+      "raw": "dbbibfbiffbehbieebdbaigbeahbcgbebbaacbbbhfdbgbiahbefdbbebgigbebibefbdhcbedigbcbdcdchbeeahbe",
+      "ordinary_sample": "DIFIFFHIEEDAIGAHBCGBAACBBHFDGIAHFDBBEGIGBEIFBDHCDIGCDCDCHEAH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 90,
+        "83": 180,
+        "84": 180
+      }
+    },
+    "strict-2/relaxed-51": {
+      "raw": "dbbibfbbcgbecbbefbfbggcbeifccibecbifgcibhacbdbeeibecefhdbeceibbdbefbcbcbegdbbbbhiafbbeacgbe",
+      "ordinary_sample": "DIFBCGCBEFFGGCIFCCICIFGCIHACDEEICEFHDECEIBDFBCBCGDBBHIAFBACG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 9,
+        "83": 21,
+        "84": 21
+      }
+    },
+    "strict-2/relaxed-248": {
+      "raw": "dbbibbbhcbbeabeafbgbghdbeechacbegbhafchbacdbibhidbegaidebecdgfbbbeagbbebegbgbgbeabaabeafcbe",
+      "ordinary_sample": "DIBHCBAEAFGGHDECHACGHAFCHACDIHIDGAIDEECDGFBAGBBEGBGGEABAAAFC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "76": 4,
+        "77": 12,
+        "78": 24,
+        "79": 64,
+        "80": 64,
+        "82": 16,
+        "83": 32,
+        "84": 32
+      }
+    },
+    "strict-2/relaxed-330": {
+      "raw": "dbbibcbdfdbeibcdhbibefgbebdefgbefbebgabbbhgbdbbdebebdiacbbeehcbdbeahbebbebbfbhbicdicbeebfbe",
+      "ordinary_sample": "DICDFDICDHIEFGBDEFGFEBGABBHGDBDEBDIACBEEHCDAHBEBBBFHICDICEBF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 66,
+        "83": 132,
+        "84": 132
+      }
+    },
+    "strict-2/relaxed-256": {
+      "raw": "dbbibibighbeebhcdbebhafbebffebbebbiddabbdgibbbggabeibfbibceagebhbeabeadbehcbbebaagaabechfbe",
+      "ordinary_sample": "DIIIGHEHCDEHAFBFFEBBIDDABDGIBGGAIBFBICEAGEHABEADHCBEAAGAACHF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 128,
+        "84": 128
+      }
+    },
+    "strict-2/relaxed-3": {
+      "raw": "dbbibhbgghbeibefibdbifhbeegehfbedbgcgedbhfcbibgcabebgcfabchcffbabeeehccbeheebgbegffebebgfbe",
+      "ordinary_sample": "DIHGGHIEFIDIFHEGEHFDGCGEDHFCIGCABGCFACHCFFAEEHCCHEEGEGFFEBGF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 1,
+        "83": 1,
+        "84": 1
+      }
+    },
+    "strict-2/relaxed-220": {
+      "raw": "dbbibbbigfbehbccabgbgifbefdafbbebbcgdfdbcidbdbbhgbebbifibacghhbabefigaibebhibbbdcacfbebbfbe",
+      "ordinary_sample": "DIBIGFHCCAGGIFFDAFBBCGDFDCIDDBHGBBIFIACGHHAFIGAIBHIBDCACFBBF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 20,
+        "82": 80,
+        "83": 60,
+        "84": 60
+      }
+    },
+    "strict-2/relaxed-2688": {
+      "raw": "dbbibbbdbdbebbdcabhbfabbebahacbebbibgcbbcbfbdbcgabehbbbbbabddcbibeidiifbeafabdbidihabebagbe",
+      "ordinary_sample": "DIBDBDBDCAHFABBAHACBIBGCBCBFDCGAHBBBBABDDCIIDIIFAFADIDIHABAG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 672,
+        "83": 1008,
+        "84": 1008
+      }
+    },
+    "strict-2/relaxed-189": {
+      "raw": "dbbibcbiddbefbcfhbhbdagbegdcdabehbggbihbacdbdbaigbebifdbbbdfdhbcbebacfbbebcdbibadaafbehbfbe",
+      "ordinary_sample": "DICIDDFCFHHDAGGDCDAHGGBIHACDDAIGBIFDBBDFDHCBACFBBCDIADAAFHBF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 42,
+        "82": 63,
+        "83": 42,
+        "84": 42
+      }
+    },
+    "strict-2/relaxed-1104": {
+      "raw": "dbbibfbigabebbbcbbibbafbeccabbbebbffafbbdabbcbdibbeadfgfbcdbghbabeddbfibedaibabficafbeghgbe",
+      "ordinary_sample": "DIFIGABBCBIBAFCCABBBFFAFBDABCDIBADFGFCDBGHADDBFIDAIAFICAFGHG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 552,
+        "84": 552
+      }
+    },
+    "strict-2/relaxed-35": {
+      "raw": "dbbibcbffabeibdhgbfbgagbefcifcbeababhcfbaibbabifbbeiifcibhfcfcbgbebcbhbbeacabcbifbacbebccbe",
+      "ordinary_sample": "DICFFAIDHGFGAGFCIFCAABHCFAIBAIFBIIFCIHFCFCGBCBHBACACIFBACBCC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 15,
+        "83": 10,
+        "84": 10
+      }
+    },
+    "strict-2/relaxed-328": {
+      "raw": "dbbibdbcbcbegbcfdbdbbcdbehigafbedbhbhbcbcfcbbbdfibefaghfbaichibibedfhhbbehbabbbfbbbfbeahdbe",
+      "ordinary_sample": "DIDCBCGCFDDBCDHIGAFDHBHBCCFCBDFIFAGHFAICHIIDFHHBHBABFBBBFAHD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 24,
+        "80": 24,
+        "82": 56,
+        "83": 112,
+        "84": 112
+      }
+    },
+    "strict-2/relaxed-2205": {
+      "raw": "dbbibabdfcbebbagdbhbdcdbeadaidbefbabfdibhaababbggbegbcbbbaagahbdbefabdbbebfcbhbbggiibehahbe",
+      "ordinary_sample": "DIADFCBAGDHDCDADAIDFABFDIHAAABGGGBCBBAAGAHDFABDBBFCHBGGIIHAH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 441,
+        "83": 882,
+        "84": 882
+      }
+    },
+    "strict-2/relaxed-408": {
+      "raw": "dbbibcbdcibebbhbababghbbefcbcdbegbbgcddbabgbabddfbebdcafbccbbhbdbeiabhdbegccbfbiiabbbebacbe",
+      "ordinary_sample": "DICDCIBHBAAGHBFCBCDGBGCDDABGADDFBDCAFCCBBHDIABHDGCCFIIABBBAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 72,
+        "82": 192,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-37": {
+      "raw": "dbbibbbbibbeibcbabbbfdfbeiigcbbeibgcchabhbfbbbhhabeihdcgbgcghcbdbegbgcfbedabbbbaacfhbebbhbe",
+      "ordinary_sample": "DIBBIBICBABFDFIIGCBIGCCHAHBFBHHAIHDCGGCGHCDGBGCFDABBAACFHBBH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 13,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-418": {
+      "raw": "dbbibibbcgbedbcaabbbddibecbhahbedbbfgcgbcagbcbcfabedhdgcbhicffbfbebaaacbecbbbbbbabdibegaibe",
+      "ordinary_sample": "DIIBCGDCAABDDICBHAHDBFGCGCAGCCFADHDGCHICFFFBAAACCBBBBABDIGAI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 34,
+        "80": 34,
+        "82": 70,
+        "83": 140,
+        "84": 140
+      }
+    },
+    "strict-2/relaxed-1088": {
+      "raw": "dbbibfbcbcbedbgbfbabfdbbedidcgbebbibaaibcdfbbbiidbebabfabddhbfbhbeiciaibeagabgbbacgfbebbabe",
+      "ordinary_sample": "DIFCBCDGBFAFDBDIDCGBIBAAICDFBIIDBABFADDHBFHICIAIAGAGBACGFBBA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 128,
+        "82": 576,
+        "83": 192,
+        "84": 192
+      }
+    },
+    "strict-2/relaxed-405": {
+      "raw": "dbbibdbbahbehbhhbbhbhcibebbdggbehbgbfigbgahbabbaabehdcbbbhbfhibfbeaahcfbebadbbbhcgdhbecbfbe",
+      "ordinary_sample": "DIDBAHHHHBHHCIBBDGGHGBFIGGAHABAAHDCBBHBFHIFAAHCFBADBHCGDHCBF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 81,
+        "83": 162,
+        "84": 162
+      }
+    },
+    "strict-2/relaxed-46": {
+      "raw": "dbbibabfcabeabfbgbhbagdbebbbabbebbcibaibgcibfbfdcbeggidfbbbghgbbbeidfffbeddfbcbdiibbbeibibe",
+      "ordinary_sample": "DIAFCAAFBGHAGDBBBABBCIBAIGCIFFDCGGIDFBBGHGBIDFFFDDFCDIIBBIBI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "83": 23,
+        "84": 23
+      }
+    },
+    "strict-2/relaxed-512": {
+      "raw": "dbbibhbhfdbeibdaibhbhggbedbchabegbbbhhdbfhcbabhhfbebbfbfbdabhfbfbeaafadbeafhbfbghcaabeaahbe",
+      "ordinary_sample": "DIHHFDIDAIHHGGDBCHAGBBHHDFHCAHHFBBFBFDABHFFAAFADAFHFGHCAAAAH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 128,
+        "83": 192,
+        "84": 192
+      }
+    },
+    "strict-2/relaxed-34": {
+      "raw": "dbbibabdgibefbcidbfbigbbeifcbhbegbgggfhbbgfbfbcbdbebbhhibihfhfbdbecbgghbehbgbbbgaagcbebbabe",
+      "ordinary_sample": "DIADGIFCIDFIGBIFCBHGGGGFHBGFFCBDBBHHIIHFHFDCBGGHHBGBGAAGCBBA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 4,
+        "82": 18,
+        "83": 6,
+        "84": 6
+      }
+    },
+    "strict-2/relaxed-198": {
+      "raw": "dbbibfbagbbeabcacbbbidgbeigabbbebbcffagbhihbabhgfbechdaibhghccbhbeddddcbecdabcbiiihibebaabe",
+      "ordinary_sample": "DIFAGBACACBIDGIGABBBCFFAGHIHAHGFCHDAIHGHCCHDDDDCCDACIIIHIBAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 66,
+        "83": 66,
+        "84": 66
+      }
+    },
+    "strict-2/relaxed-675": {
+      "raw": "dbbibhbciibeibadhbgbdgibefagaabeibbghdhbaigbfbabbbeacabibbfhcfbcbeahacbbecabbbbfffigbecagbe",
+      "ordinary_sample": "DIHCIIIADHGDGIFAGAAIBGHDHAIGFABBACABIBFHCFCAHACBCABBFFFIGCAG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 135,
+        "83": 270,
+        "84": 270
+      }
+    },
+    "strict-2/relaxed-140": {
+      "raw": "dbbibdbbfibehbibdbhbbbfbebiigbbehbcffbdbddabhbdfcbebadacbgidbfbdbedhccbbeaadbhbbdbhbbebffbe",
+      "ordinary_sample": "DIDBFIHIBDHBBFBIIGBHCFFBDDDAHDFCBADACGIDBFDDHCCBAADHBDBHBBFF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 60,
+        "83": 40,
+        "84": 40
+      }
+    },
+    "strict-2/relaxed-468": {
+      "raw": "dbbibfbaagbedbdccbgbcfabeghcagbebbgdbbcbhfgbabhhgbeaaicibaabihbdbechaggbeidgbdbbbaabbeabhbe",
+      "ordinary_sample": "DIFAAGDDCCGCFAGHCAGBGDBBCHFGAHHGAAICIAABIHDCHAGGIDGDBBAABABH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 144,
+        "82": 180,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-384": {
+      "raw": "dbbibhbagcbeibhahbbbhafbeaaagfbegbciaddbbgfbgbabcbefaaicbgghcbbgbedfgadbecahbdbcfffbbeaacbe",
+      "ordinary_sample": "DIHAGCIHAHBHAFAAAGFGCIADDBGFGABCFAAICGGHCBGDFGADCAHDCFFFBAAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 96,
+        "83": 144,
+        "84": 144
+      }
+    },
+    "strict-2/relaxed-138": {
+      "raw": "dbbibfbbadbehbdfgbgbahdbefabbhbeibcaggcbhgcbibbcibehfibcbfbiffbfbefcbgbbedadbdbcbgbabehbfbe",
+      "ordinary_sample": "DIFBADHDFGGAHDFABBHICAGGCHGCIBCIHFIBCFBIFFFFCBGBDADDCBGBAHBF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 6,
+        "80": 6,
+        "81": 18,
+        "82": 36,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-420": {
+      "raw": "dbbibbbdidbebbbgbbgbaggbebabidbecbhghfcbhbfbgbchhbecghaabfhaddbabedbagbbegbcbabfciffbebdhbe",
+      "ordinary_sample": "DIBDIDBBGBGAGGBABIDCHGHFCHBFGCHHCGHAAFHADDADBAGBGBCAFCIFFBDH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 84,
+        "83": 168,
+        "84": 168
+      }
+    },
+    "strict-2/relaxed-1752": {
+      "raw": "dbbibfbagcbehbdbfbdbbdibegafbgbebbadgaibbhabhbbgibehihfbbbdffibgbeadibbbefbdbabbbahdbegagbe",
+      "ordinary_sample": "DIFAGCHDBFDBDIGAFBGBADGAIBHAHBGIHIHFBBDFFIGADIBBFBDABBAHDGAG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 96,
+        "80": 96,
+        "82": 312,
+        "83": 624,
+        "84": 624
+      }
+    },
+    "strict-2/relaxed-486": {
+      "raw": "dbbibbbagbbebbaicbbbhbgbebchfcbeibiggbbbfcfbdbicfbefchabbcfihabcbehhhfhbegabbbbhchfhbeababe",
+      "ordinary_sample": "DIBAGBBAICBHBGBCHFCIIGGBBFCFDICFFCHABCFIHACHHHFHGABBHCHFHABA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 162,
+        "83": 162,
+        "84": 162
+      }
+    },
+    "strict-2/relaxed-1512": {
+      "raw": "dbbibhbcdabebbfhgbabadibeifaadbefbbdadfbadgbabgccbebhaiabdccdhbabegfaaibebafbdbbaiibbebcabe",
+      "ordinary_sample": "DIHCDABFHGAADIIFAADFBDADFADGAGCCBHAIADCCDHAGFAAIBAFDBAIIBBCA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 1080,
+        "83": 216,
+        "84": 216
+      }
+    },
+    "strict-2/relaxed-266": {
+      "raw": "dbbibfbhbgbebbgfibabafhbedhbabbebbiadchbiifbfbbhbbechigcbhbgbibdbebgibdbebdibcbibigfbeabdbe",
+      "ordinary_sample": "DIFHBGBGFIAAFHDHBABBIADCHIIFFBHBCHIGCHBGBIDBGIBDBDICIBIGFABD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 21,
+        "82": 77,
+        "83": 84,
+        "84": 84
+      }
+    },
+    "strict-2/relaxed-504": {
+      "raw": "dbbibbbdacbeibbghbgbhadbehigibbebbaacchbficbcbiahbecfhccbccccdbabeafbgdbeaagbgbagaabbebcfbe",
+      "ordinary_sample": "DIBDACIBGHGHADHIGIBBAACCHFICCIAHCFHCCCCCCDAAFBGDAAGGAGAABBCF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 336,
+        "83": 84,
+        "84": 84
+      }
+    },
+    "strict-2/relaxed-744": {
+      "raw": "dbbibbbhhfbeabafibdbihhbefcibabefbifhabbcbibabbbabegfbbfbgbicbbcbegbicfbefdbbbbbcbaibebbfbe",
+      "ordinary_sample": "DIBHHFAAFIDIHHFCIBAFIFHABCBIABBAGFBBFGBICBCGBICFFDBBBCBAIBBF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 168,
+        "82": 360,
+        "83": 108,
+        "84": 108
+      }
+    },
+    "strict-2/relaxed-228": {
+      "raw": "dbbibfbhfhbegbhbabhbaicbebahcabehbchdgibcfibibacibeahgdhbffdhcbabecggaabeibfbcbdbihbbebahbe",
+      "ordinary_sample": "DIFHFHGHBAHAICBAHCAHCHDGICFIIACIAHGDHFFDHCACGGAAIBFCDBIHBBAH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 12,
+        "82": 72,
+        "83": 72,
+        "84": 72
+      }
+    },
+    "strict-2/relaxed-98": {
+      "raw": "dbbibfbhfcbedbbfbbdbibdbeiigabbefbhdchdbgafbcbbccbecbafibbcddhbdbeagbagbehdcbibaagbabeghabe",
+      "ordinary_sample": "DIFHFCDBFBDIBDIIGABFHDCHDGAFCBCCCBAFIBCDDHDAGBAGHDCIAAGBAGHA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "77": 20,
+        "78": 30,
+        "83": 24,
+        "84": 24
+      }
+    },
+    "strict-2/relaxed-624": {
+      "raw": "dbbibhbcdcbecbbfcbibciibecbbbgbeabhahbabfggbhbiafbeahbbabbacgfbgbegbbadbeaigbabbbdfgbebhhbe",
+      "ordinary_sample": "DIHCDCCBFCICIICBBBGAHAHBAFGGHIAFAHBBABACGFGGBBADAIGABBDFGBHH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 432,
+        "83": 96,
+        "84": 96
+      }
+    },
+    "strict-2/relaxed-114": {
+      "raw": "dbbibfbfaibeibhbhbabcbdbeafbgibegbiaahabbggbhbifibegbafcbfchbfbabegfbdbbecbgbgbabfiibebcibe",
+      "ordinary_sample": "DIFFAIIHBHACBDAFBGIGIAAHABGGHIFIGBAFCFCHBFAGFBDBCBGGABFIIBCI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 42,
+        "83": 36,
+        "84": 36
+      }
+    },
+    "strict-2/relaxed-570": {
+      "raw": "dbbibcbfidbeabddhbcbaacbeaaggbbebbdabadbadcbcbcbfbegiigfbbaaadbfbeicfbabedcbbbbidcbabeahhbe",
+      "ordinary_sample": "DICFIDADDHCAACAAGGBBDABADADCCCBFGIIGFBAAADFICFBADCBBIDCBAAHH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 114,
+        "83": 228,
+        "84": 228
+      }
+    },
+    "strict-2/relaxed-315": {
+      "raw": "dbbibdbiccbegbgfbbhbgcabedaibbbebbgdgfbbbiabdbiabbecbacgbbaiccbfbehagafbefidbabbghbdbeafibe",
+      "ordinary_sample": "DIDICCGGFBHGCADAIBBBGDGFBBIADIABCBACGBAICCFHAGAFFIDABGHBDAFI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 63,
+        "83": 126,
+        "84": 126
+      }
+    },
+    "strict-2/relaxed-94": {
+      "raw": "dbbibdbdfdbegbghcbibdccbehifdhbecbfcffdbahfbfbiafbebidfhbffbgdbbbehfdbcbeibabdbabiabbebaibe",
+      "ordinary_sample": "DIDDFDGGHCIDCCHIFDHCFCFFDAHFFIAFBIDFHFFBGDBHFDBCIBADABIABBAI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 4,
+        "80": 4,
+        "81": 18,
+        "82": 44,
+        "83": 12,
+        "84": 12
+      }
+    },
+    "strict-2/relaxed-2700": {
+      "raw": "dbbibdbaccbebbhagbhbhdhbedcabbbebbdadibbchfbcbbhhbeiabfgbdhcdcbbbeigbagbefaibabdgdhgbeacgbe",
+      "ordinary_sample": "DIDACCBHAGHHDHDCABBBDADIBCHFCBHHIABFGDHCDCBIGBAGFAIADGDHGACG",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 540,
+        "83": 1080,
+        "84": 1080
+      }
+    },
+    "strict-2/relaxed-1620": {
+      "raw": "dbbibhbdiibebbccbbcbfccbeggbfgbebbdbigbbicgbhbbffbebcgbfbddhbfbhbecbdaabebaabfbdagdabecaibe",
+      "ordinary_sample": "DIHDIIBCCBCFCCGGBFGBDBIGBICGHBFFBCGBFDDHBFHCBDAABAAFDAGDACAI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 324,
+        "83": 648,
+        "84": 648
+      }
+    },
+    "strict-2/relaxed-78": {
+      "raw": "dbbibbbahgbegbhdbbfbciibehfdbibefbgiaggbgccbdbhgdbecffafbhhghibibebbibabeccabbbgaigcbebaabe",
+      "ordinary_sample": "DIBAHGGHDBFCIIHFDBIFGIAGGGCCDHGDCFFAFHHGHIIBBIBACCABGAIGCBAA",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 6,
+        "82": 36,
+        "83": 18,
+        "84": 18
+      }
+    },
+    "strict-2/relaxed-170": {
+      "raw": "dbbibcbcfabefbfddbcbigbbedcdfibefbfifiabgibbgbabfbeacadbbfacddbdbeciiadbehbbbabfbgadbedahbe",
+      "ordinary_sample": "DICCFAFFDDCIGBDCDFIFFIFIAGIBGABFACADBFACDDDCIIADHBBAFBGADDAH",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 10,
+        "80": 10,
+        "82": 30,
+        "83": 60,
+        "84": 60
+      }
+    },
+    "strict-2/relaxed-204": {
+      "raw": "dbbibibggbbebbfagbibddhbeahcggbehbhgfiabfcabgbdfbbebhgcbbafdahbibecbiahbefbibabdbbdcbebhibe",
+      "ordinary_sample": "DIIGGBBFAGIDDHAHCGGHHGFIAFCAGDFBBHGCBAFDAHICBIAHFBIADBBDCBHI",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 108,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-476": {
+      "raw": "dbbibcbcfibehbhghbhbcfhbeifchbbecbichhdbfbgbhbfcfbefbbfbbhahgibdbeaiiabbefdbbcbffbbabebafbe",
+      "ordinary_sample": "DICCFIHHGHHCFHIFCHBCICHHDFBGHFCFFBBFBHAHGIDAIIABFDBCFFBBABAF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "81": 84,
+        "82": 224,
+        "83": 84,
+        "84": 84
+      }
+    },
+    "strict-2/relaxed-188": {
+      "raw": "dbbibdbhdbbedbgfhbbbhaabehhfabbecbhbciabbadbgbcfabehgbcdbgghibbhbehfahcbebaibbbbdghfbebcdbe",
+      "ordinary_sample": "DIDHDBDGFHBHAAHHFABCHBCIABADGCFAHGBCDGGHIBHHFAHCBAIBBDGHFBCD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "82": 92,
+        "83": 48,
+        "84": 48
+      }
+    },
+    "strict-2/relaxed-153": {
+      "raw": "dbbibfbgiabehbchbbdbfcgbedaaiabeibdbgcdbhcibibhcbbefdfcabagdbfbibeffbabbedbfbfbdbaidbecacbe",
+      "ordinary_sample": "DIFGIAHCHBDFCGDAAIAIDBGCDHCIIHCBFDFCAAGDBFIFFBABDBFFDBAIDCAC",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 9,
+        "80": 9,
+        "82": 27,
+        "83": 54,
+        "84": 54
+      }
+    },
+    "strict-2/relaxed-232": {
+      "raw": "dbbibabaagbehbgbibdbahhbebfifbbedbgbhiibiffbibdhgbefdfdbbfbghcbibecabgabebiabfbbbaibbefbdbe",
+      "ordinary_sample": "DIAAAGHGBIDAHHBFIFBDGBHIIIFFIDHGFDFDBFBGHCICABGABIAFBBAIBFBD",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 32,
+        "80": 32,
+        "81": 64,
+        "82": 72,
+        "83": 16,
+        "84": 16
+      }
+    },
+    "strict-2/relaxed-333": {
+      "raw": "dbbibbbiabbecbfdbbdbghhbedbagabehbffhbdbbagbibciibeaiagcbchhagbbbegacggbebdfbcbdbabhbebdfbe",
+      "ordinary_sample": "DIBIABCFDBDGHHDBAGAHFFHBDBAGICIIAIAGCCHHAGBGACGGBDFCDBABHBDF",
+      "width_histogram": {
+        "83": 1,
+        "84": 1
+      },
+      "relaxed_histogram": {
+        "79": 27,
+        "80": 27,
+        "82": 135,
+        "83": 72,
+        "84": 72
+      }
+    }
+  },
+  "evidentiary_limit": "A successful synthetic forward writer shows this is a simple way to design a dual-reading clue, but neither proves the actual filler was random nor recovers its intended use.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is an encoding round trip and synthetic filler control, not a private-key derivation."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is an encoding round trip and synthetic filler control, not a private-key derivation."
+    }
+  }
+}

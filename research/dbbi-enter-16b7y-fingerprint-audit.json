@@ -1,0 +1,586 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Use the 64 Base64 characters on each side of actual enter as 24 sixteen-bit values. Try selecting the left word from one lane and the following word from the same or a second lane. Lanes are the two authored halves and their positional XOR. Keep the 16B/7Y target fixed; test the original byte-LSB/marked-bit OR expression or every Boolean table on any single input bit from each word.",
+  "routes": {
+    "before-enter/before-enter/reverse/False": {
+      "best_of_23": 20,
+      "tie_count": 5,
+      "max_rules": [
+        {
+          "left_bit": 1,
+          "right_bit": 10,
+          "table": 7
+        },
+        {
+          "left_bit": 2,
+          "right_bit": 6,
+          "table": 14
+        },
+        {
+          "left_bit": 2,
+          "right_bit": 12,
+          "table": 13
+        },
+        {
+          "left_bit": 2,
+          "right_bit": 15,
+          "table": 13
+        },
+        {
+          "left_bit": 13,
+          "right_bit": 15,
+          "table": 7
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 15,
+        "OR_left_LSB_right_12": 13
+      }
+    },
+    "before-enter/before-enter/reverse/True": {
+      "best_of_23": 20,
+      "tie_count": 17,
+      "max_rules": [
+        {
+          "left_bit": 0,
+          "right_bit": 0,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 1,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 2,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 3,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 4,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 5,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 6,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 7,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 8,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 9,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 10,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 11,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 12,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 13,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 14,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 15,
+          "table": 12
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 16,
+        "OR_left_LSB_right_12": 19
+      }
+    },
+    "before-enter/after-enter/reverse/False": {
+      "best_of_23": 20,
+      "tie_count": 2,
+      "max_rules": [
+        {
+          "left_bit": 2,
+          "right_bit": 12,
+          "table": 14
+        },
+        {
+          "left_bit": 12,
+          "right_bit": 7,
+          "table": 11
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 16,
+        "OR_left_LSB_right_12": 12
+      }
+    },
+    "before-enter/after-enter/reverse/True": {
+      "best_of_23": 21,
+      "tie_count": 2,
+      "max_rules": [
+        {
+          "left_bit": 9,
+          "right_bit": 8,
+          "table": 14
+        },
+        {
+          "left_bit": 12,
+          "right_bit": 5,
+          "table": 13
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 19,
+        "OR_left_LSB_right_12": 18
+      }
+    },
+    "before-enter/xor/reverse/False": {
+      "best_of_23": 20,
+      "tie_count": 1,
+      "max_rules": [
+        {
+          "left_bit": 2,
+          "right_bit": 8,
+          "table": 13
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 15,
+        "OR_left_LSB_right_12": 15
+      }
+    },
+    "before-enter/xor/reverse/True": {
+      "best_of_23": 20,
+      "tie_count": 16,
+      "max_rules": [
+        {
+          "left_bit": 0,
+          "right_bit": 0,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 1,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 2,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 3,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 4,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 5,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 6,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 7,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 8,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 9,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 10,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 11,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 12,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 13,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 14,
+          "table": 12
+        },
+        {
+          "left_bit": 0,
+          "right_bit": 15,
+          "table": 12
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 19,
+        "OR_left_LSB_right_12": 19
+      }
+    },
+    "after-enter/before-enter/reverse/False": {
+      "best_of_23": 19,
+      "tie_count": 7,
+      "max_rules": [
+        {
+          "left_bit": 2,
+          "right_bit": 15,
+          "table": 13
+        },
+        {
+          "left_bit": 3,
+          "right_bit": 6,
+          "table": 14
+        },
+        {
+          "left_bit": 3,
+          "right_bit": 15,
+          "table": 13
+        },
+        {
+          "left_bit": 6,
+          "right_bit": 15,
+          "table": 13
+        },
+        {
+          "left_bit": 9,
+          "right_bit": 6,
+          "table": 11
+        },
+        {
+          "left_bit": 11,
+          "right_bit": 1,
+          "table": 9
+        },
+        {
+          "left_bit": 15,
+          "right_bit": 15,
+          "table": 13
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 13,
+        "OR_left_LSB_right_12": 15
+      }
+    },
+    "after-enter/before-enter/reverse/True": {
+      "best_of_23": 19,
+      "tie_count": 6,
+      "max_rules": [
+        {
+          "left_bit": 1,
+          "right_bit": 6,
+          "table": 11
+        },
+        {
+          "left_bit": 3,
+          "right_bit": 6,
+          "table": 14
+        },
+        {
+          "left_bit": 6,
+          "right_bit": 15,
+          "table": 9
+        },
+        {
+          "left_bit": 8,
+          "right_bit": 5,
+          "table": 7
+        },
+        {
+          "left_bit": 9,
+          "right_bit": 6,
+          "table": 11
+        },
+        {
+          "left_bit": 15,
+          "right_bit": 6,
+          "table": 14
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 15,
+        "OR_left_LSB_right_12": 13
+      }
+    },
+    "after-enter/after-enter/reverse/False": {
+      "best_of_23": 20,
+      "tie_count": 1,
+      "max_rules": [
+        {
+          "left_bit": 2,
+          "right_bit": 2,
+          "table": 13
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 14,
+        "OR_left_LSB_right_12": 15
+      }
+    },
+    "after-enter/after-enter/reverse/True": {
+      "best_of_23": 21,
+      "tie_count": 1,
+      "max_rules": [
+        {
+          "left_bit": 9,
+          "right_bit": 8,
+          "table": 11
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 18,
+        "OR_left_LSB_right_12": 14
+      }
+    },
+    "after-enter/xor/reverse/False": {
+      "best_of_23": 19,
+      "tie_count": 4,
+      "max_rules": [
+        {
+          "left_bit": 10,
+          "right_bit": 10,
+          "table": 13
+        },
+        {
+          "left_bit": 13,
+          "right_bit": 7,
+          "table": 11
+        },
+        {
+          "left_bit": 15,
+          "right_bit": 4,
+          "table": 13
+        },
+        {
+          "left_bit": 15,
+          "right_bit": 8,
+          "table": 13
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 12,
+        "OR_left_LSB_right_12": 15
+      }
+    },
+    "after-enter/xor/reverse/True": {
+      "best_of_23": 19,
+      "tie_count": 2,
+      "max_rules": [
+        {
+          "left_bit": 9,
+          "right_bit": 0,
+          "table": 7
+        },
+        {
+          "left_bit": 11,
+          "right_bit": 4,
+          "table": 14
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 16,
+        "OR_left_LSB_right_12": 16
+      }
+    },
+    "xor/before-enter/reverse/False": {
+      "best_of_23": 20,
+      "tie_count": 1,
+      "max_rules": [
+        {
+          "left_bit": 3,
+          "right_bit": 6,
+          "table": 14
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 16,
+        "OR_left_LSB_right_12": 13
+      }
+    },
+    "xor/before-enter/reverse/True": {
+      "best_of_23": 20,
+      "tie_count": 2,
+      "max_rules": [
+        {
+          "left_bit": 12,
+          "right_bit": 3,
+          "table": 14
+        },
+        {
+          "left_bit": 12,
+          "right_bit": 6,
+          "table": 14
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 12,
+        "OR_left_LSB_right_12": 13
+      }
+    },
+    "xor/after-enter/reverse/False": {
+      "best_of_23": 20,
+      "tie_count": 1,
+      "max_rules": [
+        {
+          "left_bit": 11,
+          "right_bit": 12,
+          "table": 6
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 13,
+        "OR_left_LSB_right_12": 14
+      }
+    },
+    "xor/after-enter/reverse/True": {
+      "best_of_23": 20,
+      "tie_count": 5,
+      "max_rules": [
+        {
+          "left_bit": 2,
+          "right_bit": 13,
+          "table": 13
+        },
+        {
+          "left_bit": 7,
+          "right_bit": 4,
+          "table": 14
+        },
+        {
+          "left_bit": 7,
+          "right_bit": 5,
+          "table": 13
+        },
+        {
+          "left_bit": 12,
+          "right_bit": 13,
+          "table": 13
+        },
+        {
+          "left_bit": 12,
+          "right_bit": 14,
+          "table": 13
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 13,
+        "OR_left_LSB_right_12": 14
+      }
+    },
+    "xor/xor/reverse/False": {
+      "best_of_23": 20,
+      "tie_count": 2,
+      "max_rules": [
+        {
+          "left_bit": 11,
+          "right_bit": 8,
+          "table": 13
+        },
+        {
+          "left_bit": 13,
+          "right_bit": 10,
+          "table": 13
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 13,
+        "OR_left_LSB_right_12": 13
+      }
+    },
+    "xor/xor/reverse/True": {
+      "best_of_23": 21,
+      "tie_count": 2,
+      "max_rules": [
+        {
+          "left_bit": 10,
+          "right_bit": 0,
+          "table": 7
+        },
+        {
+          "left_bit": 12,
+          "right_bit": 3,
+          "table": 14
+        }
+      ],
+      "preset": {
+        "OR_left_LSB_right_4": 15,
+        "OR_left_LSB_right_12": 15
+      }
+    }
+  },
+  "best_preset_OR_score": 19,
+  "best_any_table_score": 21,
+  "exact_two_bit_routes": {},
+  "reference_pairwise_shuffles": 1200,
+  "reference_shuffles_with_some_exact_table": 26,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This tests the observed 16B/7Y color fingerprint, without deriving key material."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This tests the observed 16B/7Y color fingerprint, without deriving key material."
+    }
+  }
+}

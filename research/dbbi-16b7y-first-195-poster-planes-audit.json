@@ -1,0 +1,57 @@
+{
+  "scope": "Use the split of the original 195 symbols into 91 raw DBBI glyphs and 104 literal ASCII instruction bits as a two-plane overlay. The original URL has 91 zeros and 101 ones. Assign 91 DBBI glyphs to the zeros and 101 instruction bits to the ones, leaving three instruction bits to occupy the first three padding positions. Slide the omitted triple between the beginning and the end, reverse either plane or invert the instruction, and use every fixed bit lookup for A-I. Check exact original URL, ordinary lowercase URL syntax, and the original paint and DBBI ordered colors.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "ones_in_url": 101,
+  "zeros_in_url": 91,
+  "padding_bits": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "position_FAED_starts": 196,
+  "terminal_source_symbols_one_based": [
+    [
+      193,
+      "b"
+    ],
+    [
+      194,
+      "a"
+    ],
+    [
+      195,
+      "a"
+    ],
+    [
+      196,
+      "f"
+    ]
+  ],
+  "distinct_overlay_outputs": 16352,
+  "results": {
+    "ASCII_printable": 23,
+    "paint_matches": 21,
+    "color_matches": 22
+  },
+  "exact_url_count": 0,
+  "native_url_syntax_count": 0,
+  "full_paint_count": 0,
+  "full_DBBI_count": 0,
+  "joint_match_preserving_flag": 0,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage URL and color structure without deriving 32-byte candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-stage URL and color structure without deriving 32-byte candidates."
+    }
+  }
+}

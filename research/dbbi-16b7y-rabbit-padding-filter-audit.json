@@ -1,0 +1,91 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-free-padding-audit.json",
+    "research/dbbi-rabbit-erasure-audit.json"
+  ],
+  "original_poster_SHA256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "scope": "Apply independently measured rabbit-stroke support to the original 330 readouts that matched 16B/7Y with any four unpainted omissions. Require all four omitted cells to lie in the stated visible set or in its bounding box. For a spatial control, place the same shape anywhere in the 14\u00d714 grid under all eight orientations and count survival. The rabbit and the inner padding geometry are not independent if drawn together.",
+  "actual_omission_filters": {
+    "visible_rabbit_cells": {
+      "physical_reads_retained": 1,
+      "distinct_byte_strings": 1,
+      "distinct_omission_sets": 1,
+      "omissions_one_based_in_native_spiral": [
+        [
+          193,
+          194,
+          195,
+          196
+        ]
+      ],
+      "bytes_if_printable": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "bounding_box_cells": {
+      "physical_reads_retained": 1,
+      "distinct_byte_strings": 1,
+      "distinct_omission_sets": 1,
+      "omissions_one_based_in_native_spiral": [
+        [
+          193,
+          194,
+          195,
+          196
+        ]
+      ],
+      "bytes_if_printable": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "last_four_native_spiral_cells": {
+      "physical_reads_retained": 1,
+      "distinct_byte_strings": 1,
+      "distinct_omission_sets": 1,
+      "omissions_one_based_in_native_spiral": [
+        [
+          193,
+          194,
+          195,
+          196
+        ]
+      ],
+      "bytes_if_printable": [
+        "gsmg.io/theseedisplanted"
+      ]
+    }
+  },
+  "shape_controls": {
+    "visible_rabbit_cells": {
+      "distinct_shapes_positions_on_grid": 1056,
+      "histogram_of_surviving_readouts": {
+        "0": 1048,
+        "1": 8
+      },
+      "shapes_allowing_any": 8,
+      "shapes_allowing_exactly_one": 8
+    },
+    "bounding_box_cells": {
+      "distinct_shapes_positions_on_grid": 264,
+      "histogram_of_surviving_readouts": {
+        "0": 248,
+        "1": 16
+      },
+      "shapes_allowing_any": 16,
+      "shapes_allowing_exactly_one": 16
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a physical raster filtering test. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a physical raster filtering test. No private scalar was derived."
+    }
+  }
+}

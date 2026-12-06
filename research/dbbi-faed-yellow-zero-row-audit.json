@@ -1,0 +1,2171 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-neighbor-minimal-support-audit.json",
+    "research/dbbi-yellow-row-expansion-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "exact_shape": {
+    "all_faed_records_at_zero_cells": 95,
+    "symbols_per_record": 6,
+    "yellow_pairs": 7,
+    "zero_cells_in_yellow_pairs": 14,
+    "yellow_Faed_glyphs": 84,
+    "DBBI_rows": [
+      7,
+      12
+    ]
+  },
+  "yellow_cells_one_based": [
+    [
+      40,
+      44
+    ],
+    [
+      72,
+      76
+    ],
+    [
+      80,
+      84
+    ],
+    [
+      120,
+      124
+    ],
+    [
+      144,
+      148
+    ],
+    [
+      152,
+      156
+    ],
+    [
+      176,
+      180
+    ]
+  ],
+  "yellow_zero_ranks_one_based": [
+    [
+      16,
+      18
+    ],
+    [
+      29,
+      31
+    ],
+    [
+      34,
+      36
+    ],
+    [
+      54,
+      56
+    ],
+    [
+      66,
+      68
+    ],
+    [
+      70,
+      72
+    ],
+    [
+      82,
+      84
+    ]
+  ],
+  "yellow_three_zero_positions_1_based": [
+    [
+      40,
+      41,
+      44
+    ],
+    [
+      72,
+      73,
+      76
+    ],
+    [
+      80,
+      81,
+      84
+    ],
+    [
+      120,
+      121,
+      124
+    ],
+    [
+      144,
+      145,
+      148
+    ],
+    [
+      152,
+      153,
+      156
+    ],
+    [
+      176,
+      177,
+      180
+    ]
+  ],
+  "yellow_zero_triplet_reason": "Every right-hand ASCII byte at a yellow boundary has high nibble 0110. The left tap is 0 and the right tap is the final 0 of that nibble, so one additional zero lies between them.",
+  "models": [
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "cgbbeaggafba",
+        "ifdcgagaicfb",
+        "cebgbggfgega",
+        "iiigidfdchcb",
+        "ggggghigbgec",
+        "ggaccdgfbffh",
+        "cbcehcdbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 5,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "cgbbeagfggee",
+        "ifdcgaaggfbi",
+        "cebgbgiecdeg",
+        "iiigiddgehhd",
+        "ggggghadahig",
+        "ggaccdehiici",
+        "cbcehceabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "gfggeeggafba",
+        "aggfbigaicfb",
+        "iecdeggfgega",
+        "dgehhdfdchcb",
+        "adahigigbgec",
+        "ehiicigfbffh",
+        "eabfbedbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 5,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "cgbbeaggafba",
+        "ifdcgagaicfb",
+        "cebgbggfgega",
+        "iiigidfdchcb",
+        "ggggghigbgec",
+        "ggaccdgfbffh",
+        "cbcehcdbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 34,
+      "heldout_hits": 2,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "cgbbeagfggee",
+        "ifdcgaaggfbi",
+        "cebgbgiecdeg",
+        "iiigiddgehhd",
+        "ggggghadahig",
+        "ggaccdehiici",
+        "cbcehceabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 2,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "gfggeeggafba",
+        "aggfbigaicfb",
+        "iecdeggfgega",
+        "dgehhdfdchcb",
+        "adahigigbgec",
+        "ehiicigfbffh",
+        "eabfbedbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 4,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "cgbbeaggafba",
+        "ifdcgagaicfb",
+        "cebgbggfgega",
+        "iiigidfdchcb",
+        "ggggghigbgec",
+        "ggaccdgfbffh",
+        "cbcehcdbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 4,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "cgbbeagfggee",
+        "ifdcgaaggfbi",
+        "cebgbgiecdeg",
+        "iiigiddgehhd",
+        "ggggghadahig",
+        "ggaccdehiici",
+        "cbcehceabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 24,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 12,
+      "training_total": 35,
+      "heldout_hits": 5,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "gfggeeggafba",
+        "aggfbigaicfb",
+        "iecdeggfgega",
+        "dgehhdfdchcb",
+        "adahigigbgec",
+        "ehiicigfbffh",
+        "eabfbedbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "cgbbeaggafba",
+        "ifdcgagaicfb",
+        "cebgbggfgega",
+        "iiigidfdchcb",
+        "ggggghigbgec",
+        "ggaccdgfbffh",
+        "cbcehcdbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "cgbbeagfggee",
+        "ifdcgaaggfbi",
+        "cebgbgiecdeg",
+        "iiigiddgehhd",
+        "ggggghadahig",
+        "ggaccdehiici",
+        "cbcehceabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-False/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "gfggeeggafba",
+        "aggfbigaicfb",
+        "iecdeggfgega",
+        "dgehhdfdchcb",
+        "adahigigbgec",
+        "ehiicigfbffh",
+        "eabfbedbiibf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "ggafbacgbbea",
+        "gaicfbifdcga",
+        "gfgegacebgbg",
+        "fdchcbiiigid",
+        "igbgecgggggh",
+        "gfbffhggaccd",
+        "dbiibfcbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 4,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "gfggeecgbbea",
+        "aggfbiifdcga",
+        "iecdegcebgbg",
+        "dgehhdiiigid",
+        "adahiggggggh",
+        "ehiiciggaccd",
+        "eabfbecbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 3,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "ggafbagfggee",
+        "gaicfbaggfbi",
+        "gfgegaiecdeg",
+        "fdchcbdgehhd",
+        "igbgecadahig",
+        "gfbffhehiici",
+        "dbiibfeabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "ggafbacgbbea",
+        "gaicfbifdcga",
+        "gfgegacebgbg",
+        "fdchcbiiigid",
+        "igbgecgggggh",
+        "gfbffhggaccd",
+        "dbiibfcbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 6,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "gfggeecgbbea",
+        "aggfbiifdcga",
+        "iecdegcebgbg",
+        "dgehhdiiigid",
+        "adahiggggggh",
+        "ehiiciggaccd",
+        "eabfbecbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 17,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 3,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "ggafbagfggee",
+        "gaicfbaggfbi",
+        "gfgegaiecdeg",
+        "fdchcbdgehhd",
+        "igbgecadahig",
+        "gfbffhehiici",
+        "dbiibfeabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 2,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "ggafbacgbbea",
+        "gaicfbifdcga",
+        "gfgegacebgbg",
+        "fdchcbiiigid",
+        "igbgecgggggh",
+        "gfbffhggaccd",
+        "dbiibfcbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 6,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "gfggeecgbbea",
+        "aggfbiifdcga",
+        "iecdegcebgbg",
+        "dgehhdiiigid",
+        "adahiggggggh",
+        "ehiiciggaccd",
+        "eabfbecbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "ggafbagfggee",
+        "gaicfbaggfbi",
+        "gfgegaiecdeg",
+        "fdchcbdgehhd",
+        "igbgecadahig",
+        "gfbffhehiici",
+        "dbiibfeabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 6,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "ggafbacgbbea",
+        "gaicfbifdcga",
+        "gfgegacebgbg",
+        "fdchcbiiigid",
+        "igbgecgggggh",
+        "gfbffhggaccd",
+        "dbiibfcbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 6,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "gfggeecgbbea",
+        "aggfbiifdcga",
+        "iecdegcebgbg",
+        "dgehhdiiigid",
+        "adahiggggggh",
+        "ehiiciggaccd",
+        "eabfbecbcehc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 1,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-False/swap-six-parts-True/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "ggafbagfggee",
+        "gaicfbaggfbi",
+        "gfgegaiecdeg",
+        "fdchcbdgehhd",
+        "igbgecadahig",
+        "gfbffhehiici",
+        "dbiibfeabfbe"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 5,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "hegfiaifdgda",
+        "adahiggdgcih",
+        "hhghbahgcfgg",
+        "eeigefgfgdcd",
+        "aggfbifcicgg",
+        "cegadfegdebh",
+        "fabifaeifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 11,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "hegfiahdiggf",
+        "adahiggggggh",
+        "hhghbaggcagf",
+        "eeigefggefcb",
+        "aggfbiifdcga",
+        "cegadfhegegh",
+        "fabifagefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 33,
+      "heldout_hits": 3,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "hdiggfifdgda",
+        "ggggghgdgcih",
+        "ggcagfhgcfgg",
+        "ggefcbgfgdcd",
+        "ifdcgafcicgg",
+        "hegeghegdebh",
+        "gefgaieifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 33,
+      "heldout_hits": 1,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "hegfiaifdgda",
+        "adahiggdgcih",
+        "hhghbahgcfgg",
+        "eeigefgfgdcd",
+        "aggfbifcicgg",
+        "cegadfegdebh",
+        "fabifaeifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 2,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "hegfiahdiggf",
+        "adahiggggggh",
+        "hhghbaggcagf",
+        "eeigefggefcb",
+        "aggfbiifdcga",
+        "cegadfhegegh",
+        "fabifagefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 25,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 3,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "hdiggfifdgda",
+        "ggggghgdgcih",
+        "ggcagfhgcfgg",
+        "ggefcbgfgdcd",
+        "ifdcgafcicgg",
+        "hegeghegdebh",
+        "gefgaieifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 34,
+      "heldout_hits": 1,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "hegfiaifdgda",
+        "adahiggdgcih",
+        "hhghbahgcfgg",
+        "eeigefgfgdcd",
+        "aggfbifcicgg",
+        "cegadfegdebh",
+        "fabifaeifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 4,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "hegfiahdiggf",
+        "adahiggggggh",
+        "hhghbaggcagf",
+        "eeigefggefcb",
+        "aggfbiifdcga",
+        "cegadfhegegh",
+        "fabifagefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 35,
+      "heldout_hits": 4,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "hdiggfifdgda",
+        "ggggghgdgcih",
+        "ggcagfhgcfgg",
+        "ggefcbgfgdcd",
+        "ifdcgafcicgg",
+        "hegeghegdebh",
+        "gefgaieifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 11,
+      "training_total": 35,
+      "heldout_hits": 5,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "hegfiaifdgda",
+        "adahiggdgcih",
+        "hhghbahgcfgg",
+        "eeigefgfgdcd",
+        "aggfbifcicgg",
+        "cegadfegdebh",
+        "fabifaeifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 5,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "hegfiahdiggf",
+        "adahiggggggh",
+        "hhghbaggcagf",
+        "eeigefggefcb",
+        "aggfbiifdcga",
+        "cegadfhegegh",
+        "fabifagefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-False/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "hdiggfifdgda",
+        "ggggghgdgcih",
+        "ggcagfhgcfgg",
+        "ggefcbgfgdcd",
+        "ifdcgafcicgg",
+        "hegeghegdebh",
+        "gefgaieifgbf"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "ifdgdahegfia",
+        "gdgcihadahig",
+        "hgcfgghhghba",
+        "gfgdcdeeigef",
+        "fcicggaggfbi",
+        "egdebhcegadf",
+        "eifgbffabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 3,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "hdiggfhegfia",
+        "ggggghadahig",
+        "ggcagfhhghba",
+        "ggefcbeeigef",
+        "ifdcgaaggfbi",
+        "hegeghcegadf",
+        "gefgaifabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 3,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "ifdgdahdiggf",
+        "gdgcihgggggh",
+        "hgcfggggcagf",
+        "gfgdcdggefcb",
+        "fcicggifdcga",
+        "egdebhhegegh",
+        "eifgbfgefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "ifdgdahegfia",
+        "gdgcihadahig",
+        "hgcfgghhghba",
+        "gfgdcdeeigef",
+        "fcicggaggfbi",
+        "egdebhcegadf",
+        "eifgbffabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 3,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "hdiggfhegfia",
+        "ggggghadahig",
+        "ggcagfhhghba",
+        "ggefcbeeigef",
+        "ifdcgaaggfbi",
+        "hegeghcegadf",
+        "gefgaifabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 10,
+      "training_total": 34,
+      "heldout_hits": 4,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "ifdgdahdiggf",
+        "gdgcihgggggh",
+        "hgcfggggcagf",
+        "gfgdcdggefcb",
+        "fcicggifdcga",
+        "egdebhhegegh",
+        "eifgbfgefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 9,
+      "training_total": 34,
+      "heldout_hits": 6,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "ifdgdahegfia",
+        "gdgcihadahig",
+        "hgcfgghhghba",
+        "gfgdcdeeigef",
+        "fcicggaggfbi",
+        "egdebhcegadf",
+        "eifgbffabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "hdiggfhegfia",
+        "ggggghadahig",
+        "ggcagfhhghba",
+        "ggefcbeeigef",
+        "ifdcgaaggfbi",
+        "hegeghcegadf",
+        "gefgaifabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 10,
+      "training_total": 35,
+      "heldout_hits": 1,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "ifdgdahdiggf",
+        "gdgcihgggggh",
+        "hgcfggggcagf",
+        "gfgdcdggefcb",
+        "fcicggifdcga",
+        "egdebhhegegh",
+        "eifgbfgefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "ifdgdahegfia",
+        "gdgcihadahig",
+        "hgcfgghhghba",
+        "gfgdcdeeigef",
+        "fcicggaggfbi",
+        "egdebhcegadf",
+        "eifgbffabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 5,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "hdiggfhegfia",
+        "ggggghadahig",
+        "ggcagfhhghba",
+        "ggefcbeeigef",
+        "ifdcgaaggfbi",
+        "hegeghcegadf",
+        "gefgaifabifa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-consecutive-glyphs/reverse-zero-rail-True/swap-six-parts-True/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "ifdgdahdiggf",
+        "gdgcihgggggh",
+        "hgcfggggcagf",
+        "gfgdcdggefcb",
+        "fcicggifdcga",
+        "egdebhhegegh",
+        "eifgbfgefgai"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 35,
+      "heldout_hits": 4,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "hfedhhgddhde",
+        "fdgigfghfhdf",
+        "ieciddafiige",
+        "agfgghhcbbee",
+        "cgicicifgffh",
+        "gighgbfghcdi",
+        "igehcaabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 1,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "hfedhhhccgac",
+        "fdgigfdagceb",
+        "ieciddgeiige",
+        "agfgghihcfai",
+        "cgiciceebaia",
+        "gighgbbchgfi",
+        "igehcaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 24,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 33,
+      "heldout_hits": 8,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "hccgacgddhde",
+        "dagcebghfhdf",
+        "geiigeafiige",
+        "ihcfaihcbbee",
+        "eebaiaifgffh",
+        "bchgfifghcdi",
+        "ffdhihabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 1,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "hfedhhgddhde",
+        "fdgigfghfhdf",
+        "ieciddafiige",
+        "agfgghhcbbee",
+        "cgicicifgffh",
+        "gighgbfghcdi",
+        "igehcaabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 0,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "hfedhhhccgac",
+        "fdgigfdagceb",
+        "ieciddgeiige",
+        "agfgghihcfai",
+        "cgiciceebaia",
+        "gighgbbchgfi",
+        "igehcaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 17,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 34,
+      "heldout_hits": 2,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "hccgacgddhde",
+        "dagcebghfhdf",
+        "geiigeafiige",
+        "ihcfaihcbbee",
+        "eebaiaifgffh",
+        "bchgfifghcdi",
+        "ffdhihabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 16,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 34,
+      "heldout_hits": 3,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "hfedhhgddhde",
+        "fdgigfghfhdf",
+        "ieciddafiige",
+        "agfgghhcbbee",
+        "cgicicifgffh",
+        "gighgbfghcdi",
+        "igehcaabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 35,
+      "heldout_hits": 5,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "hfedhhhccgac",
+        "fdgigfdagceb",
+        "ieciddgeiige",
+        "agfgghihcfai",
+        "cgiciceebaia",
+        "gighgbbchgfi",
+        "igehcaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "hccgacgddhde",
+        "dagcebghfhdf",
+        "geiigeafiige",
+        "ihcfaihcbbee",
+        "eebaiaifgffh",
+        "bchgfifghcdi",
+        "ffdhihabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "hfedhhgddhde",
+        "fdgigfghfhdf",
+        "ieciddafiige",
+        "agfgghhcbbee",
+        "cgicicifgffh",
+        "gighgbfghcdi",
+        "igehcaabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "hfedhhhccgac",
+        "fdgigfdagceb",
+        "ieciddgeiige",
+        "agfgghihcfai",
+        "cgiciceebaia",
+        "gighgbbchgfi",
+        "igehcaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-False/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "hccgacgddhde",
+        "dagcebghfhdf",
+        "geiigeafiige",
+        "ihcfaihcbbee",
+        "eebaiaifgffh",
+        "bchgfifghcdi",
+        "ffdhihabfgfa"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 4,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "gddhdehfedhh",
+        "ghfhdffdgigf",
+        "afiigeiecidd",
+        "hcbbeeagfggh",
+        "ifgffhcgicic",
+        "fghcdigighgb",
+        "abfgfaigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 4,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "hccgachfedhh",
+        "dagcebfdgigf",
+        "geiigeiecidd",
+        "ihcfaiagfggh",
+        "eebaiacgicic",
+        "bchgfigighgb",
+        "ffdhihigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 1,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "gddhdehccgac",
+        "ghfhdfdagceb",
+        "afiigegeiige",
+        "hcbbeeihcfai",
+        "ifgffheebaia",
+        "fghcdibchgfi",
+        "abfgfaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 33,
+      "heldout_hits": 4,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "gddhdehfedhh",
+        "ghfhdffdgigf",
+        "afiigeiecidd",
+        "hcbbeeagfggh",
+        "ifgffhcgicic",
+        "fghcdigighgb",
+        "abfgfaigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 34,
+      "heldout_hits": 1,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "hccgachfedhh",
+        "dagcebfdgigf",
+        "geiigeiecidd",
+        "ihcfaiagfggh",
+        "eebaiacgicic",
+        "bchgfigighgb",
+        "ffdhihigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 2,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "gddhdehccgac",
+        "ghfhdfdagceb",
+        "afiigegeiige",
+        "hcbbeeihcfai",
+        "ifgffheebaia",
+        "fghcdibchgfi",
+        "abfgfaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 24,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 9,
+      "training_total": 34,
+      "heldout_hits": 4,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "gddhdehfedhh",
+        "ghfhdffdgigf",
+        "afiigeiecidd",
+        "hcbbeeagfggh",
+        "ifgffhcgicic",
+        "fghcdigighgb",
+        "abfgfaigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "hccgachfedhh",
+        "dagcebfdgigf",
+        "geiigeiecidd",
+        "ihcfaiagfggh",
+        "eebaiacgicic",
+        "bchgfigighgb",
+        "ffdhihigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 1,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "gddhdehccgac",
+        "ghfhdfdagceb",
+        "afiigegeiige",
+        "hcbbeeihcfai",
+        "ifgffheebaia",
+        "fghcdibchgfi",
+        "abfgfaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 5,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "gddhdehfedhh",
+        "ghfhdffdgigf",
+        "afiigeiecidd",
+        "hcbbeeagfggh",
+        "ifgffhcgicic",
+        "fghcdigighgb",
+        "abfgfaigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "hccgachfedhh",
+        "dagcebfdgigf",
+        "geiigeiecidd",
+        "ihcfaiagfggh",
+        "eebaiacgicic",
+        "bchgfigighgb",
+        "ffdhihigehca"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 1,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-False/swap-six-parts-True/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "gddhdehccgac",
+        "ghfhdfdagceb",
+        "afiigegeiige",
+        "hcbbeeihcfai",
+        "ifgffheebaia",
+        "fghcdibchgfi",
+        "abfgfaffdhih"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "aaegecigfcib",
+        "eebaiagageec",
+        "abfgihhdgebb",
+        "iggehagcfddg",
+        "dagcebgidicb",
+        "dfacgifaecgd",
+        "acgigcbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "aaegecfadaed",
+        "eebaiacgicic",
+        "abfgihbfeaee",
+        "iggehagghgef",
+        "dagcebfdgigf",
+        "dfacgieagebb",
+        "acgigcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 5,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "fadaedigfcib",
+        "cgicicgageec",
+        "bfeaeehdgebb",
+        "gghgefgcfddg",
+        "fdgigfgidicb",
+        "eagebbfaecgd",
+        "dabcgbbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "aaegecigfcib",
+        "eebaiagageec",
+        "abfgihhdgebb",
+        "iggehagcfddg",
+        "dagcebgidicb",
+        "dfacgifaecgd",
+        "acgigcbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 4,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "aaegecfadaed",
+        "eebaiacgicic",
+        "abfgihbfeaee",
+        "iggehagghgef",
+        "dagcebfdgigf",
+        "dfacgieagebb",
+        "acgigcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 1,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "fadaedigfcib",
+        "cgicicgageec",
+        "bfeaeehdgebb",
+        "gghgefgcfddg",
+        "fdgigfgidicb",
+        "eagebbfaecgd",
+        "dabcgbbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 26,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 9,
+      "training_total": 34,
+      "heldout_hits": 4,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "aaegecigfcib",
+        "eebaiagageec",
+        "abfgihhdgebb",
+        "iggehagcfddg",
+        "dagcebgidicb",
+        "dfacgifaecgd",
+        "acgigcbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "aaegecfadaed",
+        "eebaiacgicic",
+        "abfgihbfeaee",
+        "iggehagghgef",
+        "dagcebfdgigf",
+        "dfacgieagebb",
+        "acgigcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 1,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "fadaedigfcib",
+        "cgicicgageec",
+        "bfeaeehdgebb",
+        "gghgefgcfddg",
+        "fdgigfgidicb",
+        "eagebbfaecgd",
+        "dabcgbbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 0,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "aaegecigfcib",
+        "eebaiagageec",
+        "abfgihhdgebb",
+        "iggehagcfddg",
+        "dagcebgidicb",
+        "dfacgifaecgd",
+        "acgigcbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 12,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "aaegecfadaed",
+        "eebaiacgicic",
+        "abfgihbfeaee",
+        "iggehagghgef",
+        "dagcebfdgigf",
+        "dfacgieagebb",
+        "acgigcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 19,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-False/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "fadaedigfcib",
+        "cgicicgageec",
+        "bfeaeehdgebb",
+        "gghgefgcfddg",
+        "fdgigfgidicb",
+        "eagebbfaecgd",
+        "dabcgbbbghgc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 10,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-1/choose-(0, 2)",
+      "faed_rows": [
+        "igfcibaaegec",
+        "gageeceebaia",
+        "hdgebbabfgih",
+        "gcfddgiggeha",
+        "gidicbdagceb",
+        "faecgddfacgi",
+        "bbghgcacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 17,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-1/choose-(0, 1)",
+      "faed_rows": [
+        "fadaedaaegec",
+        "cgiciceebaia",
+        "bfeaeeabfgih",
+        "gghgefiggeha",
+        "fdgigfdagceb",
+        "eagebbdfacgi",
+        "dabcgbacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 25,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 8,
+      "training_total": 33,
+      "heldout_hits": 3,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-1/choose-(1, 2)",
+      "faed_rows": [
+        "igfcibfadaed",
+        "gageeccgicic",
+        "hdgebbbfeaee",
+        "gcfddggghgef",
+        "gidicbfdgigf",
+        "faecgdeagebb",
+        "bbghgcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 33,
+      "heldout_hits": 2,
+      "heldout_total": 28,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-2/choose-(0, 2)",
+      "faed_rows": [
+        "igfcibaaegec",
+        "gageeceebaia",
+        "hdgebbabfgih",
+        "gcfddgiggeha",
+        "gidicbdagceb",
+        "faecgddfacgi",
+        "bbghgcacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 34,
+      "heldout_hits": 1,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-2/choose-(0, 1)",
+      "faed_rows": [
+        "fadaedaaegec",
+        "cgiciceebaia",
+        "bfeaeeabfgih",
+        "gghgefiggeha",
+        "fdgigfdagceb",
+        "eagebbdfacgi",
+        "dabcgbacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 7,
+      "training_total": 34,
+      "heldout_hits": 3,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-2/choose-(1, 2)",
+      "faed_rows": [
+        "igfcibfadaed",
+        "gageeccgicic",
+        "hdgebbbfeaee",
+        "gcfddggghgef",
+        "gidicbfdgigf",
+        "faecgdeagebb",
+        "bbghgcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 23,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 9,
+      "training_total": 34,
+      "heldout_hits": 1,
+      "heldout_total": 27,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-3/choose-(0, 2)",
+      "faed_rows": [
+        "igfcibaaegec",
+        "gageeceebaia",
+        "hdgebbabfgih",
+        "gcfddgiggeha",
+        "gidicbdagceb",
+        "faecgddfacgi",
+        "bbghgcacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-3/choose-(0, 1)",
+      "faed_rows": [
+        "fadaedaaegec",
+        "cgiciceebaia",
+        "bfeaeeabfgih",
+        "gghgefiggeha",
+        "fdgigfdagceb",
+        "eagebbdfacgi",
+        "dabcgbacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 21,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 10,
+      "training_total": 35,
+      "heldout_hits": 7,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-3/choose-(1, 2)",
+      "faed_rows": [
+        "igfcibfadaed",
+        "gageeccgicic",
+        "hdgebbbfeaee",
+        "gcfddggghgef",
+        "gidicbfdgigf",
+        "faecgdeagebb",
+        "bbghgcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 8,
+      "training_affine_hits": 7,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-4/choose-(0, 2)",
+      "faed_rows": [
+        "igfcibaaegec",
+        "gageeceebaia",
+        "hdgebbabfgih",
+        "gcfddgiggeha",
+        "gidicbdagceb",
+        "faecgddfacgi",
+        "bbghgcacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 22,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 9,
+      "training_total": 35,
+      "heldout_hits": 2,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-4/choose-(0, 1)",
+      "faed_rows": [
+        "fadaedaaegec",
+        "cgiciceebaia",
+        "bfeaeeabfgih",
+        "gghgefiggeha",
+        "fdgigfdagceb",
+        "eagebbdfacgi",
+        "dabcgbacgigc"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 20,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 3,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    },
+    {
+      "layout": "six-readout-lanes/reverse-zero-rail-True/swap-six-parts-True/phase-4/choose-(1, 2)",
+      "faed_rows": [
+        "igfcibfadaed",
+        "gageeccgicic",
+        "hdgebbbfeaee",
+        "gcfddggghgef",
+        "gidicbfdgigf",
+        "faecgdeagebb",
+        "bbghgcdabcgb"
+      ],
+      "ordinary_slots": 61,
+      "best_any_fixed_letter_renaming": 18,
+      "conflicting_symbols": 9,
+      "training_affine_hits": 8,
+      "training_total": 35,
+      "heldout_hits": 1,
+      "heldout_total": 26,
+      "baseline_heldout_hits": 0
+    }
+  ],
+  "random_matched_record_control": {
+    "trials": 6000,
+    "score_in_natural_layout": 19,
+    "trials_at_or_above": 5240
+  },
+  "candidate_materials": 3120,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 6240,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 6240,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "literal_fragments": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 3120,
+        "decryptions": 12480,
+        "valid_padding": 37,
+        "padding_1": 37
+      },
+      "elapsed_seconds": 0.08,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 148,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 148,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 3120,
+        "decryptions": 12480,
+        "valid_padding": 38,
+        "padding_1": 38
+      },
+      "elapsed_seconds": 0.08,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 152,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 152,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 3120,
+        "decryptions": 12480,
+        "valid_padding": 51,
+        "padding_1": 51
+      },
+      "elapsed_seconds": 0.068,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The 23 OR results reproduce the source DBBI mask before any FAED comparison.",
+    "An independent conflicting pair fixture verifies the fitted-lookup upper bound."
+  ],
+  "interpretation_limit": "The dimensions are exact given the zero-record model. None of the observed ordinary glyph relations produces a verified decode. Other FAED field layouts remain possible."
+}

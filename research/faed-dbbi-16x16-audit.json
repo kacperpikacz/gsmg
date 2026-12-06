@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-05",
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Base-grid spiral reproduces the solved URL",
+    "Bifid transform reproduces the archived flag and exactly re-encodes all 570 original symbols",
+    "Aligned I/O removal reproduces the recorded 256-letter carrier"
+  ],
+  "source_hash": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "grid_sources": [
+    "research/dbbi-nonprime-ring-audit.json",
+    "output/original-grid.js"
+  ],
+  "bifid_checks": {
+    "square_key": "DBIFHCEGA",
+    "period": 570,
+    "decoded_prefix": "BTCSEED",
+    "before_filter_rail_length": 285,
+    "after_filter_rail_length": 256,
+    "filtered_paired_count": {
+      "B": 51,
+      "C": 80,
+      "E": 61,
+      "D": 64
+    },
+    "filtered_carrier_alphabet": "ABCDEFGHKLMNPQRSTUVWXYZ",
+    "removed_pairs": 29,
+    "all_BCDE_belong_to_first_two_rows_and_columns_in_the_square": true
+  },
+  "color_comparison": {
+    "views": 24,
+    "maps_per_view": 24,
+    "best_of_196": 68,
+    "best_view": "ccw-spiral/rotation=1/mirror=True",
+    "best_mapping_BCDE_to_grid_classes": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "shuffle_scores": {
+      "61": 1,
+      "62": 3,
+      "63": 14,
+      "64": 43,
+      "65": 100,
+      "66": 132,
+      "67": 154,
+      "68": 154,
+      "69": 129,
+      "70": 96,
+      "71": 83,
+      "72": 47,
+      "73": 15,
+      "74": 13,
+      "75": 7,
+      "76": 9
+    },
+    "shuffles_at_least_as_high": 553,
+    "shuffle_trials": 1000,
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "This comparison has no candidate scalar."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "This comparison has no candidate scalar."
+      }
+    }
+  },
+  "text_screen": {
+    "raw-grid-then-Bifid": {
+      "candidate_texts": 144,
+      "best_rule": "A=1/original-url-bit/place-E=False/ccw-spiral/reverse/key-minus/Bifid-after-grid",
+      "best_preview": "CEEQBSENDBBIELDRELDQBLBLDXEQEQEICDCCCABVETELDMCKCODZDXBDECDXECEQDDCBCEEQBEBQENDH",
+      "shuffle_sets": 32,
+      "shuffle_sets_meeting_observed_maximum": 20,
+      "reference_source": "Project Gutenberg Pride and Prejudice, ebook 1342",
+      "reference_normalized_sha256": "0fe567b3910114e27723b50341b75c73ba08209797a590e23235d782c249df2e",
+      "finite_scope": "Score at the highest mean log four-letter frequency. Each control set contains one independent character shuffle of every candidate, preserving its character counts. Higher than control does not by itself establish plaintext."
+    },
+    "Bifid-carrier-grid": {
+      "candidate_texts": 300,
+      "best_rule": "A=0/original-url-bit/place-E=False/fill-row-major/read-ccw-spiral/route-only/reverse",
+      "best_preview": "SNGGFDAVYFNDTPCUKKTLRKVBLHQNLASGADNESLTSAPUNNDGPQMLELEGNTLNYVSNNYUWASWNMDSNSMLNG",
+      "shuffle_sets": 32,
+      "shuffle_sets_meeting_observed_maximum": 29,
+      "reference_source": "Project Gutenberg Pride and Prejudice, ebook 1342",
+      "reference_normalized_sha256": "3bf44b7305396263b4c0d48ff7e4458a90f60e9dad634dec968ed4066c5a42fe",
+      "finite_scope": "Score at the highest mean log four-letter frequency. Each control set contains one independent character shuffle of every candidate, preserving its character counts. Higher than control does not by itself establish plaintext."
+    }
+  },
+  "raw_trial_details": {
+    "numeric_streams": 144,
+    "all_positions_preserved": true,
+    "exact_held_out_keyword_or_prefix_reviews": []
+  },
+  "bifid_trial_details": {
+    "different_letter_routes_or_shift_outputs": 150,
+    "grid_layouts": [
+      "A=0/original-url-bit/place-E=False",
+      "A=0/original-url-bit/place-E=True",
+      "A=0/four-color/place-E=False",
+      "A=0/four-color/place-E=True",
+      "A=1/original-url-bit/place-E=False",
+      "A=1/original-url-bit/place-E=True",
+      "A=1/four-color/place-E=False",
+      "A=1/four-color/place-E=True"
+    ],
+    "fill_read_routes": [
+      "row-major",
+      "columns",
+      "ccw-spiral"
+    ]
+  },
+  "families": {
+    "raw-faed-with-repeating-grid": {
+      "password_materials": 288,
+      "raw_candidate_count": 0,
+      "direct_candidate_count": 288,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 576,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 576,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 288,
+            "decryptions": 1152,
+            "valid_padding": 6,
+            "padding_1": 6
+          },
+          "elapsed_seconds": 0.01,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 24,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 24,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 288,
+            "decryptions": 1152,
+            "valid_padding": 1,
+            "padding_1": 1
+          },
+          "elapsed_seconds": 0.008,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 4,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 288,
+            "decryptions": 1152,
+            "valid_padding": 5,
+            "padding_1": 5
+          },
+          "elapsed_seconds": 0.007,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      },
+      "test_label_sha256": "1aa9c88224676609d21e0dabab7b8e27a6d7bd232c9cbf850331989a4a52b6bc",
+      "sample_test_labels": [
+        "A=0/original-url-bit/place-E=False/row-major/forward/minus-key/A-I",
+        "A=0/original-url-bit/place-E=False/row-major/forward/minus-key/Bifid-after-grid",
+        "A=0/original-url-bit/place-E=False/row-major/forward/plus-key/A-I",
+        "A=0/original-url-bit/place-E=False/row-major/forward/plus-key/Bifid-after-grid",
+        "A=0/original-url-bit/place-E=False/row-major/forward/key-minus/A-I",
+        "A=0/original-url-bit/place-E=False/row-major/forward/key-minus/Bifid-after-grid"
+      ]
+    },
+    "bifid-carrier-grid-routes-and-companion-xor": {
+      "password_materials": 1056,
+      "raw_candidate_count": 756,
+      "direct_candidate_count": 1812,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 3624,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 3624,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 1056,
+            "decryptions": 4224,
+            "valid_padding": 17,
+            "padding_1": 17
+          },
+          "elapsed_seconds": 0.029,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 68,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 68,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 1056,
+            "decryptions": 4224,
+            "valid_padding": 15,
+            "padding_1": 15
+          },
+          "elapsed_seconds": 0.029,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 60,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 60,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 1056,
+            "decryptions": 4224,
+            "valid_padding": 16,
+            "padding_1": 16
+          },
+          "elapsed_seconds": 0.024,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      },
+      "test_label_sha256": "6e725891028dab534db7cf0d23bd0d77bd6c613383966ec07d44da168bba2b69",
+      "sample_test_labels": [
+        "A=0/original-url-bit/place-E=False/fill-row-major/read-row-major/subtract/forward",
+        "A=0/original-url-bit/place-E=False/fill-row-major/read-row-major/subtract/reverse",
+        "A=0/original-url-bit/place-E=False/fill-row-major/read-row-major/add/forward",
+        "A=0/original-url-bit/place-E=False/fill-row-major/read-row-major/add/reverse",
+        "A=0/original-url-bit/place-E=False/fill-row-major/read-row-major/route-only/forward",
+        "A=0/original-url-bit/place-E=False/fill-row-major/read-row-major/route-only/reverse"
+      ]
+    }
+  },
+  "elapsed_seconds": 2.461
+}

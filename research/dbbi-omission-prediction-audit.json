@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "original_image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "original_DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "image_URL": "gsmg.io/theseedisplanted",
+  "marker_colors_from_original_pixels": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "one_bits_original_spiral": 101,
+  "nearwhite_byte": 21,
+  "original_raw_DBBI_sum_A1": 422,
+  "checks": {
+    "0-omitted, up-to-2-flipped": {
+      "physical_paths": 301,
+      "paths_with_compatible_token_count": 0,
+      "sign_rules": 1,
+      "matches": []
+    },
+    "1-omitted, up-to-1-flipped": {
+      "physical_paths": 576,
+      "paths_with_compatible_token_count": 216,
+      "sign_rules": 18,
+      "matches": [
+        {
+          "omitted": [
+            24
+          ],
+          "flipped": [
+            21
+          ],
+          "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "letter_slots": 84,
+          "color_counts": {
+            "B": 16,
+            "Y": 7
+          },
+          "ordinary_origin": 1,
+          "blue_coefficient": -1,
+          "yellow_coefficient": 1
+        }
+      ]
+    },
+    "2-omitted, up-to-2-flipped": {
+      "physical_paths": 70104,
+      "paths_with_compatible_token_count": 39900,
+      "sign_rules": 1,
+      "matches": []
+    }
+  },
+  "unrelated_23_marker_masks_with_7_yellows_same_sum": 1948,
+  "control_preserves_poster_15_blue_9_yellow": {
+    "trials": 6000,
+    "any_omission_plus_one_flip_satisfies_signed_total": 1606,
+    "specific_omit24_and_flip21_satisfies_total": 2,
+    "scope": "Keep the 15/9 color inventory and target 101, permute the colors. Under 16/7, this tests the A1 signed rule with one yellow omitted and one yellow flipped at any position. Descriptive only because the scoring model was selected after earlier exploration."
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests a structural checksum. It does not derive a scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests a structural checksum. It does not derive a scalar."
+    }
+  },
+  "remaining_question": "The rule predicts the exact omission and flip under stated assumptions; no downstream operation on the schedule has been verified.",
+  "separate_odd_even_check": {
+    "tested_rule": "Read the 84 DBBI slots in seven rows, using the seven Y slots as the row count. Prefer last column as the outer-end readout. Compare its sum independently with the 42 odd-indexed ones of the poster. This dimension and the last-column idea are part of the selected model, not independently established.",
+    "seven_actual_last_column_letters": "GGEFFFE",
+    "stride": 12,
+    "last_column_sum": 42,
+    "all_other_columns_sum": 59,
+    "strides_with_last_column_sum_42_or_59": {
+      "12": 42
+    },
+    "direct_odd_even_DBBI_sums": [
+      -124,
+      225
+    ],
+    "conditioned_on_same_ordinary_value_histogram_7_letter_sum_equals_42": {
+      "matches": 28431650,
+      "total": 436270780,
+      "fraction": 0.06516973243085407
+    }
+  },
+  "comparison_with_equal_color_sums": {
+    "poster_prime_totals": {
+      "B": 484,
+      "Y": 479
+    },
+    "single_prime_removal_to_make_totals_equal": {
+      "marker": 3,
+      "prime": 5
+    },
+    "resulting_color_counts": {
+      "B": 14,
+      "Y": 9
+    },
+    "interpretation": "Equalizing the two color-prime sums drops a different original marker and gives a different split. The numerical 23/16/7 outcome follows from the tested signed-sum rule, not from making the colors equal."
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "rule": "Ordinary slots advance by A1Z26. Blue steps subtract their prime slot; yellow steps add it. Tap the location just before or after each prime step. The total displacement is 101.",
+  "Architect_circle": "A 101-position ring consisting of 100 original BIP39 word occurrences, including repeats, and one empty starting position.",
+  "prime_steps": 23,
+  "signed_sum": 101,
+  "residue_walks": {
+    "before-prime-step": [
+      4,
+      2,
+      8,
+      9,
+      16,
+      34,
+      39,
+      27,
+      30,
+      84,
+      14,
+      16,
+      1,
+      62,
+      37,
+      4,
+      74,
+      21,
+      8,
+      91,
+      26,
+      89,
+      78
+    ],
+    "after-prime-step": [
+      2,
+      100,
+      3,
+      2,
+      27,
+      21,
+      22,
+      8,
+      53,
+      12,
+      84,
+      80,
+      61,
+      19,
+      84,
+      52,
+      15,
+      82,
+      75,
+      20,
+      54,
+      67,
+      96
+    ]
+  },
+  "word_controls_all_starts": {
+    "before-prime-step": {
+      "trials": 202,
+      "highest_color_group_matches": 7,
+      "distinct_positions": [
+        20
+      ],
+      "at_zero_in_original_direction": {
+        "start": 0,
+        "direction": 1,
+        "distinct_positions": 20,
+        "positions": [
+          4,
+          2,
+          8,
+          9,
+          16,
+          34,
+          39,
+          27,
+          30,
+          84,
+          14,
+          16,
+          1,
+          62,
+          37,
+          4,
+          74,
+          21,
+          8,
+          91,
+          26,
+          89,
+          78
+        ],
+        "word_matches": 2,
+        "matching_marks": [
+          14,
+          20
+        ],
+        "exact_all_23_distinct_words": false
+      }
+    },
+    "after-prime-step": {
+      "trials": 202,
+      "highest_color_group_matches": 9,
+      "distinct_positions": [
+        21
+      ],
+      "at_zero_in_original_direction": {
+        "start": 0,
+        "direction": 1,
+        "distinct_positions": 21,
+        "positions": [
+          2,
+          100,
+          3,
+          2,
+          27,
+          21,
+          22,
+          8,
+          53,
+          12,
+          84,
+          80,
+          61,
+          19,
+          84,
+          52,
+          15,
+          82,
+          75,
+          20,
+          54,
+          67,
+          96
+        ],
+        "word_matches": 4,
+        "matching_marks": [
+          10,
+          11,
+          18,
+          21
+        ],
+        "exact_all_23_distinct_words": false
+      }
+    }
+  },
+  "physical_marker_controls_all_starts": {
+    "spiral/before-prime-step": {
+      "starts_times_directions": 392,
+      "best_color_matches_out_of_23": 4,
+      "most_colored_stops_out_of_23": 5,
+      "scores": {
+        "1": 148,
+        "2": 154,
+        "3": 46,
+        "0": 41,
+        "4": 3
+      }
+    },
+    "spiral/after-prime-step": {
+      "starts_times_directions": 392,
+      "best_color_matches_out_of_23": 4,
+      "most_colored_stops_out_of_23": 6,
+      "scores": {
+        "1": 133,
+        "2": 144,
+        "0": 56,
+        "3": 51,
+        "4": 8
+      }
+    },
+    "rows/before-prime-step": {
+      "starts_times_directions": 392,
+      "best_color_matches_out_of_23": 4,
+      "most_colored_stops_out_of_23": 6,
+      "scores": {
+        "2": 122,
+        "3": 46,
+        "4": 17,
+        "1": 156,
+        "0": 51
+      }
+    },
+    "rows/after-prime-step": {
+      "starts_times_directions": 392,
+      "best_color_matches_out_of_23": 6,
+      "most_colored_stops_out_of_23": 8,
+      "scores": {
+        "0": 74,
+        "2": 97,
+        "1": 144,
+        "3": 48,
+        "5": 6,
+        "4": 22,
+        "6": 1
+      }
+    },
+    "columns/before-prime-step": {
+      "starts_times_directions": 392,
+      "best_color_matches_out_of_23": 5,
+      "most_colored_stops_out_of_23": 7,
+      "scores": {
+        "1": 146,
+        "0": 64,
+        "5": 6,
+        "2": 115,
+        "3": 44,
+        "4": 17
+      }
+    },
+    "columns/after-prime-step": {
+      "starts_times_directions": 392,
+      "best_color_matches_out_of_23": 6,
+      "most_colored_stops_out_of_23": 9,
+      "scores": {
+        "0": 88,
+        "1": 120,
+        "2": 108,
+        "3": 47,
+        "5": 11,
+        "4": 17,
+        "6": 1
+      }
+    }
+  },
+  "best_physical_color_matches": 6,
+  "tested_materials": 87,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 174,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 174,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 87,
+        "decryptions": 348,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 87,
+        "decryptions": 348
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 87,
+        "decryptions": 348
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Recomputed the original 101 one bits and the exact 100 BIP39 occurrences from original source materials."
+  ]
+}

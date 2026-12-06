@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing the Architect’s BIP39 Selections · GSMG Puzzle Research</title>
+<style>
+:root {color-scheme:dark;background:#0b1117;color:#eff5fa;font:16px/1.6 system-ui,sans-serif;--muted:#adbfcc;--line:#2b3c4a;--blue:#a4d5ff;--yellow:#ffda83}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:62rem;margin:auto;padding:clamp(1rem,5vw,3rem)}
+nav {display:flex;flex-wrap:wrap;gap:.45rem 1.25rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+a {color:var(--blue);text-underline-offset:.2em}
+h1 {font-size:clamp(2rem,6.6vw,4.2rem);line-height:1.04;letter-spacing:-.05em;margin:1.5rem 0 .45rem}
+h2 {font-size:1.4rem;margin:0 0 .5rem}
+p {margin:.55rem 0}
+.muted {color:var(--muted)}
+section {border-top:1px solid var(--line);padding-top:1.15rem;margin-top:1.3rem}
+.comparison {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:.9rem 0}
+.card {background:#121d26;border:1px solid var(--line);border-radius:.5rem;padding:.85rem 1rem}
+.card h3 {font-size:1rem;margin:0}
+.passage {font:1.1rem/1.75 Georgia,serif}
+mark {background:#3e3426;color:var(--yellow);border-radius:.16em;padding:0 .09em}
+code {font-family:ui-monospace,monospace;overflow-wrap:anywhere}
+details {margin:.65rem 0}
+summary {cursor:pointer;color:var(--blue)}
+table {border-collapse:collapse;width:100%;margin:.65rem 0}
+th,td {padding:.37rem .7rem .37rem 0;text-align:left;border-bottom:1px solid var(--line)}
+@media(max-width:680px){.comparison{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Research navigation">
+<a href="index.html">GSMG Puzzle Research</a>
+<a href="architect.html">The Architect’s Message</a>
+<a href="architect-poem-grid.html">Original-grid poem</a>
+</nav>
+<h1>Testing the Architect’s BIP39 selections</h1>
+<p class="muted">Four ways the puzzle’s BIP39 words could carry a raw Bitcoin key, with a follow-up check against both prize addresses.</p>
+
+<section aria-labelledby="suffix-title">
+<h2 id="suffix-title">1. Keep only the BIP39 words after <code>select</code></h2>
+<p>The current transcription yields 24 words from a 77-word passage. This rule needs only the word <code>select</code> as an anchor. The new vignette shows that the same rule can hide the supplied 256-bit key without any grid placement.</p>
+<div class="comparison">
+<div class="card">
+<h3>Original Architect passage</h3>
+<p id="source" class="passage"></p>
+</div>
+<div class="card">
+<h3>Constructed passage</h3>
+<p id="demo" class="passage"></p>
+<details>
+<summary>Recover the proof-of-concept key</summary>
+<p>Read the highlighted words as zero-based 11-bit indices and remove the final eight zero bits.</p>
+<code id="demo-key"></code>
+</details>
+</div>
+</div>
+<p class="muted">Highlighting marks exact English BIP39 matches.</p>
+<p>The original forward read begins with byte <code>9d</code> and ends with <code>d5</code>. Neither end is zero padding, and the expected BIP39 checksum byte would be <code>c6</code>. The reverse read also fails all three checks.</p>
+<p>There are 20 windows with exactly 24 BIP39 words among the 258 consecutive 77-word windows. The given <code>select</code> boundary is more interesting than an arbitrary window. Its exact word count is sensitive to spacing, though. Reapplying the earlier documented splits gives 81 words after <code>select</code> and 27 BIP39 hits, adding <code>six</code>, <code>power</code>, and <code>never</code>. <a href="../research/architect-historical-spacing.json">Earlier spacing record</a></p>
+</section>
+
+<section aria-labelledby="blocks-title">
+<h2 id="blocks-title">2. Let each grid byte choose one word</h2>
+<p>Put one word per cell in the original spiral. In each eight-cell group, take the first BIP39 word, the last, or alternate first and last using the marker color. This tolerates filler on a marker as long as its group contains a BIP39 word.</p>
+<table>
+<thead><tr><th scope="col">Window in the transcript</th><th scope="col">Groups with a BIP39 word</th></tr></thead>
+<tbody>
+<tr><td>First 196 words</td><td>21 of 24</td></tr>
+<tr><td>196 words immediately before <code>select</code></td><td>24 of 24</td></tr>
+<tr><td>Last 196 words</td><td>20 of 24</td></tr>
+</tbody>
+</table>
+<p>There were 22 complete windows in all 139 tested. Four fixed first/last rules yielded 88 distinct streams. None had trailing zero padding or the BIP39 checksum. Two had a leading zero byte, both at the same unanchored start (word 117) and both beginning with <code>above</code>. The four reads immediately before <code>select</code> failed all three checks.</p>
+</section>
+
+<section aria-labelledby="url-title">
+<h2 id="url-title">3. Use the grid’s URL as a 24-byte mask</h2>
+<p>The grid reads <code>gsmg.io/theseedisplanted</code>, exactly one ASCII byte per word selected after <code>select</code>. XOR each word’s zero-based BIP39 index with the corresponding URL byte. This operation is reversible and passed a round-trip test using the supplied example key.</p>
+<p>On the original passage, the result begins with <code>91</code> and ends with <code>b1</code>. The checksum would be <code>31</code>. The direct URL mask supplies no recognizable framing on this read.</p>
+</section>
+
+<section aria-labelledby="prime-title">
+<h2 id="prime-title">4. Use 23 words and the center of the grid</h2>
+<p>Twenty-three 11-bit indices give 253 bits. The four cells after the URL are all white, so their final three bits are <code>000</code>. Appending them to the first 23 indices in the proof of concept recovered the supplied key, which happens to end in those bits. The center itself fixes the ending for this construction.</p>
+<p>The original 7/16 prime filters can select carriers. As a direct codebook they heavily restrict the key: only 8 of the demo key’s first 23 chunks qualify under either prime convention. With 309 eligible values per class, a fixed 7/16 order and even three freely chosen extra bits provide at most about 193 bits of choice. Letting the class order vary raises that ceiling to about 211 bits. The filters alone cannot directly encode every 256-bit key.</p>
+</section>
+
+<section aria-labelledby="conclusion-title">
+<h2 id="conclusion-title">What the tests narrow down</h2>
+<p>Taking deliberate BIP39 wording as the premise, the <code>select</code> boundary offers the simplest carrier rule that produced a working proof of concept. Its 24-word yield in the current transcription is worth separating from the encoding decision: the same count is spacing-sensitive, and neither direct packing nor the URL mask accounts for the extra eight bits in the original passage.</p>
+<p><a href="../research/architect-simple-selection-audit.json">Recorded counts, extracted indices, and window-by-window results</a> · <a href="https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki#generating-the-mnemonic">BIP39 indexing and checksum</a></p>
+</section>
+
+<section aria-labelledby="prize-title">
+<h2 id="prize-title">Follow-up prize-key search</h2>
+<p>On 5 December 2026, five bounded readings were checked using the Architect word stream and the original grid. The direct-key pass tested 50,140 candidates counted within their respective families. The password pass made 36,624 AES attempts across the final Phase 3.2, inner SalPhaseIon, and Cosmic Duality ciphertexts. It produced no readable or address-verified plaintext.</p>
+<table>
+<thead><tr><th scope="col">Reading</th><th scope="col">Raw candidates</th><th scope="col">AES attempts</th></tr></thead>
+<tbody>
+<tr><td>Choice boundary and documented earlier spacing</td><td>920</td><td>672</td></tr>
+<tr><td>One BIP39 word per grid-byte block</td><td>20,240</td><td>14,784</td></tr>
+<tr><td>Grid URL XOR, addition, and subtraction</td><td>4,140</td><td>3,024</td></tr>
+<tr><td>Paired first/last and before/after word indices</td><td>8,280</td><td>6,048</td></tr>
+<tr><td>Blue/yellow choice of zero- or one-based indices</td><td>16,560</td><td>12,096</td></tr>
+</tbody>
+</table>
+<p>The original and halving prize addresses each received 100,676 comparisons, counting both public-key encodings and candidate scalars extracted from padded plaintexts. Both had zero matches. Controls reproduced three solved AES stages and verified compressed and uncompressed P2PKH derivation.</p>
+<p><a href="../research/architect-choice-prize-search-2026-12-05.json">Candidate streams and actual per-address results</a></p>
+</section>
+</main>
+<script type="application/json" id="selection-data">{"sourceWords":["from","over","twenty","three","ciphers","sixteen","encryptions","and","or","seven","intertwined","passwords","to","find","the","actual","private","key","note","that","also","brute","forcing","might","be","required","failure","to","comply","with","this","process","will","result","in","a","cataclysmic","system","crash","killing","your","willpower","which","coupled","with","the","extermination","of","your","will","to","live","and","will","ultimately","result","in","the","extinction","of","the","entireness","of","yourself","self","good","luck","nevertheless","i","really","hope","youre","the","one","ciao","bella","o"],"sourceIndices":{"over":1263,"twenty":1881,"three":1800,"seven":1573,"find":693,"actual":23,"private":1369,"key":976,"note":1205,"that":1791,"also":58,"this":1798,"process":1372,"will":2009,"result":1470,"system":1766,"crash":403,"live":1045,"good":803,"hope":875,"one":1237},"demoText":"Every mystery becomes powder beneath my fingers.\nA river runs forward, though I seldom prepare its banks.\nDo I hear them cry?\nYour chest could clarify whatever your health conceals.\nShadows grab my hand. I beckon north.\nThe hill grows heavy. The watchers rally.\nI kneel, humble beneath a virtual god.\nWhose soul is waiting in the other chamber?\nThe flame remains robust through the day.\nWith a stick I could demonstrate whom I meant to abandon.","demoIndices":{"mystery":1171,"powder":1353,"river":1494,"forward":734,"prepare":1359,"cry":425,"chest":316,"clarify":335,"health":849,"grab":810,"hand":838,"north":1202,"hill":861,"heavy":851,"rally":1418,"humble":887,"virtual":1955,"soul":1661,"other":1256,"flame":706,"robust":1498,"day":448,"stick":1709,"abandon":0}}</script>
+<script>
+(() => {
+  const {sourceWords, sourceIndices, demoText, demoIndices} = JSON.parse(document.querySelector('#selection-data').textContent);
+  function showPassage(selector, text, dictionary) {
+    const target = document.querySelector(selector);
+    const indices = [];
+    for (const token of text.match(/[a-z]+|[^a-z]+/gi)) {
+      const word = token.toLowerCase();
+      if (Object.hasOwn(dictionary, word)) {
+        const marker = document.createElement('mark');
+        marker.textContent = token;
+        target.append(marker);
+        indices.push(dictionary[word]);
+      } else {
+        target.append(token);
+      }
+    }
+    return indices;
+  }
+  showPassage('#source', sourceWords.join(' '), sourceIndices);
+  const indices = showPassage('#demo', demoText.replaceAll('\n', ' '), demoIndices);
+  const bits = indices.map(index => index.toString(2).padStart(11, '0')).join('');
+  document.querySelector('#demo-key').textContent = bits.length === 264 && bits.endsWith('00000000')
+    ? BigInt('0b' + bits.slice(0, 256)).toString(16).padStart(64, '0')
+    : 'This passage did not produce the expected 256-bit value with eight zero padding bits.';
+})();
+</script>
+</body>
+</html>

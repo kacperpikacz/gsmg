@@ -1,0 +1,203 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Read the original sixteen path bytes and seven host bytes as two order-preserving operands, with one slash insertable anywhere. Count every stable interleaving whose local OR prediction equals 16B/7Y, then independently require all original painted low bits. Also check the literal DBBI-order merge with any slash position. URLs are only syntax-checked offline.",
+  "theoretical_stable_interleaving_and_slash_positions": 5883768,
+  "route_counts_with_original_painted_bits": {
+    "False": {
+      "surviving_interleaving_recipes": 3,
+      "unique_byte_streams": 3,
+      "distinct_streams_ignoring_separator": 1,
+      "offline_text_examples": [
+        "gsmg./iotheseedisplanted",
+        "gsmg.i/otheseedisplanted",
+        "gsmg.io/theseedisplanted"
+      ],
+      "syntactic_URL_count": 1,
+      "same_hostname_count": 1,
+      "URL_examples": [
+        "gsmg.io/theseedisplanted"
+      ],
+      "same_hostname_examples": [
+        "gsmg.io/theseedisplanted"
+      ],
+      "slash_offsets_in_distinct_outputs": {
+        "6": 1,
+        "7": 1,
+        "8": 1
+      }
+    },
+    "True": {
+      "surviving_interleaving_recipes": 3,
+      "unique_byte_streams": 3,
+      "distinct_streams_ignoring_separator": 1,
+      "offline_text_examples": [
+        "gsmg./iotheseedisplanted",
+        "gsmg.i/otheseedisplanted",
+        "gsmg.io/theseedisplanted"
+      ],
+      "syntactic_URL_count": 1,
+      "same_hostname_count": 1,
+      "URL_examples": [
+        "gsmg.io/theseedisplanted"
+      ],
+      "same_hostname_examples": [
+        "gsmg.io/theseedisplanted"
+      ],
+      "slash_offsets_in_distinct_outputs": {
+        "6": 1,
+        "7": 1,
+        "8": 1
+      }
+    }
+  },
+  "best_boundary_matches_for_literal_DBBl_merge": 15,
+  "matches_by_slash_position_for_literal_merge": {
+    "1": 15,
+    "2": 15,
+    "3": 15,
+    "4": 15,
+    "5": 15,
+    "6": 15,
+    "7": 15,
+    "8": 15,
+    "9": 14,
+    "10": 15,
+    "11": 15,
+    "12": 15,
+    "13": 15,
+    "14": 15,
+    "15": 13,
+    "16": 13,
+    "17": 13,
+    "18": 11,
+    "19": 11,
+    "20": 11,
+    "21": 11,
+    "22": 11,
+    "23": 11,
+    "24": 10
+  },
+  "hashed_candidate_materials": 29,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 58,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 58,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 29,
+        "decryptions": 116,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 29,
+        "decryptions": 116,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 29,
+        "decryptions": 116
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

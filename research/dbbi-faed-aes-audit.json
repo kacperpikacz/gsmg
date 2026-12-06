@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-03",
+  "hypothesis": "DBBI/Phase0 matrix sum lists combined with Architect lastwordsbeforearchichoice and SalPhaseIon followthewhiterabbit/yinyang instructions as OpenSSL AES-256-CBC passwords (EVP-SHA256, EVP-MD5, PBKDF2-SHA256) and direct SHA-256 private keys.",
+  "positive_controls": [
+    "Phase 2.1 AES-256-CBC decryption",
+    "Phase 3 AES-256-CBC decryption",
+    "Phase 3.2 AES-256-CBC decryption",
+    "secp256k1 k=1 compressed & uncompressed"
+  ],
+  "target_blobs": [
+    "phase32_final",
+    "salphaseion_inner",
+    "cosmic_duality"
+  ],
+  "elapsed_seconds": 15.22,
+  "stats": {
+    "base_candidates": 11205,
+    "aes_attempts": 138945,
+    "aes_padding_passes": 536,
+    "aes_review_hits": [],
+    "pbkdf2_candidates_tested": 299,
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": true,
+        "comparisons": 22410,
+        "matches": []
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": true,
+        "comparisons": 22410,
+        "matches": []
+      }
+    }
+  }
+}

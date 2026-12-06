@@ -1,0 +1,518 @@
+{
+  "scope": "Use the documented SHA-256 digest for the real SalPhaseIon path as the one target. For every choice of eight omitted bytes out of 32, keep the remaining 24 bytes in order. Compare either the 24 byte-end colors or the ordered 23 DBBI adjacent-byte OR colors, or both. Test both directions, global complementation and all eight right-bit choices. Dynamic programming counts every subsequence. The fixed-rule random-digest control gives a reference for accidental fits. This is an offline structural URL test, not a prize key comparison.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/README.md"
+  ],
+  "digest_sha256": "89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "direction_complement_and_tap_tests": {
+    "(False, False)": [
+      {
+        "right_tap_bit": 4,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 8,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 7,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 6,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 5,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 3,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 2,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 1,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      }
+    ],
+    "(False, True)": [
+      {
+        "right_tap_bit": 4,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 8,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 7,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 6,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 5,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 3,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 2,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 1,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      }
+    ],
+    "(True, False)": [
+      {
+        "right_tap_bit": 4,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 8,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 7,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 6,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 5,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 3,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 2,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 1,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      }
+    ],
+    "(True, True)": [
+      {
+        "right_tap_bit": 4,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 8,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 7,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 6,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 5,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 3,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 2,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      },
+      {
+        "right_tap_bit": 1,
+        "poster_paint": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "DBBI_only": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        },
+        "both": {
+          "subsequences": 0,
+          "example_ordinal_positions": null
+        }
+      }
+    ]
+  },
+  "native_random_digest_trials": 2000,
+  "native_random_digest_counts": {
+    "any_exact_paint": 7,
+    "any_exact_dbbi": 24,
+    "any_match_both": 0,
+    "max_exact_dbbi": 720
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Bytes are compared against poster structure and a known web route; they are not used as private keys in this audit."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Bytes are compared against poster structure and a known web route; they are not used as private keys in this audit."
+    }
+  }
+}

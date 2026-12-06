@@ -1,0 +1,584 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/sowut_messages.json"
+  ],
+  "note_sha256": "d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018",
+  "matrix_shape": [
+    7,
+    23
+  ],
+  "scope": "Try both axis fills and directions in the 161-character author note, plus starts at the beginning or after the 4-letter raw DBBI prefix length. At each column reduce fixed prime, parity, or ternary letter flags from any common nonempty subset of rows by OR, AND, XOR or strict majority. Separately take one of the seven DBBI yellow columns per row in any permutation and compare to the literal word yinyang.",
+  "layouts": 16,
+  "color_comparisons_per_layout": 2540,
+  "distinct_color_outputs": 10034,
+  "exact_color_matches": [],
+  "best_color_matches": {
+    "84": [
+      20,
+      [
+        [
+          true,
+          false,
+          true,
+          0
+        ],
+        "A1-odd",
+        [
+          0,
+          1,
+          4
+        ],
+        "majority"
+      ]
+    ],
+    "83": [
+      19,
+      [
+        [
+          false,
+          false,
+          true,
+          0
+        ],
+        "A0-low-trit-one",
+        [
+          2,
+          3,
+          6
+        ],
+        "XOR"
+      ]
+    ]
+  },
+  "diagonal_7_character_selection_results": {
+    "((False, False, False, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "osywtte"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, False, 0), 0, True)": {
+      "unique_sequence_count": 4896,
+      "best_match_to_yinyang": [
+        1,
+        "osnette"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, False, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "wtioysd"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, False, 0), 1, True)": {
+      "unique_sequence_count": 4800,
+      "best_match_to_yinyang": [
+        0,
+        "wtioysd"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, False, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "urairpl"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, False, 4), 0, True)": {
+      "unique_sequence_count": 4992,
+      "best_match_to_yinyang": [
+        1,
+        "uiysyed"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, False, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        1,
+        "ednteil"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, False, 4), 1, True)": {
+      "unique_sequence_count": 4963,
+      "best_match_to_yinyang": [
+        1,
+        "ednteil"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "tsahoes"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 0), 0, True)": {
+      "unique_sequence_count": 4848,
+      "best_match_to_yinyang": [
+        1,
+        "tdnhoes"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "adyttsi"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 0), 1, True)": {
+      "unique_sequence_count": 4800,
+      "best_match_to_yinyang": [
+        3,
+        "aiastng"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "soesugu"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 4), 0, True)": {
+      "unique_sequence_count": 5016,
+      "best_match_to_yinyang": [
+        0,
+        "soesugu"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        1,
+        "xfwaonr"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, False, True, 4), 1, True)": {
+      "unique_sequence_count": 5016,
+      "best_match_to_yinyang": [
+        2,
+        "xfnronr"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "rguweox"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 0), 0, True)": {
+      "unique_sequence_count": 4896,
+      "best_match_to_yinyang": [
+        2,
+        "yitheox"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        1,
+        "uirowrs"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 0), 1, True)": {
+      "unique_sequence_count": 4800,
+      "best_match_to_yinyang": [
+        1,
+        "uirowrs"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "ieeitrl"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 4), 0, True)": {
+      "unique_sequence_count": 4992,
+      "best_match_to_yinyang": [
+        1,
+        "ieyiarl"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "vrstgci"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, False, 4), 1, True)": {
+      "unique_sequence_count": 4963,
+      "best_match_to_yinyang": [
+        4,
+        "yinsars"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "myehose"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 0), 0, True)": {
+      "unique_sequence_count": 4848,
+      "best_match_to_yinyang": [
+        2,
+        "ytoaase"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "orythiy"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 0), 1, True)": {
+      "unique_sequence_count": 4800,
+      "best_match_to_yinyang": [
+        2,
+        "oentasy"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "dttsysw"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 4), 0, True)": {
+      "unique_sequence_count": 5016,
+      "best_match_to_yinyang": [
+        1,
+        "diydysw"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "esuaeao"
+      ],
+      "exact_yinyang": false
+    },
+    "((False, True, True, 4), 1, True)": {
+      "unique_sequence_count": 5016,
+      "best_match_to_yinyang": [
+        0,
+        "esuaeao"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "tnougap"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 0), 0, True)": {
+      "unique_sequence_count": 4788,
+      "best_match_to_yinyang": [
+        2,
+        "tnoyaet"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "rwaulid"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 0), 1, True)": {
+      "unique_sequence_count": 4794,
+      "best_match_to_yinyang": [
+        2,
+        "rwbyaid"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "tgieeti"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 4), 0, True)": {
+      "unique_sequence_count": 4920,
+      "best_match_to_yinyang": [
+        1,
+        "tiwvsti"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "egtusrl"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, False, 4), 1, True)": {
+      "unique_sequence_count": 4830,
+      "best_match_to_yinyang": [
+        2,
+        "eiiyeee"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "vyraewm"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 0), 0, True)": {
+      "unique_sequence_count": 5040,
+      "best_match_to_yinyang": [
+        1,
+        "ffyyewm"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "efditib"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 0), 1, True)": {
+      "unique_sequence_count": 5040,
+      "best_match_to_yinyang": [
+        1,
+        "yericws"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "leoeesa"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 4), 0, True)": {
+      "unique_sequence_count": 4410,
+      "best_match_to_yinyang": [
+        1,
+        "liyfwab"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "gtiidap"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, False, True, 4), 1, True)": {
+      "unique_sequence_count": 5040,
+      "best_match_to_yinyang": [
+        1,
+        "gionnsp"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "ogtuiev"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 0), 0, True)": {
+      "unique_sequence_count": 4788,
+      "best_match_to_yinyang": [
+        5,
+        "yityane"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "ogaursr"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 0), 1, True)": {
+      "unique_sequence_count": 4794,
+      "best_match_to_yinyang": [
+        3,
+        "oityasr"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "boeetaa"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 4), 0, True)": {
+      "unique_sequence_count": 4920,
+      "best_match_to_yinyang": [
+        1,
+        "boeesyg"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "raeusis"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, False, 4), 1, True)": {
+      "unique_sequence_count": 4830,
+      "best_match_to_yinyang": [
+        1,
+        "raeyoap"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 0), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        1,
+        "senasll"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 0), 0, True)": {
+      "unique_sequence_count": 5040,
+      "best_match_to_yinyang": [
+        6,
+        "yinyanr"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 0), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        1,
+        "tttiasy"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 0), 1, True)": {
+      "unique_sequence_count": 5040,
+      "best_match_to_yinyang": [
+        4,
+        "yiniasy"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 4), 0, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        0,
+        "ebyeowr"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 4), 0, True)": {
+      "unique_sequence_count": 4410,
+      "best_match_to_yinyang": [
+        0,
+        "ebyeowr"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 4), 1, False)": {
+      "unique_sequence_count": 1,
+      "best_match_to_yinyang": [
+        1,
+        "yofioio"
+      ],
+      "exact_yinyang": false
+    },
+    "((True, True, True, 4), 1, True)": {
+      "unique_sequence_count": 5040,
+      "best_match_to_yinyang": [
+        2,
+        "yonnoio"
+      ],
+      "exact_yinyang": false
+    }
+  },
+  "any_exact_yinyang": false,
+  "max_yinyang_agreement": 6,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares explicit marker sequences and known publisher text. No candidate private scalar is derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares explicit marker sequences and known publisher text. No candidate private scalar is derived here."
+    }
+  }
+}

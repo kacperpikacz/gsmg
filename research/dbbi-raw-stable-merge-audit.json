@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Exhaust all order-preserving interleavings of the independently extracted 16 blue and 7 yellow BIP39 words. Serialize each as an 11-bit value, giving 253 bits. Append each possible 3-bit suffix to form a raw scalar. Check both P2PKH public-key encodings against both prize addresses.",
+  "word_groups": {
+    "blue": [
+      "what",
+      "right",
+      "key",
+      "above",
+      "help",
+      "build",
+      "tell",
+      "never",
+      "task",
+      "expect",
+      "human",
+      "time",
+      "three",
+      "also",
+      "process",
+      "result"
+    ],
+    "yellow": [
+      "puzzle",
+      "measure",
+      "control",
+      "just",
+      "denial",
+      "actual",
+      "one"
+    ]
+  },
+  "DBBI_mask_already_in_test": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "families": [
+    {
+      "serialization": "canonical zero-based indices for all words",
+      "stable_orderings": 245157,
+      "evaluated_raw_scalars": 1961256,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": true,
+          "comparisons": 3922512,
+          "matches": 0
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": true,
+          "comparisons": 3922512,
+          "matches": 0
+        }
+      },
+      "control": {
+        "mode": 0,
+        "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+        "suffix": 5,
+        "control_public_key_encoding": "compressed",
+        "matched_exact_fixture": true
+      }
+    },
+    {
+      "serialization": "one-based blue values and zero-based yellow values",
+      "stable_orderings": 245157,
+      "evaluated_raw_scalars": 1961256,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": true,
+          "comparisons": 3922512,
+          "matches": 0
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": true,
+          "comparisons": 3922512,
+          "matches": 0
+        }
+      },
+      "control": {
+        "mode": 1,
+        "mask": "BYBBYYBBYBBBBYYBBBYBBBB",
+        "suffix": 3,
+        "control_public_key_encoding": "uncompressed",
+        "matched_exact_fixture": true
+      }
+    }
+  ],
+  "notes": [
+    "The order within either color is the original speech order.",
+    "The test covers final-bit completion only across all stable merges. It does not cover permutations within either color or a different key format.",
+    "The program compares HASH160 values after independently verifying the two published Base58Check checksums. No transactions or network queries are used."
+  ],
+  "exact_DBBI_mask_password_test": {
+    "scope": "Only the fixed original DBBI color order. Test each completed value as raw bytes and hex, under the solved-password and compatibility conventions.",
+    "candidates": 32,
+    "controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ],
+    "tests": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 32,
+          "decryptions": 128
+        },
+        "elapsed_seconds": 0.002,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 32,
+          "decryptions": 128,
+          "valid_padding": 1,
+          "padding_1": 1
+        },
+        "elapsed_seconds": 0.002,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 4,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 4,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 32,
+          "decryptions": 128,
+          "valid_padding": 2,
+          "padding_1": 2
+        },
+        "elapsed_seconds": 0.001,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  }
+}

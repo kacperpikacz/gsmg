@@ -1,0 +1,270 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "FAED_SHA256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "scope": "Freeze the A1Z26 remainder-two modulo-three predicate and OR on two glyphs. Test every cyclic starting glyph, both record fills, both prime index origins, both record directions, and all left and right glyph lanes. Two parameter sets are equivalent for this comparison if they pick the same unordered glyph pair at each boundary, in the same order.",
+  "recipe_fields": [
+    "priming_origin",
+    "direction",
+    "layout",
+    "zero_based_cyclic_offset",
+    "left_lane",
+    "right_lane"
+  ],
+  "route_comparisons": 164160,
+  "prefix_counts_with_83": {
+    "13": {
+      "compatible_recipes": 44,
+      "distinct_physical_tap_sequences": 4,
+      "compatible_recipes_with_start_of_original_field": 2
+    },
+    "14": {
+      "compatible_recipes": 32,
+      "distinct_physical_tap_sequences": 3,
+      "compatible_recipes_with_start_of_original_field": 2
+    },
+    "15": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "16": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "17": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "18": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "19": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "20": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "21": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "22": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    },
+    "23": {
+      "compatible_recipes": 10,
+      "distinct_physical_tap_sequences": 1,
+      "compatible_recipes_with_start_of_original_field": 1
+    }
+  },
+  "exact": {
+    "84": [],
+    "83": [
+      {
+        "absolute_FAED_tap_positions_one_based": [
+          [
+            500,
+            535
+          ],
+          [
+            476,
+            499
+          ],
+          [
+            440,
+            475
+          ],
+          [
+            428,
+            439
+          ],
+          [
+            404,
+            427
+          ],
+          [
+            368,
+            403
+          ],
+          [
+            356,
+            367
+          ],
+          [
+            320,
+            355
+          ],
+          [
+            284,
+            319
+          ],
+          [
+            260,
+            283
+          ],
+          [
+            248,
+            259
+          ],
+          [
+            224,
+            247
+          ],
+          [
+            188,
+            223
+          ],
+          [
+            176,
+            187
+          ],
+          [
+            140,
+            175
+          ],
+          [
+            116,
+            139
+          ],
+          [
+            104,
+            115
+          ],
+          [
+            80,
+            103
+          ],
+          [
+            68,
+            79
+          ],
+          [
+            44,
+            67
+          ],
+          [
+            32,
+            43
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            14,
+            19
+          ]
+        ],
+        "equivalent_recipes": [
+          [
+            0,
+            "reverse",
+            "consecutive",
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            "reverse",
+            "consecutive",
+            566,
+            4,
+            5
+          ],
+          [
+            0,
+            "reverse",
+            "consecutive",
+            567,
+            3,
+            4
+          ],
+          [
+            0,
+            "reverse",
+            "consecutive",
+            568,
+            2,
+            3
+          ],
+          [
+            0,
+            "reverse",
+            "consecutive",
+            569,
+            1,
+            2
+          ],
+          [
+            1,
+            "reverse",
+            "consecutive",
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            "reverse",
+            "consecutive",
+            3,
+            3,
+            4
+          ],
+          [
+            1,
+            "reverse",
+            "consecutive",
+            4,
+            2,
+            3
+          ],
+          [
+            1,
+            "reverse",
+            "consecutive",
+            5,
+            1,
+            2
+          ],
+          [
+            1,
+            "reverse",
+            "consecutive",
+            6,
+            0,
+            1
+          ]
+        ],
+        "uses_native_taps": true
+      }
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed-rule physical indexing test. No candidate private scalar is derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed-rule physical indexing test. No candidate private scalar is derived here."
+    }
+  }
+}

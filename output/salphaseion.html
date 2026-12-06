@@ -54,18 +54,35 @@ a { color: #a4d5ff; }
 <section id="detail-0" hidden><div class="segment-header"><span>DBBI <small>· 1–91</small></span><span class="status">Candidate</span></div>
     <div class="detail-label">Candidate 84-letter reading</div>
     <code>DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE</code>
-    <p>Prime positions reproduce the corrected 16 blue and 7 yellow sequence. The remaining 61 letters have no verified interpretation.</p>
-    <p><a href="dbbi.html">Explore DBBI and the Architect’s 16/7 selection</a>.</p>
+    <p>The 84-letter reading gives 16 blue and 7 yellow markers at prime-numbered positions.</p>
+    <p><a href="dbbi.html">Explore the DBBI markers</a>.</p>
   </section>
 <section id="detail-1" hidden><div class="segment-header"><span>Binary instruction <small>· 92–195</small></span><span class="status">Decoded</span></div>
     <div class="detail-label">Decoded output</div>
     <code>matrixsumlist</code>
     <p>a = 0, b = 1. Read each group of 8 bits as ASCII.</p>
+    <p>The original text area puts a single space between every pair of glyphs in the first block. The maximal lowercase <code>a</code>/<code>b</code> run independently identifies this instruction and splits the block into 91 DBBI glyphs, 104 instruction bits and 570 FAED glyphs before the first <code>z</code>. <a href="../research/dbbi-salphaseion-literal-boundaries-audit.json">Original HTML boundary check</a></p>
+    <p>A literal test used the original poster’s row and column sums and the two color-prime sum lists. The sums were tried as decimal text and as distances back from the Architect’s choice. All 14 candidates failed the inner SalPhaseIon envelope under the password convention verified on the earlier stages. Both prize-address checks gave zero matches. <a href="../research/salphaseion-literal-grid-recipe.json">Literal grid recipe tests</a></p>
   </section>
 <section id="detail-2" hidden><div class="segment-header"><span>FAED <small>· 196–765</small></span><span class="status">Unresolved</span></div>
     <div class="detail-label">Plaintext</div>
     <code>Unknown</code>
-    <p>No verified reading of this 570-symbol block.</p>
+    <p>The 570 raw symbols have 104 prime-numbered positions, matching the 104 bits in the neighboring <code>matrixsumlist</code> instruction. A letter-to-bit mapping fitted on the first half predicted 25 of 52 bits in the held-out half. Predicting the training half’s majority bit scored 29 of 52. <a href="../research/faed-literal-prime-mask-audit.json">Raw FAED alignment and verification</a></p>
+    <p>These 104 positions cannot be transferred to a DBBI-style A1Z26 decoding of FAED. The 104th prime is 569, so reading 570 raw glyphs leaves room for at most one two-glyph token. Encoding the 104-bit instruction with <code>b</code> and <code>be</code> would require at least 617 glyphs. The 91-bit version obtained by dropping thirteen ASCII leading zeros would instead require at least 92 two-glyph tokens. Only 71 fit in the original FAED order, and at most 73 in the other tested orders. The exact length match refers to prime positions in the raw glyph stream. <a href="../research/faed-dbbi-grammar-size-audit.json">Prime bounds and full grammar checks</a></p>
+    <p>Dropping those leading zeros together with the corresponding FAED positions leaves the 56 symbols selected by bit 1 unchanged. This distinction matters when comparing the 104-bit and 91-bit versions. Using the 56 selected values as starting offsets for the 56 Cosmic Duality records failed to reproduce the author message or either prize key. <a href="../research/dbbi-faed-cosmic-start-audit.json">Preserved selections and address checks</a></p>
+    <p>The thirteen prime glyphs paired with ASCII leading zeros are <code>efhfaifeihdce</code> in forward FAED order. They do not form additive check digits modulo nine for the other glyphs in the thirteen byte groups or for DBBI’s thirteen columns. An exact search over all digit relabelings, including separate alphabets for data and check digits, gave no fit. <a href="../research/faed-leading-check-digit-audit.json">Check-digit fixtures and exact residue search</a></p>
+    <p>The same thirteen glyphs could instead index one of seven values in each DBBI column or FAED group. With both the selectors and the digit map fitted to the desired answer, three layouts can reproduce <code>enter</code>. Equally flexible fits reproduce unrelated controls such as <code>prime</code>, <code>words</code>, and <code>three</code>. The source digit assignments give no exact <code>enter</code> readout, and the directly derived candidates do not open a verified lock. <a href="../research/faed-leading-selector-audit.json">Exact fit versus control word comparisons</a></p>
+    <p>A fixed rule on two neighboring FAED symbols also fails to reproduce the instruction bits. Even an arbitrary lookup fitted to all the data can match at most 89 of 104 bits, or 82 of 91 after the leading zeros are removed. A separate test gave the lookup both nearby letters and the instruction bit as a switch. It still could not reproduce all the two-bit groups of <code>lastwordsbeforearchichoice</code>. <a href="../research/faed-raw-prime-pair-audit.json">Repeated-pair conflicts and held-out comparisons</a></p>
+    <p>The 104 prime FAED glyphs also fit 13 blocks of eight base-nine digits. Each block can hold three bytes, enough for one byte of <code>matrixsumlist</code> and two of <code>lastwordsbeforearchichoice</code>. The values do not fit. Even allowing any order of the 13 blocks and a different digit relabeling for every block, at most two of the thirteen can match the literal instructions in the tested layouts. <a href="../research/faed-prime-triple-crib-audit.json">Exact three-byte comparisons</a></p>
+    <p>Replacing or zeroing the corresponding prime slots, separating the 56 one-bit and 48 zero-bit slots, and folding the 466 ordinary symbols into two halves yielded no readable decode or prize match. <a href="../research/faed-prime-bit-reinsertion-audit.json">Prime-slot edit tests</a></p>
+    <p>Each of the 13 ASCII bytes begins with zero. Omitting those leading bits leaves 91 paired FAED positions, exactly the length of DBBI. The best fixed DBBI digit-to-bit mapping agrees at 60 of 91 positions. Combining the 91 FAED and DBBI values by addition or subtraction modulo nine, then testing them alone and reinserted into FAED, yielded no readable plaintext or prize match. <a href="../research/faed-seven-bit-bridge-audit.json">Seven-bit bridge tests</a></p>
+    <p>A combined test used each of the 104 instruction bits to select a value from one of the two 30-letter DBBI halves at the corresponding FAED prime slot. The resulting streams, row and column sums, and DBBI and Architect lookups yielded no readable plaintext or prize match. <a href="../research/salphaseion-combined-clues-audit.json">Combined clue tests</a></p>
+    <p>Two tests used only the original fields. Switching the prime-numbering rule with the instruction bit produced at most eight printable bytes out of 13. Allowing a separate binary map for each switch value gave 691 printable strings, with no decoded instruction or authenticated hit. <a href="../research/faed-instruction-switch-audit.json">Prime-numbering switch tests</a></p>
+    <p>Using both prime rules gives two bits per FAED prime slot, or 26 bytes, the length of <code>lastwordsbeforearchichoice</code>. No tested reading matched that phrase. Even fitting arbitrary fixed two-bit codes to the letters reached only 154 of the required 208 bits. <a href="../research/faed-dual-prime-crib-audit.json">Two-bit alignment tests</a></p>
+    <p>The adjacent fields’ decimal codec turns FAED into 237 bytes. A direct base-nine reading gives 226 bytes. An exact decimal interval test ruled out an OpenSSL header after arbitrary zero reinsertion for block-aligned lengths up to 2,048 bytes. <a href="../research/faed-original-codec-envelope-audit.json">Original-codec and envelope tests</a></p>
+    <p>A separate exact check tested bases 9 through 64 with any fixed one-to-one relabeling of the nine symbols, across six read orders. None of the 778 intervals, including 48 with AES-aligned lengths, could begin with <code>Salted__</code>. Reading the literal letters as Base32 or Base64 also gave no match. <a href="../research/faed-alternate-openssl-format-audit.json">Alternate encoding checks</a></p>
+    <p>Splitting on <code>g</code>, FAED’s most frequent symbol, gives exactly 80 nonempty groups. Both short envelopes have 80 ciphertext bytes. Group sums matched at most one byte in either envelope, and the sums and word lookups produced no verified key or plaintext. <a href="../research/faed-dominant-separator-audit.json">Separator tests</a></p>
+    <p>An earlier reversible Bifid experiment produced the short prefix <code>BTCSEED</code>. Its continuation remains unverified. <a href="architect-16x16-dbbi-overlay.html#faed-grid-title">Earlier FAED experiments</a></p>
   </section>
 <section id="detail-3" hidden><div class="segment-header"><span>Separator <small>· 766</small></span><span class="status">Visible clue</span></div>
     <div class="detail-label">Role</div>
@@ -86,6 +103,8 @@ a { color: #a4d5ff; }
     <div class="detail-label">Decoded output</div>
     <code>thispassword</code>
     <p>Uses the same decimal-to-ASCII conversion.</p>
+    <p>The field has seven <code>o</code> symbols (zeros), while raw FAED has none. The other 22 symbols can be selected in order from a 150-symbol FAED window. Of 4,000 count-preserving shuffles, 3,296 allowed an equally short or shorter window. No tested zero restoration, binary map, or matrix-sum rule reproduced the complete field. <a href="../research/faed-thispassword-relation.json">Exact-match tests</a></p>
+    <p>Allowing a fixed replacement of FAED letters, including <code>e</code> with <code>o</code>, gives no exact match across 55,960 distinct 29-symbol projections. The seven zero positions also fail to reproduce the native DBBI order by removing six nonzero positions alone. Rotation by four or five makes a length alignment possible, but does not choose which symbols to remove. <a href="../research/dbbi-16b7y-thispassword-alphabet-and-gaps-audit.json">Alphabet and zero-gap controls</a></p>
   </section>
 <section id="detail-7" hidden><div class="segment-header"><span>Separator <small>· 860</small></span><span class="status">Visible clue</span></div>
     <div class="detail-label">Role</div>
@@ -101,6 +120,7 @@ a { color: #a4d5ff; }
     <div class="detail-label">Reading</div>
     <code>our first hint is your last command</code>
     <p>The message is already written in letters, with spaces removed.</p>
+    <p>A literal password test used the early creator correction about <code>giveit</code>, the January 2020 hint, the first grid URL, and the rabbit command. None opened the tested envelopes. <a href="../research/salphaseion-combined-clues-audit.json">First-hint tests</a></p>
   </section>
 <section id="detail-10" hidden><div class="segment-header"><span>Embedded ciphertext <small>· 896–959</small></span><span class="status">Unresolved</span></div>
     <div class="detail-label">Plaintext</div>
@@ -111,6 +131,7 @@ a { color: #a4d5ff; }
     <div class="detail-label">Decoded output</div>
     <code>enter</code>
     <p>Read a/b as ASCII bits. This instruction interrupts the embedded Base64.</p>
+    <p>There are 64 Base64 characters on each side, the same line width used for Cosmic Duality. Only the left side starts with the OpenSSL header. As a standalone padded packet it could hold 16–31 plaintext bytes. Joining both sides gives 64–79 plaintext bytes, which can include a 64-character hexadecimal key. <a href="../research/salphaseion-enter-framing-audit.json">Exact framing and length checks</a></p>
   </section>
 <section id="detail-12" hidden><div class="segment-header"><span>Embedded ciphertext, continued <small>· 1000–1063</small></span><span class="status">Unresolved</span></div>
     <div class="detail-label">Plaintext</div>

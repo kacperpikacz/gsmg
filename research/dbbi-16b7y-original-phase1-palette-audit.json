@@ -1,0 +1,559 @@
+{
+  "scope": "Compare original opaque PNG pixels from the eight Phase 1 assets named in the archived HTML to the exactly sampled colors of the initial 14x14 poster. Saturation thresholds are declared in the implementation only to group colors for comparison. Look for an external red swatch vocabulary and for reuse of the exact poster blue/yellow/near-white colors. The text mention of Red and the file names alone cannot specify a DBBI decoding.",
+  "sources": [
+    "src/primary-path/phase1/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/sowut_messages.json",
+    "src/primary-path/phase1/assets/black_banking - war.png",
+    "src/primary-path/phase1/assets/blue_ca.png",
+    "src/primary-path/phase1/assets/blue_dig_i.png",
+    "src/primary-path/phase1/assets/blue_lock_lo.png",
+    "src/primary-path/phase1/assets/red_crypto_gic.png",
+    "src/primary-path/phase1/assets/red_n_you.png",
+    "src/primary-path/phase1/assets/red_open_lock_n_ing.png",
+    "src/primary-path/phase1/assets/red_t.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-poster-palette-audit.json"
+  ],
+  "author_hint_id": 1710,
+  "first_stage_assets_in_DOM_order": [
+    {
+      "asset": "black_banking - war.png",
+      "image_size": [
+        78,
+        70
+      ],
+      "named_role": "black",
+      "dominant_rgb_all": [
+        [
+          "#000000",
+          3903
+        ],
+        [
+          "#ffffff",
+          1398
+        ],
+        [
+          "#3a0000",
+          15
+        ],
+        [
+          "#00003a",
+          12
+        ],
+        [
+          "#003a90",
+          9
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 3903,
+        "white": 1398,
+        "indigo": 0,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [
+        [
+          "#3a0000",
+          15
+        ],
+        [
+          "#db903a",
+          8
+        ],
+        [
+          "#660000",
+          6
+        ]
+      ],
+      "dominant_saturated_blue": [
+        [
+          "#00003a",
+          12
+        ],
+        [
+          "#003a90",
+          9
+        ],
+        [
+          "#3a90db",
+          8
+        ]
+      ],
+      "threshold_counts": {
+        "red": 50,
+        "yellow": 14,
+        "blue": 48
+      }
+    },
+    {
+      "asset": "blue_ca.png",
+      "image_size": [
+        78,
+        70
+      ],
+      "named_role": "blue",
+      "dominant_rgb_all": [
+        [
+          "#3f48cc",
+          4708
+        ],
+        [
+          "#ffffff",
+          613
+        ],
+        [
+          "#c48acc",
+          10
+        ],
+        [
+          "#3f48d5",
+          10
+        ],
+        [
+          "#a6e3ff",
+          9
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 0,
+        "white": 613,
+        "indigo": 4708,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [],
+      "dominant_saturated_blue": [
+        [
+          "#3f48cc",
+          4708
+        ],
+        [
+          "#3f48d5",
+          10
+        ],
+        [
+          "#64a9f7",
+          8
+        ]
+      ],
+      "threshold_counts": {
+        "red": 0,
+        "yellow": 0,
+        "blue": 4766
+      }
+    },
+    {
+      "asset": "blue_dig_i.png",
+      "image_size": [
+        77,
+        70
+      ],
+      "named_role": "blue",
+      "dominant_rgb_all": [
+        [
+          "#3f48cc",
+          4517
+        ],
+        [
+          "#ffffff",
+          547
+        ],
+        [
+          "#e1ffff",
+          41
+        ],
+        [
+          "#3f6ae6",
+          35
+        ],
+        [
+          "#6448cc",
+          34
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 0,
+        "white": 547,
+        "indigo": 4517,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [],
+      "dominant_saturated_blue": [
+        [
+          "#3f48cc",
+          4517
+        ],
+        [
+          "#3f6ae6",
+          35
+        ],
+        [
+          "#6448cc",
+          34
+        ]
+      ],
+      "threshold_counts": {
+        "red": 0,
+        "yellow": 0,
+        "blue": 4650
+      }
+    },
+    {
+      "asset": "blue_lock_lo.png",
+      "image_size": [
+        82,
+        70
+      ],
+      "named_role": "blue",
+      "dominant_rgb_all": [
+        [
+          "#3f48cc",
+          3857
+        ],
+        [
+          "#ffffff",
+          1791
+        ],
+        [
+          "#ffc7dd",
+          12
+        ],
+        [
+          "#3f6ae6",
+          11
+        ],
+        [
+          "#e1ffff",
+          11
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 0,
+        "white": 1791,
+        "indigo": 3857,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [],
+      "dominant_saturated_blue": [
+        [
+          "#3f48cc",
+          3857
+        ],
+        [
+          "#3f6ae6",
+          11
+        ],
+        [
+          "#856acc",
+          4
+        ]
+      ],
+      "threshold_counts": {
+        "red": 0,
+        "yellow": 0,
+        "blue": 3893
+      }
+    },
+    {
+      "asset": "red_crypto_gic.png",
+      "image_size": [
+        79,
+        70
+      ],
+      "named_role": "red",
+      "dominant_rgb_all": [
+        [
+          "#ed1c24",
+          4028
+        ],
+        [
+          "#ffffff",
+          966
+        ],
+        [
+          "#fcffff",
+          53
+        ],
+        [
+          "#ed4a9b",
+          40
+        ],
+        [
+          "#ffbb76",
+          38
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 0,
+        "white": 966,
+        "indigo": 0,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [
+        [
+          "#ed1c24",
+          4028
+        ],
+        [
+          "#ed4a9b",
+          40
+        ],
+        [
+          "#ffbb76",
+          38
+        ]
+      ],
+      "dominant_saturated_blue": [],
+      "threshold_counts": {
+        "red": 4331,
+        "yellow": 28,
+        "blue": 0
+      }
+    },
+    {
+      "asset": "red_n_you.png",
+      "image_size": [
+        80,
+        70
+      ],
+      "named_role": "red",
+      "dominant_rgb_all": [
+        [
+          "#ed1c24",
+          4355
+        ],
+        [
+          "#ffffff",
+          965
+        ],
+        [
+          "#fcffff",
+          26
+        ],
+        [
+          "#f11c24",
+          26
+        ],
+        [
+          "#ffdd9b",
+          25
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 0,
+        "white": 965,
+        "indigo": 0,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [
+        [
+          "#ed1c24",
+          4355
+        ],
+        [
+          "#f11c24",
+          26
+        ],
+        [
+          "#ed4a9b",
+          23
+        ]
+      ],
+      "dominant_saturated_blue": [],
+      "threshold_counts": {
+        "red": 4511,
+        "yellow": 33,
+        "blue": 0
+      }
+    },
+    {
+      "asset": "red_open_lock_n_ing.png",
+      "image_size": [
+        82,
+        70
+      ],
+      "named_role": "red",
+      "dominant_rgb_all": [
+        [
+          "#ed1c24",
+          3677
+        ],
+        [
+          "#ffffff",
+          1782
+        ],
+        [
+          "#fcffff",
+          41
+        ],
+        [
+          "#ed4a9b",
+          36
+        ],
+        [
+          "#ffbb76",
+          32
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 0,
+        "white": 1782,
+        "indigo": 0,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [
+        [
+          "#ed1c24",
+          3677
+        ],
+        [
+          "#ed4a9b",
+          36
+        ],
+        [
+          "#ffbb76",
+          32
+        ]
+      ],
+      "dominant_saturated_blue": [],
+      "threshold_counts": {
+        "red": 3835,
+        "yellow": 22,
+        "blue": 0
+      }
+    },
+    {
+      "asset": "red_t.png",
+      "image_size": [
+        79,
+        70
+      ],
+      "named_role": "red",
+      "dominant_rgb_all": [
+        [
+          "#ed1c24",
+          4610
+        ],
+        [
+          "#ffffff",
+          855
+        ],
+        [
+          "#ffffde",
+          10
+        ],
+        [
+          "#f74a24",
+          10
+        ],
+        [
+          "#ed1c50",
+          9
+        ]
+      ],
+      "exact_source_poster_swatches": {
+        "black": 0,
+        "white": 855,
+        "indigo": 0,
+        "yellow": 0,
+        "near_white": 0
+      },
+      "dominant_saturated_red": [
+        [
+          "#ed1c24",
+          4610
+        ],
+        [
+          "#f74a24",
+          10
+        ],
+        [
+          "#ed1c50",
+          9
+        ]
+      ],
+      "dominant_saturated_blue": [],
+      "threshold_counts": {
+        "red": 4648,
+        "yellow": 1,
+        "blue": 0
+      }
+    }
+  ],
+  "exact_shared_palette_pixels": {
+    "black": 3903,
+    "white": 8917,
+    "indigo": 13082,
+    "yellow": 0,
+    "near_white": 0
+  },
+  "files_with_saturated_red": 5,
+  "files_with_saturated_blue": 4,
+  "files_with_saturated_yellow": 5,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares original image palettes and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares original image palettes and derives no private key candidates."
+    }
+  },
+  "declared_RGB_color_values": {
+    "red": "#ed1c24",
+    "blue": "#3f48cc",
+    "white": "#ffffff",
+    "yellow": "#fff200",
+    "near_white": "#fefefe",
+    "black": "#000000"
+  },
+  "named_swatch_popcounts": {
+    "red": 11,
+    "blue": 12,
+    "white": 24,
+    "yellow": 13,
+    "near_white": 21,
+    "black": 0
+  },
+  "blue_yellow_bitwise_sets": {
+    "intersection": 7,
+    "union": 18
+  },
+  "standard_palette_triples_with_same_signature": [
+    [
+      "ed1c24",
+      "c3c3c3",
+      "fff200"
+    ],
+    [
+      "ed1c24",
+      "3f48cc",
+      "fff200"
+    ]
+  ],
+  "byte_lane_bit_mask_controls": {
+    "blue_yellow_intersection": {
+      "different_binary_candidates": 253,
+      "different_exact_count_candidates": 138,
+      "best_ordered_score_at_exact_count": 17,
+      "exact": false
+    },
+    "all_swatch_pair_tables": {
+      "different_binary_candidates": 41494,
+      "different_exact_count_candidates": 1219,
+      "best_ordered_score_at_exact_count": 19,
+      "exact": false
+    },
+    "scope": "Test fixed pairwise Boolean functions on 24-bit swatches, every order of RGB channels, both bit directions, any circular phase and a single omitted position. Keep the 7-yellow weight when scoring the actual order."
+  }
+}

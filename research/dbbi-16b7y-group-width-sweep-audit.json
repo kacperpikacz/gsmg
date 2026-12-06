@@ -1,0 +1,133 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-palette-sweep-audit.json"
+  ],
+  "scope": "Partition any declared raster route into the first 24 equal groups without assuming byte size. Widths 1 through 8 are all possible fixed positive widths on a 196-cell poster. For each width use the group-end color and the same within-group offset as FEFEFE. Test any binary shade assignment and OR against only the 16B/7Y reading. Exact framing uses all 24 painted cells at ends and is counted separately even for routes omitting the gray tile.",
+  "reports": {
+    "1": {
+      "total_paths": 9408,
+      "paths_with_gray_in_payload": 1152,
+      "best_painted_end_count": 8,
+      "max_painted_ends_among_OR_exact": -1,
+      "known_palette_OR_flagged": 0,
+      "all_palettes_OR_flagged": 0,
+      "exact_OR_full_painted_ends": 0,
+      "full_painted_route_count": 0,
+      "OR_examples": []
+    },
+    "2": {
+      "total_paths": 18816,
+      "paths_with_gray_in_payload": 4608,
+      "best_painted_end_count": 8,
+      "max_painted_ends_among_OR_exact": -1,
+      "known_palette_OR_flagged": 0,
+      "all_palettes_OR_flagged": 0,
+      "exact_OR_full_painted_ends": 0,
+      "full_painted_route_count": 0,
+      "OR_examples": []
+    },
+    "3": {
+      "total_paths": 18816,
+      "paths_with_gray_in_payload": 6912,
+      "best_painted_end_count": 7,
+      "max_painted_ends_among_OR_exact": -1,
+      "known_palette_OR_flagged": 0,
+      "all_palettes_OR_flagged": 0,
+      "exact_OR_full_painted_ends": 0,
+      "full_painted_route_count": 0,
+      "OR_examples": []
+    },
+    "4": {
+      "total_paths": 18816,
+      "paths_with_gray_in_payload": 9216,
+      "best_painted_end_count": 13,
+      "max_painted_ends_among_OR_exact": -1,
+      "known_palette_OR_flagged": 0,
+      "all_palettes_OR_flagged": 0,
+      "exact_OR_full_painted_ends": 0,
+      "full_painted_route_count": 0,
+      "OR_examples": []
+    },
+    "5": {
+      "total_paths": 18816,
+      "paths_with_gray_in_payload": 11520,
+      "best_painted_end_count": 7,
+      "max_painted_ends_among_OR_exact": -1,
+      "known_palette_OR_flagged": 0,
+      "all_palettes_OR_flagged": 0,
+      "exact_OR_full_painted_ends": 0,
+      "full_painted_route_count": 0,
+      "OR_examples": []
+    },
+    "6": {
+      "total_paths": 18816,
+      "paths_with_gray_in_payload": 13824,
+      "best_painted_end_count": 9,
+      "max_painted_ends_among_OR_exact": -1,
+      "known_palette_OR_flagged": 0,
+      "all_palettes_OR_flagged": 0,
+      "exact_OR_full_painted_ends": 0,
+      "full_painted_route_count": 0,
+      "OR_examples": []
+    },
+    "7": {
+      "total_paths": 18816,
+      "paths_with_gray_in_payload": 16128,
+      "best_painted_end_count": 7,
+      "max_painted_ends_among_OR_exact": -1,
+      "known_palette_OR_flagged": 0,
+      "all_palettes_OR_flagged": 0,
+      "exact_OR_full_painted_ends": 0,
+      "full_painted_route_count": 0,
+      "OR_examples": []
+    },
+    "8": {
+      "total_paths": 18816,
+      "paths_with_gray_in_payload": 18432,
+      "best_painted_end_count": 24,
+      "max_painted_ends_among_OR_exact": 24,
+      "known_palette_OR_flagged": 1,
+      "all_palettes_OR_flagged": 2,
+      "exact_OR_full_painted_ends": 2,
+      "full_painted_route_count": 8,
+      "OR_examples": [
+        {
+          "kind": "spiral",
+          "symmetry": 0,
+          "traverse_reverse": false,
+          "offset": 0,
+          "width": 8,
+          "reflect": false,
+          "palette": 6,
+          "painted": 24,
+          "gray": 163
+        },
+        {
+          "kind": "spiral",
+          "symmetry": 0,
+          "traverse_reverse": false,
+          "offset": 0,
+          "width": 8,
+          "reflect": false,
+          "palette": 22,
+          "painted": 24,
+          "gray": 163
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts geometrical group widths and marker agreement, not private scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts geometrical group widths and marker agreement, not private scalars."
+    }
+  }
+}

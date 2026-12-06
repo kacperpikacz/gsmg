@@ -1,0 +1,210 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase0/puzzle.png",
+    "AGENTS.md",
+    "src/primary-path/phase0/README.md"
+  ],
+  "scope": "Decode both original published public prize addresses using Base58Check and verify their internal checksums. The versionless 24 bytes give 23 adjacent boundaries independently of the poster. Test the original flagged OR fingerprint and every two-input bit truth table. Include native/reversed bit-byte data through byte-order reversal, complement, the first 24 raw bytes instead, and XOR with the verified poster URL as controls.",
+  "target": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "packet_byte_lengths": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": 25,
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": 25
+  },
+  "address_payload_fingerprints": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "version": 0,
+      "checksum_validated": true,
+      "no_version_native": {
+        "native_flagged_OR_score": 14,
+        "best_score_any_two_input_boolean": 19,
+        "exact_boolean_matches": []
+      },
+      "tested_orientations": {
+        "('drop_version', False, False, 'direct')": {
+          "native_flagged_OR_score": 14,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', False, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 11,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', False, True, 'direct')": {
+          "native_flagged_OR_score": 13,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', False, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 15,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, False, 'direct')": {
+          "native_flagged_OR_score": 15,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 12,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, True, 'direct')": {
+          "native_flagged_OR_score": 10,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 12,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, False, 'direct')": {
+          "native_flagged_OR_score": 11,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 12,
+          "best_score_any_two_input_boolean": 18,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, True, 'direct')": {
+          "native_flagged_OR_score": 15,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 15,
+          "best_score_any_two_input_boolean": 18,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, False, 'direct')": {
+          "native_flagged_OR_score": 13,
+          "best_score_any_two_input_boolean": 20,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 11,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, True, 'direct')": {
+          "native_flagged_OR_score": 13,
+          "best_score_any_two_input_boolean": 20,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 12,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        }
+      }
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "version": 0,
+      "checksum_validated": true,
+      "no_version_native": {
+        "native_flagged_OR_score": 10,
+        "best_score_any_two_input_boolean": 18,
+        "exact_boolean_matches": []
+      },
+      "tested_orientations": {
+        "('drop_version', False, False, 'direct')": {
+          "native_flagged_OR_score": 10,
+          "best_score_any_two_input_boolean": 18,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', False, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 18,
+          "best_score_any_two_input_boolean": 20,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', False, True, 'direct')": {
+          "native_flagged_OR_score": 13,
+          "best_score_any_two_input_boolean": 18,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', False, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 10,
+          "best_score_any_two_input_boolean": 20,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, False, 'direct')": {
+          "native_flagged_OR_score": 13,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 16,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, True, 'direct')": {
+          "native_flagged_OR_score": 17,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_version', True, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 15,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, False, 'direct')": {
+          "native_flagged_OR_score": 11,
+          "best_score_any_two_input_boolean": 18,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 17,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, True, 'direct')": {
+          "native_flagged_OR_score": 14,
+          "best_score_any_two_input_boolean": 18,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', False, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 11,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, False, 'direct')": {
+          "native_flagged_OR_score": 9,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, False, 'xor_original_URL')": {
+          "native_flagged_OR_score": 14,
+          "best_score_any_two_input_boolean": 20,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, True, 'direct')": {
+          "native_flagged_OR_score": 17,
+          "best_score_any_two_input_boolean": 19,
+          "exact_boolean_matches": []
+        },
+        "('drop_last_checksum_byte', True, True, 'xor_original_URL')": {
+          "native_flagged_OR_score": 13,
+          "best_score_any_two_input_boolean": 20,
+          "exact_boolean_matches": []
+        }
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The public address is a structural input in this test. No key candidate is derived or compared."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The public address is a structural input in this test. No key candidate is derived or compared."
+    }
+  }
+}

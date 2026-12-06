@@ -1,0 +1,55 @@
+{
+  "scope": "The 64 characters on each side of enter are Base64, not hex SHA-256. Test SHA-256 of every uniform A-I-to-bit encoding of the ordinary DBBI letters combined with the exact ordered 23 prime colors. Preserve their interleaving or concatenate the two streams. Test packed and ASCII bits, both directions, the canonical 84 slots or the original 60-letter perimeter plus 23 markers, and padding at either end for packed representations. Check whether each digest occurs as a 32-byte segment on either side of enter, matches either Bitcoin challenge address as a direct scalar, or decrypts the combined original salted packet under the declared key and IV assumptions.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "number_of_binary_alphabet_maps": 512,
+  "distinct_hash_inputs": 23552,
+  "distinct_SHA256_digests": 23552,
+  "embedded_half_bytes": [
+    48,
+    48
+  ],
+  "literal_digest_segment_matches": {
+    "left": 0,
+    "right": 0
+  },
+  "direct_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 47104,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 47104,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "direct_matches": [],
+  "AES_counts": {
+    "AES256_digest_zero_IV": 23552,
+    "AES256_digest_repeated_salt_IV": 23552,
+    "legacy_SHA256_using_digest_hex_password": 23552,
+    "padding_valid": 270
+  },
+  "AES_plaintext_review": [],
+  "AES_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 1080,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 1080,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

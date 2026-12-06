@@ -1,0 +1,227 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "research/sowut_messages.json"
+  ],
+  "shared_ordinary_letters": "difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifffgigeea",
+  "digest_projection": {
+    "source_inputs": {
+      "poster-url": "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+      "url-with-scheme": "6e668e23f051caa2a4258fac3e6750ebda64f356437ba10c1e758e513d5d4836",
+      "url-path": "6e3f5a7baf924d8546f5f7af94a43b8424e3c810983f9795eb8451ad4243d860",
+      "poster-bits": "15e6a0dfd82339ff97b8da559db6e7c1e477517121182095227379fd3c6a1798",
+      "poster-bytes": "52d8b5e81dc4c07f76269ad38a066c38ded9e2c426d3f754b3880a50a6d80af1",
+      "poster-painted-codes": "abf6fcfb35998eb924170833037f327b5da56701a5dc27467a41969d83c56efb",
+      "architect-compact": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+      "architect-spaced": "dbb752df731cab0b7da494aa6b0eb39a33cd64ad1189a590b60aa52c8c4c4201",
+      "arch-previous-password": "1a57c572caf3cf722e41f5f9cf99ffacff06728a43032dd44c481c77d2ec30d5",
+      "arch-gate-password": "250f37726d6862939f723edc4f993fde9d33c6004aab4f2203d9ee489d61ce4c",
+      "arch-previous-sha-hex": "2b96bce9e60de48d81df49fea0be4365e464fc7b5ffe74a7446cc66e504f38ce",
+      "arch-gate-sha-hex": "e06146aee02e11ba83a2d0e2f4a6ada7e0bd9a501e7f5fde0208211be4ae740b",
+      "arch-previous-sha-bytes": "a524e28bb5338c6f15e5f129e7fa85df52717f7d847d262f344b837fa4f83051",
+      "arch-gate-sha-bytes": "1895813605eb16799e8c4cbb8eb503611c0082f806f6145b4f78cf8c65540783",
+      "FAED": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "SalPhaseIon": "615ac15f4aaccb1eff56f96ffb689b3a126f302cff156929e6b59425070f3b7d",
+      "cosmic-duality": "f04e26de2d9a7a866e4ce9ac7f507f2a89c3d30b65cd3941d336faa1ca2a23aa",
+      "DBBI-color-schedule": "2f5c1a120f59d743afd1b4e089f070759d389b19a29cb0ffc3dc92720c39428c",
+      "lastwordsbeforearchichoice": "77094e7a1591fb81379f1582cf88db5aa6ab8e77176a4d8428a1ff5decfd102d",
+      "thispassword": "74c1d7592daf4f89b0a7ba5e368bb59cc9e19c6a4ebb7f33cd8ccf8f3edacac0",
+      "matrixsumlist": "e7546e3076294907ed2a0ecaa9c33062f6e602b7c74c5aa5cc865df0ff345507",
+      "enter": "e08d706b3e4ce964b632746cf568913cb93f1ed36476fbb0494b80ed17c5975c",
+      "author-8446-decoded": "d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018",
+      "yellowblueprimes": "536a24c822256bf4f1b1e30f2f975d70a7e86d9b336e761f67e14b7746f16ee7",
+      "yinyang": "9f9d79ece6f5c956063beff2130631da40a37d050cb3813190b58abb17fec3db"
+    },
+    "candidates": 14684,
+    "matches": [],
+    "best_training_models": [
+      {
+        "choice": "arch-gate-sha-hex/sha512/single/decimal-no-zero-little/reverse-False/suffix/draw-for-decoded-position",
+        "training_matches": 11,
+        "held_out_matches": 4
+      },
+      {
+        "choice": "arch-gate-sha-bytes/sha512/single/decimal-no-zero-big/reverse-True/suffix/draw-only-ordinary",
+        "training_matches": 11,
+        "held_out_matches": 0
+      }
+    ]
+  },
+  "generators": {
+    "scope": "0\u201365535 seeds plus source dates and 32-bit ends of SHA256 of the fixed input set. Seek exact source order, or generate for every raw/decoded slot and retain ordinary slots.",
+    "seed_count_per_generator_mode": 65639,
+    "results": {
+      "java-nextInt9/draw-only-ordinary": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 58343,
+          "1": 6487,
+          "2": 720,
+          "3": 79,
+          "4": 9,
+          "5": 1
+        },
+        "longest_prefix": 5,
+        "best_seeds": [
+          25303
+        ]
+      },
+      "java-nextInt9/draw-for-decoded-position": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 58343,
+          "1": 6482,
+          "2": 727,
+          "3": 76,
+          "4": 10,
+          "5": 1
+        },
+        "longest_prefix": 5,
+        "best_seeds": [
+          48520
+        ]
+      },
+      "java-nextInt9/draw-for-raw-position": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 58343,
+          "1": 6482,
+          "2": 727,
+          "3": 76,
+          "4": 10,
+          "5": 1
+        },
+        "longest_prefix": 5,
+        "best_seeds": [
+          48520
+        ]
+      },
+      "java-nextDoubleTimes9/draw-only-ordinary": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 59427,
+          "1": 5521,
+          "2": 613,
+          "3": 68,
+          "4": 10
+        },
+        "longest_prefix": 4,
+        "best_seeds": [
+          12516,
+          16125,
+          19399,
+          19641,
+          39181,
+          39818,
+          45591,
+          45938,
+          46110,
+          52308
+        ]
+      },
+      "java-nextDoubleTimes9/draw-for-decoded-position": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 59427,
+          "1": 5520,
+          "2": 615,
+          "3": 70,
+          "4": 6,
+          "5": 1
+        },
+        "longest_prefix": 5,
+        "best_seeds": [
+          19941
+        ]
+      },
+      "java-nextDoubleTimes9/draw-for-raw-position": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 59427,
+          "1": 5520,
+          "2": 615,
+          "3": 70,
+          "4": 6,
+          "5": 1
+        },
+        "longest_prefix": 5,
+        "best_seeds": [
+          19941
+        ]
+      },
+      "Park-Miller-scaled/draw-only-ordinary": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 51431,
+          "1": 12629,
+          "2": 1397,
+          "3": 174,
+          "4": 8
+        },
+        "longest_prefix": 4,
+        "best_seeds": [
+          51795,
+          52061,
+          52327,
+          55809,
+          56075,
+          56341,
+          56402,
+          56668
+        ]
+      },
+      "Park-Miller-scaled/draw-for-decoded-position": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 51431,
+          "1": 12631,
+          "2": 1403,
+          "3": 156,
+          "4": 13,
+          "5": 4,
+          "6": 1
+        },
+        "longest_prefix": 6,
+        "best_seeds": [
+          51935
+        ]
+      },
+      "Park-Miller-scaled/draw-for-raw-position": {
+        "seed_count": 65639,
+        "prefix_histogram": {
+          "0": 51431,
+          "1": 12631,
+          "2": 1403,
+          "3": 156,
+          "4": 13,
+          "5": 4,
+          "6": 1
+        },
+        "longest_prefix": 6,
+        "best_seeds": [
+          51935
+        ]
+      }
+    },
+    "matches": []
+  },
+  "controls": [
+    "SHA-256 input sources verified against original local artifacts.",
+    "Both projections tested against synthetic digits. Java RNG reproduces known first values for seed zero."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "No deterministic filler generator reproduced the target, so this test derived no new candidate."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "No deterministic filler generator reproduced the target, so this test derived no new candidate."
+    }
+  }
+}

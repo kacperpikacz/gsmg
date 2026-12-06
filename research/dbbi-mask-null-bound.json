@@ -1,0 +1,89 @@
+{
+  "source": "src/secondary-path/phase.html",
+  "DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "histogram": {
+    "d": 4,
+    "b": 25,
+    "i": 5,
+    "f": 10,
+    "h": 8,
+    "c": 8,
+    "e": 18,
+    "g": 10,
+    "a": 3
+  },
+  "null_model": "Uniform permutation of the exact source symbols, with either no fixed prefix or the original dbbi prefix fixed.",
+  "conditions": "One-based prime slots must hold b or be and every ordinary slot consumes one symbol. Assignments 16B/7Y and 15B/8Y are evaluated separately. For any one sequence, each of the 23 b positions and each extra e position is fixed.",
+  "prefix_argument": "With dbbi already fixed, the prime slots at 2 and 3 cannot hold be, so they are both b. The remaining 21 markers may take their prescribed colors in any order.",
+  "results": {
+    "none": {
+      "84 slots, 16B/7Y": {
+        "possible_color_schedules": 245157,
+        "fixed_schedule": {
+          "numerator": 1,
+          "denominator": 214127039503720476359226,
+          "approximate": 4.670124811502963e-24
+        },
+        "union_upper_bound": {
+          "numerator": 7429,
+          "denominator": 6488698166779408374522,
+          "approximate": 1.1449137884136319e-18
+        }
+      },
+      "83 slots, 15B/8Y": {
+        "possible_color_schedules": 490314,
+        "fixed_schedule": {
+          "numerator": 1,
+          "denominator": 1187431764520631732537526,
+          "approximate": 8.42153654533321e-25
+        },
+        "union_upper_bound": {
+          "numerator": 81719,
+          "denominator": 197905294086771955422921,
+          "approximate": 4.129197269688508e-19
+        }
+      }
+    },
+    "dbbi": {
+      "84 slots, 16B/7Y": {
+        "possible_color_schedules": 116280,
+        "fixed_schedule": {
+          "numerator": 1,
+          "denominator": 7330730735403332093700,
+          "approximate": 1.3641204896130734e-22
+        },
+        "union_upper_bound": {
+          "numerator": 646,
+          "denominator": 40726281863351844965,
+          "approximate": 1.5861993053220818e-17
+        }
+      },
+      "83 slots, 15B/8Y": {
+        "possible_color_schedules": 203490,
+        "fixed_schedule": {
+          "numerator": 11,
+          "denominator": 432513113388796593528300,
+          "approximate": 2.5432754891091203e-23
+        },
+        "union_upper_bound": {
+          "numerator": 24871,
+          "denominator": 4805701259875517705870,
+          "approximate": 5.175311292788148e-18
+        }
+      }
+    }
+  },
+  "scope": "Bounds only this shuffle model and these fixed rules. It is not a probability that the author intended the construction, a comparison between the two parses, or an adjustment for all hypotheses explored.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Combinatorial control only. No private-key candidate."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Combinatorial control only. No private-key candidate."
+    }
+  }
+}

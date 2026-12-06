@@ -1,0 +1,134 @@
+{
+  "source": "src/secondary-path/phase.html",
+  "model": "The literal enter divides the Base64 into two 48-byte sequences. Each contains 24 two-byte items. Take every order-preserving 16-item selection as a 32-byte scalar, independently per source lane. The third source lane is the positionwise XOR of the two literal lanes.",
+  "absolute_order": "Left to right in native decoded-byte order",
+  "direct_address_encodings": [
+    "compressed",
+    "uncompressed"
+  ],
+  "total_distinct_candidate_scalars_across_the_three_lanes": 2206413,
+  "lane_checks": {
+    "left": {
+      "lane": "left",
+      "source_file": "src/secondary-path/phase.html",
+      "source_bytes_sha256": "f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b",
+      "enumerated_order_preserving_subsets": 735471,
+      "distinct_candidate_scalars": 735471,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1470942,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1470942,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "canonical_DBBI_endpoint_selections_included": {
+        "left-side": true,
+        "right-side": true
+      },
+      "controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed"
+      ],
+      "seconds": 156.5
+    },
+    "right": {
+      "lane": "right",
+      "source_file": "src/secondary-path/phase.html",
+      "source_bytes_sha256": "bab0c6d922a323c893f071b3b70885d00ae885914dbd70568dd6a032bc05ed70",
+      "enumerated_order_preserving_subsets": 735471,
+      "distinct_candidate_scalars": 735471,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1470942,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1470942,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "canonical_DBBI_endpoint_selections_included": {
+        "left-side": true,
+        "right-side": true
+      },
+      "controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed"
+      ],
+      "seconds": 156.5
+    },
+    "paired-XOR": {
+      "lane": "paired-XOR",
+      "source_file": "src/secondary-path/phase.html",
+      "source_bytes_sha256": "00854008c27f807ba8e9f1f80ea14d071773f410e40360eb63ecef63b340c3ab",
+      "enumerated_order_preserving_subsets": 735471,
+      "distinct_candidate_scalars": 735471,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 1470942,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 1470942,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "canonical_DBBI_endpoint_selections_included": {
+        "left-side": true,
+        "right-side": true
+      },
+      "controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed"
+      ],
+      "seconds": 156.2
+    }
+  },
+  "alternate_8_yellow_model": {
+    "shared_two_byte_values": {
+      "left vs right": 0,
+      "left vs paired-XOR": 0,
+      "right vs paired-XOR": 0
+    },
+    "model": "Use eight yellow positions in each of two lanes and combine the two sixteen-byte streams, eight two-byte items per side. Test 83-letter DBBI and original first-23 colors, both endpoint choices, directions, lane orders, word byte orders, and layouts. This is a separate 32-byte construction from the 16-blue single-lane model.",
+    "distinct_candidate_scalars": 64,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 128,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 128,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ]
+  },
+  "limit": "The complete search covers scalar assembly by direct selection, native item order and no subsequent transformation. It does not cover a password, arbitrary item permutation or a later key derivation."
+}

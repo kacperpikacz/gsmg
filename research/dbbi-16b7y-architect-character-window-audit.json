@@ -1,0 +1,58 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "plaintext_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "scope": "Test every contiguous 24-character window of original unspaced Architect plaintext, with a second view using the verified transcript spacing. Use the same binary OR as on the original URL, and compare all right-bit columns and either read direction. Separately enumerate complete-word windows of exactly 24 characters without inserting spaces into the underlying source. Only exact marker matches produce address/password candidates.",
+  "plain_character_count": 1539,
+  "results": {
+    "literal_unspaced": {
+      "score_table": {
+        "all_literal_windows": {
+          "all_shifts_best": 21,
+          "flag_offset_4_best": 21,
+          "tested": 24256,
+          "tested_with_original_offset": 3032
+        },
+        "word_boundaries_only": {
+          "all_shifts_best": 19,
+          "flag_offset_4_best": 19,
+          "tested": 1088,
+          "tested_with_original_offset": 136
+        }
+      },
+      "exact_native_flag_matches": [],
+      "exact_any_flag_matches": []
+    },
+    "verified_words_with_spaces": {
+      "score_table": {
+        "all_literal_windows": {
+          "all_shifts_best": 22,
+          "flag_offset_4_best": 20,
+          "tested": 29584,
+          "tested_with_original_offset": 3698
+        }
+      },
+      "exact_native_flag_matches": [],
+      "exact_any_flag_matches": []
+    }
+  },
+  "candidate_materials": 0,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "matches": [],
+  "AES": {},
+  "controls": []
+}

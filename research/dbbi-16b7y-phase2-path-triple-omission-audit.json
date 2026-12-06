@@ -1,0 +1,107 @@
+{
+  "scope": "The verified Phase 2 path has 94 letters. Exactly one distinct letter occurs three times: d. Remove all three d letters and test alphabet values modulo nine or an arbitrary fixed substitution into the 91 raw DBBI glyphs. Separately allow deletion of any three Phase 2 letters, keep the others in order and exhaust all deterministic many-to-one alphabets by assigning a source glyph its output on first appearance. Compare both text directions and the verified four-glyph DBBI phase. At most three omissions are allowed and the rest of the target is kept intact.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase1/README.md"
+  ],
+  "phase2_path_length": 94,
+  "DBBI_raw_length": 91,
+  "letters_occurring_exactly_three_times": [
+    "d"
+  ],
+  "omission_case_letters_one_based": [
+    25,
+    49,
+    74
+  ],
+  "results": {
+    "(False, False, 0)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 11,
+      "branch_nodes": 287,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 36,
+      "best_mod9_letter_score_removing_all_d": 14
+    },
+    "(False, False, 4)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 9,
+      "branch_nodes": 248,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 34,
+      "best_mod9_letter_score_removing_all_d": 15
+    },
+    "(False, True, 0)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 11,
+      "branch_nodes": 414,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 36,
+      "best_mod9_letter_score_removing_all_d": 14
+    },
+    "(False, True, 4)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 11,
+      "branch_nodes": 231,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 40,
+      "best_mod9_letter_score_removing_all_d": 15
+    },
+    "(True, False, 0)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 12,
+      "branch_nodes": 763,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 36,
+      "best_mod9_letter_score_removing_all_d": 14
+    },
+    "(True, False, 4)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 12,
+      "branch_nodes": 590,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 37,
+      "best_mod9_letter_score_removing_all_d": 16
+    },
+    "(True, True, 0)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 11,
+      "branch_nodes": 564,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 36,
+      "best_mod9_letter_score_removing_all_d": 14
+    },
+    "(True, True, 4)": {
+      "exact_with_any_three_deletions": 0,
+      "longest_consistent_prefix_after_allowed_deletions": 13,
+      "branch_nodes": 545,
+      "example_solutions": [],
+      "best_substitution_score_removing_all_d": 42,
+      "best_mod9_letter_score_removing_all_d": 18
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-party string alignment and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-party string alignment and derives no private key candidates."
+    }
+  },
+  "d_delimited_hypothesis": {
+    "segment_lengths": [
+      24,
+      23,
+      24,
+      20
+    ],
+    "eligible_24_byte_pieces": 4,
+    "maximum_literal_DBBI_boundary_matches": 17,
+    "complete_path_24_byte_windows": 142,
+    "maximum_fixed_OR_agreement_any_24_byte_window": 18
+  }
+}

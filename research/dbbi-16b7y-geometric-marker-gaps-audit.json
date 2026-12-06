@@ -1,0 +1,1149 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Measure geometry of consecutive painted markers in the original poster spiral. OR each local geometric predicate with the left painted value and compare 23 boundaries without reading any interior cell value or choosing an anchor. Test exact, complementary, and monotone threshold predicates on simple endpoint offsets, distances, rings and spiral direction/turn features. Then exhaust all painted sequences with the actual total and fixed terminal yellow for the same geometry model.",
+  "gap_features": [
+    {
+      "signed_row_delta": 6,
+      "signed_column_delta": 2,
+      "abs_row_delta": 6,
+      "abs_column_delta": 2,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 0,
+      "end_ring": 0,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 40,
+      "chebyshev_endpoint_distance": 6,
+      "shorter_axis_distance": 2,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 0,
+      "down_steps": 6,
+      "left_steps": 0,
+      "right_steps": 2,
+      "max_axis_coordinate_span": 6,
+      "begin_direction": [
+        1,
+        0
+      ],
+      "end_direction": [
+        0,
+        1
+      ],
+      "endpoint_quadrant": [
+        1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        6
+      ]
+    },
+    {
+      "signed_row_delta": 0,
+      "signed_column_delta": 8,
+      "abs_row_delta": 0,
+      "abs_column_delta": 8,
+      "along_same_row": true,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 0,
+      "end_ring": 0,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 64,
+      "chebyshev_endpoint_distance": 8,
+      "shorter_axis_distance": 0,
+      "spiral_turns": 0,
+      "distinct_spiral_directions": 1,
+      "up_steps": 0,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 8,
+      "max_axis_coordinate_span": 8,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        0,
+        1
+      ],
+      "endpoint_quadrant": [
+        0,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": []
+    },
+    {
+      "signed_row_delta": -5,
+      "signed_column_delta": 3,
+      "abs_row_delta": 5,
+      "abs_column_delta": 3,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 0,
+      "end_ring": 0,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 34,
+      "chebyshev_endpoint_distance": 5,
+      "shorter_axis_distance": 3,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 5,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 3,
+      "max_axis_coordinate_span": 5,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        -1,
+        0
+      ],
+      "endpoint_quadrant": [
+        -1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        3
+      ]
+    },
+    {
+      "signed_row_delta": -8,
+      "signed_column_delta": 0,
+      "abs_row_delta": 8,
+      "abs_column_delta": 0,
+      "along_same_row": false,
+      "along_same_column": true,
+      "same_ring": true,
+      "start_ring": 0,
+      "end_ring": 0,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 64,
+      "chebyshev_endpoint_distance": 8,
+      "shorter_axis_distance": 0,
+      "spiral_turns": 0,
+      "distinct_spiral_directions": 1,
+      "up_steps": 8,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 8,
+      "begin_direction": [
+        -1,
+        0
+      ],
+      "end_direction": [
+        -1,
+        0
+      ],
+      "endpoint_quadrant": [
+        -1,
+        0
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": []
+    },
+    {
+      "signed_row_delta": 0,
+      "signed_column_delta": -8,
+      "abs_row_delta": 0,
+      "abs_column_delta": 8,
+      "along_same_row": true,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 0,
+      "end_ring": 0,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 64,
+      "chebyshev_endpoint_distance": 8,
+      "shorter_axis_distance": 0,
+      "spiral_turns": 0,
+      "distinct_spiral_directions": 1,
+      "up_steps": 0,
+      "down_steps": 0,
+      "left_steps": 8,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 8,
+      "begin_direction": [
+        0,
+        -1
+      ],
+      "end_direction": [
+        0,
+        -1
+      ],
+      "endpoint_quadrant": [
+        0,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": true,
+      "turn_offsets": []
+    },
+    {
+      "signed_row_delta": 4,
+      "signed_column_delta": -4,
+      "abs_row_delta": 4,
+      "abs_column_delta": 4,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": false,
+      "start_ring": 0,
+      "end_ring": 1,
+      "radial_delta": 1,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 32,
+      "chebyshev_endpoint_distance": 4,
+      "shorter_axis_distance": 4,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 0,
+      "down_steps": 4,
+      "left_steps": 4,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 4,
+      "begin_direction": [
+        0,
+        -1
+      ],
+      "end_direction": [
+        1,
+        0
+      ],
+      "endpoint_quadrant": [
+        1,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        4
+      ]
+    },
+    {
+      "signed_row_delta": 8,
+      "signed_column_delta": 0,
+      "abs_row_delta": 8,
+      "abs_column_delta": 0,
+      "along_same_row": false,
+      "along_same_column": true,
+      "same_ring": true,
+      "start_ring": 1,
+      "end_ring": 1,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 64,
+      "chebyshev_endpoint_distance": 8,
+      "shorter_axis_distance": 0,
+      "spiral_turns": 0,
+      "distinct_spiral_directions": 1,
+      "up_steps": 0,
+      "down_steps": 8,
+      "left_steps": 0,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 8,
+      "begin_direction": [
+        1,
+        0
+      ],
+      "end_direction": [
+        1,
+        0
+      ],
+      "endpoint_quadrant": [
+        1,
+        0
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": []
+    },
+    {
+      "signed_row_delta": 0,
+      "signed_column_delta": 8,
+      "abs_row_delta": 0,
+      "abs_column_delta": 8,
+      "along_same_row": true,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 1,
+      "end_ring": 1,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 64,
+      "chebyshev_endpoint_distance": 8,
+      "shorter_axis_distance": 0,
+      "spiral_turns": 0,
+      "distinct_spiral_directions": 1,
+      "up_steps": 0,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 8,
+      "max_axis_coordinate_span": 8,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        0,
+        1
+      ],
+      "endpoint_quadrant": [
+        0,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": true,
+      "turn_offsets": []
+    },
+    {
+      "signed_row_delta": -5,
+      "signed_column_delta": 3,
+      "abs_row_delta": 5,
+      "abs_column_delta": 3,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 1,
+      "end_ring": 1,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 34,
+      "chebyshev_endpoint_distance": 5,
+      "shorter_axis_distance": 3,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 5,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 3,
+      "max_axis_coordinate_span": 5,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        -1,
+        0
+      ],
+      "endpoint_quadrant": [
+        -1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        3
+      ]
+    },
+    {
+      "signed_row_delta": -6,
+      "signed_column_delta": -2,
+      "abs_row_delta": 6,
+      "abs_column_delta": 2,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 1,
+      "end_ring": 1,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 40,
+      "chebyshev_endpoint_distance": 6,
+      "shorter_axis_distance": 2,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 6,
+      "down_steps": 0,
+      "left_steps": 2,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 6,
+      "begin_direction": [
+        -1,
+        0
+      ],
+      "end_direction": [
+        0,
+        -1
+      ],
+      "endpoint_quadrant": [
+        -1,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        6
+      ]
+    },
+    {
+      "signed_row_delta": 0,
+      "signed_column_delta": -8,
+      "abs_row_delta": 0,
+      "abs_column_delta": 8,
+      "along_same_row": true,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 1,
+      "end_ring": 1,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 64,
+      "chebyshev_endpoint_distance": 8,
+      "shorter_axis_distance": 0,
+      "spiral_turns": 0,
+      "distinct_spiral_directions": 1,
+      "up_steps": 0,
+      "down_steps": 0,
+      "left_steps": 8,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 8,
+      "begin_direction": [
+        0,
+        -1
+      ],
+      "end_direction": [
+        0,
+        -1
+      ],
+      "endpoint_quadrant": [
+        0,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": []
+    },
+    {
+      "signed_row_delta": 8,
+      "signed_column_delta": 0,
+      "abs_row_delta": 8,
+      "abs_column_delta": 0,
+      "along_same_row": false,
+      "along_same_column": true,
+      "same_ring": false,
+      "start_ring": 1,
+      "end_ring": 2,
+      "radial_delta": 1,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 64,
+      "chebyshev_endpoint_distance": 8,
+      "shorter_axis_distance": 0,
+      "spiral_turns": 0,
+      "distinct_spiral_directions": 1,
+      "up_steps": 0,
+      "down_steps": 8,
+      "left_steps": 0,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 8,
+      "begin_direction": [
+        1,
+        0
+      ],
+      "end_direction": [
+        1,
+        0
+      ],
+      "endpoint_quadrant": [
+        1,
+        0
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": true,
+      "turn_offsets": []
+    },
+    {
+      "signed_row_delta": 2,
+      "signed_column_delta": 6,
+      "abs_row_delta": 2,
+      "abs_column_delta": 6,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 2,
+      "end_ring": 2,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 40,
+      "chebyshev_endpoint_distance": 6,
+      "shorter_axis_distance": 2,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 0,
+      "down_steps": 2,
+      "left_steps": 0,
+      "right_steps": 6,
+      "max_axis_coordinate_span": 6,
+      "begin_direction": [
+        1,
+        0
+      ],
+      "end_direction": [
+        0,
+        1
+      ],
+      "endpoint_quadrant": [
+        1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        2
+      ]
+    },
+    {
+      "signed_row_delta": -5,
+      "signed_column_delta": 3,
+      "abs_row_delta": 5,
+      "abs_column_delta": 3,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 2,
+      "end_ring": 2,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 34,
+      "chebyshev_endpoint_distance": 5,
+      "shorter_axis_distance": 3,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 5,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 3,
+      "max_axis_coordinate_span": 5,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        -1,
+        0
+      ],
+      "endpoint_quadrant": [
+        -1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        3
+      ]
+    },
+    {
+      "signed_row_delta": -4,
+      "signed_column_delta": -4,
+      "abs_row_delta": 4,
+      "abs_column_delta": 4,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 2,
+      "end_ring": 2,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 32,
+      "chebyshev_endpoint_distance": 4,
+      "shorter_axis_distance": 4,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 4,
+      "down_steps": 0,
+      "left_steps": 4,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 4,
+      "begin_direction": [
+        -1,
+        0
+      ],
+      "end_direction": [
+        0,
+        -1
+      ],
+      "endpoint_quadrant": [
+        -1,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        4
+      ]
+    },
+    {
+      "signed_row_delta": 4,
+      "signed_column_delta": -4,
+      "abs_row_delta": 4,
+      "abs_column_delta": 4,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": false,
+      "start_ring": 2,
+      "end_ring": 3,
+      "radial_delta": 1,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 32,
+      "chebyshev_endpoint_distance": 4,
+      "shorter_axis_distance": 4,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 0,
+      "down_steps": 4,
+      "left_steps": 4,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 4,
+      "begin_direction": [
+        0,
+        -1
+      ],
+      "end_direction": [
+        1,
+        0
+      ],
+      "endpoint_quadrant": [
+        1,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        4
+      ]
+    },
+    {
+      "signed_row_delta": 4,
+      "signed_column_delta": 4,
+      "abs_row_delta": 4,
+      "abs_column_delta": 4,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 3,
+      "end_ring": 3,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 32,
+      "chebyshev_endpoint_distance": 4,
+      "shorter_axis_distance": 4,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 0,
+      "down_steps": 4,
+      "left_steps": 0,
+      "right_steps": 4,
+      "max_axis_coordinate_span": 4,
+      "begin_direction": [
+        1,
+        0
+      ],
+      "end_direction": [
+        0,
+        1
+      ],
+      "endpoint_quadrant": [
+        1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        4
+      ]
+    },
+    {
+      "signed_row_delta": -5,
+      "signed_column_delta": 3,
+      "abs_row_delta": 5,
+      "abs_column_delta": 3,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 3,
+      "end_ring": 3,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 34,
+      "chebyshev_endpoint_distance": 5,
+      "shorter_axis_distance": 3,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 5,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 3,
+      "max_axis_coordinate_span": 5,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        -1,
+        0
+      ],
+      "endpoint_quadrant": [
+        -1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        3
+      ]
+    },
+    {
+      "signed_row_delta": -2,
+      "signed_column_delta": -6,
+      "abs_row_delta": 2,
+      "abs_column_delta": 6,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 3,
+      "end_ring": 3,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 40,
+      "chebyshev_endpoint_distance": 6,
+      "shorter_axis_distance": 2,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 2,
+      "down_steps": 0,
+      "left_steps": 6,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 6,
+      "begin_direction": [
+        -1,
+        0
+      ],
+      "end_direction": [
+        0,
+        -1
+      ],
+      "endpoint_quadrant": [
+        -1,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        2
+      ]
+    },
+    {
+      "signed_row_delta": 6,
+      "signed_column_delta": 2,
+      "abs_row_delta": 6,
+      "abs_column_delta": 2,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": false,
+      "start_ring": 3,
+      "end_ring": 4,
+      "radial_delta": 1,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 40,
+      "chebyshev_endpoint_distance": 6,
+      "shorter_axis_distance": 2,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 0,
+      "down_steps": 6,
+      "left_steps": 0,
+      "right_steps": 2,
+      "max_axis_coordinate_span": 6,
+      "begin_direction": [
+        1,
+        0
+      ],
+      "end_direction": [
+        0,
+        1
+      ],
+      "endpoint_quadrant": [
+        1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": true,
+      "turn_offsets": [
+        6
+      ]
+    },
+    {
+      "signed_row_delta": -5,
+      "signed_column_delta": 3,
+      "abs_row_delta": 5,
+      "abs_column_delta": 3,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 4,
+      "end_ring": 4,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 34,
+      "chebyshev_endpoint_distance": 5,
+      "shorter_axis_distance": 3,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 5,
+      "down_steps": 0,
+      "left_steps": 0,
+      "right_steps": 3,
+      "max_axis_coordinate_span": 5,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        -1,
+        0
+      ],
+      "endpoint_quadrant": [
+        -1,
+        1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": false,
+      "turn_offsets": [
+        3
+      ]
+    },
+    {
+      "signed_row_delta": 4,
+      "signed_column_delta": -4,
+      "abs_row_delta": 4,
+      "abs_column_delta": 4,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": false,
+      "start_ring": 4,
+      "end_ring": 5,
+      "radial_delta": 1,
+      "manhattan_endpoint_distance": 8,
+      "squared_euclidean_endpoint_distance": 32,
+      "chebyshev_endpoint_distance": 4,
+      "shorter_axis_distance": 4,
+      "spiral_turns": 1,
+      "distinct_spiral_directions": 2,
+      "up_steps": 0,
+      "down_steps": 4,
+      "left_steps": 4,
+      "right_steps": 0,
+      "max_axis_coordinate_span": 4,
+      "begin_direction": [
+        0,
+        -1
+      ],
+      "end_direction": [
+        1,
+        0
+      ],
+      "endpoint_quadrant": [
+        1,
+        -1
+      ],
+      "opposite_start_end_directions": false,
+      "relative_to_incoming_segment": true,
+      "turn_offsets": [
+        4
+      ]
+    },
+    {
+      "signed_row_delta": -3,
+      "signed_column_delta": 1,
+      "abs_row_delta": 3,
+      "abs_column_delta": 1,
+      "along_same_row": false,
+      "along_same_column": false,
+      "same_ring": true,
+      "start_ring": 5,
+      "end_ring": 5,
+      "radial_delta": 0,
+      "manhattan_endpoint_distance": 4,
+      "squared_euclidean_endpoint_distance": 10,
+      "chebyshev_endpoint_distance": 3,
+      "shorter_axis_distance": 1,
+      "spiral_turns": 2,
+      "distinct_spiral_directions": 3,
+      "up_steps": 3,
+      "down_steps": 0,
+      "left_steps": 2,
+      "right_steps": 3,
+      "max_axis_coordinate_span": 3,
+      "begin_direction": [
+        0,
+        1
+      ],
+      "end_direction": [
+        0,
+        -1
+      ],
+      "endpoint_quadrant": [
+        -1,
+        1
+      ],
+      "opposite_start_end_directions": true,
+      "relative_to_incoming_segment": true,
+      "turn_offsets": [
+        3,
+        6
+      ]
+    }
+  ],
+  "parameterized_geometry_pattern_count": 164,
+  "max_matches": 23,
+  "exact": [
+    {
+      "triggers_at": [
+        20,
+        21
+      ],
+      "rules": [
+        {
+          "measure": "end_ring",
+          "comparator": "equal",
+          "value": 4
+        }
+      ]
+    }
+  ],
+  "actual_yellow_starts_that_any_geometry_feature_can_single_out": [
+    5,
+    10,
+    15,
+    19,
+    21,
+    22
+  ],
+  "count_only_controls": {
+    "population_colorings": 490314,
+    "at_least_one_geometric_1_Y_to_B": 490314,
+    "positions_that_any_rule_can_single_out": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "exact_1_flip_colorings_per_raw_pattern": {
+      "0x8": 170544,
+      "0x7ffff7": 0,
+      "0x200": 170544,
+      "0x7ffdff": 0,
+      "0x208": 232560,
+      "0x122104": 159120,
+      "0x6ddefb": 0,
+      "0x12230c": 80080,
+      "0x7ffdf7": 0,
+      "0x4000": 170544,
+      "0x7fbfff": 0,
+      "0x12630c": 51480,
+      "0x6ddcf3": 16,
+      "0x400000": 170544,
+      "0x3fffff": 0,
+      "0x52630c": 30888,
+      "0x6d9cf3": 120,
+      "0x40000": 170544,
+      "0x7bffff": 0,
+      "0x56630c": 17160,
+      "0x2d9cf3": 504,
+      "0x492": 201552,
+      "0x7ffb6d": 0,
+      "0x56679e": 504,
+      "0x299cf3": 1560,
+      "0x1000": 170544,
+      "0x7fefff": 0,
+      "0x56779e": 120,
+      "0x299861": 30888,
+      "0x218020": 201552,
+      "0x5e7fdf": 0,
+      "0x77f7be": 0,
+      "0x298861": 51480,
+      "0x80001": 232560,
+      "0x77fffe": 0,
+      "0x7ff7bf": 0,
+      "0x80841": 201552,
+      "0x840": 232560,
+      "0x410": 232560,
+      "0x7ffbef": 0,
+      "0x40410": 232560,
+      "0x20c020": 201552,
+      "0x5f3fdf": 0,
+      "0x24c430": 80080,
+      "0x7bfbef": 0,
+      "0x24c630": 51480,
+      "0x5b3bcf": 16,
+      "0x848": 232560,
+      "0x7ff7b7": 0,
+      "0x24ce78": 8712,
+      "0x5b39cf": 120,
+      "0x64ce78": 3960,
+      "0x5b3187": 3960,
+      "0x6cce79": 504,
+      "0x1b3187": 8712,
+      "0x7eef7d": 0,
+      "0x133186": 30888,
+      "0x10000": 170544,
+      "0x7effff": 0,
+      "0x7fef7d": 0,
+      "0x11082": 201552,
+      "0x7fff7d": 0,
+      "0x1082": 232560,
+      "0x82": 232560,
+      "0x41000": 232560,
+      "0x7befff": 0,
+      "0x41492": 116688,
+      "0x441492": 80080,
+      "0x7beb6d": 0,
+      "0x21c020": 159120,
+      "0x5e3fdf": 0,
+      "0x65d4b2": 3960,
+      "0x3beb6d": 16,
+      "0x77f5b6": 0,
+      "0x1a2b4d": 8712,
+      "0x80201": 232560,
+      "0x77fdfe": 0,
+      "0x80a49": 116688,
+      "0x400848": 201552,
+      "0x480a49": 80080,
+      "0x3ff7b7": 0,
+      "0x5a2b4d": 3960,
+      "0x37f5b6": 16,
+      "0x25d4b2": 8712,
+      "0x288820": 159120,
+      "0x5777df": 0,
+      "0x3f": 116688,
+      "0x7fffc0": 0,
+      "0xfc0": 116688,
+      "0x7ff03f": 0,
+      "0xfff": 3960,
+      "0xf000": 201552,
+      "0x7f0fff": 0,
+      "0xffff": 16,
+      "0x7ff000": 8712,
+      "0xf0000": 201552,
+      "0x70ffff": 0,
+      "0xfffff": 0,
+      "0x7f0000": 80080,
+      "0x300000": 232560,
+      "0x4fffff": 0,
+      "0x700000": 232560,
+      "0x1f": 159120,
+      "0x7fffe0": 0,
+      "0x7e0": 116688,
+      "0x7ff81f": 0,
+      "0x7ff": 8712,
+      "0x7800": 201552,
+      "0x7f87ff": 0,
+      "0x7fff": 120,
+      "0x7ff800": 3960,
+      "0x78000": 201552,
+      "0x787fff": 0,
+      "0x7ffff": 0,
+      "0x7f8000": 51480,
+      "0x180000": 232560,
+      "0x67ffff": 0,
+      "0x1fffff": 0,
+      "0x780000": 201552,
+      "0x600000": 232560,
+      "0x61c020": 116688,
+      "0x73e124": 8712,
+      "0x1e3fdf": 0,
+      "0xc1201": 159120,
+      "0x73edfe": 0,
+      "0x7ff325": 16,
+      "0xc1edb": 3960,
+      "0xcda": 80080,
+      "0x400cda": 51480,
+      "0x4c1edb": 1560,
+      "0x3ff325": 120,
+      "0x33e124": 17160,
+      "0x1b39cf": 504,
+      "0x64c630": 30888,
+      "0x400200": 232560,
+      "0x3ffdff": 0,
+      "0x2cce79": 1560,
+      "0x522104": 116688,
+      "0x2ddefb": 0,
+      "0x533186": 17160,
+      "0x44208": 201552,
+      "0x7bbdf7": 0,
+      "0x208430": 159120,
+      "0x5f7bcf": 0,
+      "0x522186": 51480,
+      "0x2dde79": 120,
+      "0x91841": 116688,
+      "0x76e7be": 0,
+      "0x12210c": 116688,
+      "0x6ddef3": 0,
+      "0x444610": 116688,
+      "0x3bb9ef": 0,
+      "0x91083": 116688,
+      "0x76ef7c": 0,
+      "0x208860": 159120,
+      "0x5f779f": 0,
+      "0x44200": 232560,
+      "0x7bbdff": 0,
+      "0x208020": 232560,
+      "0x5f7fdf": 0,
+      "0x91001": 201552,
+      "0x76effe": 0,
+      "0x17f76f": 0,
+      "0x680890": 116688
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares geometric conditions on the source poster and produces no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares geometric conditions on the source poster and produces no private-key candidates."
+    }
+  }
+}

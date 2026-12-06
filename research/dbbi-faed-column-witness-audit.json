@@ -1,0 +1,71 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-16b7y-column-witness-audit.json"
+  ],
+  "scope": "Generate the thirteen column sums from 104 prime FAED glyphs, independently of DBBI. Try both prime-index conventions and directions, both fills, both numeral origins, and direct or matrixsumlist-bit-masked sums. Check only the already recorded minimal DBBI sum certificates and full column lists. The control repeats the entire comparison after shuffling FAED glyphs inside prime-index membership strata.",
+  "target_13_column_sums": [
+    24,
+    33,
+    15,
+    34,
+    35,
+    39,
+    26,
+    33,
+    38,
+    28,
+    38,
+    42,
+    37
+  ],
+  "tested_distinct_sum_lists": 144,
+  "most_matching_columns": {
+    "number_of_exact_columns": 2,
+    "recipe": [
+      0,
+      false,
+      1,
+      true,
+      false,
+      "zero-selected"
+    ],
+    "list": [
+      17,
+      33,
+      15,
+      22,
+      16,
+      23,
+      19,
+      17,
+      20,
+      27,
+      20,
+      8,
+      11
+    ]
+  },
+  "matches_by_predeclared_certificate": {
+    "all_one_yellow_per_row": [],
+    "also_keep_total_101": []
+  },
+  "full_target_matches": 0,
+  "shuffle_trials": 1200,
+  "shuffles_with_certificate_match": {
+    "all_one_yellow_per_row": 4,
+    "also_keep_total_101": 77
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares independently generated column sums to a fixed structural certificate. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares independently generated column sums to a fixed structural certificate. No private scalar was derived."
+    }
+  }
+}

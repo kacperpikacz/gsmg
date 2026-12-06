@@ -1,0 +1,854 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-free-padding-audit.json",
+    "research/dbbi-16b7y-padding-shape-controls-audit.json"
+  ],
+  "scope": "Allow any 2×2 square of unpainted cells to be omitted, with 24 physical painted byte ends and FEFEFE retained. Simultaneously vary the shade palette, the two input bit positions and the Boolean truth table. Test each independently justified restriction separately, against the retained 16B/7Y reading alone. No ASCII filter for counting.",
+  "possible_square_omissions": [
+    "90,91,104,105",
+    "89,90,103,104"
+  ],
+  "possible_white_square_omissions": [
+    "90,91,104,105"
+  ],
+  "distinct_reads_considered": 288,
+  "results": {
+    "any_palette_and_truth_table": {
+      "matching_truth_tables": 16,
+      "distinct_physical_reads": 2,
+      "distinct_palettes": 12,
+      "distinct_byte_streams": 12,
+      "omitted_squares": [
+        "90,91,104,105"
+      ],
+      "examples": [
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 5,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 13,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 6,
+          "ascii_if_printable": "gsmg.io/theseedisplanted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 9,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 7,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 10,
+          "ascii_if_printable": "frlf/hn.uidrddehrqm`oude",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 11,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 21,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 13,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 22,
+          "ascii_if_printable": "gsmg.io/theseedispla~ted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 25,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 7,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 26,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 11,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 7,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 9,
+              "unseen": 1
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 11,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 6,
+              "unseen": 1
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 20,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 6,
+              "unseen": 1
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 24,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 9,
+              "unseen": 1
+            }
+          ]
+        }
+      ]
+    },
+    "any_palette_and_truth_table_white_square": {
+      "matching_truth_tables": 16,
+      "distinct_physical_reads": 2,
+      "distinct_palettes": 12,
+      "distinct_byte_streams": 12,
+      "omitted_squares": [
+        "90,91,104,105"
+      ],
+      "examples": [
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 5,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 13,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 6,
+          "ascii_if_printable": "gsmg.io/theseedisplanted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 9,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 7,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 10,
+          "ascii_if_printable": "frlf/hn.uidrddehrqm`oude",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 11,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 21,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 13,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 22,
+          "ascii_if_printable": "gsmg.io/theseedispla~ted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 25,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 7,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 26,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 11,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 7,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 9,
+              "unseen": 1
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 11,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 6,
+              "unseen": 1
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 20,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 6,
+              "unseen": 1
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 24,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 9,
+              "unseen": 1
+            }
+          ]
+        }
+      ]
+    },
+    "actual_marker_polarity": {
+      "matching_truth_tables": 8,
+      "distinct_physical_reads": 2,
+      "distinct_palettes": 6,
+      "distinct_byte_streams": 6,
+      "omitted_squares": [
+        "90,91,104,105"
+      ],
+      "examples": [
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 5,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 13,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 6,
+          "ascii_if_printable": "gsmg.io/theseedisplanted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 21,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 13,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 22,
+          "ascii_if_printable": "gsmg.io/theseedispla~ted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 7,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 9,
+              "unseen": 1
+            }
+          ]
+        },
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            191
+          ],
+          "palette": 20,
+          "ascii_if_printable": null,
+          "rules": [
+            {
+              "left": 4,
+              "right": 0,
+              "table": 6,
+              "unseen": 1
+            }
+          ]
+        }
+      ]
+    },
+    "actual_palette": {
+      "matching_truth_tables": 1,
+      "distinct_physical_reads": 1,
+      "distinct_palettes": 1,
+      "distinct_byte_streams": 1,
+      "omitted_squares": [
+        "90,91,104,105"
+      ],
+      "examples": [
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 6,
+          "ascii_if_printable": "gsmg.io/theseedisplanted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        }
+      ]
+    },
+    "actual_palette_and_flagged_OR": {
+      "matching_truth_tables": 1,
+      "distinct_physical_reads": 1,
+      "distinct_palettes": 1,
+      "distinct_byte_streams": 1,
+      "omitted_squares": [
+        "90,91,104,105"
+      ],
+      "examples": [
+        {
+          "omitted": [
+            90,
+            91,
+            104,
+            105
+          ],
+          "geometry": [
+            "spiral",
+            0,
+            false,
+            0
+          ],
+          "palette": 6,
+          "ascii_if_printable": "gsmg.io/theseedisplanted",
+          "rules": [
+            {
+              "left": 0,
+              "right": 4,
+              "table": 14,
+              "unseen": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a finite geometry and bit-rule test, not a private scalar derivation."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a finite geometry and bit-rule test, not a private scalar derivation."
+    }
+  }
+}

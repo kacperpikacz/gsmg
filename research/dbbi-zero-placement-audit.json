@@ -1,0 +1,502 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "URL": "gsmg.io/theseedisplanted",
+  "zero_slots": {
+    "URL": 91,
+    "full_poster": 95,
+    "padding_slots": [
+      193,
+      194,
+      195,
+      196
+    ]
+  },
+  "zero_placement": {
+    "84": {
+      "nearwhite_token": {
+        "decoded_slot": 71,
+        "letter": "B",
+        "prime_marker": 20,
+        "raw_positions": [
+          77
+        ],
+        "cells": [
+          {
+            "bit_position": 164,
+            "byte_position": 21,
+            "row": 8,
+            "column": 5,
+            "poster_kind": "4"
+          }
+        ]
+      },
+      "terminal_yellow_token": {
+        "decoded_slot": 84,
+        "letter": "E",
+        "prime_marker": null,
+        "raw_positions": [
+          91
+        ],
+        "cells": [
+          {
+            "bit_position": 192,
+            "byte_position": 24,
+            "row": 6,
+            "column": 7,
+            "poster_kind": "3"
+          }
+        ]
+      },
+      "prime_tokens_starting_in_ordinally_corresponding_poster_byte": [
+        1,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18
+      ]
+    },
+    "83": {
+      "nearwhite_token": {
+        "decoded_slot": 71,
+        "letter": "B",
+        "prime_marker": 20,
+        "raw_positions": [
+          77
+        ],
+        "cells": [
+          {
+            "bit_position": 164,
+            "byte_position": 21,
+            "row": 8,
+            "column": 5,
+            "poster_kind": "4"
+          }
+        ]
+      },
+      "terminal_yellow_token": {
+        "decoded_slot": 83,
+        "letter": "Y",
+        "prime_marker": 23,
+        "raw_positions": [
+          90,
+          91
+        ],
+        "cells": [
+          {
+            "bit_position": 191,
+            "byte_position": 24,
+            "row": 6,
+            "column": 8,
+            "poster_kind": "0"
+          },
+          {
+            "bit_position": 192,
+            "byte_position": 24,
+            "row": 6,
+            "column": 7,
+            "poster_kind": "3"
+          }
+        ]
+      },
+      "prime_tokens_starting_in_ordinally_corresponding_poster_byte": [
+        1,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18
+      ]
+    }
+  },
+  "single_raw_symbol_deletion": {
+    "yellow": [
+      {
+        "omitted_marker": 5,
+        "removed_raw_position": 16,
+        "removed_raw_symbol": "h",
+        "decoded": [],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 9,
+        "removed_raw_position": 29,
+        "removed_raw_symbol": "g",
+        "decoded": [
+          {
+            "decoded_length": 84,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 17,
+              "Y": 6
+            },
+            "marker_colors": "BBBBYBBBBYBBBBYBBYYBBYB"
+          },
+          {
+            "decoded_length": 83,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 16,
+              "Y": 7
+            },
+            "marker_colors": "BBBBYBBBBYBBBBYBBYYBBYY"
+          }
+        ],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 10,
+        "removed_raw_position": 34,
+        "removed_raw_symbol": "b",
+        "decoded": [
+          {
+            "decoded_length": 84,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 17,
+              "Y": 6
+            },
+            "marker_colors": "BBBBYBBBYBBBBBYBBYYBBYB"
+          },
+          {
+            "decoded_length": 83,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 16,
+              "Y": 7
+            },
+            "marker_colors": "BBBBYBBBYBBBBBYBBYYBBYY"
+          }
+        ],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 15,
+        "removed_raw_position": 54,
+        "removed_raw_symbol": "c",
+        "decoded": [
+          {
+            "decoded_length": 84,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 17,
+              "Y": 6
+            },
+            "marker_colors": "BBBBYBBBYYBBBBBBBYYBBYB"
+          },
+          {
+            "decoded_length": 83,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 16,
+              "Y": 7
+            },
+            "marker_colors": "BBBBYBBBYYBBBBBBBYYBBYY"
+          }
+        ],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 18,
+        "removed_raw_position": 66,
+        "removed_raw_symbol": "e",
+        "decoded": [
+          {
+            "decoded_length": 84,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 17,
+              "Y": 6
+            },
+            "marker_colors": "BBBBYBBBYYBBBBYBBBYBBYB"
+          },
+          {
+            "decoded_length": 83,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 16,
+              "Y": 7
+            },
+            "marker_colors": "BBBBYBBBYYBBBBYBBBYBBYY"
+          }
+        ],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 19,
+        "removed_raw_position": 70,
+        "removed_raw_symbol": "e",
+        "decoded": [
+          {
+            "decoded_length": 84,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 17,
+              "Y": 6
+            },
+            "marker_colors": "BBBBYBBBYYBBBBYBBBYBBYB"
+          },
+          {
+            "decoded_length": 83,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 16,
+              "Y": 7
+            },
+            "marker_colors": "BBBBYBBBYYBBBBYBBBYBBYY"
+          }
+        ],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 21,
+        "removed_raw_position": 78,
+        "removed_raw_symbol": "f",
+        "decoded": [],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 22,
+        "removed_raw_position": 82,
+        "removed_raw_symbol": "g",
+        "decoded": [],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": false
+      },
+      {
+        "omitted_marker": 24,
+        "removed_raw_position": 91,
+        "removed_raw_symbol": "e",
+        "decoded": [
+          {
+            "decoded_length": 83,
+            "marker_count": 23,
+            "color_counts": {
+              "B": 16,
+              "Y": 7
+            },
+            "marker_colors": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ],
+        "agrees_with_poster_after_omission_and_nearwhite_byte_flip": true
+      }
+    ],
+    "nonmarker_parseable": 37,
+    "parseable_all": 43,
+    "without_final_URL_byte": [
+      {
+        "decoded_length": 80,
+        "marker_count": 22,
+        "color_counts": {
+          "B": 16,
+          "Y": 6
+        },
+        "marker_colors": "BBBBYBBBYYBBBBYBBYYBBB",
+        "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGBE",
+        "ordinary": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIGE"
+      },
+      {
+        "decoded_length": 79,
+        "marker_count": 22,
+        "color_counts": {
+          "B": 15,
+          "Y": 7
+        },
+        "marker_colors": "BBBBYBBBYYBBBBYBBYYBBY",
+        "decoded": "DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGY",
+        "ordinary": "DIFHCCGIHAEEIHGGEGEBGEHHEHHFAFDHFFCDBFCCCGFEGGECDCIFFFGIG"
+      }
+    ]
+  },
+  "scope": "Raw DBBI symbols fill the zero-valued payload bits in spiral order. This establishes where a token would land under the alignment, not an observed physical replacement.",
+  "faed_selector_test": {
+    "rule": "Split six FAED values at each zero into two triples. A DBBI digit a-i selects one of nine pairs. Test the direct serializations of values and pairwise sums.",
+    "outputs": 640,
+    "scalar_checks": 640,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 1280,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 1280,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 640,
+          "decryptions": 2560,
+          "valid_padding": 9,
+          "padding_1": 9
+        },
+        "elapsed_seconds": 0.018,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 36,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 36,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 640,
+          "decryptions": 2560,
+          "valid_padding": 10,
+          "padding_1": 10
+        },
+        "elapsed_seconds": 0.018,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 40,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 40,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 640,
+          "decryptions": 2560,
+          "valid_padding": 8,
+          "padding_1": 8
+        },
+        "elapsed_seconds": 0.014,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    },
+    "controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ],
+    "best_extrema_models_by_first_46_records": [
+      [
+        "column-major-lanes/even-odd/reverse-False/square-orientation-0",
+        "max",
+        "max",
+        9,
+        62,
+        0,
+        29
+      ],
+      [
+        "column-major-lanes/even-odd/reverse-False/square-orientation-6",
+        "max",
+        "max",
+        11,
+        62,
+        2,
+        29
+      ],
+      [
+        "row-major-records/even-odd/reverse-False/square-orientation-5",
+        "max",
+        "min",
+        14,
+        66,
+        6,
+        31
+      ],
+      [
+        "column-major-lanes/even-odd/reverse-False/square-orientation-2",
+        "max",
+        "max",
+        11,
+        62,
+        3,
+        29
+      ],
+      [
+        "column-major-lanes/even-odd/reverse-False/square-orientation-4",
+        "max",
+        "max",
+        10,
+        62,
+        2,
+        29
+      ]
+    ],
+    "extrema_models_tested": 256,
+    "extrema_score_columns": [
+      "model",
+      "left_objective",
+      "right_objective",
+      "all_hits",
+      "all_unique_rows",
+      "held_out_hits",
+      "held_out_unique_rows"
+    ]
+  }
+}

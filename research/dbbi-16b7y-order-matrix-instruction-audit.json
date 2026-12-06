@@ -1,0 +1,403 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Represent a 16B/7Y stable merge by the 16\u00d77 pairwise before/after comparison matrix. Every row and column is monotone. Permit both axis orders, row and column directions and complements. Compare the observed matrix to the literal 104-bit instruction allowing eight arbitrary discarded entries. Separately enumerate all masks using a dynamic count over monotone row cut positions.",
+  "size_of_each_full_stable_merge_family": 245157,
+  "matrix_bit_length": 112,
+  "instruction_bit_length": 104,
+  "actual_DBBI_position_outputs": {
+    "(False, False, False, False)": {
+      "instruction_prefix_read_as_subsequence": 34,
+      "longest_common_subsequence_length": 72
+    },
+    "(False, False, False, True)": {
+      "instruction_prefix_read_as_subsequence": 31,
+      "longest_common_subsequence_length": 73
+    },
+    "(False, False, True, False)": {
+      "instruction_prefix_read_as_subsequence": 27,
+      "longest_common_subsequence_length": 71
+    },
+    "(False, False, True, True)": {
+      "instruction_prefix_read_as_subsequence": 24,
+      "longest_common_subsequence_length": 72
+    },
+    "(False, True, False, False)": {
+      "instruction_prefix_read_as_subsequence": 24,
+      "longest_common_subsequence_length": 74
+    },
+    "(False, True, False, True)": {
+      "instruction_prefix_read_as_subsequence": 30,
+      "longest_common_subsequence_length": 68
+    },
+    "(False, True, True, False)": {
+      "instruction_prefix_read_as_subsequence": 28,
+      "longest_common_subsequence_length": 76
+    },
+    "(False, True, True, True)": {
+      "instruction_prefix_read_as_subsequence": 36,
+      "longest_common_subsequence_length": 71
+    },
+    "(True, False, False, False)": {
+      "instruction_prefix_read_as_subsequence": 17,
+      "longest_common_subsequence_length": 74
+    },
+    "(True, False, False, True)": {
+      "instruction_prefix_read_as_subsequence": 22,
+      "longest_common_subsequence_length": 69
+    },
+    "(True, False, True, False)": {
+      "instruction_prefix_read_as_subsequence": 20,
+      "longest_common_subsequence_length": 72
+    },
+    "(True, False, True, True)": {
+      "instruction_prefix_read_as_subsequence": 18,
+      "longest_common_subsequence_length": 68
+    },
+    "(True, True, False, False)": {
+      "instruction_prefix_read_as_subsequence": 21,
+      "longest_common_subsequence_length": 69
+    },
+    "(True, True, False, True)": {
+      "instruction_prefix_read_as_subsequence": 20,
+      "longest_common_subsequence_length": 71
+    },
+    "(True, True, True, False)": {
+      "instruction_prefix_read_as_subsequence": 22,
+      "longest_common_subsequence_length": 71
+    },
+    "(True, True, True, True)": {
+      "instruction_prefix_read_as_subsequence": 21,
+      "longest_common_subsequence_length": 73
+    }
+  },
+  "all_16_7_comparisons": {
+    "(16, 7, False, False)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 56,
+      "match_histogram": {
+        "0": 1,
+        "1": 16,
+        "2": 16,
+        "3": 6,
+        "4": 89,
+        "5": 89,
+        "6": 21,
+        "7": 287,
+        "8": 56,
+        "9": 721,
+        "10": 721,
+        "11": 126,
+        "12": 1,
+        "13": 6,
+        "14": 17,
+        "15": 1709,
+        "16": 336,
+        "17": 3506,
+        "18": 3506,
+        "19": 5117,
+        "20": 843,
+        "21": 6866,
+        "22": 1353,
+        "23": 1,
+        "24": 12,
+        "25": 10058,
+        "26": 10058,
+        "27": 12727,
+        "28": 2695,
+        "29": 1,
+        "30": 13780,
+        "31": 3885,
+        "32": 1,
+        "33": 17119,
+        "34": 17119,
+        "35": 5518,
+        "36": 16277,
+        "37": 7531,
+        "39": 18067,
+        "40": 9747,
+        "41": 17536,
+        "42": 17536,
+        "43": 15762,
+        "44": 8780,
+        "45": 5507,
+        "47": 5,
+        "48": 79,
+        "49": 2948,
+        "50": 2948,
+        "51": 2725,
+        "52": 1042,
+        "54": 71,
+        "55": 71,
+        "56": 142
+      }
+    },
+    "(16, 7, False, True)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 54,
+      "match_histogram": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 36,
+        "4": 11,
+        "5": 1,
+        "6": 187,
+        "7": 41,
+        "8": 577,
+        "9": 106,
+        "10": 1,
+        "11": 1366,
+        "12": 1366,
+        "13": 2089,
+        "14": 2373,
+        "15": 376,
+        "16": 3699,
+        "17": 640,
+        "18": 1,
+        "19": 10,
+        "20": 5931,
+        "21": 1093,
+        "22": 8993,
+        "23": 8993,
+        "24": 11613,
+        "25": 2216,
+        "26": 1,
+        "27": 14,
+        "28": 13125,
+        "29": 13125,
+        "30": 3367,
+        "31": 14445,
+        "32": 14445,
+        "33": 5039,
+        "35": 14304,
+        "36": 6965,
+        "37": 16755,
+        "38": 16755,
+        "39": 7632,
+        "40": 12600,
+        "41": 9379,
+        "43": 3,
+        "44": 74,
+        "45": 11669,
+        "46": 11669,
+        "47": 10023,
+        "48": 4779,
+        "49": 3491,
+        "52": 1246,
+        "53": 1246,
+        "54": 1284
+      }
+    },
+    "(16, 7, True, False)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 56,
+      "match_histogram": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 200,
+        "5": 1,
+        "6": 596,
+        "8": 1392,
+        "10": 1,
+        "11": 2845,
+        "12": 2599,
+        "13": 3773,
+        "14": 4089,
+        "16": 6545,
+        "18": 1,
+        "19": 10,
+        "20": 10162,
+        "22": 14427,
+        "23": 12524,
+        "24": 15463,
+        "26": 1,
+        "27": 14,
+        "28": 19457,
+        "29": 15693,
+        "31": 19863,
+        "32": 14706,
+        "35": 18633,
+        "37": 21256,
+        "38": 13565,
+        "40": 15566,
+        "43": 3,
+        "44": 71,
+        "45": 14690,
+        "46": 6720,
+        "47": 5306,
+        "48": 2150,
+        "52": 2064,
+        "53": 378,
+        "56": 390
+      }
+    },
+    "(16, 7, True, True)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 54,
+      "match_histogram": {
+        "0": 1,
+        "1": 112,
+        "2": 90,
+        "4": 309,
+        "5": 288,
+        "7": 757,
+        "9": 1611,
+        "10": 1485,
+        "12": 1,
+        "13": 6,
+        "14": 17,
+        "15": 4012,
+        "17": 6716,
+        "18": 6059,
+        "19": 8381,
+        "21": 11737,
+        "23": 1,
+        "24": 12,
+        "25": 16424,
+        "26": 14041,
+        "27": 16951,
+        "29": 1,
+        "30": 20648,
+        "32": 1,
+        "33": 24478,
+        "34": 18523,
+        "36": 21621,
+        "39": 22961,
+        "41": 21384,
+        "42": 11137,
+        "43": 8380,
+        "44": 3103,
+        "47": 5,
+        "48": 79,
+        "49": 3265,
+        "50": 280,
+        "51": 245,
+        "54": 35
+      }
+    },
+    "(7, 16, False, False)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 22,
+      "match_histogram": {
+        "0": 1,
+        "1": 7,
+        "2": 7,
+        "3": 15,
+        "4": 89,
+        "5": 89,
+        "6": 120,
+        "7": 584,
+        "8": 680,
+        "9": 2704,
+        "10": 2704,
+        "11": 3060,
+        "12": 1,
+        "13": 6,
+        "14": 17,
+        "15": 8528,
+        "16": 11912,
+        "17": 22797,
+        "18": 22797,
+        "19": 28278,
+        "20": 36866,
+        "21": 18326,
+        "22": 85569
+      }
+    },
+    "(7, 16, False, True)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 21,
+      "match_histogram": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 27,
+        "4": 29,
+        "5": 1,
+        "6": 268,
+        "7": 239,
+        "8": 1606,
+        "9": 1345,
+        "10": 2,
+        "11": 6855,
+        "12": 6855,
+        "13": 10878,
+        "14": 12106,
+        "15": 11035,
+        "16": 17589,
+        "17": 39754,
+        "19": 3,
+        "20": 29029,
+        "21": 107533
+      }
+    },
+    "(7, 16, True, False)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 22,
+      "match_histogram": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 200,
+        "5": 1,
+        "6": 1289,
+        "8": 5820,
+        "10": 1,
+        "11": 19714,
+        "12": 13699,
+        "13": 18269,
+        "14": 16302,
+        "16": 39482,
+        "19": 3,
+        "20": 68898,
+        "22": 61476
+      }
+    },
+    "(7, 16, True, True)": {
+      "all_matrices": 245157,
+      "number_containing_104_instruction_bits": 0,
+      "largest_consumed_prefix_of_instruction": 21,
+      "match_histogram": {
+        "0": 1,
+        "1": 112,
+        "2": 90,
+        "4": 705,
+        "5": 585,
+        "7": 3265,
+        "9": 12105,
+        "10": 9045,
+        "12": 1,
+        "13": 6,
+        "14": 17,
+        "15": 32254,
+        "17": 75761,
+        "18": 35420,
+        "19": 26873,
+        "21": 48917
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This tests a fixed instruction against a structural order representation. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This tests a fixed instruction against a structural order representation. No private scalar was derived."
+    }
+  }
+}

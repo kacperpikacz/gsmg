@@ -1,0 +1,354 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-faed-endpoint-DE-column-audit.json"
+  ],
+  "scope": "Read the first 91 six-glyph FAED records and use D=4 and E=5 as two column addresses, where E can count from the left or from the right. Ask whether any fixed map of the ordered input pair reproduces the original DBBI glyphs, only their b/non-b statuses, or the 91 instruction bits. Compare all other distinct column pairs as controls. Test concrete parity, primality, modulo, and byte encodings of the D/E pairs as inputs to the original gates and SHA-256 candidates.",
+  "first_D_column": 4,
+  "second_E_source_columns": [
+    2,
+    5
+  ],
+  "D_E_combinations": 8,
+  "all_distinct_column_combinations_checked": 120,
+  "best_match_using_D_E": {
+    "literal DBBI glyphs": 64,
+    "DBBI b membership": 84,
+    "matrixsumlist data bits": 78
+  },
+  "best_any_columns": {
+    "literal DBBI glyphs": 69,
+    "DBBI b membership": 84,
+    "matrixsumlist data bits": 81
+  },
+  "D_E_fit_for_each_layout": [
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "contiguous",
+        false,
+        4,
+        2
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          56,
+          24
+        ],
+        "DBBI b membership": [
+          76,
+          13
+        ],
+        "matrixsumlist data bits": [
+          72,
+          16
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 56
+    },
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "contiguous",
+        false,
+        4,
+        5
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          59,
+          21
+        ],
+        "DBBI b membership": [
+          79,
+          10
+        ],
+        "matrixsumlist data bits": [
+          78,
+          12
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 57
+    },
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "contiguous",
+        true,
+        4,
+        2
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          52,
+          25
+        ],
+        "DBBI b membership": [
+          75,
+          16
+        ],
+        "matrixsumlist data bits": [
+          71,
+          17
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 53
+    },
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "contiguous",
+        true,
+        4,
+        5
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          64,
+          18
+        ],
+        "DBBI b membership": [
+          84,
+          7
+        ],
+        "matrixsumlist data bits": [
+          76,
+          13
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 50
+    },
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "parallel",
+        false,
+        4,
+        2
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          62,
+          21
+        ],
+        "DBBI b membership": [
+          77,
+          14
+        ],
+        "matrixsumlist data bits": [
+          77,
+          14
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 58
+    },
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "parallel",
+        false,
+        4,
+        5
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          59,
+          22
+        ],
+        "DBBI b membership": [
+          78,
+          11
+        ],
+        "matrixsumlist data bits": [
+          75,
+          14
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 56
+    },
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "parallel",
+        true,
+        4,
+        2
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          58,
+          24
+        ],
+        "DBBI b membership": [
+          78,
+          13
+        ],
+        "matrixsumlist data bits": [
+          76,
+          13
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 50
+    },
+    {
+      "direct_D_E_pair": true,
+      "choice": [
+        "parallel",
+        true,
+        4,
+        5
+      ],
+      "lookup_agreements": {
+        "literal DBBI glyphs": [
+          58,
+          21
+        ],
+        "DBBI b membership": [
+          77,
+          14
+        ],
+        "matrixsumlist data bits": [
+          73,
+          15
+        ]
+      },
+      "best_of_native_shared_flag_AND_OR_XOR_on_instruction_bits": 53
+    }
+  ],
+  "shuffled_instruction_histogram": {
+    "74": 5,
+    "75": 41,
+    "76": 120,
+    "77": 250,
+    "78": 286,
+    "79": 232,
+    "80": 160,
+    "81": 63,
+    "82": 30,
+    "83": 11,
+    "84": 2
+  },
+  "shuffles_at_least_as_high_as_actual_D_E": 784,
+  "materials_checked": 156,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 312,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 312,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 156,
+        "decryptions": 624,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.005,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 156,
+        "decryptions": 624,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 156,
+        "decryptions": 624,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

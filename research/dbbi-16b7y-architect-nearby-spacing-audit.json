@@ -1,0 +1,2431 @@
+{
+  "sources": [
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt",
+    "src/primary-path/phase3",
+    "/usr/share/dict/words"
+  ],
+  "dictionary_sha256": "be41ad97963bf8dabedd5871d5d691596175269d540956b0f9965a885c2bbab9",
+  "original_plaintext_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "scope": "Enumerate all word segmentations within two insertions or removals of spaces in the locally verified plaintext. Dictionary is the union of the transcript, BIP39, and the lowercase ASCII system word list, with a and i as the only newly permitted single-letter tokens. No spelling changes or language scoring. Re-evaluate the exact pair of BIP39 groups and separately audit retention of the four number words in the literal selection clause.",
+  "total_variants": {
+    "2": 6301,
+    "1": 112,
+    "0": 1
+  },
+  "16B7Y_count_preserved": {
+    "2": 4750,
+    "1": 97,
+    "0": 1
+  },
+  "exact_word_groups_preserved": {
+    "2": 4734,
+    "1": 97,
+    "0": 1
+  },
+  "group_histogram": {
+    "2": [
+      {
+        "blue": 14,
+        "yellow": 7,
+        "count": 10
+      },
+      {
+        "blue": 15,
+        "yellow": 6,
+        "count": 5
+      },
+      {
+        "blue": 15,
+        "yellow": 7,
+        "count": 485
+      },
+      {
+        "blue": 15,
+        "yellow": 8,
+        "count": 25
+      },
+      {
+        "blue": 16,
+        "yellow": 6,
+        "count": 101
+      },
+      {
+        "blue": 16,
+        "yellow": 7,
+        "count": 4750
+      },
+      {
+        "blue": 16,
+        "yellow": 8,
+        "count": 495
+      },
+      {
+        "blue": 16,
+        "yellow": 9,
+        "count": 10
+      },
+      {
+        "blue": 17,
+        "yellow": 6,
+        "count": 2
+      },
+      {
+        "blue": 17,
+        "yellow": 7,
+        "count": 198
+      },
+      {
+        "blue": 17,
+        "yellow": 8,
+        "count": 205
+      },
+      {
+        "blue": 17,
+        "yellow": 9,
+        "count": 10
+      },
+      {
+        "blue": 18,
+        "yellow": 7,
+        "count": 1
+      },
+      {
+        "blue": 18,
+        "yellow": 8,
+        "count": 4
+      }
+    ],
+    "1": [
+      {
+        "blue": 15,
+        "yellow": 7,
+        "count": 5
+      },
+      {
+        "blue": 16,
+        "yellow": 6,
+        "count": 1
+      },
+      {
+        "blue": 16,
+        "yellow": 7,
+        "count": 97
+      },
+      {
+        "blue": 16,
+        "yellow": 8,
+        "count": 5
+      },
+      {
+        "blue": 17,
+        "yellow": 7,
+        "count": 2
+      },
+      {
+        "blue": 17,
+        "yellow": 8,
+        "count": 2
+      }
+    ],
+    "0": [
+      {
+        "blue": 16,
+        "yellow": 7,
+        "count": 1
+      }
+    ]
+  },
+  "single_edits_that_change_groups": [
+    {
+      "removed": [],
+      "added": [
+        136
+      ],
+      "contexts": [
+        {
+          "native": "despite my sincerest efforts i",
+          "alternate": "despite my since rest efforts i"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "since"
+      ],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        158
+      ],
+      "contexts": [
+        {
+          "native": "have been unable to eliminate",
+          "alternate": "have been un able to eliminate"
+        }
+      ],
+      "blue_added": [
+        "able"
+      ],
+      "blue_removed": [],
+      "yellow_added": [
+        "able"
+      ],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        391
+      ],
+      "contexts": [
+        {
+          "native": "quite right interesting that was",
+          "alternate": "quite right interest ing that was"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "interest"
+      ],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        523
+      ],
+      "contexts": [
+        {
+          "native": "this to heart that what",
+          "alternate": "this to he art that what"
+        }
+      ],
+      "blue_added": [
+        "art"
+      ],
+      "blue_removed": [],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        617
+      ],
+      "contexts": [
+        {
+          "native": "gsmg are trying to accomplish",
+          "alternate": "gsmg are try ing to accomplish"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "try"
+      ],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        858
+      ],
+      "contexts": [
+        {
+          "native": "the most predictable of all",
+          "alternate": "the most predict able of all"
+        }
+      ],
+      "blue_added": [
+        "able"
+      ],
+      "blue_removed": [],
+      "yellow_added": [
+        "able"
+      ],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        870
+      ],
+      "contexts": [
+        {
+          "native": "of all human responses but",
+          "alternate": "of all hum an responses but"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [
+        "human"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        917
+      ],
+      "contexts": [
+        {
+          "native": "the last time i have",
+          "alternate": "the last ti me i have"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [
+        "time"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1012
+      ],
+      "contexts": [
+        {
+          "native": "now to return to the",
+          "alternate": "now to re turn to the"
+        }
+      ],
+      "blue_added": [
+        "turn"
+      ],
+      "blue_removed": [],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1037
+      ],
+      "contexts": [
+        {
+          "native": "source codes allowing a temporary",
+          "alternate": "source codes allow ing a temporary"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "allow"
+      ],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1165
+      ],
+      "contexts": [
+        {
+          "native": "over twenty three ciphers sixteen",
+          "alternate": "over twenty th ree ciphers sixteen"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [
+        "three"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1236
+      ],
+      "contexts": [
+        {
+          "native": "find the actual private key",
+          "alternate": "find the actu al private key"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [],
+      "yellow_removed": [
+        "actual"
+      ]
+    },
+    {
+      "removed": [],
+      "added": [
+        1258
+      ],
+      "contexts": [
+        {
+          "native": "note that also brute forcing",
+          "alternate": "note that al so brute forcing"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [
+        "also"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1313
+      ],
+      "contexts": [
+        {
+          "native": "with this process will result",
+          "alternate": "with this pro cess will result"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [
+        "process"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [
+        437
+      ],
+      "added": [],
+      "contexts": [
+        {
+          "native": "you find a way to complete",
+          "alternate": "you find away to complete"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "away"
+      ],
+      "yellow_removed": []
+    }
+  ],
+  "same_counts_different_groups": [
+    {
+      "removed": [],
+      "added": [
+        136,
+        1236
+      ],
+      "contexts": [
+        {
+          "native": "despite my sincerest efforts i",
+          "alternate": "despite my since rest efforts i"
+        },
+        {
+          "native": "find the actual private key",
+          "alternate": "find the actu al private key"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "since"
+      ],
+      "yellow_removed": [
+        "actual"
+      ]
+    },
+    {
+      "removed": [],
+      "added": [
+        391,
+        1236
+      ],
+      "contexts": [
+        {
+          "native": "quite right interesting that was",
+          "alternate": "quite right interest ing that was"
+        },
+        {
+          "native": "find the actual private key",
+          "alternate": "find the actu al private key"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "interest"
+      ],
+      "yellow_removed": [
+        "actual"
+      ]
+    },
+    {
+      "removed": [],
+      "added": [
+        523,
+        870
+      ],
+      "contexts": [
+        {
+          "native": "this to heart that what",
+          "alternate": "this to he art that what"
+        },
+        {
+          "native": "of all human responses but",
+          "alternate": "of all hum an responses but"
+        }
+      ],
+      "blue_added": [
+        "art"
+      ],
+      "blue_removed": [
+        "human"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        523,
+        917
+      ],
+      "contexts": [
+        {
+          "native": "this to heart that what",
+          "alternate": "this to he art that what"
+        },
+        {
+          "native": "the last time i have",
+          "alternate": "the last ti me i have"
+        }
+      ],
+      "blue_added": [
+        "art"
+      ],
+      "blue_removed": [
+        "time"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        523,
+        1165
+      ],
+      "contexts": [
+        {
+          "native": "this to heart that what",
+          "alternate": "this to he art that what"
+        },
+        {
+          "native": "over twenty three ciphers sixteen",
+          "alternate": "over twenty th ree ciphers sixteen"
+        }
+      ],
+      "blue_added": [
+        "art"
+      ],
+      "blue_removed": [
+        "three"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        523,
+        1258
+      ],
+      "contexts": [
+        {
+          "native": "this to heart that what",
+          "alternate": "this to he art that what"
+        },
+        {
+          "native": "note that also brute forcing",
+          "alternate": "note that al so brute forcing"
+        }
+      ],
+      "blue_added": [
+        "art"
+      ],
+      "blue_removed": [
+        "also"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        523,
+        1313
+      ],
+      "contexts": [
+        {
+          "native": "this to heart that what",
+          "alternate": "this to he art that what"
+        },
+        {
+          "native": "with this process will result",
+          "alternate": "with this pro cess will result"
+        }
+      ],
+      "blue_added": [
+        "art"
+      ],
+      "blue_removed": [
+        "process"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        617,
+        1236
+      ],
+      "contexts": [
+        {
+          "native": "gsmg are trying to accomplish",
+          "alternate": "gsmg are try ing to accomplish"
+        },
+        {
+          "native": "find the actual private key",
+          "alternate": "find the actu al private key"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "try"
+      ],
+      "yellow_removed": [
+        "actual"
+      ]
+    },
+    {
+      "removed": [
+        809
+      ],
+      "added": [
+        807
+      ],
+      "contexts": [
+        {
+          "native": "the last task i expect you",
+          "alternate": "the last ta ski expect you"
+        }
+      ],
+      "blue_added": [
+        "ski"
+      ],
+      "blue_removed": [
+        "task"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        870,
+        1012
+      ],
+      "contexts": [
+        {
+          "native": "of all human responses but",
+          "alternate": "of all hum an responses but"
+        },
+        {
+          "native": "now to return to the",
+          "alternate": "now to re turn to the"
+        }
+      ],
+      "blue_added": [
+        "turn"
+      ],
+      "blue_removed": [
+        "human"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        917,
+        1012
+      ],
+      "contexts": [
+        {
+          "native": "the last time i have",
+          "alternate": "the last ti me i have"
+        },
+        {
+          "native": "now to return to the",
+          "alternate": "now to re turn to the"
+        }
+      ],
+      "blue_added": [
+        "turn"
+      ],
+      "blue_removed": [
+        "time"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1012,
+        1165
+      ],
+      "contexts": [
+        {
+          "native": "now to return to the",
+          "alternate": "now to re turn to the"
+        },
+        {
+          "native": "over twenty three ciphers sixteen",
+          "alternate": "over twenty th ree ciphers sixteen"
+        }
+      ],
+      "blue_added": [
+        "turn"
+      ],
+      "blue_removed": [
+        "three"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1012,
+        1258
+      ],
+      "contexts": [
+        {
+          "native": "now to return to the",
+          "alternate": "now to re turn to the"
+        },
+        {
+          "native": "note that also brute forcing",
+          "alternate": "note that al so brute forcing"
+        }
+      ],
+      "blue_added": [
+        "turn"
+      ],
+      "blue_removed": [
+        "also"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1012,
+        1313
+      ],
+      "contexts": [
+        {
+          "native": "now to return to the",
+          "alternate": "now to re turn to the"
+        },
+        {
+          "native": "with this process will result",
+          "alternate": "with this pro cess will result"
+        }
+      ],
+      "blue_added": [
+        "turn"
+      ],
+      "blue_removed": [
+        "process"
+      ],
+      "yellow_added": [],
+      "yellow_removed": []
+    },
+    {
+      "removed": [],
+      "added": [
+        1037,
+        1236
+      ],
+      "contexts": [
+        {
+          "native": "source codes allowing a temporary",
+          "alternate": "source codes allow ing a temporary"
+        },
+        {
+          "native": "find the actual private key",
+          "alternate": "find the actu al private key"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "allow"
+      ],
+      "yellow_removed": [
+        "actual"
+      ]
+    },
+    {
+      "removed": [
+        437
+      ],
+      "added": [
+        1236
+      ],
+      "contexts": [
+        {
+          "native": "you find a way to complete",
+          "alternate": "you find away to complete"
+        },
+        {
+          "native": "find the actual private key",
+          "alternate": "find the actu al private key"
+        }
+      ],
+      "blue_added": [],
+      "blue_removed": [],
+      "yellow_added": [
+        "away"
+      ],
+      "yellow_removed": [
+        "actual"
+      ]
+    }
+  ],
+  "examples_by_count": {
+    "14/7": [
+      {
+        "removed": [],
+        "added": [
+          870,
+          917
+        ],
+        "contexts": [
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          },
+          {
+            "native": "the last time i have",
+            "alternate": "the last ti me i have"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "human",
+          "time"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          870,
+          1165
+        ],
+        "contexts": [
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          },
+          {
+            "native": "over twenty three ciphers sixteen",
+            "alternate": "over twenty th ree ciphers sixteen"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "human",
+          "three"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          870,
+          1258
+        ],
+        "contexts": [
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          },
+          {
+            "native": "note that also brute forcing",
+            "alternate": "note that al so brute forcing"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "also",
+          "human"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          870,
+          1313
+        ],
+        "contexts": [
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          },
+          {
+            "native": "with this process will result",
+            "alternate": "with this pro cess will result"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "human",
+          "process"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          917,
+          1165
+        ],
+        "contexts": [
+          {
+            "native": "the last time i have",
+            "alternate": "the last ti me i have"
+          },
+          {
+            "native": "over twenty three ciphers sixteen",
+            "alternate": "over twenty th ree ciphers sixteen"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "three",
+          "time"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      }
+    ],
+    "15/6": [
+      {
+        "removed": [],
+        "added": [
+          870,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "human"
+        ],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          917,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "the last time i have",
+            "alternate": "the last ti me i have"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "time"
+        ],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          1165,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "over twenty three ciphers sixteen",
+            "alternate": "over twenty th ree ciphers sixteen"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "three"
+        ],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          1236,
+          1258
+        ],
+        "contexts": [
+          {
+            "native": "find the actual private key note that also brute forcing",
+            "alternate": "find the actu al private key note that al so brute forcing"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "also"
+        ],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          1236,
+          1313
+        ],
+        "contexts": [
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          },
+          {
+            "native": "with this process will result",
+            "alternate": "with this pro cess will result"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "process"
+        ],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      }
+    ],
+    "15/7": [
+      {
+        "removed": [],
+        "added": [
+          2,
+          870
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "human"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          917
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "the last time i have",
+            "alternate": "the last ti me i have"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "time"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          1165
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "over twenty three ciphers sixteen",
+            "alternate": "over twenty th ree ciphers sixteen"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "three"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          1258
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "note that also brute forcing",
+            "alternate": "note that al so brute forcing"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "also"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          1313
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "with this process will result",
+            "alternate": "with this pro cess will result"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "process"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      }
+    ],
+    "15/8": [
+      {
+        "removed": [],
+        "added": [
+          136,
+          870
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "human"
+        ],
+        "yellow_added": [
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          136,
+          917
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "the last time i have",
+            "alternate": "the last ti me i have"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "time"
+        ],
+        "yellow_added": [
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          136,
+          1165
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "over twenty three ciphers sixteen",
+            "alternate": "over twenty th ree ciphers sixteen"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "three"
+        ],
+        "yellow_added": [
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          136,
+          1258
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "note that also brute forcing",
+            "alternate": "note that al so brute forcing"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "also"
+        ],
+        "yellow_added": [
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          136,
+          1313
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "with this process will result",
+            "alternate": "with this pro cess will result"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [
+          "process"
+        ],
+        "yellow_added": [
+          "since"
+        ],
+        "yellow_removed": []
+      }
+    ],
+    "16/6": [
+      {
+        "removed": [],
+        "added": [
+          2,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          6,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "your life is the",
+            "alternate": "your li fe is the"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          34,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "of an unbalanced equation inherent",
+            "alternate": "of an un balanced equation inherent"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          70,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "to the programming of this",
+            "alternate": "to the program ming of this"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          78,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "programming of this puzzle you",
+            "alternate": "programming of th is puzzle you"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      }
+    ],
+    "16/7": [
+      {
+        "removed": [],
+        "added": [
+          136,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "since"
+        ],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          391,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "quite right interesting that was",
+            "alternate": "quite right interest ing that was"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "interest"
+        ],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          523,
+          870
+        ],
+        "contexts": [
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          },
+          {
+            "native": "of all human responses but",
+            "alternate": "of all hum an responses but"
+          }
+        ],
+        "blue_added": [
+          "art"
+        ],
+        "blue_removed": [
+          "human"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          523,
+          917
+        ],
+        "contexts": [
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          },
+          {
+            "native": "the last time i have",
+            "alternate": "the last ti me i have"
+          }
+        ],
+        "blue_added": [
+          "art"
+        ],
+        "blue_removed": [
+          "time"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          523,
+          1165
+        ],
+        "contexts": [
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          },
+          {
+            "native": "over twenty three ciphers sixteen",
+            "alternate": "over twenty th ree ciphers sixteen"
+          }
+        ],
+        "blue_added": [
+          "art"
+        ],
+        "blue_removed": [
+          "three"
+        ],
+        "yellow_added": [],
+        "yellow_removed": []
+      }
+    ],
+    "16/8": [
+      {
+        "removed": [],
+        "added": [
+          2,
+          136
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          391
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "quite right interesting that was",
+            "alternate": "quite right interest ing that was"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "interest"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          617
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "gsmg are trying to accomplish",
+            "alternate": "gsmg are try ing to accomplish"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "try"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          1037
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "source codes allowing a temporary",
+            "alternate": "source codes allow ing a temporary"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "allow"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [
+          437
+        ],
+        "added": [
+          2
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "you find a way to complete",
+            "alternate": "you find away to complete"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "away"
+        ],
+        "yellow_removed": []
+      }
+    ],
+    "16/9": [
+      {
+        "removed": [],
+        "added": [
+          136,
+          391
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "quite right interesting that was",
+            "alternate": "quite right interest ing that was"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "interest",
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          136,
+          617
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "gsmg are trying to accomplish",
+            "alternate": "gsmg are try ing to accomplish"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "since",
+          "try"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          136,
+          1037
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "source codes allowing a temporary",
+            "alternate": "source codes allow ing a temporary"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "allow",
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [
+          437
+        ],
+        "added": [
+          136
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "you find a way to complete",
+            "alternate": "you find away to complete"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "away",
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          391,
+          617
+        ],
+        "contexts": [
+          {
+            "native": "quite right interesting that was",
+            "alternate": "quite right interest ing that was"
+          },
+          {
+            "native": "gsmg are trying to accomplish",
+            "alternate": "gsmg are try ing to accomplish"
+          }
+        ],
+        "blue_added": [],
+        "blue_removed": [],
+        "yellow_added": [
+          "interest",
+          "try"
+        ],
+        "yellow_removed": []
+      }
+    ],
+    "17/6": [
+      {
+        "removed": [],
+        "added": [
+          523,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [
+          "art"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      },
+      {
+        "removed": [],
+        "added": [
+          1012,
+          1236
+        ],
+        "contexts": [
+          {
+            "native": "now to return to the",
+            "alternate": "now to re turn to the"
+          },
+          {
+            "native": "find the actual private key",
+            "alternate": "find the actu al private key"
+          }
+        ],
+        "blue_added": [
+          "turn"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": [
+          "actual"
+        ]
+      }
+    ],
+    "17/7": [
+      {
+        "removed": [],
+        "added": [
+          2,
+          523
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          }
+        ],
+        "blue_added": [
+          "art"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          1012
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "now to return to the",
+            "alternate": "now to re turn to the"
+          }
+        ],
+        "blue_added": [
+          "turn"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          6,
+          523
+        ],
+        "contexts": [
+          {
+            "native": "your life is the",
+            "alternate": "your li fe is the"
+          },
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          }
+        ],
+        "blue_added": [
+          "art"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          6,
+          1012
+        ],
+        "contexts": [
+          {
+            "native": "your life is the",
+            "alternate": "your li fe is the"
+          },
+          {
+            "native": "now to return to the",
+            "alternate": "now to re turn to the"
+          }
+        ],
+        "blue_added": [
+          "turn"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          34,
+          523
+        ],
+        "contexts": [
+          {
+            "native": "of an unbalanced equation inherent",
+            "alternate": "of an un balanced equation inherent"
+          },
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          }
+        ],
+        "blue_added": [
+          "art"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": []
+      }
+    ],
+    "17/8": [
+      {
+        "removed": [],
+        "added": [
+          2,
+          158
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          2,
+          858
+        ],
+        "contexts": [
+          {
+            "native": "your life is",
+            "alternate": "yo ur life is"
+          },
+          {
+            "native": "the most predictable of all",
+            "alternate": "the most predict able of all"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          6,
+          158
+        ],
+        "contexts": [
+          {
+            "native": "your life is the",
+            "alternate": "your li fe is the"
+          },
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          6,
+          858
+        ],
+        "contexts": [
+          {
+            "native": "your life is the",
+            "alternate": "your li fe is the"
+          },
+          {
+            "native": "the most predictable of all",
+            "alternate": "the most predict able of all"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          34,
+          158
+        ],
+        "contexts": [
+          {
+            "native": "of an unbalanced equation inherent",
+            "alternate": "of an un balanced equation inherent"
+          },
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      }
+    ],
+    "17/9": [
+      {
+        "removed": [],
+        "added": [
+          136,
+          158
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i have been unable to eliminate",
+            "alternate": "despite my since rest efforts i have been un able to eliminate"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able",
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          136,
+          858
+        ],
+        "contexts": [
+          {
+            "native": "despite my sincerest efforts i",
+            "alternate": "despite my since rest efforts i"
+          },
+          {
+            "native": "the most predictable of all",
+            "alternate": "the most predict able of all"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able",
+          "since"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          158,
+          391
+        ],
+        "contexts": [
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          },
+          {
+            "native": "quite right interesting that was",
+            "alternate": "quite right interest ing that was"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able",
+          "interest"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          158,
+          617
+        ],
+        "contexts": [
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          },
+          {
+            "native": "gsmg are trying to accomplish",
+            "alternate": "gsmg are try ing to accomplish"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able",
+          "try"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          158,
+          1037
+        ],
+        "contexts": [
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          },
+          {
+            "native": "source codes allowing a temporary",
+            "alternate": "source codes allow ing a temporary"
+          }
+        ],
+        "blue_added": [
+          "able"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able",
+          "allow"
+        ],
+        "yellow_removed": []
+      }
+    ],
+    "18/7": [
+      {
+        "removed": [],
+        "added": [
+          523,
+          1012
+        ],
+        "contexts": [
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          },
+          {
+            "native": "now to return to the",
+            "alternate": "now to re turn to the"
+          }
+        ],
+        "blue_added": [
+          "art",
+          "turn"
+        ],
+        "blue_removed": [],
+        "yellow_added": [],
+        "yellow_removed": []
+      }
+    ],
+    "18/8": [
+      {
+        "removed": [],
+        "added": [
+          158,
+          523
+        ],
+        "contexts": [
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          },
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          }
+        ],
+        "blue_added": [
+          "able",
+          "art"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          158,
+          1012
+        ],
+        "contexts": [
+          {
+            "native": "have been unable to eliminate",
+            "alternate": "have been un able to eliminate"
+          },
+          {
+            "native": "now to return to the",
+            "alternate": "now to re turn to the"
+          }
+        ],
+        "blue_added": [
+          "able",
+          "turn"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          523,
+          858
+        ],
+        "contexts": [
+          {
+            "native": "this to heart that what",
+            "alternate": "this to he art that what"
+          },
+          {
+            "native": "the most predictable of all",
+            "alternate": "the most predict able of all"
+          }
+        ],
+        "blue_added": [
+          "able",
+          "art"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      },
+      {
+        "removed": [],
+        "added": [
+          858,
+          1012
+        ],
+        "contexts": [
+          {
+            "native": "the most predictable of all",
+            "alternate": "the most predict able of all"
+          },
+          {
+            "native": "now to return to the",
+            "alternate": "now to re turn to the"
+          }
+        ],
+        "blue_added": [
+          "able",
+          "turn"
+        ],
+        "blue_removed": [],
+        "yellow_added": [
+          "able"
+        ],
+        "yellow_removed": []
+      }
+    ]
+  },
+  "clause_number_counts": [
+    {
+      "edits": 0,
+      "all_four_number_words_retained": true,
+      "count": 1
+    },
+    {
+      "edits": 1,
+      "all_four_number_words_retained": false,
+      "count": 3
+    },
+    {
+      "edits": 2,
+      "all_four_number_words_retained": false,
+      "count": 3
+    },
+    {
+      "edits": 2,
+      "all_four_number_words_retained": true,
+      "count": 4
+    }
+  ],
+  "clause_variants": [
+    {
+      "edits": 2,
+      "phrase": "select fro mover twenty three ciphers sixteen encryptions and or seven intertwined passwords"
+    },
+    {
+      "edits": 2,
+      "phrase": "select from over twenty th ree ciphers six teen encryptions and or seven intertwined passwords"
+    },
+    {
+      "edits": 2,
+      "phrase": "select from over twenty th ree ciphers sixte en encryptions and or seven intertwined passwords"
+    },
+    {
+      "edits": 1,
+      "phrase": "select from over twenty th ree ciphers sixteen encryptions and or seven intertwined passwords"
+    },
+    {
+      "edits": 2,
+      "phrase": "select from over twenty three ciphers six te en encryptions and or seven intertwined passwords"
+    },
+    {
+      "edits": 1,
+      "phrase": "select from over twenty three ciphers six teen encryptions and or seven intertwined passwords"
+    },
+    {
+      "edits": 1,
+      "phrase": "select from over twenty three ciphers sixte en encryptions and or seven intertwined passwords"
+    },
+    {
+      "edits": 2,
+      "phrase": "select from over twenty three ciphers sixteen encrypt i ons and or seven intertwined passwords"
+    },
+    {
+      "edits": 2,
+      "phrase": "select from over twenty three ciphers sixteen encryption sand or seven intertwined passwords"
+    },
+    {
+      "edits": 2,
+      "phrase": "select from over twenty three ciphers sixteen encryptions an dor seven intertwined passwords"
+    },
+    {
+      "edits": 0,
+      "phrase": "select from over twenty three ciphers sixteen encryptions and or seven intertwined passwords"
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit counts alternate word boundaries, not private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit counts alternate word boundaries, not private-key candidates."
+    }
+  },
+  "interpretation": {
+    "preserving_count_but_changing_words": "Manual review of the sixteen two-space alternatives found a broken word or ungrammatical wording in every one. This is a reading judgment, not a feature of the dictionary enumerator.",
+    "number_clause": "All six losing the conventional compound number words use a visibly broken spelling of three or sixteen."
+  }
+}

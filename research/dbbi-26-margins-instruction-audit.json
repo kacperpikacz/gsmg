@@ -1,0 +1,251 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Treat the literal 104 bits as 26 unsigned nibbles, representing 13 row sums plus 13 column sums. The omitted row and column are independently recoverable from the total 101. Test all omitted positions, axis directions and order, concatenation/interleaving, and normal or bit-reversed nibble polarities. Then independently benchmark how complete original margins would constrain byte erasures jointly with the painted colors and only the retained 16B/7Y rule.",
+  "native_row_sums": [
+    6,
+    10,
+    8,
+    7,
+    6,
+    6,
+    5,
+    4,
+    9,
+    9,
+    7,
+    8,
+    7,
+    9
+  ],
+  "native_column_sums": [
+    8,
+    10,
+    8,
+    10,
+    8,
+    7,
+    3,
+    6,
+    7,
+    5,
+    9,
+    6,
+    6,
+    8
+  ],
+  "omitted_FEFEFE_row_column_one_based": [
+    8,
+    5
+  ],
+  "distinct_packed_margins": 9984,
+  "literal_nibbles": [
+    6,
+    13,
+    6,
+    1,
+    7,
+    4,
+    7,
+    2,
+    6,
+    9,
+    7,
+    8,
+    7,
+    3,
+    7,
+    5,
+    6,
+    13,
+    6,
+    12,
+    6,
+    9,
+    7,
+    3,
+    7,
+    4
+  ],
+  "best_fit_of_26_nibbles": {
+    "matches": 6,
+    "recipe": [
+      1,
+      1,
+      false,
+      false,
+      true,
+      "concatenated",
+      0
+    ]
+  },
+  "best_fit_of_104_bits": {
+    "matches": 66,
+    "recipe": [
+      4,
+      1,
+      false,
+      true,
+      false,
+      "concatenated",
+      1
+    ]
+  },
+  "exact_matches": [],
+  "recovery_test": {
+    "1": {
+      "cases": 24,
+      "unique_recoveries": {
+        "margins": 24,
+        "margins_and_painted": 24,
+        "margins_painted_and_DBBI": 24
+      }
+    },
+    "2": {
+      "cases": 276,
+      "unique_recoveries": {
+        "margins": 171,
+        "margins_and_painted": 190,
+        "margins_painted_and_DBBI": 202
+      }
+    },
+    "3": {
+      "cases": 2024,
+      "unique_recoveries": {
+        "margins": 451,
+        "margins_and_painted": 622,
+        "margins_painted_and_DBBI": 753
+      }
+    }
+  },
+  "some_DBBl_only_unique_recovery_examples": {
+    "2": [
+      [
+        2,
+        19
+      ],
+      [
+        6,
+        19
+      ],
+      [
+        6,
+        20
+      ],
+      [
+        8,
+        19
+      ],
+      [
+        9,
+        23
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "3": [
+      [
+        1,
+        2,
+        22
+      ],
+      [
+        1,
+        6,
+        20
+      ],
+      [
+        1,
+        8,
+        19
+      ],
+      [
+        1,
+        10,
+        14
+      ],
+      [
+        1,
+        18,
+        19
+      ],
+      [
+        2,
+        5,
+        19
+      ],
+      [
+        2,
+        6,
+        19
+      ],
+      [
+        2,
+        6,
+        20
+      ],
+      [
+        2,
+        7,
+        19
+      ],
+      [
+        2,
+        8,
+        19
+      ],
+      [
+        2,
+        9,
+        19
+      ],
+      [
+        2,
+        9,
+        23
+      ]
+    ]
+  },
+  "erasure_proof": "A different solution with the same margins exists iff the graph of unfixed cells contains a directed cycle with zero edges row to column and one edges column to row. Fixing the painted LSBs reduces each relevant DBBI OR boundary to an independent constraint on at most one right-byte bit.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares exact sum lists and repairs with independently supplied sums. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This compares exact sum lists and repairs with independently supplied sums. No private scalar was derived."
+    }
+  }
+}

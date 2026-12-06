@@ -1,0 +1,351 @@
+{
+  "scope": "Find the minimum raw glyph capacity for 24 labeled prime slots and check if extending the archived 91-character DBBI can realize them. Compare direct literal extension, a suffix with free allowed symbols, and minimum unit-cost edits at arbitrary positions. Ordinary slots are single glyphs A-I and blue/yellow use the reconstructed b/be codes. The results are conditional on that codec. Examine all sizes with exactly 24 one-based prime slots.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "counts": {
+    "url": 91,
+    "whole_poster": 95
+  },
+  "models": {
+    "original_24_painted_colors": [
+      {
+        "decoded_slots": 89,
+        "required_raw_glyphs": 98,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 7,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 7,
+        "length_lower_bound": 7,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 90,
+        "required_raw_glyphs": 99,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 8,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 8,
+        "length_lower_bound": 8,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 91,
+        "required_raw_glyphs": 100,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 9,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 9,
+        "length_lower_bound": 9,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 92,
+        "required_raw_glyphs": 101,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 10,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 10,
+        "length_lower_bound": 10,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 93,
+        "required_raw_glyphs": 102,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 11,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 11,
+        "length_lower_bound": 11,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 94,
+        "required_raw_glyphs": 103,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 12,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 12,
+        "length_lower_bound": 12,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 95,
+        "required_raw_glyphs": 104,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 13,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 13,
+        "length_lower_bound": 13,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 96,
+        "required_raw_glyphs": 105,
+        "fixed_original_alignment_mismatch_positions": [
+          80,
+          86,
+          91
+        ],
+        "earliest_conflict_rank": 21,
+        "can_append_only": false,
+        "number_of_appended_glyphs_required": 14,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 14,
+        "length_lower_bound": 14,
+        "fits_whole_poster_white_capacity": false
+      }
+    ],
+    "native_23_then_original_last_yellow": [
+      {
+        "decoded_slots": 89,
+        "required_raw_glyphs": 97,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 6,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 6,
+        "length_lower_bound": 6,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 90,
+        "required_raw_glyphs": 98,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 7,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 7,
+        "length_lower_bound": 7,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 91,
+        "required_raw_glyphs": 99,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 8,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 8,
+        "length_lower_bound": 8,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 92,
+        "required_raw_glyphs": 100,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 9,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 9,
+        "length_lower_bound": 9,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 93,
+        "required_raw_glyphs": 101,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 10,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 10,
+        "length_lower_bound": 10,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 94,
+        "required_raw_glyphs": 102,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 11,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 11,
+        "length_lower_bound": 11,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 95,
+        "required_raw_glyphs": 103,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 12,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 12,
+        "length_lower_bound": 12,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 96,
+        "required_raw_glyphs": 104,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 13,
+        "can_append_literal_following_source": false,
+        "minimum_insert_delete_substitute_edits": 13,
+        "length_lower_bound": 13,
+        "fits_whole_poster_white_capacity": false
+      }
+    ],
+    "native_23_then_blue": [
+      {
+        "decoded_slots": 89,
+        "required_raw_glyphs": 96,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 5,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 5,
+        "length_lower_bound": 5,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 90,
+        "required_raw_glyphs": 97,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 6,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 6,
+        "length_lower_bound": 6,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 91,
+        "required_raw_glyphs": 98,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 7,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 7,
+        "length_lower_bound": 7,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 92,
+        "required_raw_glyphs": 99,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 8,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 8,
+        "length_lower_bound": 8,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 93,
+        "required_raw_glyphs": 100,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 9,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 9,
+        "length_lower_bound": 9,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 94,
+        "required_raw_glyphs": 101,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 10,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 10,
+        "length_lower_bound": 10,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 95,
+        "required_raw_glyphs": 102,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 11,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 11,
+        "length_lower_bound": 11,
+        "fits_whole_poster_white_capacity": false
+      },
+      {
+        "decoded_slots": 96,
+        "required_raw_glyphs": 103,
+        "fixed_original_alignment_mismatch_positions": [],
+        "earliest_conflict_rank": null,
+        "can_append_only": true,
+        "number_of_appended_glyphs_required": 12,
+        "can_append_literal_following_source": true,
+        "minimum_insert_delete_substitute_edits": 12,
+        "length_lower_bound": 12,
+        "fits_whole_poster_white_capacity": false
+      }
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This codec audit derives no candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This codec audit derives no candidate private keys."
+    }
+  }
+}

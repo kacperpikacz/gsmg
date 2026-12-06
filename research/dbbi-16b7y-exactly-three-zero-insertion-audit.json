@@ -1,0 +1,241 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "research/dbbi-16b7y-zero-suppressed-instruction-audit.json"
+  ],
+  "scope": "Apply the verified decimal whole-number codec to the 60 ordinary perimeter glyphs of 16B/7Y (or all 61 including E). Restore exactly 3 or 2 zeros in all positions to reach the original 63-digit reference width. Use the actual A=1 digit map. Require 26 output bytes, the length of the known instruction. Test forward and backward glyph order and all candidates for full printability, original prize-address matches and readable AES.",
+  "reference_writer_verified": true,
+  "framing": {
+    "60/False": {
+      "possible_placements": 39711,
+      "output_byte_length_histogram": {
+        "25": 1,
+        "26": 3720,
+        "27": 35990
+      },
+      "distinct_26_byte_streams": 3720,
+      "best_printable_count_out_of_26": 17,
+      "best_examples": [
+        {
+          "zero_positions_1_based": [
+            1,
+            18,
+            25
+          ],
+          "bytes_hex": "1eeb04e0793d424b4971a2d43a5d50623a6b5c2c5bcef4257bef"
+        },
+        {
+          "zero_positions_1_based": [
+            1,
+            18,
+            43
+          ],
+          "bytes_hex": "1eeb04e0793d424b4973faa626793d2c9d7d34fe217a4a357bef"
+        }
+      ]
+    },
+    "60/True": {
+      "possible_placements": 39711,
+      "output_byte_length_histogram": {
+        "25": 61,
+        "26": 39650
+      },
+      "distinct_26_byte_streams": 39650,
+      "best_printable_count_out_of_26": 20,
+      "best_examples": [
+        {
+          "zero_positions_1_based": [
+            9,
+            17,
+            48
+          ],
+          "bytes_hex": "60f3ffd248553c7666f65d2b2e78187a7279844b78256d5c6346"
+        }
+      ]
+    },
+    "61/False": {
+      "possible_placements": 1953,
+      "output_byte_length_histogram": {
+        "26": 123,
+        "27": 1830
+      },
+      "distinct_26_byte_streams": 123,
+      "best_printable_count_out_of_26": 14,
+      "best_examples": [
+        {
+          "zero_positions_1_based": [
+            1,
+            31
+          ],
+          "bytes_hex": "1eeb04e0793d4333740af1d2e4297d32086f18706fea8976d75b"
+        },
+        {
+          "zero_positions_1_based": [
+            1,
+            50
+          ],
+          "bytes_hex": "1eeb04e0793d4333740af1d300f20b4f55bc499155da4225775b"
+        },
+        {
+          "zero_positions_1_based": [
+            1,
+            55
+          ],
+          "bytes_hex": "1eeb04e0793d4333740af1d300f20b4f55bc499179d73a2d655b"
+        }
+      ]
+    },
+    "61/True": {
+      "possible_placements": 1953,
+      "output_byte_length_histogram": {
+        "26": 62,
+        "27": 1891
+      },
+      "distinct_26_byte_streams": 62,
+      "best_printable_count_out_of_26": 11,
+      "best_examples": [
+        {
+          "zero_positions_1_based": [
+            1,
+            4
+          ],
+          "bytes_hex": "1fc5a86769ca23b87c6591ed32a87effb943a445257fa1abe346"
+        },
+        {
+          "zero_positions_1_based": [
+            1,
+            48
+          ],
+          "bytes_hex": "2015a8d8d59409c321aa861754a6e3e28774ba9a38256d5c6346"
+        }
+      ]
+    }
+  },
+  "fully_printable_results": [],
+  "exact_known_instruction_present": false,
+  "hashed_and_password_materials": 43555,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 87110,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 87110,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 43555,
+        "decryptions": 174220,
+        "valid_padding": 643,
+        "padding_1": 641,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 1.466,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2572,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2572,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 43555,
+        "decryptions": 174220,
+        "valid_padding": 715,
+        "padding_1": 713,
+        "padding_2": 2
+      },
+      "elapsed_seconds": 1.488,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2860,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2860,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 43555,
+        "decryptions": 174220,
+        "valid_padding": 647,
+        "padding_1": 646,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 1.169,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

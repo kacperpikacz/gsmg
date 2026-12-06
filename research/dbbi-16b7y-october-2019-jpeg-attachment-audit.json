@@ -1,0 +1,115 @@
+{
+  "scope": "Compare the archived JPEG filed under the creator\u2019s October 2019 message #1537 with the preserved original PNG. Inspect the inner 43x43 pixels of each tile to reduce JPEG edge contamination. Re-encode the exact PNG and a control changing only the flagged tile to white, using the quantization tables and chroma subsampling read from the JPEG. Compare both simulations to the archived JPEG. The old Telegram text export records that the message was later edited and does not include attachment bytes, so this separately archived JPEG cannot prove the attachment date by itself.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "https://github.com/HosterjackAGV/gsmg-5btc-puzzle/blob/main/assets/sowut/1537.jpg",
+    "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json"
+  ],
+  "creator_message": {
+    "id": 1537,
+    "posted_UTC": "2019-10-13T18:38:53+00:00",
+    "edited_UTC": "2025-04-30T23:07:53+00:00"
+  },
+  "jpeg_sha256": "30121999a161a378817ecf6618cea5c96dfdb4bfa33b31ec5e94bde8bbffaaac",
+  "jpeg_size_bytes": 114589,
+  "jpeg_dimensions": [
+    1048,
+    1556
+  ],
+  "metadata_has_EXIF_datetime": false,
+  "jpeg_subsampling_code": 2,
+  "jpeg_tile_core_mostly_254_254_254": [
+    {
+      "coordinate_one_based": [
+        8,
+        5
+      ],
+      "poster_tone": "4",
+      "dominant_RGB": [
+        254,
+        254,
+        254
+      ],
+      "dominant_pixels": 1849,
+      "pixels_in_core": 1849,
+      "near_white_pixels": 1849,
+      "white_pixels": 0,
+      "all_pixels_identical": true
+    }
+  ],
+  "total_ordinary_white_or_flag_tiles": 86,
+  "tile_labels_with_tight_core_differing_from_native_whole_tile_read": [
+    {
+      "coordinate": [
+        7,
+        8
+      ],
+      "old": "0",
+      "jpeg_inferred": "1"
+    }
+  ],
+  "same_crop_label_comparisons": [
+    {
+      "border_pixels_skipped": 1,
+      "differing_classified_tiles": 0,
+      "classified_PNG_reproduces_native": true
+    },
+    {
+      "border_pixels_skipped": 8,
+      "differing_classified_tiles": 0,
+      "classified_PNG_reproduces_native": true
+    },
+    {
+      "border_pixels_skipped": 16,
+      "differing_classified_tiles": 0,
+      "classified_PNG_reproduces_native": false
+    }
+  ],
+  "counterfactual_rerender_using_JPEG_tables": {
+    "original_PNG": {
+      "total_pixels_matching_archived_JPEG": 1447447,
+      "nearwhite_core_pixels_matching_archived_JPEG": 1849,
+      "nearwhite_core_in_reencode": {
+        "dominant_RGB": [
+          254,
+          254,
+          254
+        ],
+        "dominant_pixels": 1849,
+        "pixels_in_core": 1849,
+        "near_white_pixels": 1849,
+        "white_pixels": 0,
+        "all_pixels_identical": true
+      }
+    },
+    "whitened_flag_control": {
+      "total_pixels_matching_archived_JPEG": 1441912,
+      "nearwhite_core_pixels_matching_archived_JPEG": 0,
+      "nearwhite_core_in_reencode": {
+        "dominant_RGB": [
+          255,
+          255,
+          255
+        ],
+        "dominant_pixels": 1849,
+        "pixels_in_core": 1849,
+        "near_white_pixels": 0,
+        "white_pixels": 1849,
+        "all_pixels_identical": true
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares image provenance and pixel values only."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares image provenance and pixel values only."
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/sowut_messages.json"
+  ],
+  "scope": "Read the four separate original lines D O O R as literal text or as four one-based letter indices. The flagged ring divides the poster into 160 outer bits and 36 inner bits. Use native palette with possible inversion and optional flip of the one gray value. Check the original four padding omissions and, independently, any four omitted positions within each declared inner traversal. Also inspect every contiguous 4 by 8 or 8 by 4 region across the source poster. Separately use the four indices as column names in the four-by-twenty-one DBBI table or its transposed fill. Use the fixed-padding four-byte candidates and DBBI lookups as password material and SHA-256 inputs.",
+  "native_inner_32_bits": "6e746564",
+  "distinct_32_bit_words_using_original_padding": 192,
+  "fixed_32bit_minimum_bit_distance": {
+    "DOOR": 7,
+    "door": 7,
+    "Door": 8
+  },
+  "relaxed_best_inner_bits_matching_DOOR": {
+    "DOOR": {
+      "score": 28,
+      "example": [
+        "spiral",
+        3,
+        true,
+        false,
+        false
+      ]
+    },
+    "door": {
+      "score": 28,
+      "example": [
+        "rows",
+        2,
+        false,
+        true,
+        false
+      ]
+    },
+    "Door": {
+      "score": 28,
+      "example": [
+        "spiral",
+        3,
+        true,
+        false,
+        false
+      ]
+    }
+  },
+  "global_4_by_8_direct_strips": 2464,
+  "global_strip_matches": {
+    "DOOR": null,
+    "door": null,
+    "Door": null
+  },
+  "native_literal_DBBI_index_result": "IECE",
+  "tested_materials": 1028,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 2056,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 2056,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "address_matches": [],
+  "AES": {
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 1028,
+        "decryptions": 4112,
+        "valid_padding": 18,
+        "padding_1": 18
+      },
+      "elapsed_seconds": 0.028,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 72,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 72,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 1028,
+        "decryptions": 4112,
+        "valid_padding": 20,
+        "padding_1": 20
+      },
+      "elapsed_seconds": 0.023,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 1028,
+        "decryptions": 4112,
+        "valid_padding": 22,
+        "padding_1": 22
+      },
+      "elapsed_seconds": 0.031,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 88,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 88,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

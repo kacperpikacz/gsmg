@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DBBI and the Architect’s Selection · GSMG Puzzle Research</title>
-<meta name="description" content="Trace the 16 blue and 7 yellow markers in the proposed DBBI reading back to the original 91-character string.">
+<title>DBBI · GSMG Puzzle Research</title>
+<meta name="description" content="Inspect the original 91 DBBI glyphs and see how their shared blue and yellow prime positions sum to 484 and 317.">
 <style>
 :root {
   color-scheme: dark;
@@ -36,25 +36,22 @@ h2 { font-size: 1.3rem; line-height: 1.25 }
 .group h2 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 .45rem; font-size: 1.25rem }
 .count { font-size: clamp(2.4rem, 6vw, 3.75rem); line-height: 1; letter-spacing: -.045em }
 .group p { margin-top: .55rem; font-size: .9rem }
-.units { display: grid; grid-template-columns: repeat(var(--units), minmax(0, 1fr)); gap: .25rem; margin-top: 1rem }
-.units span { min-height: .65rem; background: var(--ink); border-radius: .15rem }
-.units .active { background: white; outline: 2px solid white; outline-offset: 2px }
 section.explorer, .notes { margin-top: 1.75rem; padding-top: 1.15rem; border-top: 1px solid var(--rule) }
 .explorer > p, .notes p { color: var(--muted); margin-top: .4rem }
-.markers { display: grid; grid-template-columns: repeat(24, minmax(0, 1fr)); gap: .6rem .25rem; margin: .8rem 0 }
-.marker-pair { display: grid; gap: .2rem }
+.slots { display: grid; gap: .6rem .25rem; margin: .8rem 0 }
+.slots { grid-template-columns: repeat(13, minmax(0, 1fr)) }
 .marker { min-height: 3.15rem; display: grid; align-content: center; justify-items: center; gap: .1rem;
   padding: .25rem 0; border: 1px solid transparent; border-radius: .3rem; background: var(--tint); color: var(--ink); cursor: pointer }
 .marker code { font-size: 1rem; font-weight: 700 }
 .marker small { font-size: .82rem; font-variant-numeric: tabular-nums }
 .marker[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink) }
 .marker:hover { border-color: var(--ink) }
-.marker.missing { background: var(--panel); color: var(--muted); cursor: default }
-.poster-marker { display: grid; place-items: center; min-height: 1.8rem; color: var(--ink);
-  border: 1px solid var(--rule); border-radius: .3rem; font: 700 1rem ui-monospace, monospace }
-.poster-marker.difference { border-color: var(--ink); background: var(--tint) }
+.slot { min-height: 2.85rem; font: inherit }
+.slot small { color: var(--muted); line-height: 1.15 }
+.slot code { line-height: 1.15 }
+.slot.ordinary { background: var(--panel); color: var(--muted); cursor: auto }
 :focus-visible { outline: 2px solid white; outline-offset: 2px }
-.readout { display: grid; grid-template-columns: 1.05fr .85fr 1.1fr 1.4fr; gap: .65rem 1rem; padding: .85rem 1rem;
+.readout { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem 1rem; padding: .85rem 1rem;
   margin: .8rem 0 0; background: var(--panel); border: 1px solid var(--rule); border-radius: .4rem }
 dt { color: var(--muted); font-size: .875rem }
 dd { margin: .1rem 0 0; font-variant-numeric: tabular-nums }
@@ -63,10 +60,57 @@ dd { margin: .1rem 0 0; font-variant-numeric: tabular-nums }
 .source code { display: block; overflow-wrap: anywhere; color: var(--muted); font-size: 1rem; line-height: 1.9; letter-spacing: .13em }
 mark { color: var(--ink); background: var(--tint); border-bottom: 2px solid var(--ink) }
 .notes p { max-width: 78ch }
-@media (max-width: 820px) { .markers { grid-template-columns: repeat(12, minmax(0, 1fr)) } }
+.sum-toggle { display: flex; align-items: center; gap: .55rem; margin-top: .9rem; width: fit-content }
+.sum-toggle input { width: 1.05rem; height: 1.05rem; margin: 0; accent-color: var(--blue) }
+.sum-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: .75rem; margin-top: .65rem }
+.sum-card { min-width: 0; padding: .8rem; background: var(--panel); border: 1px solid var(--rule); border-radius: .45rem }
+.sum-card h3 { margin: 0 0 .45rem; color: var(--ink); font-size: 1rem }
+.sum-row { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr) 3ch; align-items: center; gap: .55rem;
+  margin: .32rem 0; font-size: .9rem; font-variant-numeric: tabular-nums }
+.sum-track { display: block; min-width: 0; height: .6rem; background: #0b1117; border-radius: .2rem; overflow: hidden }
+.sum-fill { display: block; width: var(--width, 0%); height: 100%; background: var(--ink); transition: width 180ms ease-out }
+.sum-card p { margin-top: .5rem; color: var(--muted); font-size: .85rem }
+.sum-result { font-variant-numeric: tabular-nums }
+.sum-marker-figure { margin: .85rem 0 }
+.sum-marker-figure figcaption { font-size: .95rem; font-weight: 650 }
+.sum-marker-strip {
+  display: grid; grid-template-columns: repeat(23, minmax(0, 1fr)); gap: .25rem;
+  margin: .4rem 0; padding: 0; list-style: none;
+}
+.sum-marker {
+  display: grid; justify-items: center; padding: .2rem 0; border: 1px solid transparent;
+  border-radius: .3rem; background: var(--tint, var(--panel)); color: var(--ink, var(--muted));
+  font-variant-numeric: tabular-nums;
+}
+.sum-marker small { font-size: .75rem; line-height: 1.2 }
+.sum-marker.marked { border-color: currentColor }
+.sum-marker-readout {
+  display: flex; flex-wrap: wrap; gap: .25rem .9rem; font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+.sum-marker-readout .blue, .sum-marker-readout .yellow { color: var(--ink) }
+@media (max-width: 860px) { .sum-marker-strip { grid-template-columns: repeat(12, minmax(0, 1fr)) } }
+@media (max-width: 440px) { .sum-marker-strip { grid-template-columns: repeat(8, minmax(0, 1fr)) } }
+.be-alignment { margin: 1.15rem 0 0; padding-top: .9rem; border-top: 1px solid var(--rule) }
+.be-alignment figcaption { font-size: 1.05rem; font-weight: 650 }
+.be-alignment > p { margin-top: .4rem; color: var(--muted) }
+.be-count { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; min-height: 7rem }
+.be-square {
+  --cell: .39rem;
+  inline-size: calc(var(--side) * var(--cell));
+  aspect-ratio: 1;
+  background:
+    repeating-linear-gradient(to right, transparent 0 calc(var(--cell) - 1px), var(--panel) 0 var(--cell)),
+    repeating-linear-gradient(to bottom, transparent 0 calc(var(--cell) - 1px), var(--panel) 0 var(--cell)),
+    var(--ink);
+}
+.be-count strong { font-variant-numeric: tabular-nums }
+.be-alignment .be-result { margin-top: .75rem; color: inherit; font-variant-numeric: tabular-nums }
+@media (prefers-reduced-motion: reduce) { .sum-fill { transition: none } }
+@media (max-width: 640px) { .slots { grid-template-columns: repeat(7, minmax(0, 1fr)) } }
 @media (max-width: 480px) {
   .groups { grid-template-columns: 1fr }
-  .markers { grid-template-columns: repeat(8, minmax(0, 1fr)) }
   .readout { grid-template-columns: 1fr 1fr }
 }
 </style>
@@ -75,65 +119,110 @@ mark { color: var(--ink); background: var(--tint); border-bottom: 2px solid var(
 <main>
 <nav aria-label="Puzzle research">
   <a href="index.html">GSMG Puzzle Research</a>
-  <a href="architect.html">Architect</a>
   <a href="salphaseion.html">SalPhaseIon</a>
 </nav>
 <header>
-  <h1>DBBI and the<br>Architect’s selection</h1>
-  <p class="lead">The Architect calls for 16 women and 7 men to rebuild Zion. One reading of the 91-character DBBI segment gives the same split at its 23 prime positions.</p>
+  <h1>DBBI</h1>
+  <p class="lead">DBBI is the first 91 glyphs of the SalPhaseIon source stream, immediately before the binary instruction <code>matrixsumlist</code>.</p>
 </header>
-<section class="groups" aria-label="The Architect’s 16 women and 7 men">
+<section class="groups" aria-label="Marker counts for the original DBBI stream">
   <div class="group blue">
-    <h2><strong class="count">16</strong> women</h2>
-    <p>Blue · <code>b</code> · one-based BIP39 primes</p>
-    <div class="units" id="blue-units" style="--units: 16" aria-hidden="true"></div>
+    <h2><strong class="count">16</strong> blue in DBBI</h2>
+    <p><code>b</code> represents 2 (B)</p>
   </div>
   <div class="group yellow">
-    <h2><strong class="count">7</strong> men</h2>
-    <p>Yellow · <code>be</code> · zero-based BIP39 primes</p>
-    <div class="units" id="yellow-units" style="--units: 7" aria-hidden="true"></div>
+    <h2><strong class="count">7</strong> yellow in DBBI</h2>
+    <p><code>be</code> represents 25 (Y)</p>
   </div>
 </section>
-<section class="explorer" aria-labelledby="marker-title">
-  <h2 id="marker-title">DBBI and the original 14 × 14 poster</h2>
-  <p>Each numbered DBBI marker sits above the corresponding poster marker in counterclockwise spiral order. On the poster, <code>b</code> is blue and <code>y</code> is yellow.</p>
-  <div class="markers" role="group" aria-label="DBBI and original poster markers in order" aria-describedby="marker-comparison"></div>
-  <p id="marker-comparison">The first 20 match. At 21, DBBI is blue and the poster is yellow. Marker 24 appears only on the poster.</p>
-  <p>Select a DBBI marker to trace it to the raw string and its proposed Architect word.</p>
+<section class="explorer" aria-labelledby="slots-title">
+  <h2 id="slots-title">Raw DBBI · 91 characters</h2>
+  <p>Each tile shows one raw character. Yellow markers occupy two tiles, <code>b</code> and <code>e</code>. Select either tile to highlight the pair.</p>
+  <div class="slots" role="group" aria-label="All 91 raw DBBI characters in order"></div>
   <dl class="readout" aria-live="polite" aria-atomic="true">
     <div><dt>Marker</dt><dd id="marker-detail"></dd></div>
     <div><dt>Prime slot</dt><dd id="slot-detail"></dd></div>
     <div><dt>Raw DBBI position</dt><dd id="source-detail"></dd></div>
-    <div><dt>Proposed BIP39 word</dt><dd id="word-detail"></dd></div>
   </dl>
   <div class="source">
-    <h3>Raw DBBI · 91 characters</h3>
+    <h3>Original DBBI · 91 characters</h3>
     <code id="raw">dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe</code>
   </div>
 </section>
+<section class="explorer" id="shared-prime-sums" aria-labelledby="sum-title">
+  <h2 id="sum-title">Shared prime sums · 484 blue / 317 yellow</h2>
+  <p>Marker 21 is the only color difference in the 23 shared marker positions. It is blue in DBBI and yellow on the poster, where the near-white <code>#FEFEFE</code> tile sits inside byte 21. Marker 24 appears only on the poster.</p>
+  <label class="sum-toggle"><input id="sum-common" type="checkbox" checked> Use shared positions and zero marker 21</label>
+  <p class="sum-result" id="sum-result" role="status">All 22 remaining shared colors match.</p>
+  <figure class="sum-marker-figure">
+    <figcaption>DBBI marker counts</figcaption>
+    <ol class="sum-marker-strip" id="sum-marker-strip" role="list" aria-label="DBBI markers in order"></ol>
+    <div class="sum-marker-readout" role="status">
+      <span class="blue" id="sum-blue-count">16 blue − 1 = 15</span>
+      <span class="yellow" id="sum-yellow-count">7 yellow</span>
+      <span id="sum-zero-note">Marker 21 is zeroed.</span>
+    </div>
+  </figure>
+  <div class="sum-grid" aria-label="Sums of prime positions by color">
+    <div class="sum-card blue">
+      <h3>Blue positions</h3>
+      <div class="sum-row" data-sum="dbbi-blue"><span>DBBI</span><span class="sum-track" aria-hidden="true"><span class="sum-fill" style="--width: 86.9%"></span></span><strong>484</strong></div>
+      <div class="sum-row" data-sum="poster-blue"><span>Poster</span><span class="sum-track" aria-hidden="true"><span class="sum-fill" style="--width: 86.9%"></span></span><strong>484</strong></div>
+      <p>DBBI: 557 − 73 = 484</p>
+    </div>
+    <div class="sum-card yellow">
+      <h3>Yellow positions</h3>
+      <div class="sum-row" data-sum="dbbi-yellow"><span>DBBI</span><span class="sum-track" aria-hidden="true"><span class="sum-fill" style="--width: 56.9%"></span></span><strong>317</strong></div>
+      <div class="sum-row" data-sum="poster-yellow"><span>Poster</span><span class="sum-track" aria-hidden="true"><span class="sum-fill" style="--width: 56.9%"></span></span><strong>317</strong></div>
+      <p>Poster: 479 − 73 − 89 = 317</p>
+    </div>
+  </div>
+  <p>Marker 21 maps to prime position 73. The poster-only marker 24 maps to the next prime, 89.</p>
+  <figure class="be-alignment" aria-labelledby="be-alignment-title">
+    <figcaption id="be-alignment-title">Between the two <code>BE</code> words</figcaption>
+    <p>In the Architect’s speech, start counting words at <code>LAST TASK</code> with <code>LAST</code> as word 0. Measure from the start of <code>BE</code> at offset 24 to the start of <code>BE</code> at offset 73.</p>
+    <div class="sum-grid">
+      <div class="sum-card yellow">
+        <h3>7 yellow markers after zeroing</h3>
+        <div class="be-count">
+          <div class="be-square" style="--side: 7" aria-hidden="true"></div>
+          <div><strong>7² = 49</strong> words</div>
+        </div>
+      </div>
+      <div class="sum-card blue">
+        <h3>15 blue markers after zeroing</h3>
+        <div class="be-count">
+          <div class="be-square" style="--side: 15" aria-hidden="true"></div>
+          <div><strong>15² = 225</strong> letters</div>
+        </div>
+      </div>
+    </div>
+    <p class="be-result"><strong>317 + 73 + 89 = 479</strong> <span aria-hidden="true">→</span>
+      <a href="../src/primary-path/phase3/assets/architect_word_message.txt">first <code>PRIVATE KEY</code></a></p>
+    <p>Restore the two yellow positions on the poster. Letter index 479, counted from 0 without spaces, starts <code>PRIVATEKEY</code>. Blue sum 484 lands at the split <code>PRIVA | TEKEY</code>.</p>
+    <p class="be-result"><strong>49 + 225 = 274</strong> <span aria-hidden="true">→</span>
+      second <code>PRIVATE KEY</code></p>
+    <p>Count words from 1 in the full speech. Word 274 is <code>PRIVATE</code>, followed by <code>KEY</code>.</p>
+  </figure>
+</section>
 <section class="notes" aria-labelledby="reading-title">
-  <h2 id="reading-title">How the pairing works</h2>
-  <p>In the 84-slot reading, <code>b</code> represents 2 (B) and <code>be</code> represents 25 (Y). The seven two-character tokens account for the difference between 84 slots and 91 raw characters.</p>
-  <p>The word pairing takes the next distinct BIP39 word in speech order from the corresponding group. Among 67 distinct BIP39 words in the Architect’s message, 16 have prime dictionary positions when counting from 1, and 7 have prime indices when counting from 0.</p>
-  <p>The 16/7 pairing is a hypothesis. Another reading has a 15/8 split. <a href="index.html">Inspect the original grid</a>.</p>
+  <h2 id="reading-title">The 84-letter reading</h2>
+  <p>Map <code>a</code> through <code>i</code> to the digits 1 through 9. Use one glyph at ordinary positions. At prime-numbered positions, counting from 1, read <code>b</code> as 2 (B) or <code>be</code> as 25 (Y). With seven <code>be</code> pairs, all 91 glyphs form 84 letters with 23 prime positions.</p>
+  <div class="source"><code id="decoded"></code></div>
+  <p><a href="dbbi-gaps.html">Characters between markers</a></p>
+  <p><a href="../src/secondary-path/phase.html">Original SalPhaseIon source</a> · <a href="../src/primary-path/phase0/puzzle.png">Original poster</a></p>
 </section>
 </main>
+<script src="original-grid.js"></script>
 <script>
 const rawDisplay = document.querySelector('#raw');
 const raw = rawDisplay.textContent;
-const reading = 'DBBIBFBHCCYGBIHABEBEIHYGGEGEYBBGEHHEBHHFBABFDHYFFCDBBFCCCGBFYEGGECYDCIBFBFFGIGYEEABE';
-const poster = 'bbbbybbbyybbbbybbyybyyby';
-const groups = {
-  blue: {words: [
-    ['what', 1999], ['right', 1487], ['key', 977], ['above', 5], ['help', 857],
-    ['build', 239], ['tell', 1783], ['never', 1193], ['task', 1777], ['expect', 643],
-    ['human', 887], ['time', 1811], ['three', 1801], ['also', 59], ['process', 1373], ['result', 1471]
-  ]},
-  yellow: {words: [
-    ['puzzle', 1399], ['measure', 1103], ['control', 379], ['just', 971],
-    ['denial', 467], ['actual', 23], ['one', 1237]
-  ]}
-};
+const reading = decodeRawDBBI(raw, 7);
+document.querySelector('#decoded').textContent = reading;
+const gridColors = gsmgGrid.rows.join('');
+const spiralShades = gsmgGrid.spiral.map(cell => gridColors[cell]);
+const poster = spiralShades.filter(color => color === '2' || color === '3')
+  .map(color => color === '2' ? 'b' : 'y');
 
 function isPrime(number) {
   if (number < 2) return false;
@@ -143,84 +232,169 @@ function isPrime(number) {
   return true;
 }
 
-const markerGrid = document.querySelector('.markers');
-function appendPair(rank, dbbiCell, dbbiColor) {
-  const letter = poster[rank - 1];
-  const color = letter === 'b' ? 'blue' : 'yellow';
-  const posterCell = document.createElement('span');
-  posterCell.className = 'poster-marker ' + color;
-  if (color !== dbbiColor) posterCell.classList.add('difference');
-  posterCell.setAttribute('role', 'img');
-  posterCell.setAttribute('aria-label', `Poster marker ${rank}, ${color}`);
-  posterCell.textContent = letter;
-  const pair = document.createElement('div');
-  pair.className = 'marker-pair';
-  pair.append(dbbiCell, posterCell);
-  markerGrid.append(pair);
+function decodeRawDBBI(source, yellowCount) {
+  const slotCount = source.length - yellowCount;
+  const cache = new Map();
+  function read(slot, yellowsLeft) {
+    const position = slot + yellowCount - yellowsLeft;
+    if (slot === slotCount) return yellowsLeft === 0 ? [''] : [];
+    const key = `${slot}:${yellowsLeft}`;
+    if (cache.has(key)) return cache.get(key);
+    const glyph = source[position];
+    let readings = [];
+    if (isPrime(slot + 1)) {
+      if (glyph === 'b') {
+        readings = read(slot + 1, yellowsLeft).map(rest => `B${rest}`);
+        if (yellowsLeft && source[position + 1] === 'e' && readings.length < 2) {
+          readings.push(...read(slot + 1, yellowsLeft - 1).map(rest => `Y${rest}`));
+        }
+      }
+    } else if (glyph && /^[a-i]$/.test(glyph)) {
+      readings = read(slot + 1, yellowsLeft).map(rest => glyph.toUpperCase() + rest);
+    }
+    readings = readings.slice(0, 2);
+    cache.set(key, readings);
+    return readings;
+  }
+  const possibilities = read(0, yellowCount);
+  if (possibilities.length !== 1) throw new Error('Expected one reading of the original DBBI glyphs.');
+  return possibilities[0];
 }
 
-const markers = [];
-const counts = {blue: 0, yellow: 0};
-let offset = 0;
-for (const [index, letter] of Array.from(reading).entries()) {
-  const token = String(letter.charCodeAt(0) - 64).replace(/\d/g, digit => ' abcdefghi'[digit]);
-  const start = offset;
-  offset += token.length;
-  const slot = index + 1;
-  if (!isPrime(slot)) continue;
-
-  const color = letter === 'B' ? 'blue' : 'yellow';
-  const group = groups[color];
-  const [word, dictionaryIndex] = group.words[counts[color]++];
-  const rank = markers.length + 1;
-  const unit = document.createElement('span');
-  document.querySelector('#' + color + '-units').append(unit);
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = 'marker ' + color;
-  button.setAttribute('aria-label', `Marker ${rank}, ${color}, token ${token}`);
-  const symbol = document.createElement('code');
-  symbol.textContent = token;
-  const number = document.createElement('small');
-  number.textContent = rank;
-  button.append(symbol, number);
-  button.addEventListener('click', () => select(rank - 1));
-  appendPair(rank, button, color);
-  markers.push({button, unit, rank, color, token, slot, start, end: offset, word, dictionaryIndex});
-}
-
-const missing = document.createElement('div');
-missing.className = 'marker missing';
-missing.innerHTML = '<code aria-hidden="true">–</code><small>24</small>';
-missing.setAttribute('role', 'img');
-missing.setAttribute('aria-label', 'DBBI has no marker 24');
-appendPair(poster.length, missing);
-
+const slotGrid = document.querySelector('.slots');
 const markerDetail = document.querySelector('#marker-detail');
 const slotDetail = document.querySelector('#slot-detail');
 const sourceDetail = document.querySelector('#source-detail');
-const wordDetail = document.querySelector('#word-detail');
 const highlight = document.createElement('mark');
-let active = 0;
+const markers = [];
+let active = 20;
 
 function select(index) {
-  markers[active].button.setAttribute('aria-pressed', 'false');
-  markers[active].unit.classList.remove('active');
+  for (const tile of markers[active].tiles) tile.setAttribute('aria-pressed', 'false');
   active = index;
-  const {button, unit, rank, color, token, slot, start, end, word, dictionaryIndex} = markers[index];
-  button.setAttribute('aria-pressed', 'true');
-  unit.classList.add('active');
+  const {tiles, rank, color, token, slot, start, end} = markers[index];
+  for (const tile of tiles) tile.setAttribute('aria-pressed', 'true');
   markerDetail.textContent = `${rank} of ${markers.length} · ${color}`;
   slotDetail.textContent = `${slot} · ${token}`;
   sourceDetail.textContent = end - start === 1 ? String(end) : `${start + 1}–${end}`;
-  wordDetail.textContent = `${word} · ${dictionaryIndex}`;
   highlight.className = color;
   highlight.textContent = raw.slice(start, end);
   rawDisplay.replaceChildren(raw.slice(0, start), highlight, raw.slice(end));
 }
 
-for (const {button} of markers) button.setAttribute('aria-pressed', 'false');
-select(0);
+function makeSlotTile(position, glyph, color, rank) {
+  const tile = document.createElement(color ? 'button' : 'div');
+  tile.className = `marker slot ${color || 'ordinary'}`;
+  if (color) {
+    tile.type = 'button';
+    tile.setAttribute('aria-label', `Raw character ${position}, ${glyph}, marker ${rank}, ${color}`);
+    tile.setAttribute('aria-pressed', 'false');
+    tile.addEventListener('click', () => select(rank - 1));
+  }
+  const number = document.createElement('small');
+  number.textContent = position;
+  const glyphs = document.createElement('code');
+  glyphs.textContent = glyph;
+  tile.append(number, glyphs);
+  return tile;
+}
+
+let offset = 0;
+for (const [index, letter] of Array.from(reading).entries()) {
+  const start = offset;
+  offset += letter === 'Y' ? 2 : 1;
+  const token = raw.slice(start, offset);
+  const slot = index + 1;
+  const color = isPrime(slot) ? (letter === 'B' ? 'blue' : 'yellow') : '';
+  const rank = markers.length + 1;
+  const tiles = Array.from(token, (glyph, index) => makeSlotTile(start + index + 1, glyph, color, rank));
+  slotGrid.append(...tiles);
+  if (!color) continue;
+
+  markers.push({tiles, rank, color, token, slot, start, end: offset});
+}
+select(active);
+
+function showPrimeSums() {
+  const common = document.querySelector('#sum-common');
+  const result = document.querySelector('#sum-result');
+  const strip = document.querySelector('#sum-marker-strip');
+  const blueCount = document.querySelector('#sum-blue-count');
+  const yellowCount = document.querySelector('#sum-yellow-count');
+  const zeroNote = document.querySelector('#sum-zero-note');
+  const ranks = markers.map(marker => marker.slot);
+  while (ranks.length < poster.length) {
+    let next = ranks[ranks.length - 1] + 1;
+    while (!isPrime(next)) next++;
+    ranks.push(next);
+  }
+  const dbbiColors = markers.map(marker => marker.color);
+  const posterColors = poster.map(color => color === 'b' ? 'blue' : 'yellow');
+  const zeroIndex = Math.floor(spiralShades.indexOf('4') / 8);
+  const zeroRank = zeroIndex + 1;
+  const markerCells = markers.map(({rank, color}, index) => {
+    const item = document.createElement('li');
+    item.className = 'sum-marker ' + color;
+    if (index === zeroIndex) item.classList.add('marked');
+    const number = document.createElement('small');
+    number.textContent = rank;
+    const symbol = document.createElement('code');
+    symbol.textContent = color === 'blue' ? 'B' : 'Y';
+    item.setAttribute('aria-label', `Marker ${rank}, ${color}`);
+    item.append(number, symbol);
+    return {item, symbol};
+  });
+  strip.append(...markerCells.map(({item}) => item));
+  const totalBlue = dbbiColors.filter(color => color === 'blue').length;
+  const totalYellow = dbbiColors.length - totalBlue;
+  const zeroColor = dbbiColors[zeroIndex];
+  const zeroCell = markerCells[zeroIndex];
+
+  function sumsFor(colors, sharedOnly) {
+    const sums = {blue: 0, yellow: 0};
+    colors.forEach((color, index) => {
+      if (sharedOnly && (index === zeroIndex || index >= markers.length)) return;
+      sums[color] += ranks[index];
+    });
+    return sums;
+  }
+
+  const maximum = Math.max(...Object.values(sumsFor(dbbiColors, false)),
+    ...Object.values(sumsFor(posterColors, false)));
+
+  function render() {
+    const sharedOnly = common.checked;
+    const maskedBlue = sharedOnly && zeroColor === 'blue';
+    const maskedYellow = sharedOnly && zeroColor === 'yellow';
+    blueCount.textContent = maskedBlue ? `${totalBlue} blue − 1 = ${totalBlue - 1}` : `${totalBlue} blue`;
+    yellowCount.textContent = maskedYellow ? `${totalYellow} yellow − 1 = ${totalYellow - 1}` : `${totalYellow} yellow`;
+    zeroCell.item.classList.toggle(zeroColor, !sharedOnly);
+    zeroCell.symbol.textContent = sharedOnly ? '0' : zeroColor === 'blue' ? 'B' : 'Y';
+    const markerState = sharedOnly ? 'zeroed' : zeroColor;
+    zeroCell.item.setAttribute('aria-label', `Marker ${zeroRank}, ${markerState}`);
+    zeroNote.textContent = `Marker ${zeroRank} is ${markerState}.`;
+
+    const differences = dbbiColors.filter((color, index) =>
+      (!sharedOnly || index !== zeroIndex) && color !== posterColors[index]).length;
+    const sharedCount = markers.length - Number(sharedOnly);
+    result.textContent = differences
+      ? `${sharedCount - differences} of ${sharedCount} shared colors match. The full poster includes marker 24.`
+      : `All ${sharedCount} remaining shared colors match.`;
+
+    for (const [source, colors] of [['dbbi', dbbiColors], ['poster', posterColors]]) {
+      for (const [color, sum] of Object.entries(sumsFor(colors, sharedOnly))) {
+        const row = document.querySelector(`[data-sum="${source}-${color}"]`);
+        row.querySelector('strong').textContent = sum;
+        row.querySelector('.sum-fill').style.setProperty('--width', `${sum / maximum * 100}%`);
+      }
+    }
+  }
+
+  common.addEventListener('change', render);
+  render();
+}
+
+showPrimeSums();
 </script>
 </body>
 </html>

@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "control_digit_counts": {
+    "g": {
+      "total": 107,
+      "nonempty_groups": 80
+    },
+    "f": {
+      "total": 57,
+      "nonempty_groups": 54
+    },
+    "a": {
+      "total": 54,
+      "nonempty_groups": 51
+    },
+    "e": {
+      "total": 69,
+      "nonempty_groups": 61
+    },
+    "d": {
+      "total": 49,
+      "nonempty_groups": 48
+    },
+    "c": {
+      "total": 52,
+      "nonempty_groups": 50
+    },
+    "b": {
+      "total": 49,
+      "nonempty_groups": 46
+    },
+    "h": {
+      "total": 58,
+      "nonempty_groups": 50
+    },
+    "i": {
+      "total": 75,
+      "nonempty_groups": 63
+    }
+  },
+  "dominant_separator": "g",
+  "nonempty_groups": 80,
+  "including_empty_groups": 108,
+  "run_count_control": {
+    "exact_80_run_probability": 0.012327611797554996,
+    "at_most_80_runs_probability": 0.02647731252214472,
+    "expected_nonempty_runs": 87.72631578947369,
+    "scope": "Uniform positions of 107 g symbols among 570 positions. The count 80 was noticed after inspection; this is a descriptive benchmark."
+  },
+  "direct_ciphertext_comparisons": [
+    {
+      "recipe": "forward/A=0",
+      "envelope": "phase32-final",
+      "same_bytes": 0,
+      "length": 80,
+      "exact": false
+    },
+    {
+      "recipe": "forward/A=0",
+      "envelope": "salphaseion-inner",
+      "same_bytes": 0,
+      "length": 80,
+      "exact": false
+    },
+    {
+      "recipe": "reverse/A=0",
+      "envelope": "phase32-final",
+      "same_bytes": 0,
+      "length": 80,
+      "exact": false
+    },
+    {
+      "recipe": "reverse/A=0",
+      "envelope": "salphaseion-inner",
+      "same_bytes": 1,
+      "length": 80,
+      "exact": false
+    },
+    {
+      "recipe": "forward/A=1",
+      "envelope": "phase32-final",
+      "same_bytes": 0,
+      "length": 80,
+      "exact": false
+    },
+    {
+      "recipe": "forward/A=1",
+      "envelope": "salphaseion-inner",
+      "same_bytes": 0,
+      "length": 80,
+      "exact": false
+    },
+    {
+      "recipe": "reverse/A=1",
+      "envelope": "phase32-final",
+      "same_bytes": 0,
+      "length": 80,
+      "exact": false
+    },
+    {
+      "recipe": "reverse/A=1",
+      "envelope": "salphaseion-inner",
+      "same_bytes": 0,
+      "length": 80,
+      "exact": false
+    }
+  ],
+  "candidate_count": 35,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 70,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 70,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_checks": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 35,
+        "decryptions": 140
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 35,
+        "decryptions": 140,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 35,
+        "decryptions": 140
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Joining the original groups with g exactly recovers the 570 source symbols."
+  ]
+}

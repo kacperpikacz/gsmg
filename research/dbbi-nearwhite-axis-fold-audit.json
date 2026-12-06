@@ -1,0 +1,413 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-nearwhite-reflection-audit.json"
+  ],
+  "poster_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "literal_fold": "The physical row through FEFEFE pairs rows 2\u20137 with rows 14\u20139. Row 1 and row 8 stay unpaired.",
+  "poster_odd_and_even_spiral_ones": [
+    42,
+    59
+  ],
+  "all_84_pair_axis_controls": {
+    "row-7": {
+      "pairs": 84,
+      "ones_in_each_side": [
+        43,
+        44
+      ],
+      "ones_rest_of_poster": [
+        58,
+        57
+      ],
+      "pairs_with_any_colored_marker": 19,
+      "bit_pair_frequencies": {
+        "00": 20,
+        "01": 21,
+        "10": 20,
+        "11": 23
+      }
+    },
+    "row-8": {
+      "pairs": 84,
+      "ones_in_each_side": [
+        42,
+        49
+      ],
+      "ones_rest_of_poster": [
+        59,
+        52
+      ],
+      "pairs_with_any_colored_marker": 17,
+      "bit_pair_frequencies": {
+        "00": 20,
+        "01": 22,
+        "10": 15,
+        "11": 27
+      }
+    },
+    "column-7": {
+      "pairs": 84,
+      "ones_in_each_side": [
+        51,
+        39
+      ],
+      "ones_rest_of_poster": [
+        50,
+        62
+      ],
+      "pairs_with_any_colored_marker": 17,
+      "bit_pair_frequencies": {
+        "00": 19,
+        "01": 14,
+        "10": 26,
+        "11": 25
+      }
+    },
+    "column-8": {
+      "pairs": 84,
+      "ones_in_each_side": [
+        46,
+        41
+      ],
+      "ones_rest_of_poster": [
+        55,
+        60
+      ],
+      "pairs_with_any_colored_marker": 20,
+      "bit_pair_frequencies": {
+        "00": 19,
+        "01": 19,
+        "10": 24,
+        "11": 22
+      }
+    }
+  },
+  "diagonal_91_pair_tests": {
+    "main": {
+      "pair_counts": {
+        "00": 20,
+        "01": 19,
+        "02": 5,
+        "10": 12,
+        "11": 16,
+        "12": 7,
+        "20": 3,
+        "21": 9
+      },
+      "frequency_multiset_matches_raw_DBBl": false
+    },
+    "opposite": {
+      "pair_counts": {
+        "00": 19,
+        "01": 18,
+        "02": 4,
+        "10": 16,
+        "11": 22,
+        "12": 2,
+        "20": 6,
+        "22": 4
+      },
+      "frequency_multiset_matches_raw_DBBl": false
+    }
+  },
+  "model_checks": [
+    {
+      "layout": "row-through-flag-84/rows/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 21,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 4,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "row-through-flag-84/rows/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 22,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 2,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "row-through-flag-84/cols/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 20,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 2,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "row-through-flag-84/cols/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 22,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 2,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "row-through-flag-84/spiral/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 22,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 1,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "row-through-flag-84/spiral/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 20,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 6,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "row-through-flag-84/snake/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 23,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "row-through-flag-84/snake/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 25,
+      "ordinary_tested": 61,
+      "prime_positions_with_matching_color_in_pair": 4,
+      "prime_positions_considered": 23
+    },
+    {
+      "layout": "diagonal-main-91/rows/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 33,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-main-91/rows/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 32,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-main-91/cols/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 39,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-main-91/cols/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 34,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-main-91/spiral/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 31,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-main-91/spiral/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 36,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-main-91/snake/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 36,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-main-91/snake/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 32,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/rows/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 33,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/rows/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 35,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/cols/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 33,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/cols/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 33,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/spiral/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 35,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/spiral/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 35,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/snake/reverse-False",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 33,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    },
+    {
+      "layout": "diagonal-opposite-91/snake/reverse-True",
+      "max_ordinary_letters_under_any_fixed_color_pair_map": 31,
+      "ordinary_tested": 91,
+      "prime_positions_with_matching_color_in_pair": 0,
+      "prime_positions_considered": 24
+    }
+  ],
+  "best_prime_color_positions": 6,
+  "max_fixed_lookup_scores": {
+    "folded_decoded_ordinary": 25,
+    "diagonal_raw": 39
+  },
+  "candidate_materials": 794,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 1588,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 1588,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 794,
+        "decryptions": 3176,
+        "valid_padding": 5,
+        "padding_1": 5
+      },
+      "elapsed_seconds": 0.018,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 20,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 20,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 794,
+        "decryptions": 3176,
+        "valid_padding": 13,
+        "padding_1": 13
+      },
+      "elapsed_seconds": 0.023,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 52,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 52,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 794,
+        "decryptions": 3176,
+        "valid_padding": 13,
+        "padding_1": 13
+      },
+      "elapsed_seconds": 0.017,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The fold axis and dimensions are fixed from the original raster before comparing the upper and lower one-bit totals."
+  ]
+}

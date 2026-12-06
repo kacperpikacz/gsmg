@@ -1,0 +1,158 @@
+{
+  "scope": "Compare the exact nine-letter histogram of 61 ordinary DBBI letters with contiguous slices from FAED, both absolute and local prime and nonprime streams, the fixed instruction masks, and consecutive or paired matrix columns. Sort the nine count bins to permit any one-to-one relabeling, and use total variation distance as the minimum glyph edits even if all positions may be freely permuted. A control freshly shuffles the whole FAED tape preserving its nine raw counts and redoes the identical layout search.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "target_sorted_counts": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    8,
+    10,
+    10,
+    11
+  ],
+  "distinct_61_position_projections": 6302,
+  "exact_histogram_matches": 1,
+  "closest_histogram_minimum_glyph_edits": 0,
+  "closest_histograms": [
+    {
+      "histogram": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        8,
+        10,
+        10,
+        11
+      ],
+      "examples": [
+        [
+          [
+            "5",
+            "two-column",
+            0,
+            1
+          ],
+          74
+        ]
+      ]
+    }
+  ],
+  "first_exact_frequency_examples": [
+    {
+      "layout": [
+        [
+          "5",
+          "two-column",
+          0,
+          1
+        ],
+        74
+      ],
+      "unmapped_exact_positions": 4
+    }
+  ],
+  "shuffle_reference": {
+    "trials": 700,
+    "at_or_above_fit": 277,
+    "shortest_distance_histogram": {
+      "0": 277,
+      "1": 422,
+      "2": 1
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit evaluates symbol-frequency matches without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit evaluates symbol-frequency matches without deriving candidate private keys."
+    }
+  },
+  "exact_histogram_order_check": [
+    {
+      "layout": [
+        [
+          "5",
+          "two-column",
+          0,
+          1
+        ],
+        74
+      ],
+      "best_exact_order_score_with_histogram_preserving_mapping": 13,
+      "one_based_source_projection": [
+        381,
+        382,
+        386,
+        387,
+        391,
+        392,
+        396,
+        397,
+        401,
+        402,
+        406,
+        407,
+        411,
+        412,
+        416,
+        417,
+        421,
+        422,
+        426,
+        427,
+        431,
+        432,
+        436,
+        437,
+        441,
+        442,
+        446,
+        447,
+        451,
+        452,
+        456,
+        457,
+        461,
+        462,
+        466,
+        467,
+        471,
+        472,
+        476,
+        477,
+        481,
+        482,
+        486,
+        487,
+        491,
+        492,
+        496,
+        497,
+        501,
+        502,
+        506,
+        507,
+        511,
+        512,
+        516,
+        517,
+        521,
+        522,
+        526,
+        527,
+        531
+      ]
+    }
+  ]
+}

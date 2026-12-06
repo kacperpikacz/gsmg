@@ -1,0 +1,744 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "research/dbbi-16b7y-rabbit-eye-ray-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "After normalizing gray to white, require a candidate flag to give the same mask under byte and ring models, and require the 16/7 count from Architect. Try all 16 Boolean tables before comparing to any DBBI colors. The first model uses the native assignments of the marked left endpoint and right-side bit or ring membership and one shared operator. Controls also try swapping byte sides and reflecting the gray bit column and, in a separate set, allow the two branches to use unrelated rules. This compares only the declared positions and geometry, which were developed from the original puzzle after its release.",
+  "truth_table_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "OR_gate_value": 14,
+  "cases": {
+    "native operand positions and shared gate": {
+      "anywhere": {
+        "number_of_distinct_rule_and_cell_pairs": 2,
+        "distinct_coordinates": [
+          [
+            5,
+            6
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 2
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 180,
+            "file_coordinate": [
+              5,
+              6
+            ],
+            "on_measured_eye_row": false,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "eye row": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "actual gray coordinate": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      }
+    },
+    "either operand orientation and shared gate": {
+      "anywhere": {
+        "number_of_distinct_rule_and_cell_pairs": 2,
+        "distinct_coordinates": [
+          [
+            5,
+            6
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 2
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 180,
+            "file_coordinate": [
+              5,
+              6
+            ],
+            "on_measured_eye_row": false,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "eye row": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "actual gray coordinate": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      }
+    },
+    "either operand orientation and any bit direction with shared gate": {
+      "anywhere": {
+        "number_of_distinct_rule_and_cell_pairs": 3,
+        "distinct_coordinates": [
+          [
+            5,
+            6
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 3
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 173,
+            "file_coordinate": [
+              8,
+              10
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": true,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 180,
+            "file_coordinate": [
+              5,
+              6
+            ],
+            "on_measured_eye_row": false,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "eye row": {
+        "number_of_distinct_rule_and_cell_pairs": 2,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 2
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 173,
+            "file_coordinate": [
+              8,
+              10
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": true,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "actual gray coordinate": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      }
+    },
+    "native operand positions with distinct gates allowed": {
+      "anywhere": {
+        "number_of_distinct_rule_and_cell_pairs": 2,
+        "distinct_coordinates": [
+          [
+            5,
+            6
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 2
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 180,
+            "file_coordinate": [
+              5,
+              6
+            ],
+            "on_measured_eye_row": false,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "eye row": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "actual gray coordinate": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      }
+    },
+    "either operand orientation and any bit direction with distinct gates allowed": {
+      "anywhere": {
+        "number_of_distinct_rule_and_cell_pairs": 3,
+        "distinct_coordinates": [
+          [
+            5,
+            6
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 3
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 173,
+            "file_coordinate": [
+              8,
+              10
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": true,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 180,
+            "file_coordinate": [
+              5,
+              6
+            ],
+            "on_measured_eye_row": false,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "eye row": {
+        "number_of_distinct_rule_and_cell_pairs": 2,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 2
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          },
+          {
+            "cell": 173,
+            "file_coordinate": [
+              8,
+              10
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": true,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      },
+      "actual gray coordinate": {
+        "number_of_distinct_rule_and_cell_pairs": 1,
+        "distinct_coordinates": [
+          [
+            8,
+            5
+          ]
+        ],
+        "color_sequences": [
+          "BBBBYBBBYYBBBBYBBYYBBYB"
+        ],
+        "gate_pairs": [
+          {
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "count": 1
+          }
+        ],
+        "DBBI_mask_predicted_before_comparison": true,
+        "exact_matches_to_held_out_DBBI": [
+          {
+            "cell": 164,
+            "file_coordinate": [
+              8,
+              5
+            ],
+            "on_measured_eye_row": true,
+            "anchor_in_payload": true,
+            "swapped_operand_roles": false,
+            "mirrored_bit_column": false,
+            "byte_gate": 14,
+            "geometric_gate": 14,
+            "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+          }
+        ]
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers a logical relation and generates no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers a logical relation and generates no private-key candidates."
+    }
+  },
+  "actual_observed_DBBI": "BBBBYBBBYYBBBBYBBYYBBYB"
+}

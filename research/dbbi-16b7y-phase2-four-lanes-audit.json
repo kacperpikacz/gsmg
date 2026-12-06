@@ -1,0 +1,33 @@
+{
+  "scope": "Split the verified Phase 2 path into four 24-byte lanes, first at literal 24-byte boundaries and separately at the three d separators. Pad shorter lanes by left or right attachment, using zero, d, or a space, and include lane reversal and both global directions. Compare direct rowwise Boolean operators and byte sums, then any fixed four-input Boolean table that maps each column\u2019s four corresponding bits to one output bit. For the DBBI-only control, require the table to fit the 23 bits under the native OR check. A full bitwise URL match is a much stronger requirement than matching its boundary pattern.",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/primary-path/phase1/README.md",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "unique_four_lane_layouts": 192,
+  "results": {
+    "exact_arbitrary_fixed_bit_lookup": 0,
+    "direct_byte_operations": 960,
+    "direct_URL_hits": 0,
+    "direct_DBBI_hits": 0,
+    "arbitrary_bit_lookup_can_fit_all_DBBI": 0
+  },
+  "best_bytes_of_original_URL_directly": 2,
+  "best_exact_colors_directly": 19,
+  "arbitrary_shared_bit_lookup_best_original_URL_bits": 155,
+  "arbitrary_shared_bit_lookup_best_DBBI_colors_with_all_yellows_fixed": 22,
+  "one_model_that_fits_DBBI_if_any": null,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-party route and color structure, and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests first-party route and color structure, and derives no private key candidates."
+    }
+  }
+}

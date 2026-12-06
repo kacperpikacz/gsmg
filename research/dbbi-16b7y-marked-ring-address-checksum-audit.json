@@ -1,0 +1,66 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "standard_reference": "https://developer.bitcoin.org/reference/transactions.html",
+  "scope": "The marked concentric ring starts immediately after 160 bits, leaving 32 URL bits and four pad bits. Treat the two actual fields as a putative public HASH160 and existing four-byte Base58Check checksum. Confirm controls by independently decoding and re-encoding both authentic prize addresses. Test the native split and physical ring-preserving d4 orientations, whole-byte outer rotations, four-bit inner rotations, binary polarity, and independent byte reversals. Check all possible version bytes against each distinct payload, and compare the public payload and trailer to both published addresses. This operation does not produce candidate private keys.",
+  "native_poster_split": {
+    "outside_20_bytes": "gsmg.io/theseedispla",
+    "inside_4_bytes": "nted",
+    "actual_4_bytes_hex": "6e746564",
+    "correct_checksum_if_mainnet_P2PKH": "9a4efcc0",
+    "native_poster_is_valid_for_any_version": false
+  },
+  "distinct_20_byte_fields": 1280,
+  "distinct_20_plus_4_pairs": 23040,
+  "checksums_actually_computed": 327680,
+  "pairs_passing_authentic_DBBI_color_rule": 1,
+  "closest_checksum_bytes_for_mainnet_version": 2,
+  "internally_valid_pairs": [
+    {
+      "recipe": [
+        7,
+        16,
+        8,
+        false,
+        true,
+        true,
+        false
+      ],
+      "version": 137,
+      "address": "xBnQxV8ctvAN8FZaNF7DHgoKLiknELuLPU",
+      "raw_payload_hex": "2629396fe2b3d3222b2b3d2b0616a23316d33223",
+      "raw_checksum_hex": "33a2bbf3",
+      "DBBI_colors_matched": 14,
+      "independent_openssl_checksum_verified": true
+    }
+  ],
+  "public_address_payload_checks": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "20_byte_payload_comparisons": 23040,
+      "valid_candidate_matches": 0,
+      "matches_to_payload": 0,
+      "matches_to_checksum_field": 0
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "20_byte_payload_comparisons": 23040,
+      "valid_candidate_matches": 0,
+      "matches_to_payload": 0,
+      "matches_to_checksum_field": 0
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests public address payloads and checksum formats. No private-key candidate was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests public address payloads and checksum formats. No private-key candidate was derived."
+    }
+  }
+}

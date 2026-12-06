@@ -1,0 +1,179 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json",
+    "research/dbbi-16b7y-fixed-spatial-offset-audit.json"
+  ],
+  "scope": "Apply a fixed immediate-neighbor OR rule to the first 23 physically painted cells of every declared poster route, using the original palette and an off-grid white default. Compare all four orthogonal directions. Only after matching the marker sequence, ask whether the whole traversal has every eighth tile painted and whether its binary stream resembles a URL.",
+  "raster_routes": 9408,
+  "observed_reading": "16B/7Y",
+  "results": {
+    "left": {
+      "routes_matching_color_readout": 12,
+      "distinct_marker_orders": 1,
+      "distinct_raw_24byte_streams": 12,
+      "also_all_24_painted_byte_ends": 1,
+      "framed_routes": [
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 0,
+          "URL_if_printable": "gsmg.io/theseedisplanted"
+        }
+      ],
+      "printable_streams": [
+        "gsmg.io/theseedisplanted"
+      ],
+      "syntactic_URL_streams": [
+        "gsmg.io/theseedisplanted"
+      ],
+      "contains_original_URL": true,
+      "paired_route_examples": [
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 0
+        },
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 1
+        },
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 2
+        },
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 3
+        },
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 4
+        },
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 5
+        },
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 6
+        },
+        {
+          "kind": "spiral",
+          "orientation": 0,
+          "reverse": false,
+          "offset": 7
+        }
+      ]
+    },
+    "right": {
+      "routes_matching_color_readout": 0,
+      "distinct_marker_orders": 0,
+      "distinct_raw_24byte_streams": 0,
+      "also_all_24_painted_byte_ends": 0,
+      "framed_routes": [],
+      "printable_streams": [],
+      "syntactic_URL_streams": [],
+      "contains_original_URL": false,
+      "paired_route_examples": []
+    },
+    "up": {
+      "routes_matching_color_readout": 8,
+      "distinct_marker_orders": 1,
+      "distinct_raw_24byte_streams": 8,
+      "also_all_24_painted_byte_ends": 0,
+      "framed_routes": [],
+      "printable_streams": [],
+      "syntactic_URL_streams": [],
+      "contains_original_URL": false,
+      "paired_route_examples": [
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 181
+        },
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 182
+        },
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 183
+        },
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 184
+        },
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 185
+        },
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 186
+        },
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 187
+        },
+        {
+          "kind": "spiral",
+          "orientation": 3,
+          "reverse": false,
+          "offset": 188
+        }
+      ]
+    },
+    "down": {
+      "routes_matching_color_readout": 0,
+      "distinct_marker_orders": 0,
+      "distinct_raw_24byte_streams": 0,
+      "also_all_24_painted_byte_ends": 0,
+      "framed_routes": [],
+      "printable_streams": [],
+      "syntactic_URL_streams": [],
+      "contains_original_URL": false,
+      "paired_route_examples": []
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This selects geometric readout paths and yields no candidate private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This selects geometric readout paths and yields no candidate private scalar."
+    }
+  }
+}

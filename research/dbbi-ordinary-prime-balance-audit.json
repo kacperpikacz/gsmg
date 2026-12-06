@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "research/dbbi-nonprime-ring-audit.json",
+    "research/dbbi-original-24-markers.json",
+    "output/index.html"
+  ],
+  "prime_balance": {
+    "phase": "Original 83- and 84-letter DBBI readings from the same raw stream",
+    "groups": {
+      "A=0": {
+        "letters": "CDFH",
+        "selected": 30
+      },
+      "A=1": {
+        "letters": "BCEG",
+        "selected": 30
+      }
+    },
+    "four-way_partition": {
+      "prime_by_both": 8,
+      "only_A0": 22,
+      "only_A1": 22,
+      "by_neither": 8
+    },
+    "original_dbbi_parses": [
+      {
+        "letter_slots": 84,
+        "prime_colors": {
+          "B": 17,
+          "Y": 6
+        },
+        "ordinary_count": 61,
+        "prime_counts": {
+          "A=0": 29,
+          "A=1": 31
+        }
+      },
+      {
+        "letter_slots": 83,
+        "prime_colors": {
+          "B": 16,
+          "Y": 7
+        },
+        "ordinary_count": 60,
+        "prime_counts": {
+          "A=0": 29,
+          "A=1": 30
+        }
+      },
+      {
+        "letter_slots": 84,
+        "prime_colors": {
+          "B": 16,
+          "Y": 7
+        },
+        "ordinary_count": 61,
+        "prime_counts": {
+          "A=0": 30,
+          "A=1": 31
+        }
+      },
+      {
+        "letter_slots": 83,
+        "prime_colors": {
+          "B": 15,
+          "Y": 8
+        },
+        "ordinary_count": 60,
+        "prime_counts": {
+          "A=0": 30,
+          "A=1": 30
+        }
+      }
+    ],
+    "fixed_frequency_controls": {
+      "distinct_frequency_assignments": 30240,
+      "both_prime_counts_equal_30": 72,
+      "caveat": "The assignments permute observed counts between letter labels. Balance was noticed after inspection; this frequency is not a discovery p-value."
+    },
+    "verification": {
+      "direct_candidates": 100,
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 200,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 200,
+          "matches": 0,
+          "status": "no-match"
+        }
+      },
+      "matches": [],
+      "aes": {
+        "phase32-final": {
+          "counts": {
+            "candidate_materials": 80,
+            "decryptions": 320
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        },
+        "salphaseion-inner": {
+          "counts": {
+            "candidate_materials": 80,
+            "decryptions": 320,
+            "valid_padding": 3,
+            "padding_1": 3
+          },
+          "elapsed_seconds": 0.003,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 12,
+              "matches": 0,
+              "status": "no-match"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 12,
+              "matches": 0,
+              "status": "no-match"
+            }
+          }
+        },
+        "cosmic-duality": {
+          "counts": {
+            "candidate_materials": 80,
+            "decryptions": 320,
+            "valid_padding": 2,
+            "padding_1": 2
+          },
+          "elapsed_seconds": 0.002,
+          "kdf_modes": [
+            "sha256",
+            "md5"
+          ],
+          "cipher_bits": [
+            256
+          ],
+          "password_transforms": [
+            "raw",
+            "sha256-hex"
+          ],
+          "review_candidates": [],
+          "address_results": {
+            "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            },
+            "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+              "comparisons": 0,
+              "matches": 0,
+              "status": "not-run"
+            }
+          }
+        }
+      },
+      "controls": [
+        "phase2",
+        "phase3",
+        "phase3.2",
+        "secp256k1-key-1-compressed-and-uncompressed"
+      ]
+    },
+    "source_comparisons": {
+      "source": "Original DBBI and FAED fields in src/secondary-path/phase.html",
+      "contiguous_60_letter_windows": {
+        "FAED": {
+          "windows": 511,
+          "both_prime_counts_equal_30": 0
+        },
+        "DBBI": {
+          "windows": 32,
+          "both_prime_counts_equal_30": 0
+        }
+      },
+      "FAED_random_samples_without_replacement": {
+        "trials": 100000,
+        "letters_per_sample": 60,
+        "seed": 301930,
+        "both_prime_counts_equal_30": 101
+      },
+      "caveat": "The raw FAED and DBBI windows overlap and are not independent. FAED has a different letter distribution and generation process from DBBI. These are comparison benchmarks, not tests of author intent."
+    }
+  },
+  "exact_text_checks": {
+    "routes": 68,
+    "url_checks": [
+      {
+        "target_encoding": "url/five-base9-digits-per-two-byte-integer/big",
+        "best_equal_symbols_of_60": 22,
+        "best_view": "width=10/columns/revr=True/revc=True",
+        "ordered_frequency_multiset_matches": false
+      },
+      {
+        "target_encoding": "url/five-base9-digits-per-two-byte-integer/little",
+        "best_equal_symbols_of_60": 23,
+        "best_view": "width=2/columns/revr=True/revc=False",
+        "ordered_frequency_multiset_matches": false
+      },
+      {
+        "target_encoding": "url/five-trits-per-byte/high-low",
+        "best_equal_symbols_of_60": 23,
+        "best_view": "perimeter/corner=0/direction=-1",
+        "ordered_frequency_multiset_matches": false
+      },
+      {
+        "target_encoding": "url/five-trits-per-byte/low-high",
+        "best_equal_symbols_of_60": 23,
+        "best_view": "perimeter/corner=0/direction=-1",
+        "ordered_frequency_multiset_matches": false
+      },
+      {
+        "target_encoding": "reverse-url/five-base9-digits-per-two-byte-integer/big",
+        "best_equal_symbols_of_60": 21,
+        "best_view": "width=15/columns/revr=False/revc=True",
+        "ordered_frequency_multiset_matches": false
+      },
+      {
+        "target_encoding": "reverse-url/five-base9-digits-per-two-byte-integer/little",
+        "best_equal_symbols_of_60": 22,
+        "best_view": "width=4/columns/revr=False/revc=True",
+        "ordered_frequency_multiset_matches": false
+      },
+      {
+        "target_encoding": "reverse-url/five-trits-per-byte/high-low",
+        "best_equal_symbols_of_60": 22,
+        "best_view": "width=10/columns/revr=False/revc=True",
+        "ordered_frequency_multiset_matches": false
+      },
+      {
+        "target_encoding": "reverse-url/five-trits-per-byte/low-high",
+        "best_equal_symbols_of_60": 22,
+        "best_view": "width=10/columns/revr=False/revc=True",
+        "ordered_frequency_multiset_matches": false
+      }
+    ],
+    "named_literals": [
+      "THISPASSWORD",
+      "HILLFEXMGSGQ",
+      "BTCSEED",
+      "SHAKMODEST",
+      "YINYANG",
+      "YINGYANG",
+      "PRIVATEKEY",
+      "MATRIXSUMLIST",
+      "THEMATRIXHASYOU"
+    ],
+    "named_literal_matches": [],
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "No exact decoded clue was produced."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "No exact decoded clue was produced."
+      }
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "scope": "Close the original 24-byte poster cycle and check its predicted extra color. Recreate FAED as 95 six-glyph records, select 24 prime-numbered records, and apply OR to any pair of fixed readout lanes after one shared A-I binary mapping. Fit to only the first 22 canonical DBBI colors, then check the held-out 23rd color and the closing edge. Test three record layouts, both prime origins and directions, both with and without allowing all circular openings. Count all distinct equal-weight prefixes as a conditional schedule control.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "poster_closure_pair": "dg",
+  "poster_closure_inputs": [
+    0,
+    0
+  ],
+  "poster_closure_bit": 0,
+  "poster_differences_from_painted_after_closure": [
+    21
+  ],
+  "effect_of_fixed_host_and_last_painted_bit": "Every 24-byte path with the same initial URL byte and terminal painted bit gives the same yellow closure, independently of DBBI.",
+  "equal_weight_prefix_reference_count": 170544,
+  "fixed_start": {
+    "distinct_prefixes_with_required_count": 11156,
+    "exact_first22_fits_by_open_last_and_closure": [
+      {
+        "open_last": 0,
+        "closure": 1,
+        "recipes": 2
+      }
+    ],
+    "examples": [
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": true,
+        "left_lane": 1,
+        "right_lane": 2,
+        "offset": 0,
+        "mapping": 146,
+        "last_open_color": 0,
+        "closing_color": 1
+      },
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": true,
+        "left_lane": 1,
+        "right_lane": 2,
+        "offset": 0,
+        "mapping": 154,
+        "last_open_color": 0,
+        "closing_color": 1
+      }
+    ]
+  },
+  "free_circular_start": {
+    "distinct_prefixes_with_required_count": 134200,
+    "exact_first22_fits_by_open_last_and_closure": [
+      {
+        "open_last": 0,
+        "closure": 0,
+        "recipes": 3
+      },
+      {
+        "open_last": 0,
+        "closure": 1,
+        "recipes": 6
+      }
+    ],
+    "examples": [
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": false,
+        "left_lane": 1,
+        "right_lane": 4,
+        "offset": 21,
+        "mapping": 153,
+        "last_open_color": 0,
+        "closing_color": 0
+      },
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": false,
+        "left_lane": 1,
+        "right_lane": 4,
+        "offset": 21,
+        "mapping": 155,
+        "last_open_color": 0,
+        "closing_color": 1
+      },
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": false,
+        "left_lane": 1,
+        "right_lane": 4,
+        "offset": 21,
+        "mapping": 157,
+        "last_open_color": 0,
+        "closing_color": 0
+      },
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": false,
+        "left_lane": 1,
+        "right_lane": 4,
+        "offset": 21,
+        "mapping": 159,
+        "last_open_color": 0,
+        "closing_color": 1
+      },
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": false,
+        "left_lane": 5,
+        "right_lane": 3,
+        "offset": 17,
+        "mapping": 162,
+        "last_open_color": 0,
+        "closing_color": 0
+      },
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": true,
+        "left_lane": 1,
+        "right_lane": 2,
+        "offset": 0,
+        "mapping": 146,
+        "last_open_color": 0,
+        "closing_color": 1
+      },
+      {
+        "layout": "six_consecutive",
+        "index_origin": 0,
+        "reverse": true,
+        "left_lane": 1,
+        "right_lane": 2,
+        "offset": 0,
+        "mapping": 154,
+        "last_open_color": 0,
+        "closing_color": 1
+      },
+      {
+        "layout": "six_strides",
+        "index_origin": 1,
+        "reverse": false,
+        "left_lane": 5,
+        "right_lane": 5,
+        "offset": 2,
+        "mapping": 320,
+        "last_open_color": 0,
+        "closing_color": 1
+      },
+      {
+        "layout": "six_strides",
+        "index_origin": 1,
+        "reverse": false,
+        "left_lane": 5,
+        "right_lane": 5,
+        "offset": 2,
+        "mapping": 324,
+        "last_open_color": 0,
+        "closing_color": 1
+      }
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares boundary masks without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares boundary masks without deriving candidate private keys."
+    }
+  }
+}

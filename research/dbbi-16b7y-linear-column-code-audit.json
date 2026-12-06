@@ -1,0 +1,510 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Represent each of thirteen DBBI columns as seven bits using any one fixed, nonconstant A-I flag assignment, optionally separating the extra e in a yellow token. Ask if a common affine map of seven input bits yields the data bits of the corresponding thirteen ASCII characters of matrixsumlist. Test both fills, row/column reflections and the supported prefix offsets. Separately fit only the first eight columns and test what is determined in the remaining five, abstaining on out-of-span inputs.",
+  "distinct_layouts": 80,
+  "maps_remaining_after_necessary_distinct_value_check": 56104,
+  "exact_full_transform_matches": [],
+  "held_out_correct_counts": {
+    "0": 9968,
+    "1": 1784,
+    "2": 108,
+    "3": 8
+  },
+  "by_layout": {
+    "(0, False, False, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 76,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, False, False, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 76,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(0, False, False, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 76,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, False, False, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 76,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(0, False, True, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 122,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(0, False, True, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 88,
+      "best_held_out_matches_out_of_five": 3,
+      "best_predictable_of_five": 5
+    },
+    "(0, False, True, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 122,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(0, False, True, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 88,
+      "best_held_out_matches_out_of_five": 3,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, False, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 162,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, False, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 184,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, False, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 162,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, False, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 184,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, True, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 288,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, True, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 186,
+      "best_held_out_matches_out_of_five": 3,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, True, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 288,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(0, True, True, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 186,
+      "best_held_out_matches_out_of_five": 3,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, False, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 102,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, False, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 96,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, False, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 102,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, False, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 96,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, True, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 116,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, True, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 72,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, True, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 116,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(1, False, True, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 72,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, False, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 228,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, False, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 192,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, False, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 228,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, False, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 192,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, True, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 250,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, True, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 180,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, True, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 250,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(1, True, True, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 180,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, False, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 92,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, False, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 100,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, False, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 92,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, False, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 100,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, True, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 82,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, True, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 82,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, True, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 82,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, False, True, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 82,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, False, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 214,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, False, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 218,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, False, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 214,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, False, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 218,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, True, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 194,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, True, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 162,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, True, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 194,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(2, True, True, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 162,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, False, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 84,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, False, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 112,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, False, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 84,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, False, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 112,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, True, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 128,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, True, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 82,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, True, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 128,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, False, True, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 82,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, False, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 204,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, False, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 208,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, False, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 204,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, False, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 208,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, True, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 272,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, True, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 178,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, True, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 272,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(3, True, True, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 178,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, False, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 90,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, False, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 108,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, False, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 90,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, False, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 108,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, True, False, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 100,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, True, False, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 54,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, True, True, False, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 100,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(4, False, True, True, True, 9)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 54,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, False, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 190,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, False, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 210,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, False, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 190,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, False, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 210,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, True, False, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 212,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, True, False, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 140,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, True, True, False, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 212,
+      "best_held_out_matches_out_of_five": 2,
+      "best_predictable_of_five": 5
+    },
+    "(4, True, True, True, True, 10)": {
+      "all_13_solutions": 0,
+      "training_eight_count": 140,
+      "best_held_out_matches_out_of_five": 1,
+      "best_predictable_of_five": 5
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed instruction decoder verification, without deriving a candidate private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed instruction decoder verification, without deriving a candidate private scalar."
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-faed-record-phase-audit.json"
+  ],
+  "scope": "Assign the 95 complete FAED records to the 95 actual zero-valued raster cells in the original poster spiral. Reorder physical cells by competing spiral, rows, snake and diagonal routes, all square symmetries, directions and starting cells. Test prime indexes of zero-cell ordinals or prime absolute grid steps. Only compare selectors that choose exactly 24 records, in route, tape or reversed order. Keep the matched FAED ternary flag and both physical glyph columns fixed.",
+  "distinct_physical_raster_paths": 9408,
+  "mapped_zero_cells": 95,
+  "checks": {
+    "ordinal-among-zero-cells": {
+      "distinct_FAED_record_orders": 18208,
+      "distinct_exact_matches_by_DBBI_length": {
+        "83": 1
+      },
+      "exact_matches": {
+        "83": [
+          {
+            "FAED_record_sequence_zero_based": [
+              89,
+              83,
+              79,
+              73,
+              71,
+              67,
+              61,
+              59,
+              53,
+              47,
+              43,
+              41,
+              37,
+              31,
+              29,
+              23,
+              19,
+              17,
+              13,
+              11,
+              7,
+              5,
+              3,
+              2
+            ],
+            "route_aliases": 8,
+            "first_route_examples": [
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  0
+                ],
+                0,
+                "reverse-geometric"
+              ],
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  0
+                ],
+                0,
+                "reverse-tape"
+              ],
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  1
+                ],
+                1,
+                "reverse-geometric"
+              ],
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  1
+                ],
+                1,
+                "reverse-tape"
+              ],
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  2
+                ],
+                1,
+                "reverse-geometric"
+              ],
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  2
+                ],
+                1,
+                "reverse-tape"
+              ],
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  3
+                ],
+                1,
+                "reverse-geometric"
+              ],
+              [
+                [
+                  "spiral",
+                  [
+                    false,
+                    false,
+                    false
+                  ],
+                  false,
+                  3
+                ],
+                1,
+                "reverse-tape"
+              ]
+            ],
+            "native_expected_sequence": true
+          }
+        ]
+      },
+      "score_histograms": {
+        "84": {
+          "3": 6,
+          "4": 9,
+          "5": 52,
+          "6": 149,
+          "7": 416,
+          "8": 908,
+          "9": 1580,
+          "10": 2319,
+          "11": 2849,
+          "12": 2968,
+          "13": 2632,
+          "14": 1936,
+          "15": 1266,
+          "16": 698,
+          "17": 281,
+          "18": 99,
+          "19": 31,
+          "20": 8,
+          "22": 1
+        },
+        "83": {
+          "4": 20,
+          "5": 59,
+          "6": 176,
+          "7": 477,
+          "8": 1022,
+          "9": 1662,
+          "10": 2353,
+          "11": 2887,
+          "12": 2971,
+          "13": 2547,
+          "14": 1885,
+          "15": 1164,
+          "16": 585,
+          "17": 269,
+          "18": 96,
+          "19": 27,
+          "20": 5,
+          "21": 2,
+          "23": 1
+        }
+      },
+      "best_matches": {
+        "84": 22,
+        "83": 23
+      }
+    },
+    "absolute-grid-step": {
+      "distinct_FAED_record_orders": 2668,
+      "distinct_exact_matches_by_DBBI_length": {},
+      "exact_matches": {},
+      "score_histograms": {
+        "84": {
+          "4": 1,
+          "5": 4,
+          "6": 21,
+          "7": 39,
+          "8": 91,
+          "9": 195,
+          "10": 302,
+          "11": 406,
+          "12": 430,
+          "13": 420,
+          "14": 356,
+          "15": 201,
+          "16": 136,
+          "17": 44,
+          "18": 16,
+          "19": 5,
+          "20": 1
+        },
+        "83": {
+          "4": 3,
+          "5": 9,
+          "6": 12,
+          "7": 46,
+          "8": 106,
+          "9": 210,
+          "10": 343,
+          "11": 378,
+          "12": 441,
+          "13": 431,
+          "14": 302,
+          "15": 223,
+          "16": 93,
+          "17": 52,
+          "18": 12,
+          "19": 5,
+          "20": 2
+        }
+      },
+      "best_matches": {
+        "84": 20,
+        "83": 20
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed physical order and indexing verification without deriving a private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed physical order and indexing verification without deriving a private scalar."
+    }
+  }
+}

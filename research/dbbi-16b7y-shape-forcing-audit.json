@@ -1,0 +1,112 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Assume consecutive prime-numbered decoded slots, one raw symbol for each ordinary or blue position and two for a yellow position. Ask which lengths are compatible with 23 boundaries, seven yellow positions and one yellow position in each equal-width row. Check the original raw prefix as the phase within the rectangular layout. These are geometric format constraints, not evidence that the author explicitly stated the row rule.",
+  "formula": "raw length = decoded length + yellow count. One yellow per equal-width row forces the decoded length to be a multiple of the yellow count.",
+  "shape_predictions_by_marker_count": {
+    "open_boundaries": {
+      "marker_count": 23,
+      "yellow_count": 7,
+      "decoded_lengths_for_prime_count": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "raw_length_minimum": 90,
+      "uniform_row_candidates": [
+        {
+          "decoded_width": 12,
+          "rows": 7,
+          "decoded_length": 84,
+          "raw_length": 91
+        }
+      ]
+    },
+    "one_color_per_poster_byte_with_DBBI_yellow_count": {
+      "marker_count": 24,
+      "yellow_count": 7,
+      "decoded_lengths_for_prime_count": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "raw_length_minimum": 96,
+      "uniform_row_candidates": [
+        {
+          "decoded_width": 13,
+          "rows": 7,
+          "decoded_length": 91,
+          "raw_length": 98
+        }
+      ]
+    },
+    "all_original_painted_colors": {
+      "marker_count": 24,
+      "yellow_count": 9,
+      "decoded_lengths_for_prime_count": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "raw_length_minimum": 98,
+      "uniform_row_candidates": [
+        {
+          "decoded_width": 10,
+          "rows": 9,
+          "decoded_length": 90,
+          "raw_length": 99
+        }
+      ]
+    }
+  },
+  "observed_raw_length": 91,
+  "verified_layout": {
+    "decoded_rows": 7,
+    "decoded_row_width": 12,
+    "raw_row_width": 13,
+    "native_without_wrap_raw_widths": [
+      13,
+      13,
+      13,
+      13,
+      12,
+      14,
+      13
+    ],
+    "one_letter_wrapped_phases": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "actual_literal_prefix": "dbbi",
+    "removing_prefix_leaves_divisible_length": false
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This predicts source dimensions; it does not derive private scalar material."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This predicts source dimensions; it does not derive private scalar material."
+    }
+  }
+}

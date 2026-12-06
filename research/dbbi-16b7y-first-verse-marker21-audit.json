@@ -1,0 +1,238 @@
+{
+  "scope": "Compare the exact first twenty-four-letter line of the creator\u2019s color clue with the verified 24-byte poster URL. Under the established OR tap, enumerate the positions giving a 01 pair, namely where the right operand changes the left end from yellow to blue. Highlight those where the next word is a named capitalized color. Test every right-bit column, all reorderings of the original six words, and a control keeping Red last. These are formal ordering controls, not synthetic English poems or odds of author intent.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/sowut_messages.json",
+    "research/dbbi-16b7y-original-color-poem-layout-audit.json"
+  ],
+  "creator_post_id": 1710,
+  "original_verse_words": [
+    "Roses",
+    "are",
+    "White",
+    "but",
+    "often",
+    "Red"
+  ],
+  "native_poster_changed_01_boundaries": {
+    "21": "nt"
+  },
+  "native_first_verse_changed_01_boundaries": {
+    "14": "bu",
+    "18": "ft",
+    "21": "nR"
+  },
+  "original_left_byte_at_shared_boundary": "n",
+  "original_verse_left_letter_at_shared_boundary": "n",
+  "all_taps": {
+    "1": {
+      "all_verse_flips": {},
+      "verse_flips_at_named_color_start": {},
+      "poster_flips": {},
+      "positions_with_match_at_named_color_start": []
+    },
+    "2": {
+      "all_verse_flips": {
+        "1": "Ro",
+        "7": "re",
+        "10": "hi",
+        "12": "te",
+        "14": "bu",
+        "16": "to",
+        "18": "ft",
+        "19": "te",
+        "21": "nR",
+        "22": "Re"
+      },
+      "verse_flips_at_named_color_start": {
+        "21": "nR"
+      },
+      "poster_flips": {
+        "5": ".i",
+        "9": "th",
+        "10": "he",
+        "15": "di",
+        "18": "pl",
+        "19": "la",
+        "21": "nt",
+        "22": "te"
+      },
+      "positions_with_match_at_named_color_start": [
+        21
+      ]
+    },
+    "3": {
+      "all_verse_flips": {
+        "1": "Ro",
+        "7": "re",
+        "10": "hi",
+        "12": "te",
+        "14": "bu",
+        "16": "to",
+        "18": "ft",
+        "19": "te",
+        "22": "Re"
+      },
+      "verse_flips_at_named_color_start": {},
+      "poster_flips": {
+        "5": ".i",
+        "9": "th",
+        "10": "he",
+        "15": "di",
+        "18": "pl",
+        "19": "la",
+        "21": "nt",
+        "22": "te"
+      },
+      "positions_with_match_at_named_color_start": []
+    },
+    "4": {
+      "all_verse_flips": {
+        "14": "bu",
+        "18": "ft",
+        "21": "nR"
+      },
+      "verse_flips_at_named_color_start": {
+        "21": "nR"
+      },
+      "poster_flips": {
+        "21": "nt"
+      },
+      "positions_with_match_at_named_color_start": [
+        21
+      ]
+    },
+    "5": {
+      "all_verse_flips": {
+        "1": "Ro",
+        "10": "hi",
+        "16": "to"
+      },
+      "verse_flips_at_named_color_start": {},
+      "poster_flips": {
+        "5": ".i",
+        "9": "th",
+        "15": "di",
+        "18": "pl"
+      },
+      "positions_with_match_at_named_color_start": []
+    },
+    "6": {
+      "all_verse_flips": {
+        "1": "Ro",
+        "7": "re",
+        "12": "te",
+        "14": "bu",
+        "16": "to",
+        "18": "ft",
+        "19": "te",
+        "22": "Re"
+      },
+      "verse_flips_at_named_color_start": {},
+      "poster_flips": {
+        "10": "he",
+        "18": "pl",
+        "21": "nt",
+        "22": "te"
+      },
+      "positions_with_match_at_named_color_start": []
+    },
+    "7": {
+      "all_verse_flips": {
+        "1": "Ro",
+        "16": "to",
+        "21": "nR"
+      },
+      "verse_flips_at_named_color_start": {
+        "21": "nR"
+      },
+      "poster_flips": {},
+      "positions_with_match_at_named_color_start": []
+    },
+    "8": {
+      "all_verse_flips": {
+        "1": "Ro",
+        "7": "re",
+        "10": "hi",
+        "12": "te",
+        "14": "bu",
+        "16": "to",
+        "19": "te",
+        "22": "Re"
+      },
+      "verse_flips_at_named_color_start": {},
+      "poster_flips": {
+        "5": ".i",
+        "10": "he",
+        "15": "di",
+        "19": "la",
+        "22": "te"
+      },
+      "positions_with_match_at_named_color_start": []
+    }
+  },
+  "word_order_controls": {
+    "all_orders": {
+      "trials": 720,
+      "color_word_start_matches_boundary21": 48,
+      "also_same_left_n": 24
+    },
+    "Red_last": {
+      "trials": 120,
+      "color_word_start_matches_boundary21": 48,
+      "also_same_left_n": 24
+    }
+  },
+  "other_hint_lines": [
+    {
+      "line": 1,
+      "length": 24,
+      "color_word_start_after_positions": [
+        8,
+        21
+      ],
+      "changes_at_color_word_starts": {
+        "21": "nR"
+      }
+    },
+    {
+      "line": 2,
+      "length": 29,
+      "color_word_start_after_positions": [
+        25
+      ],
+      "changes_at_color_word_starts": {}
+    },
+    {
+      "line": 3,
+      "length": 44,
+      "color_word_start_after_positions": [],
+      "changes_at_color_word_starts": {}
+    },
+    {
+      "line": 5,
+      "length": 77,
+      "color_word_start_after_positions": [],
+      "changes_at_color_word_starts": {}
+    },
+    {
+      "line": 7,
+      "length": 8,
+      "color_word_start_after_positions": [],
+      "changes_at_color_word_starts": {}
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares exact author text and poster bytes without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares exact author text and poster bytes without deriving candidate private keys."
+    }
+  }
+}

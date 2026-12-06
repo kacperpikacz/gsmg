@@ -1,0 +1,74 @@
+{
+  "scope": "Join two 91-symbol selections of the same original FAED field. The first takes absolute primes across SalPhaseIon; the second takes the local 104 prime positions and drops the thirteen header positions in the adjacent ASCII instruction. Compare affine operations modulo nine, selection between streams by the fixed instruction bits, and any fixed lookup of the two glyphs with or without the instruction bit. Test index origin, read direction, 7x13 transposition and the independently used raw four-position offset. Run shuffled-ordinary controls with all 30 raw color-token glyphs fixed. This is a joint equality test against canonical DBBI, not a general FAED decryption bound.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "target_glyphs": 91,
+  "distinct_projections": 288,
+  "best_matches": {
+    "fixed_mod_nine_affine": 30,
+    "instruction_selects_input": 22,
+    "unrestricted_pair_lookup": 71,
+    "unrestricted_pair_and_bit_lookup": 80
+  },
+  "best_case": {
+    "fixed_mod_nine_affine": [
+      0,
+      false,
+      0,
+      0,
+      "opposite_transpose",
+      "natural",
+      4
+    ],
+    "instruction_selects_input": [
+      1,
+      false,
+      1,
+      1,
+      "opposite_transpose",
+      "transposed",
+      4
+    ],
+    "unrestricted_pair_lookup": [
+      1,
+      true,
+      1,
+      0,
+      "opposite_transpose",
+      "natural",
+      4
+    ],
+    "unrestricted_pair_and_bit_lookup": [
+      1,
+      true,
+      1,
+      0,
+      "transposed",
+      "opposite_transpose",
+      4
+    ]
+  },
+  "ordinary_only_shuffle_controls": {
+    "unrestricted_pair_lookup": {
+      "trials": 600,
+      "at_or_above_maximum": 127
+    },
+    "unrestricted_pair_and_bit_lookup": {
+      "trials": 600,
+      "at_or_above_maximum": 500
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests fidelity to a known source string and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests fidelity to a known source string and derives no private key candidates."
+    }
+  }
+}

@@ -1,0 +1,1111 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json"
+  ],
+  "distinct_physical_routes": 9408,
+  "physical_byte_streams": 36864,
+  "two_bit_truth_tables_per_stream": 1024,
+  "arithmetic_rule_comparisons": 4718592,
+  "results": {
+    "DBBI-83": {
+      "all_byte_streams": {
+        "matching_routes": 0,
+        "distinct_byte_streams": 0,
+        "printable_streams": 0,
+        "matches": []
+      },
+      "full_palette_framing": {
+        "matching_routes": 0,
+        "distinct_byte_streams": 0,
+        "printable_streams": 0,
+        "matches": []
+      },
+      "FEFEFE_right_bit": {
+        "matching_routes": 0,
+        "distinct_byte_streams": 0,
+        "printable_streams": 0,
+        "matches": []
+      },
+      "FEFEFE_right_bit_and_left_LSB": {
+        "matching_routes": 0,
+        "distinct_byte_streams": 0,
+        "printable_streams": 0,
+        "matches": []
+      },
+      "arithmetic-output-bit": {
+        "matching_routes": 0,
+        "matches": []
+      }
+    },
+    "DBBI-84": {
+      "all_byte_streams": {
+        "matching_routes": 16,
+        "distinct_byte_streams": 16,
+        "printable_streams": 2,
+        "matches": [
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "67736d672e696f2f746865736565646973706c616e746564",
+            "printable": true,
+            "ascii_if_printable": "gsmg.io/theseedisplanted",
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e918b9a9b",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 3,
+            "painted_byte_ends": 0,
+            "raw_hex": "e6ceb6e67496f6f42e16a6cea6a62696ce0e3686762ea626",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 7,
+                "right_bit_from_LSB": 3,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 3,
+            "painted_byte_ends": 0,
+            "raw_hex": "193149198b69090bd1e959315959d96931f1c97989d159d9",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 7,
+                "right_bit_from_LSB": 3,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 5,
+            "painted_byte_ends": 0,
+            "raw_hex": "cee6dace5cd2de5ee8d0cae6cacac8d2e6e0d8c2dce8cac8",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 1,
+                "right_bit_from_LSB": 5,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 5,
+            "painted_byte_ends": 0,
+            "raw_hex": "31192531a32d21a1172f35193535372d191f273d23173537",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 1,
+                "right_bit_from_LSB": 5,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 2,
+            "painted_byte_ends": 0,
+            "raw_hex": "73675b733a4b7b7a170b53675353134b67071b433b175313",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 6,
+                "right_bit_from_LSB": 2,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 2,
+            "painted_byte_ends": 0,
+            "raw_hex": "8c98a48cc5b48485e8f4ac98acacecb498f8e4bcc4e8acec",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 6,
+                "right_bit_from_LSB": 2,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 6,
+            "painted_byte_ends": 0,
+            "raw_hex": "9dcdb59cb9a5bcbdd1a195cd959591a5cdc1b185b9d19590",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 2,
+                "right_bit_from_LSB": 6,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 6,
+            "painted_byte_ends": 0,
+            "raw_hex": "62324a63465a43422e5e6a326a6a6e5a323e4e7a462e6a6f",
+            "printable": true,
+            "ascii_if_printable": "b2JcFZCB.^j2jjnZ2>NzF.jo",
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 2,
+                "right_bit_from_LSB": 6,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 1,
+            "painted_byte_ends": 0,
+            "raw_hex": "b9b3ad399da53dbd8b85a9b3a9a989a5b3838da19d8ba909",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 5,
+                "right_bit_from_LSB": 1,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 1,
+            "painted_byte_ends": 0,
+            "raw_hex": "464c52c6625ac242747a564c5656765a4c7c725e627456f6",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 5,
+                "right_bit_from_LSB": 1,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 7,
+            "painted_byte_ends": 0,
+            "raw_hex": "3b9b6b39734b797ba3432b9b2b2b234b9b83630b73a32b20",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 3,
+                "right_bit_from_LSB": 7,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 7,
+            "painted_byte_ends": 0,
+            "raw_hex": "c46494c68cb486845cbcd464d4d4dcb4647c9cf48c5cd4df",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 3,
+                "right_bit_from_LSB": 7,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 0,
+            "painted_byte_ends": 0,
+            "raw_hex": "dcd9d69cced29edec5c2d4d9d4d4c4d2d9c1c6d0cec5d404",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 4,
+                "right_bit_from_LSB": 0,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 0,
+            "painted_byte_ends": 0,
+            "raw_hex": "23262963312d61213a3d2b262b2b3b2d263e392f313a2bfb",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 4,
+                "right_bit_from_LSB": 0,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          }
+        ]
+      },
+      "full_palette_framing": {
+        "matching_routes": 2,
+        "distinct_byte_streams": 2,
+        "printable_streams": 1,
+        "matches": [
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "67736d672e696f2f746865736565646973706c616e746564",
+            "printable": true,
+            "ascii_if_printable": "gsmg.io/theseedisplanted",
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e918b9a9b",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          }
+        ]
+      },
+      "FEFEFE_right_bit": {
+        "matching_routes": 16,
+        "distinct_byte_streams": 16,
+        "printable_streams": 2,
+        "matches": [
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "67736d672e696f2f746865736565646973706c616e746564",
+            "printable": true,
+            "ascii_if_printable": "gsmg.io/theseedisplanted",
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e918b9a9b",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 3,
+            "painted_byte_ends": 0,
+            "raw_hex": "e6ceb6e67496f6f42e16a6cea6a62696ce0e3686762ea626",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 7,
+                "right_bit_from_LSB": 3,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 3,
+            "painted_byte_ends": 0,
+            "raw_hex": "193149198b69090bd1e959315959d96931f1c97989d159d9",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 7,
+                "right_bit_from_LSB": 3,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 5,
+            "painted_byte_ends": 0,
+            "raw_hex": "cee6dace5cd2de5ee8d0cae6cacac8d2e6e0d8c2dce8cac8",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 1,
+                "right_bit_from_LSB": 5,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 5,
+            "painted_byte_ends": 0,
+            "raw_hex": "31192531a32d21a1172f35193535372d191f273d23173537",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 1,
+                "right_bit_from_LSB": 5,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 2,
+            "painted_byte_ends": 0,
+            "raw_hex": "73675b733a4b7b7a170b53675353134b67071b433b175313",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 6,
+                "right_bit_from_LSB": 2,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 1,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 163,
+            "right_bit_specified_by_gray": 2,
+            "painted_byte_ends": 0,
+            "raw_hex": "8c98a48cc5b48485e8f4ac98acacecb498f8e4bcc4e8acec",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 6,
+                "right_bit_from_LSB": 2,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 6,
+            "painted_byte_ends": 0,
+            "raw_hex": "9dcdb59cb9a5bcbdd1a195cd959591a5cdc1b185b9d19590",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 2,
+                "right_bit_from_LSB": 6,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 6,
+            "painted_byte_ends": 0,
+            "raw_hex": "62324a63465a43422e5e6a326a6a6e5a323e4e7a462e6a6f",
+            "printable": true,
+            "ascii_if_printable": "b2JcFZCB.^j2jjnZ2>NzF.jo",
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 2,
+                "right_bit_from_LSB": 6,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 1,
+            "painted_byte_ends": 0,
+            "raw_hex": "b9b3ad399da53dbd8b85a9b3a9a989a5b3838da19d8ba909",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 5,
+                "right_bit_from_LSB": 1,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 2,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 162,
+            "right_bit_specified_by_gray": 1,
+            "painted_byte_ends": 0,
+            "raw_hex": "464c52c6625ac242747a564c5656765a4c7c725e627456f6",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 5,
+                "right_bit_from_LSB": 1,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 7,
+            "painted_byte_ends": 0,
+            "raw_hex": "3b9b6b39734b797ba3432b9b2b2b234b9b83630b73a32b20",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 3,
+                "right_bit_from_LSB": 7,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 7,
+            "painted_byte_ends": 0,
+            "raw_hex": "c46494c68cb486845cbcd464d4d4dcb4647c9cf48c5cd4df",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 3,
+                "right_bit_from_LSB": 7,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": true,
+            "invert": 0,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 0,
+            "painted_byte_ends": 0,
+            "raw_hex": "dcd9d69cced29edec5c2d4d9d4d4c4d2d9c1c6d0cec5d404",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 4,
+                "right_bit_from_LSB": 0,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 3,
+            "reflect": true,
+            "invert": 1,
+            "gray_position_1": 161,
+            "right_bit_specified_by_gray": 0,
+            "painted_byte_ends": 0,
+            "raw_hex": "23262963312d61213a3d2b262b2b3b2d263e392f313a2bfb",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 4,
+                "right_bit_from_LSB": 0,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          }
+        ]
+      },
+      "FEFEFE_right_bit_and_left_LSB": {
+        "matching_routes": 2,
+        "distinct_byte_streams": 2,
+        "printable_streams": 1,
+        "matches": [
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 0,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "67736d672e696f2f746865736565646973706c616e746564",
+            "printable": true,
+            "ascii_if_printable": "gsmg.io/theseedisplanted",
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          },
+          {
+            "kind": "spiral",
+            "symmetry": 0,
+            "traverse_reverse": false,
+            "offset": 0,
+            "reflect": false,
+            "invert": 1,
+            "gray_position_1": 164,
+            "right_bit_specified_by_gray": 4,
+            "painted_byte_ends": 24,
+            "raw_hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e918b9a9b",
+            "printable": false,
+            "ascii_if_printable": null,
+            "rule_count": 1,
+            "examples": [
+              {
+                "left_bit_from_LSB": 0,
+                "right_bit_from_LSB": 4,
+                "outputs_for_00_01_10_11": [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                "number_of_complete_truth_tables": 1
+              }
+            ]
+          }
+        ]
+      },
+      "arithmetic-output-bit": {
+        "matching_routes": 0,
+        "matches": []
+      }
+    }
+  },
+  "scope": "Use all possible Boolean tables on one bit from each side of the known stream of 24 bytes, with no text filter. Include byte arithmetic followed by selecting one output bit as a separate model.",
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "An independent Python check reapplied every recovered rule to its exact 24 input bytes."
+  ],
+  "full_palette_with_original_polarity": {
+    "surviving_streams": 1,
+    "URL": "gsmg.io/theseedisplanted"
+  },
+  "candidate_private_scalars_from_sha256_of_matching_bytes": 16,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 32,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 32,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": []
+}

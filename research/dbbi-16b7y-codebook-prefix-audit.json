@@ -1,0 +1,668 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Derive the retained 16B/7Y sequence from the poster. For each prefix length, require only those starting colors and a trace consistent with the original raw prefix under A1Z26. Allow every ordered pair of distinct color codes and both zero- and one-based prime index conventions. Strict mode uses only one-digit ordinary letters; relaxed mode permits other A1Z26 values outside the primes.",
+  "candidate_pair_origin_count": 1300,
+  "prefix_censuses": {
+    "strict": {
+      "minimal_unique_prefix": {
+        "known_poster_color_boundaries": 5,
+        "compatible_codebooks_and_origins": 1,
+        "actual_codebook_consumes_this_many_raw_glyphs": [
+          12
+        ],
+        "remaining_codebooks": [
+          [
+            1,
+            2,
+            25
+          ]
+        ]
+      },
+      "every_prefix": [
+        {
+          "known_poster_color_boundaries": 1,
+          "compatible_codebooks_and_origins": 75,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            2
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 2,
+          "compatible_codebooks_and_origins": 25,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            3
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 3,
+          "compatible_codebooks_and_origins": 25,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            5
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 4,
+          "compatible_codebooks_and_origins": 25,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            7
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 5,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            12
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 6,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            14
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 7,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            18
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 8,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            20
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 9,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            25
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 10,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            32
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 11,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            34
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 12,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            40
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 13,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            44
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 14,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            46
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 15,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            51
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 16,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            57
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 17,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            63
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 18,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            66
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 19,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            73
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 20,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            77
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 21,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            79
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 22,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            86
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 23,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            90
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        }
+      ]
+    },
+    "relaxed": {
+      "minimal_unique_prefix": {
+        "known_poster_color_boundaries": 5,
+        "compatible_codebooks_and_origins": 1,
+        "actual_codebook_consumes_this_many_raw_glyphs": [
+          12
+        ],
+        "remaining_codebooks": [
+          [
+            1,
+            2,
+            25
+          ]
+        ]
+      },
+      "every_prefix": [
+        {
+          "known_poster_color_boundaries": 1,
+          "compatible_codebooks_and_origins": 100,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            2
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 2,
+          "compatible_codebooks_and_origins": 25,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            3
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 3,
+          "compatible_codebooks_and_origins": 25,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            5
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 4,
+          "compatible_codebooks_and_origins": 25,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            7
+          ],
+          "remaining_codebooks": []
+        },
+        {
+          "known_poster_color_boundaries": 5,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            12
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 6,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            14
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 7,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            18
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 8,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            20
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 9,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            25
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 10,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            32
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 11,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            34
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 12,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            40
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 13,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            44
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 14,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            46
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 15,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            51
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 16,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            57
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 17,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            63
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 18,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            66
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 19,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            73
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 20,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            77
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 21,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            79
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 22,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            86
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        },
+        {
+          "known_poster_color_boundaries": 23,
+          "compatible_codebooks_and_origins": 1,
+          "actual_codebook_consumes_this_many_raw_glyphs": [
+            90
+          ],
+          "remaining_codebooks": [
+            [
+              1,
+              2,
+              25
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "complete_raw_16_7_count_after_freezing_codebook_without_using_color_order": {
+    "strict": {
+      "distinct_completions": 1,
+      "native_color_sequence_completions": 1,
+      "decoded_native_match": true
+    },
+    "relaxed": {
+      "distinct_completions": 2,
+      "native_color_sequence_completions": 1,
+      "decoded_native_match": true
+    }
+  },
+  "interpretation_limit": "The final complete check uses the exact counts from the Architect hypothesis. It does not impose the full poster color order on the parser, but assumes the ordinary grammar and counts in advance.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This infers a structural color codebook. No candidate private scalar is derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This infers a structural color codebook. No candidate private scalar is derived here."
+    }
+  }
+}

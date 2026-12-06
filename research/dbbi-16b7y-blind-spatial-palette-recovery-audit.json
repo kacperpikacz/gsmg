@@ -1,0 +1,192 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Hide all 24 original painted color bits. Keep their placements and the rest of the original raster, the native adjacent-byte OR check, and the total of fifteen blue marks. For the 21 possible painted palettes that remain, fit a constant geometric offset with OR or another fixed Boolean table. Try local step and wider displacement controls, with several explicit boundary conditions. Do not select the original color tuple in advance.",
+  "number_of_painted_palettes_before_adding_spatial_constraint": 21,
+  "results": {
+    "all_local_truth_tables": {
+      "compatible_geometry_palette_pairs": 1178,
+      "distinct_geom_rules": 478,
+      "distinct_complete_original_colorings": 21,
+      "exact_actual_coloring_seen": true
+    },
+    "OR_all_displacements": {
+      "compatible_geometry_palette_pairs": 458,
+      "distinct_geom_rules": 191,
+      "distinct_complete_original_colorings": 20,
+      "exact_actual_coloring_seen": true
+    },
+    "immediate_orthogonal_white_padding": {
+      "compatible_geometry_palette_pairs": 4,
+      "distinct_geom_rules": 2,
+      "distinct_complete_original_colorings": 4,
+      "exact_actual_coloring_seen": true
+    },
+    "OR_immediate_orthogonal_white_padding": {
+      "compatible_geometry_palette_pairs": 4,
+      "distinct_geom_rules": 2,
+      "distinct_complete_original_colorings": 4,
+      "exact_actual_coloring_seen": true
+    }
+  },
+  "exact_neighbors_with_white_padding": {
+    "(0, -1, 'white', 14)": [
+      {
+        "paintings_match_original": true,
+        "byte_stream_hex": "67736d672e696f2f746865736565646973706c616e746564"
+      }
+    ],
+    "(0, 1, 'white', 14)": [
+      {
+        "paintings_match_original": false,
+        "byte_stream_hex": "66736d672e696f2f746865736565646972706c616f746565"
+      },
+      {
+        "paintings_match_original": false,
+        "byte_stream_hex": "66736d672e696f2f746865736565646973706c616f746564"
+      },
+      {
+        "paintings_match_original": false,
+        "byte_stream_hex": "67736d672e696f2f746865736565646972706c616f746564"
+      }
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source palette reconstructions, not private scalar candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source palette reconstructions, not private scalar candidates."
+    }
+  },
+  "orthogonal_OR_material_checks": {
+    "decoded_streams": [
+      "fsmg.io/theseedirplaotee",
+      "fsmg.io/theseedisplaoted",
+      "gsmg.io/theseedirplaoted",
+      "gsmg.io/theseedisplanted"
+    ],
+    "candidate_materials": 12,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 24,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 24,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 12,
+          "decryptions": 48
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 12,
+          "decryptions": 48
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 12,
+          "decryptions": 48
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    },
+    "controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ]
+  }
+}

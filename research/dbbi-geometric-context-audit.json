@@ -1,0 +1,835 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-adjacent-byte-predicate-audit.json"
+  ],
+  "scope": "Align 91 raw DBBI glyphs to the zero bits of the original 24 URL bytes. Give a position-independent parameter-free context to each ordinary letter. Try fixed oriented stencils and spiral windows, either binary colors or exact paint. A lookup can give any output per context, but repeated contexts must agree. Leave one out before each prediction and test maximum correctness across the whole family against shuffled labels.",
+  "readings": {
+    "84": {
+      "contexts": {
+        "cross-1/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 27,
+          "ambiguous_contexts": 14,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 34,
+          "held_one_out": {
+            "unseen": 13,
+            "incorrect": 25,
+            "ambiguous": 20,
+            "correct": 3
+          },
+          "one_exact_collision": [
+            {
+              "row": 14,
+              "col": 7,
+              "spiral_bit": 20,
+              "letter": "h"
+            },
+            {
+              "row": 14,
+              "col": 10,
+              "spiral_bit": 23,
+              "letter": "c"
+            }
+          ]
+        },
+        "square-1/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 54,
+          "ambiguous_contexts": 6,
+          "consistent_repeated_contexts": 1,
+          "max_agreement_when_fitted": 55,
+          "held_one_out": {
+            "unseen": 47,
+            "incorrect": 12,
+            "correct": 2
+          },
+          "one_exact_collision": [
+            {
+              "row": 1,
+              "col": 8,
+              "spiral_bit": 46,
+              "letter": "e"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "spiral_bit": 52,
+              "letter": "i"
+            }
+          ]
+        },
+        "diamond-2/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "square-2/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "diamond-3/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-2/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 17,
+          "ambiguous_contexts": 11,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 28,
+          "held_one_out": {
+            "unseen": 6,
+            "incorrect": 28,
+            "ambiguous": 27
+          },
+          "one_exact_collision": [
+            {
+              "row": 9,
+              "col": 1,
+              "spiral_bit": 9,
+              "letter": "i"
+            },
+            {
+              "row": 14,
+              "col": 7,
+              "spiral_bit": 20,
+              "letter": "h"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "spiral_bit": 52,
+              "letter": "i"
+            },
+            {
+              "row": 13,
+              "col": 3,
+              "spiral_bit": 65,
+              "letter": "g"
+            },
+            {
+              "row": 3,
+              "col": 3,
+              "spiral_bit": 97,
+              "letter": "h"
+            },
+            {
+              "row": 8,
+              "col": 4,
+              "spiral_bit": 137,
+              "letter": "g"
+            },
+            {
+              "row": 10,
+              "col": 11,
+              "spiral_bit": 148,
+              "letter": "g"
+            }
+          ]
+        },
+        "spiral-radius-4/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 46,
+          "ambiguous_contexts": 10,
+          "consistent_repeated_contexts": 2,
+          "max_agreement_when_fitted": 49,
+          "held_one_out": {
+            "unseen": 34,
+            "ambiguous": 6,
+            "incorrect": 17,
+            "correct": 4
+          },
+          "one_exact_collision": [
+            {
+              "row": 14,
+              "col": 1,
+              "spiral_bit": 14,
+              "letter": "f"
+            },
+            {
+              "row": 1,
+              "col": 13,
+              "spiral_bit": 41,
+              "letter": "a"
+            },
+            {
+              "row": 2,
+              "col": 5,
+              "spiral_bit": 94,
+              "letter": "h"
+            },
+            {
+              "row": 5,
+              "col": 4,
+              "spiral_bit": 134,
+              "letter": "c"
+            }
+          ]
+        },
+        "spiral-radius-8/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-12/bits": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "cross-1/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 43,
+          "ambiguous_contexts": 9,
+          "consistent_repeated_contexts": 2,
+          "max_agreement_when_fitted": 47,
+          "held_one_out": {
+            "unseen": 32,
+            "incorrect": 11,
+            "ambiguous": 14,
+            "correct": 4
+          },
+          "one_exact_collision": [
+            {
+              "row": 1,
+              "col": 8,
+              "spiral_bit": 46,
+              "letter": "e"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "spiral_bit": 52,
+              "letter": "i"
+            }
+          ]
+        },
+        "square-1/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 57,
+          "ambiguous_contexts": 3,
+          "consistent_repeated_contexts": 1,
+          "max_agreement_when_fitted": 58,
+          "held_one_out": {
+            "unseen": 53,
+            "correct": 2,
+            "incorrect": 6
+          },
+          "one_exact_collision": [
+            {
+              "row": 7,
+              "col": 12,
+              "spiral_bit": 120,
+              "letter": "c"
+            },
+            {
+              "row": 6,
+              "col": 11,
+              "spiral_bit": 152,
+              "letter": "e"
+            }
+          ]
+        },
+        "diamond-2/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "square-2/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "diamond-3/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-2/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 24,
+          "ambiguous_contexts": 12,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 33,
+          "held_one_out": {
+            "unseen": 12,
+            "incorrect": 20,
+            "ambiguous": 29
+          },
+          "one_exact_collision": [
+            {
+              "row": 9,
+              "col": 1,
+              "spiral_bit": 9,
+              "letter": "i"
+            },
+            {
+              "row": 13,
+              "col": 3,
+              "spiral_bit": 65,
+              "letter": "g"
+            },
+            {
+              "row": 3,
+              "col": 3,
+              "spiral_bit": 97,
+              "letter": "h"
+            },
+            {
+              "row": 8,
+              "col": 4,
+              "spiral_bit": 137,
+              "letter": "g"
+            }
+          ]
+        },
+        "spiral-radius-4/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 50,
+          "ambiguous_contexts": 7,
+          "consistent_repeated_contexts": 2,
+          "max_agreement_when_fitted": 53,
+          "held_one_out": {
+            "unseen": 41,
+            "ambiguous": 5,
+            "incorrect": 11,
+            "correct": 4
+          },
+          "one_exact_collision": [
+            {
+              "row": 14,
+              "col": 1,
+              "spiral_bit": 14,
+              "letter": "f"
+            },
+            {
+              "row": 2,
+              "col": 5,
+              "spiral_bit": 94,
+              "letter": "h"
+            },
+            {
+              "row": 5,
+              "col": 4,
+              "spiral_bit": 134,
+              "letter": "c"
+            }
+          ]
+        },
+        "spiral-radius-8/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-12/palette": {
+          "letter_count": 61,
+          "distinct_contexts": 61,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 61,
+          "held_one_out": {
+            "unseen": 61
+          },
+          "one_exact_collision": null
+        }
+      },
+      "max_held_one_out_correct_over_contexts": 4,
+      "shuffle_controls": 600,
+      "shuffles_at_least_as_high": 486,
+      "shuffle_histogram": {
+        "0": 3,
+        "2": 51,
+        "3": 60,
+        "4": 140,
+        "5": 70,
+        "6": 100,
+        "7": 71,
+        "8": 39,
+        "9": 34,
+        "10": 17,
+        "11": 7,
+        "12": 3,
+        "13": 1,
+        "14": 1,
+        "15": 3
+      }
+    },
+    "83": {
+      "contexts": {
+        "cross-1/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 27,
+          "ambiguous_contexts": 14,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 34,
+          "held_one_out": {
+            "unseen": 13,
+            "incorrect": 25,
+            "ambiguous": 19,
+            "correct": 3
+          },
+          "one_exact_collision": [
+            {
+              "row": 14,
+              "col": 7,
+              "spiral_bit": 20,
+              "letter": "h"
+            },
+            {
+              "row": 14,
+              "col": 10,
+              "spiral_bit": 23,
+              "letter": "c"
+            }
+          ]
+        },
+        "square-1/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 54,
+          "ambiguous_contexts": 5,
+          "consistent_repeated_contexts": 1,
+          "max_agreement_when_fitted": 55,
+          "held_one_out": {
+            "unseen": 48,
+            "incorrect": 10,
+            "correct": 2
+          },
+          "one_exact_collision": [
+            {
+              "row": 1,
+              "col": 8,
+              "spiral_bit": 46,
+              "letter": "e"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "spiral_bit": 52,
+              "letter": "i"
+            }
+          ]
+        },
+        "diamond-2/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "square-2/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "diamond-3/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-2/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 16,
+          "ambiguous_contexts": 11,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 27,
+          "held_one_out": {
+            "unseen": 5,
+            "incorrect": 28,
+            "ambiguous": 27
+          },
+          "one_exact_collision": [
+            {
+              "row": 9,
+              "col": 1,
+              "spiral_bit": 9,
+              "letter": "i"
+            },
+            {
+              "row": 14,
+              "col": 7,
+              "spiral_bit": 20,
+              "letter": "h"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "spiral_bit": 52,
+              "letter": "i"
+            },
+            {
+              "row": 13,
+              "col": 3,
+              "spiral_bit": 65,
+              "letter": "g"
+            },
+            {
+              "row": 3,
+              "col": 3,
+              "spiral_bit": 97,
+              "letter": "h"
+            },
+            {
+              "row": 8,
+              "col": 4,
+              "spiral_bit": 137,
+              "letter": "g"
+            },
+            {
+              "row": 10,
+              "col": 11,
+              "spiral_bit": 148,
+              "letter": "g"
+            }
+          ]
+        },
+        "spiral-radius-4/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 45,
+          "ambiguous_contexts": 10,
+          "consistent_repeated_contexts": 2,
+          "max_agreement_when_fitted": 48,
+          "held_one_out": {
+            "unseen": 33,
+            "ambiguous": 6,
+            "incorrect": 17,
+            "correct": 4
+          },
+          "one_exact_collision": [
+            {
+              "row": 14,
+              "col": 1,
+              "spiral_bit": 14,
+              "letter": "f"
+            },
+            {
+              "row": 1,
+              "col": 13,
+              "spiral_bit": 41,
+              "letter": "a"
+            },
+            {
+              "row": 2,
+              "col": 5,
+              "spiral_bit": 94,
+              "letter": "h"
+            },
+            {
+              "row": 5,
+              "col": 4,
+              "spiral_bit": 134,
+              "letter": "c"
+            }
+          ]
+        },
+        "spiral-radius-8/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-12/bits": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "cross-1/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 43,
+          "ambiguous_contexts": 9,
+          "consistent_repeated_contexts": 2,
+          "max_agreement_when_fitted": 47,
+          "held_one_out": {
+            "unseen": 32,
+            "incorrect": 10,
+            "ambiguous": 14,
+            "correct": 4
+          },
+          "one_exact_collision": [
+            {
+              "row": 1,
+              "col": 8,
+              "spiral_bit": 46,
+              "letter": "e"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "spiral_bit": 52,
+              "letter": "i"
+            }
+          ]
+        },
+        "square-1/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 56,
+          "ambiguous_contexts": 3,
+          "consistent_repeated_contexts": 1,
+          "max_agreement_when_fitted": 57,
+          "held_one_out": {
+            "unseen": 52,
+            "correct": 2,
+            "incorrect": 6
+          },
+          "one_exact_collision": [
+            {
+              "row": 7,
+              "col": 12,
+              "spiral_bit": 120,
+              "letter": "c"
+            },
+            {
+              "row": 6,
+              "col": 11,
+              "spiral_bit": 152,
+              "letter": "e"
+            }
+          ]
+        },
+        "diamond-2/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "square-2/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "diamond-3/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-2/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 23,
+          "ambiguous_contexts": 12,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 32,
+          "held_one_out": {
+            "unseen": 11,
+            "incorrect": 20,
+            "ambiguous": 29
+          },
+          "one_exact_collision": [
+            {
+              "row": 9,
+              "col": 1,
+              "spiral_bit": 9,
+              "letter": "i"
+            },
+            {
+              "row": 13,
+              "col": 3,
+              "spiral_bit": 65,
+              "letter": "g"
+            },
+            {
+              "row": 3,
+              "col": 3,
+              "spiral_bit": 97,
+              "letter": "h"
+            },
+            {
+              "row": 8,
+              "col": 4,
+              "spiral_bit": 137,
+              "letter": "g"
+            }
+          ]
+        },
+        "spiral-radius-4/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 49,
+          "ambiguous_contexts": 7,
+          "consistent_repeated_contexts": 2,
+          "max_agreement_when_fitted": 52,
+          "held_one_out": {
+            "unseen": 40,
+            "ambiguous": 5,
+            "incorrect": 11,
+            "correct": 4
+          },
+          "one_exact_collision": [
+            {
+              "row": 14,
+              "col": 1,
+              "spiral_bit": 14,
+              "letter": "f"
+            },
+            {
+              "row": 2,
+              "col": 5,
+              "spiral_bit": 94,
+              "letter": "h"
+            },
+            {
+              "row": 5,
+              "col": 4,
+              "spiral_bit": 134,
+              "letter": "c"
+            }
+          ]
+        },
+        "spiral-radius-8/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        },
+        "spiral-radius-12/palette": {
+          "letter_count": 60,
+          "distinct_contexts": 60,
+          "ambiguous_contexts": 0,
+          "consistent_repeated_contexts": 0,
+          "max_agreement_when_fitted": 60,
+          "held_one_out": {
+            "unseen": 60
+          },
+          "one_exact_collision": null
+        }
+      },
+      "max_held_one_out_correct_over_contexts": 4,
+      "shuffle_controls": 600,
+      "shuffles_at_least_as_high": 470,
+      "shuffle_histogram": {
+        "0": 6,
+        "2": 56,
+        "3": 68,
+        "4": 124,
+        "5": 73,
+        "6": 122,
+        "7": 55,
+        "8": 32,
+        "9": 27,
+        "10": 19,
+        "11": 6,
+        "12": 6,
+        "13": 3,
+        "15": 2,
+        "16": 1
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a structural prediction test of ordinary glyphs without deriving scalars."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a structural prediction test of ordinary glyphs without deriving scalars."
+    }
+  }
+}

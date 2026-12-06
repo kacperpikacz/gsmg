@@ -1,0 +1,340 @@
+{
+  "scope": "Decode all original RGBA pixels in the initial poster, not just its grid samples. Compare Phase 1 red and indigo with the exact source palette in the top 1050 rows used by the grid and the area below. A saturation class (red is at least 40 greater than both other channels) is separate from looking for the exact Phase 1 red swatch. Under the original RGB bit hypothesis, this identifies whether the red is actually present somewhere else in the poster.",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-original-phase1-palette-audit.json"
+  ],
+  "dimensions": [
+    1048,
+    1556
+  ],
+  "pixels_with_nonzero_alpha": {
+    "grid_rows": 1100400,
+    "below_grid": 530288
+  },
+  "named_exact_swatch_counts": {
+    "grid_rows": {
+      "red": {
+        "opaque": 3141,
+        "with_nonzero_alpha": 3141
+      },
+      "blue": {
+        "opaque": 83700,
+        "with_nonzero_alpha": 83700
+      },
+      "white": {
+        "opaque": 468600,
+        "with_nonzero_alpha": 468600
+      },
+      "yellow": {
+        "opaque": 50400,
+        "with_nonzero_alpha": 50400
+      },
+      "near_white": {
+        "opaque": 5625,
+        "with_nonzero_alpha": 5625
+      },
+      "black": {
+        "opaque": 488934,
+        "with_nonzero_alpha": 488934
+      }
+    },
+    "below_grid": {
+      "red": {
+        "opaque": 12564,
+        "with_nonzero_alpha": 12564
+      },
+      "blue": {
+        "opaque": 0,
+        "with_nonzero_alpha": 0
+      },
+      "white": {
+        "opaque": 31985,
+        "with_nonzero_alpha": 31985
+      },
+      "yellow": {
+        "opaque": 0,
+        "with_nonzero_alpha": 0
+      },
+      "near_white": {
+        "opaque": 0,
+        "with_nonzero_alpha": 0
+      },
+      "black": {
+        "opaque": 42116,
+        "with_nonzero_alpha": 42116
+      }
+    }
+  },
+  "saturated_red_pixels_by_region": {
+    "grid_rows": 3141,
+    "below_grid": 14995
+  },
+  "sample_saturated_red_positions_zero_based": [
+    [
+      0,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      1,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      2,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      3,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      4,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      5,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      6,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      7,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      8,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ],
+    [
+      9,
+      1047,
+      237,
+      28,
+      36,
+      255
+    ]
+  ],
+  "near_gray_counts": {
+    "grid_rows": {
+      "254": 5625
+    },
+    "below_grid": {
+      "245": 422912,
+      "250": 1035,
+      "252": 75
+    }
+  },
+  "off_palette_visible": {
+    "below_grid": 443623
+  },
+  "most_common_non_gray_offpalette": [
+    [
+      [
+        "below_grid",
+        "f5af62"
+      ],
+      618
+    ],
+    [
+      [
+        "below_grid",
+        "388ad2"
+      ],
+      533
+    ],
+    [
+      [
+        "below_grid",
+        "62aff5"
+      ],
+      524
+    ],
+    [
+      [
+        "below_grid",
+        "d28a38"
+      ],
+      414
+    ],
+    [
+      [
+        "below_grid",
+        "380000"
+      ],
+      394
+    ],
+    [
+      [
+        "below_grid",
+        "0062af"
+      ],
+      373
+    ],
+    [
+      [
+        "below_grid",
+        "000038"
+      ],
+      353
+    ],
+    [
+      [
+        "below_grid",
+        "af6200"
+      ],
+      329
+    ],
+    [
+      [
+        "below_grid",
+        "f5f5d2"
+      ],
+      314
+    ],
+    [
+      [
+        "below_grid",
+        "d2f5f5"
+      ],
+      290
+    ]
+  ],
+  "exact_red_row_intervals_zero_based": {
+    "1047": [
+      0,
+      1046,
+      1047
+    ],
+    "1048": [
+      0,
+      1046,
+      1047
+    ],
+    "1049": [
+      0,
+      1046,
+      1047
+    ],
+    "1050": [
+      0,
+      1046,
+      1047
+    ],
+    "1051": [
+      0,
+      1046,
+      1047
+    ],
+    "1052": [
+      0,
+      1046,
+      1047
+    ],
+    "1053": [
+      0,
+      1046,
+      1047
+    ],
+    "1054": [
+      0,
+      1046,
+      1047
+    ],
+    "1055": [
+      0,
+      1046,
+      1047
+    ],
+    "1056": [
+      0,
+      1046,
+      1047
+    ],
+    "1057": [
+      0,
+      1046,
+      1047
+    ],
+    "1058": [
+      0,
+      1046,
+      1047
+    ],
+    "1059": [
+      0,
+      1046,
+      1047
+    ],
+    "1060": [
+      0,
+      1046,
+      1047
+    ],
+    "1061": [
+      0,
+      1046,
+      1047
+    ]
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit measures the original PNG and does not derive candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit measures the original PNG and does not derive candidate private keys."
+    }
+  },
+  "exact_red_swatches_form_one_solid_rectangle": {
+    "hex": "#ed1c24",
+    "top_left_zero_based": [
+      0,
+      1047
+    ],
+    "width": 1047,
+    "height": 15,
+    "opaque_pixels": 15705,
+    "note": "The analysis bucket named grid_rows runs to y=1049 inclusive, so three rows of this divider fall into that numerical bucket. They are the divider, not red-marked puzzle cells."
+  }
+}

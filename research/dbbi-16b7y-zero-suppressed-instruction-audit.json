@@ -1,0 +1,77 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Decode the original decimal whole-integer writer codec independently. Remove only native zero digits from the exact published encoding of lastwordsbeforearchichoice. Compare the resulting 60 digits against projections of the 61 ordinary characters in the retained reading, removing one digit at any location. Test all perimeter rotations and directions, rectangle reads and both target directions, allowing a fixed bijective or many-to-one letter mapping.",
+  "decoded_reference": "lastwordsbeforearchichoice",
+  "actual_decimal_reference": "174161018595377387932283725836301293648834223172419022725145445",
+  "original_numeric_glyph_length": 63,
+  "reference_zero_count": 3,
+  "reference_length_without_zeros": 60,
+  "tested_route_projections": 8722,
+  "ordinary_projections_with_correct_count_multiset": [],
+  "full_native_projection_histogram": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    8,
+    10,
+    10,
+    10
+  ],
+  "reference_nonzero_histogram": [
+    3,
+    4,
+    6,
+    6,
+    7,
+    7,
+    8,
+    9,
+    10
+  ],
+  "matches_using_native_A1_and_arbitrary_zero_placement": false,
+  "max_exact_matches_bijective": [
+    26,
+    [
+      [
+        31,
+        [
+          "cycle",
+          false,
+          22
+        ]
+      ],
+      true
+    ]
+  ],
+  "max_exact_matches_many_to_one": [
+    26,
+    [
+      [
+        4,
+        [
+          "cycle",
+          false,
+          10
+        ]
+      ],
+      false
+    ]
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This tests exact decoding to a known source instruction. No key material was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This tests exact decoding to a known source instruction. No key material was derived."
+    }
+  }
+}

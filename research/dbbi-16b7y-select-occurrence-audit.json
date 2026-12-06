@@ -1,0 +1,118 @@
+{
+  "scope": "Apply the verified chosen-word criteria independently to the original Architect text. For each of its 23 distinct BIP39 selections, enumerate all choices of one actual occurrence, preserving or reversing speech order or using literal distance to the unique select anchor. Determine whether before-select alone can contain all 23 words. Also measure the shortest contiguous window containing all chosen words. This tests selection geometry only.",
+  "sources": [
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "unique_select_position": 257,
+  "transcript_length": 334,
+  "members_before_select": {
+    "B": 12,
+    "Y": 5
+  },
+  "members_after_select": {
+    "B": 5,
+    "Y": 2
+  },
+  "missing_from_before_select": {
+    "B": [
+      "three",
+      "also",
+      "process",
+      "result"
+    ],
+    "Y": [
+      "actual",
+      "one"
+    ]
+  },
+  "members_on_both_sides": [
+    "key"
+  ],
+  "shortest_interval_for_occurrences": {
+    "length": 267,
+    "from_word": 65,
+    "through_word": 331,
+    "contains_select": true
+  },
+  "distinct_occurrence_assignments": 48,
+  "number_of_speech_order_color_sequences": 16,
+  "possible_before_select_selected_counts": {
+    "16": 24,
+    "17": 24
+  },
+  "model_scores": {
+    "speech_forward": {
+      "complete_matches": 0,
+      "best_color_score": 17,
+      "histogram": {
+        "11": 10,
+        "13": 22,
+        "15": 14,
+        "17": 2
+      }
+    },
+    "speech_backward": {
+      "complete_matches": 0,
+      "best_color_score": 17,
+      "histogram": {
+        "11": 2,
+        "13": 14,
+        "15": 26,
+        "17": 6
+      }
+    },
+    "nearest_to_select_then_earlier": {
+      "complete_matches": 0,
+      "best_color_score": 17,
+      "histogram": {
+        "11": 6,
+        "13": 26,
+        "15": 14,
+        "17": 2
+      }
+    },
+    "nearest_to_select_then_later": {
+      "complete_matches": 0,
+      "best_color_score": 17,
+      "histogram": {
+        "11": 6,
+        "13": 26,
+        "15": 14,
+        "17": 2
+      }
+    },
+    "outwards_towards_start_then_outwards_towards_end": {
+      "complete_matches": 0,
+      "best_color_score": 15,
+      "histogram": {
+        "11": 6,
+        "13": 24,
+        "15": 18
+      }
+    },
+    "outwards_towards_end_then_outwards_towards_start": {
+      "complete_matches": 0,
+      "best_color_score": 17,
+      "histogram": {
+        "11": 6,
+        "13": 26,
+        "15": 14,
+        "17": 2
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks literal placement of the verified word groups and produces no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit checks literal placement of the verified word groups and produces no private key candidates."
+    }
+  }
+}

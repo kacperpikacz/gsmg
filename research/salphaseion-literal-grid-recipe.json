@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "output/original-grid.js",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/secondary-path/phase.html"
+  ],
+  "scope": "Literal original-poster matrix sums, unweighted or with the consecutive primes assigned to actual blue/yellow markers. Use numeric lists or compact words counted back from select. Skip zero entries; no wrapping, rotation, or arbitrary clue concatenation.",
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Poster binary sum 101; blue/yellow prime sums 484 and 479."
+  ],
+  "selections": {
+    "original-binary/rows": {
+      "matrix_sum_list": [
+        6,
+        10,
+        8,
+        7,
+        6,
+        6,
+        5,
+        4,
+        9,
+        9,
+        7,
+        8,
+        7,
+        9
+      ],
+      "direct-distance": {
+        "valid": true,
+        "offsets": [
+          6,
+          10,
+          8,
+          7,
+          6,
+          6,
+          5,
+          4,
+          9,
+          9,
+          7,
+          8,
+          7,
+          9
+        ],
+        "words": [
+          "which",
+          "the",
+          "basics",
+          "after",
+          "which",
+          "which",
+          "you",
+          "will",
+          "prime",
+          "prime",
+          "after",
+          "basics",
+          "after",
+          "prime"
+        ],
+        "unique_words": 7
+      },
+      "cumulative-distance": {
+        "valid": true,
+        "offsets": [
+          6,
+          16,
+          24,
+          31,
+          37,
+          43,
+          48,
+          52,
+          61,
+          70,
+          77,
+          85,
+          92,
+          101
+        ],
+        "words": [
+          "which",
+          "the",
+          "the",
+          "the",
+          "efficient",
+          "soul",
+          "i",
+          "be",
+          "all",
+          "say",
+          "the",
+          "youve",
+          "this",
+          "lifetime"
+        ],
+        "unique_words": 11
+      }
+    },
+    "original-binary/columns": {
+      "matrix_sum_list": [
+        8,
+        10,
+        8,
+        10,
+        8,
+        7,
+        3,
+        6,
+        7,
+        5,
+        9,
+        6,
+        6,
+        8
+      ],
+      "direct-distance": {
+        "valid": true,
+        "offsets": [
+          8,
+          10,
+          8,
+          10,
+          8,
+          7,
+          3,
+          6,
+          7,
+          5,
+          9,
+          6,
+          6,
+          8
+        ],
+        "words": [
+          "basics",
+          "the",
+          "basics",
+          "the",
+          "basics",
+          "after",
+          "be",
+          "which",
+          "after",
+          "you",
+          "prime",
+          "which",
+          "which",
+          "basics"
+        ],
+        "unique_words": 7
+      },
+      "cumulative-distance": {
+        "valid": true,
+        "offsets": [
+          8,
+          18,
+          26,
+          36,
+          44,
+          51,
+          54,
+          60,
+          67,
+          72,
+          81,
+          87,
+          93,
+          101
+        ],
+        "words": [
+          "basics",
+          "dissemination",
+          "return",
+          "at",
+          "restless",
+          "the",
+          "will",
+          "human",
+          "denial",
+          "you",
+          "but",
+          "you",
+          "like",
+          "lifetime"
+        ],
+        "unique_words": 13
+      }
+    },
+    "prime-weighted-blue/rows": {
+      "matrix_sum_list": [
+        13,
+        68,
+        53,
+        71,
+        17,
+        0,
+        59,
+        2,
+        90,
+        41,
+        0,
+        43,
+        19,
+        8
+      ],
+      "direct-distance": {
+        "valid": true,
+        "offsets": [
+          13,
+          68,
+          53,
+          71,
+          17,
+          59,
+          2,
+          90,
+          41,
+          43,
+          19,
+          8
+        ],
+        "words": [
+          "hopefully",
+          "well",
+          "not",
+          "to",
+          "of",
+          "responses",
+          "required",
+          "sorry",
+          "i",
+          "soul",
+          "temporary",
+          "basics"
+        ],
+        "unique_words": 12
+      },
+      "cumulative-distance": {
+        "valid": false,
+        "reason": "At least one offset runs before the beginning of the speech."
+      }
+    },
+    "prime-weighted-blue/columns": {
+      "matrix_sum_list": [
+        2,
+        36,
+        81,
+        59,
+        71,
+        96,
+        0,
+        53,
+        43,
+        0,
+        36,
+        0,
+        0,
+        7
+      ],
+      "direct-distance": {
+        "valid": true,
+        "offsets": [
+          2,
+          36,
+          81,
+          59,
+          71,
+          96,
+          53,
+          43,
+          36,
+          7
+        ],
+        "words": [
+          "required",
+          "at",
+          "but",
+          "responses",
+          "to",
+          "prices",
+          "not",
+          "soul",
+          "at",
+          "after"
+        ],
+        "unique_words": 9
+      },
+      "cumulative-distance": {
+        "valid": false,
+        "reason": "At least one offset runs before the beginning of the speech."
+      }
+    },
+    "prime-weighted-yellow/rows": {
+      "matrix_sum_list": [
+        11,
+        0,
+        0,
+        0,
+        79,
+        156,
+        47,
+        29,
+        0,
+        73,
+        61,
+        0,
+        23,
+        0
+      ],
+      "direct-distance": {
+        "valid": true,
+        "offsets": [
+          11,
+          79,
+          156,
+          47,
+          29,
+          73,
+          61,
+          23
+        ],
+        "words": [
+          "reinserting",
+          "never",
+          "of",
+          "have",
+          "is",
+          "expect",
+          "all",
+          "source"
+        ],
+        "unique_words": 8
+      },
+      "cumulative-distance": {
+        "valid": false,
+        "reason": "At least one offset runs before the beginning of the speech."
+      }
+    },
+    "prime-weighted-yellow/columns": {
+      "matrix_sum_list": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        162,
+        61,
+        0,
+        102,
+        67,
+        47,
+        29,
+        11
+      ],
+      "direct-distance": {
+        "valid": true,
+        "offsets": [
+          162,
+          61,
+          102,
+          67,
+          47,
+          29,
+          11
+        ],
+        "words": [
+          "way",
+          "all",
+          "your",
+          "denial",
+          "have",
+          "is",
+          "reinserting"
+        ],
+        "unique_words": 7
+      },
+      "cumulative-distance": {
+        "valid": false,
+        "reason": "At least one offset runs before the beginning of the speech."
+      }
+    }
+  },
+  "direct_candidates": 14,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 28,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 28,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "SalPhaseIon_inner": {
+    "scope": "Use the previous stages\u2019 AES-256-CBC password convention exactly: lowercase SHA-256 hexadecimal over the proposed answer, then legacy EVP-SHA256.",
+    "attempts": 14,
+    "valid_padding": 0,
+    "reviewed_plaintexts": [],
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 0,
+        "matches": 0,
+        "status": "not-run"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 0,
+        "matches": 0,
+        "status": "not-run"
+      }
+    }
+  }
+}

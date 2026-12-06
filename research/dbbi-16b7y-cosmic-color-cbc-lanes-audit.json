@@ -1,0 +1,83 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Pair the retained 84-slot DBBI with the native Cosmic Duality packet including the original header block. Treat blue, yellow and ordinary positions as separate ciphertext lanes after keeping the original header as the common salt. Try different fixed column reads, directions, supported alignments, and selective or complementary lanes without changing order within the chosen projection. Test source passwords and both legacy AES widths.",
+  "native_rows": 84,
+  "distinct_ciphertext_lanes": 72,
+  "distinct_passwords": 22,
+  "known_ciphertext_lengths_in_bytes": {
+    "cosmic_duality": 1328,
+    "salphaseion_inner": 80,
+    "phase32_final": 80,
+    "phase2_solved": 656,
+    "phase3_solved": 4096,
+    "phase32_outer_solved": 2432
+  },
+  "attempts_by_mode": {
+    "blocks=16/sha256/AES128": 176,
+    "blocks=7/sha256/AES128": 264,
+    "blocks=60/sha256/AES128": 176,
+    "blocks=76/sha256/AES128": 264,
+    "blocks=23/sha256/AES128": 176,
+    "blocks=67/sha256/AES128": 176,
+    "blocks=15/sha256/AES128": 88,
+    "blocks=61/sha256/AES128": 88,
+    "blocks=22/sha256/AES128": 88,
+    "blocks=68/sha256/AES128": 88,
+    "blocks=16/sha256/AES256": 176,
+    "blocks=7/sha256/AES256": 264,
+    "blocks=60/sha256/AES256": 176,
+    "blocks=76/sha256/AES256": 264,
+    "blocks=23/sha256/AES256": 176,
+    "blocks=67/sha256/AES256": 176,
+    "blocks=15/sha256/AES256": 88,
+    "blocks=61/sha256/AES256": 88,
+    "blocks=22/sha256/AES256": 88,
+    "blocks=68/sha256/AES256": 88,
+    "blocks=16/md5/AES128": 176,
+    "blocks=7/md5/AES128": 264,
+    "blocks=60/md5/AES128": 176,
+    "blocks=76/md5/AES128": 264,
+    "blocks=23/md5/AES128": 176,
+    "blocks=67/md5/AES128": 176,
+    "blocks=15/md5/AES128": 88,
+    "blocks=61/md5/AES128": 88,
+    "blocks=22/md5/AES128": 88,
+    "blocks=68/md5/AES128": 88,
+    "blocks=16/md5/AES256": 176,
+    "blocks=7/md5/AES256": 264,
+    "blocks=60/md5/AES256": 176,
+    "blocks=76/md5/AES256": 264,
+    "blocks=23/md5/AES256": 176,
+    "blocks=67/md5/AES256": 176,
+    "blocks=15/md5/AES256": 88,
+    "blocks=61/md5/AES256": 88,
+    "blocks=22/md5/AES256": 88,
+    "blocks=68/md5/AES256": 88
+  },
+  "total_decryptions": 6336,
+  "native_valid_padding_count": 29,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "recognized_or_readable_results": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

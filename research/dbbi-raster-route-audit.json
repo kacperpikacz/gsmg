@@ -1,0 +1,272 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-adjacent-byte-predicate-audit.json"
+  ],
+  "source_image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "selection": "Read 24 bytes under the declared raster paths and both byte bit orders. Use the actual FEFEFE position in each physical reading to set the right-hand OR bit. Compare only the 23 bits to DBBI. No byte values, URL prefixes, or printable-text checks filter candidates.",
+  "distinct_physical_routes": 9408,
+  "counts": {
+    "physical_byte_streams": 36864,
+    "gray_in_last_four": 192
+  },
+  "exact_neighbors": {
+    "DBBI-84": [
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+        "reflect_bytes": false,
+        "invert_bit_colors": false,
+        "actual_colored_LSB_positions": 24,
+        "gray_position_one_based": 164,
+        "gray_column_from_LSB": 4,
+        "bytes_hex": "67736d672e696f2f746865736565646973706c616e746564",
+        "looks_like_URL_after_scoring": true,
+        "decoded_ascii_if_printable": "gsmg.io/theseedisplanted"
+      }
+    ],
+    "DBBI-83": [],
+    "original-first23": []
+  },
+  "alignment_scores": {
+    "DBBI-84": {
+      "23": 1,
+      "11": 2850,
+      "13": 6122,
+      "16": 4610,
+      "17": 2185,
+      "14": 6827,
+      "10": 1464,
+      "12": 4388,
+      "15": 6189,
+      "8": 305,
+      "20": 44,
+      "9": 685,
+      "7": 100,
+      "18": 841,
+      "6": 18,
+      "19": 214,
+      "21": 9,
+      "3": 2,
+      "5": 8,
+      "4": 2
+    },
+    "DBBI-83": {
+      "22": 3,
+      "10": 2180,
+      "14": 6684,
+      "15": 5545,
+      "16": 3147,
+      "13": 6692,
+      "9": 1020,
+      "11": 3544,
+      "12": 5415,
+      "19": 121,
+      "8": 411,
+      "17": 1414,
+      "6": 51,
+      "5": 8,
+      "18": 451,
+      "7": 154,
+      "20": 20,
+      "4": 3,
+      "21": 1
+    },
+    "original-first23": {
+      "22": 1,
+      "10": 2042,
+      "12": 5573,
+      "15": 5554,
+      "16": 3059,
+      "13": 6787,
+      "11": 3588,
+      "14": 6825,
+      "9": 964,
+      "21": 3,
+      "8": 388,
+      "17": 1355,
+      "7": 131,
+      "18": 414,
+      "5": 11,
+      "6": 43,
+      "19": 106,
+      "20": 15,
+      "4": 5
+    }
+  },
+  "left_lsb_only_exact_count": {
+    "DBBI-84": 0,
+    "DBBI-83": 0,
+    "original-first23": 2
+  },
+  "same_count_mask_control": {
+    "all_16B7Y_masks": 245157,
+    "same_count_masks_with_at_least_one_exact_route": 4329,
+    "same_count_masks_with_exactly_one_route": 3995,
+    "same_count_masks_among_full_physical_framing": 2
+  },
+  "unrestricted_bit_column_control_matches_to_DBBI_84": [
+    {
+      "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+      "reflect_bytes": false,
+      "invert_bit_colors": false,
+      "bit_column": 4,
+      "agrees_with_actual_flag": true,
+      "bytes_hex": "67736d672e696f2f746865736565646973706c616e746564"
+    }
+  ],
+  "original_palette_framing_control": {
+    "max_markers_at_byte_end": 24,
+    "scores": {
+      "24": 16,
+      "0": 13884,
+      "23": 32,
+      "1": 1660,
+      "22": 28,
+      "2": 3812,
+      "21": 32,
+      "3": 4388,
+      "20": 28,
+      "4": 4404,
+      "19": 32,
+      "5": 1532,
+      "18": 32,
+      "6": 2460,
+      "17": 32,
+      "7": 672,
+      "16": 32,
+      "8": 1284,
+      "15": 48,
+      "9": 1208,
+      "14": 112,
+      "10": 512,
+      "13": 168,
+      "11": 216,
+      "12": 240
+    },
+    "distinct_byte_strings_at_24": 16,
+    "best_matches_before_testing_DBBl": [
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+        "reflect_bytes": false,
+        "invert_bit_colors": false,
+        "bytes_hex": "67736d672e696f2f746865736565646973706c616e746564"
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+        "reflect_bytes": false,
+        "invert_bit_colors": true,
+        "bytes_hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e918b9a9b"
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-7",
+        "reflect_bytes": true,
+        "invert_bit_colors": false,
+        "bytes_hex": "9d6dcde92cede95d2c4c9d4d4d4d2c9d1d6c0ced5c4c4dc0"
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-7",
+        "reflect_bytes": true,
+        "invert_bit_colors": true,
+        "bytes_hex": "62923216d31216a2d3b362b2b2b2d362e293f312a3b3b23f"
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-True/start-4",
+        "reflect_bytes": true,
+        "invert_bit_colors": false,
+        "bytes_hex": "6465746e616c707369646565736568742f6f692e676d7367"
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-True/start-4",
+        "reflect_bytes": true,
+        "invert_bit_colors": true,
+        "bytes_hex": "9b9a8b919e938f8c969b9a9a8c9a978bd09096d198928c98"
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-True/start-193",
+        "reflect_bytes": false,
+        "invert_bit_colors": false,
+        "bytes_hex": "c04d4c5ced0c6c1d9d2c4d4d4d9d4c2c5de9ed2ce9cd6d9d"
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-True/start-193",
+        "reflect_bytes": false,
+        "invert_bit_colors": true,
+        "bytes_hex": "3fb2b3a312f393e262d3b2b2b262b3d3a21612d316329262"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-False/start-5",
+        "reflect_bytes": true,
+        "invert_bit_colors": false,
+        "bytes_hex": "692e676d73e7736568742f7769646565616c7063746e6405"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-False/start-5",
+        "reflect_bytes": true,
+        "invert_bit_colors": true,
+        "bytes_hex": "96d198928c188c9a978bd088969b9a9a9e938f9c8b919bfa"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-False/start-194",
+        "reflect_bytes": false,
+        "invert_bit_colors": false,
+        "bytes_hex": "0d2ce9cd6d9dcf9d4c2c5de9dd2c4d4d4d0c6c1d8c5cec4d"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-False/start-194",
+        "reflect_bytes": false,
+        "invert_bit_colors": true,
+        "bytes_hex": "f2d3163292623062b3d3a21622d3b2b2b2f393e273a313b2"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-True/start-6",
+        "reflect_bytes": true,
+        "invert_bit_colors": false,
+        "bytes_hex": "4dec5c8c1d6c0c4d4d4d2cdde95d2c4c9dcf9d6dcde92c0d"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-True/start-6",
+        "reflect_bytes": true,
+        "invert_bit_colors": true,
+        "bytes_hex": "b213a373e293f3b2b2b2d32216a2d3b3623062923216d3f2"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-True/start-195",
+        "reflect_bytes": false,
+        "invert_bit_colors": false,
+        "bytes_hex": "05646e7463706c6165656469772f74686573e7736d672e69"
+      },
+      {
+        "route": "spiral/d4-(True, False, False)/reversed-True/start-195",
+        "reflect_bytes": false,
+        "invert_bit_colors": true,
+        "bytes_hex": "fa9b918b9c8f939e9a9a9b9688d08b979a8c188c9298d196"
+      }
+    ]
+  },
+  "limits": "The OR model was selected after examining the known poster string. Recovery here tests its discriminating power within the declared routes, not a historically independent demonstration of author intent.",
+  "direct_address_check": {
+    "unique_SHA256_scalars": 2,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 4,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 4,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": []
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The exact original byte stream is recovered without URL or printable-byte filtering."
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-packet-boundary-audit.json"
+  ],
+  "literal_command": "enter",
+  "base64_characters_each_side": 64,
+  "raw_bytes_each_side": 48,
+  "ciphertext_block_counts_each_side": [
+    2,
+    3
+  ],
+  "words_each_side": 24,
+  "model": "The two 48-byte pieces are independent sequences of 24 two-byte words. The same seven yellow DBBI gaps cut both into eight groups. Use each fold to write two 16-byte quantities, then combine them into a raw private key candidate.",
+  "canonical_group_sizes": [
+    5,
+    4,
+    1,
+    5,
+    3,
+    1,
+    3,
+    2
+  ],
+  "fixed_gap_candidates": 160,
+  "fixed_gap_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 320,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 320,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "fixed_gap_matches": [],
+  "AES_using_fixed_gap_outputs": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 160,
+        "decryptions": 640,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 160,
+        "decryptions": 640,
+        "valid_padding": 3,
+        "padding_1": 3
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 12,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 160,
+        "decryptions": 640
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The two 64-character parts and the literal binary enter are extracted independently from the original stream.",
+    "An independent four-word fixture confirms the XOR fold and packing."
+  ],
+  "all_gap_partitions": {
+    "status": "complete",
+    "partitions": 245157,
+    "layouts_per_partition": 2,
+    "distinct_scalars": 490314,
+    "matches": [],
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 980628,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 980628,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "rule": "Read each same-sized group on each half as a big-endian word XOR. Concatenate or interleave the eight results per half.",
+    "elapsed_seconds": 103.81
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "All affine GF(2) functions of the full 16 neighboring byte bits, using known URL data. Then enumerate all quadratic GF(2) polynomials with up to three distinct monomials. Compare forms by support, including aliases because some input bits are constant or identical across the original ASCII pairs.",
+  "number_of_affine_functions": 131072,
+  "distinct_affine_outputs": 8192,
+  "affine_checks": {
+    "84": {
+      "nearest_hamming_distance": 1,
+      "exact_match_exists": false,
+      "distinct_nearest_outputs": 1,
+      "nearest_form_example": [
+        "L0"
+      ],
+      "wrong_boundaries": [
+        21
+      ],
+      "minimum_affine_contradiction_witness_size": 6,
+      "minimum_affine_contradiction_witnesses": [
+        [
+          1,
+          3,
+          4,
+          7,
+          19,
+          21
+        ],
+        [
+          1,
+          3,
+          6,
+          19,
+          20,
+          21
+        ],
+        [
+          1,
+          11,
+          12,
+          17,
+          19,
+          21
+        ],
+        [
+          1,
+          11,
+          15,
+          16,
+          20,
+          21
+        ],
+        [
+          3,
+          9,
+          13,
+          17,
+          20,
+          21
+        ],
+        [
+          6,
+          9,
+          11,
+          12,
+          13,
+          21
+        ]
+      ]
+    },
+    "83": {
+      "nearest_hamming_distance": 2,
+      "exact_match_exists": false,
+      "distinct_nearest_outputs": 1,
+      "nearest_form_example": [
+        "L0"
+      ],
+      "wrong_boundaries": [
+        21,
+        23
+      ],
+      "minimum_affine_contradiction_witness_size": 2,
+      "minimum_affine_contradiction_witnesses": [
+        [
+          14,
+          23
+        ]
+      ]
+    }
+  },
+  "degree_at_most_two_minimal_forms": {
+    "84": {
+      "shortest_nonzero_term_count_with_degree_at_most_two": 2,
+      "exact_shortest_forms": [
+        [
+          "L0\u00b7L6",
+          "R2\u00b7R4"
+        ],
+        [
+          "L0\u00b7R2",
+          "L6\u00b7R4"
+        ]
+      ]
+    },
+    "83": {
+      "shortest_nonzero_term_count_with_degree_at_most_two": null,
+      "exact_shortest_forms": []
+    }
+  },
+  "same_correction_to_left_LSB_from_one_two_literal_AND": [
+    [
+      [
+        "L0",
+        true
+      ],
+      [
+        "R4",
+        false
+      ]
+    ]
+  ],
+  "interpretation_limit": "The rule reproduces an observed marker sequence. Minimality is relative to the stipulated neighboring-byte model and this raster, not an author statement.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed-data Boolean-function test. No private scalar was derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed-data Boolean-function test. No private scalar was derived here."
+    }
+  }
+}

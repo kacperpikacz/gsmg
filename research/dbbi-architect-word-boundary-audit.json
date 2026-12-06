@@ -1,0 +1,1039 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "research/dbbi-adjacent-byte-predicate-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-select-anchor-audit.json"
+  ],
+  "rule": "Read any 24 consecutive words as 23 boundaries, with the final word serving only as right-hand context. The original OR bit positions applied to fixed conventional numeric features of each word.",
+  "anchored": {
+    "current-verified/ends-on-select": {
+      "words": [
+        "source",
+        "codes",
+        "allowing",
+        "a",
+        "temporary",
+        "dissemination",
+        "of",
+        "the",
+        "code",
+        "you",
+        "hopefully",
+        "carry",
+        "reinserting",
+        "the",
+        "prime",
+        "basics",
+        "after",
+        "which",
+        "you",
+        "will",
+        "be",
+        "required",
+        "to",
+        "select"
+      ],
+      "choice_word_position_1": 257,
+      "fixed_OR_tests": {
+        "ASCII-initial/ASCII-initial": {
+          "color": "BBBBYYBYBBYBBBYYBBBBBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-initial/ASCII-final": {
+          "color": "BBBBYYBYBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "ASCII-initial/A1-initial": {
+          "color": "BBBBYYBYBBYBBBYYBBBBBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-initial/A1-final": {
+          "color": "BBBBYYBYBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "ASCII-initial/word-length": {
+          "color": "BBBBYYBYBBYBYYYYBBBBYYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "ASCII-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBBYBYBBBBBBBYYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "ASCII-final/ASCII-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-final/ASCII-final": {
+          "color": "BBBBBYYBBBBBBBBBYBBYBYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "ASCII-final/A1-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-final/A1-final": {
+          "color": "BBBBBYYBBBBBBBBBYBBYBYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "ASCII-final/word-length": {
+          "color": "BBBBBYYBBBBBBBBBYYBYBYB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-final/letter-sum-mod256": {
+          "color": "BBBBBBYBBBBBBBBBBBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "A1-initial/ASCII-initial": {
+          "color": "BBBBYYBYBBYBBBYYBBBBBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-initial/ASCII-final": {
+          "color": "BBBBYYBYBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "A1-initial/A1-initial": {
+          "color": "BBBBYYBYBBYBBBYYBBBBBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-initial/A1-final": {
+          "color": "BBBBYYBYBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "A1-initial/word-length": {
+          "color": "BBBBYYBYBBYBYYYYBBBBYYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "A1-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBBYBYBBBBBBBYYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-final/ASCII-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-final/ASCII-final": {
+          "color": "BBBBBYYBBBBBBBBBYBBYBYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "A1-final/A1-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-final/A1-final": {
+          "color": "BBBBBYYBBBBBBBBBYBBYBYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "A1-final/word-length": {
+          "color": "BBBBBYYBBBBBBBBBYYBYBYB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-final/letter-sum-mod256": {
+          "color": "BBBBBBYBBBBBBBBBBBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "word-length/ASCII-initial": {
+          "color": "YBYBBBBBBBBBBBBYBBBYBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "word-length/ASCII-final": {
+          "color": "BBYBBBYBBBBBBBBBBBBYYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "word-length/A1-initial": {
+          "color": "YBYBBBBBBBBBBBBYBBBYBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "word-length/A1-final": {
+          "color": "BBYBBBYBBBBBBBBBBBBYYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "word-length/word-length": {
+          "color": "YBYBBBYBYBBBBBBYBBBYYYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "word-length/letter-sum-mod256": {
+          "color": "YBYBBBYBBBBBBBBBBBBYYYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "letter-sum-mod256/ASCII-initial": {
+          "color": "BYBBBBBBBBYBBBBBBBBYBBB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "letter-sum-mod256/ASCII-final": {
+          "color": "BYBBBBBBBBBBYBBBYBBYBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/A1-initial": {
+          "color": "BYBBBBBBBBYBBBBBBBBYBBB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "letter-sum-mod256/A1-final": {
+          "color": "BYBBBBBBBBBBYBBBYBBYBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/word-length": {
+          "color": "BYBBBBBBBBYBYBBBYBBYBBB",
+          "match-83": 10,
+          "match-84": 11
+        },
+        "letter-sum-mod256/letter-sum-mod256": {
+          "color": "BBBBBBBBBBYBYBBBBBBYBBB",
+          "match-83": 12,
+          "match-84": 13
+        }
+      },
+      "maximum_83": 14,
+      "maximum_84": 15,
+      "arbitrary_pair_map": {
+        "84": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        },
+        "83": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        }
+      }
+    },
+    "current-verified/ends-before-select": {
+      "words": [
+        "the",
+        "source",
+        "codes",
+        "allowing",
+        "a",
+        "temporary",
+        "dissemination",
+        "of",
+        "the",
+        "code",
+        "you",
+        "hopefully",
+        "carry",
+        "reinserting",
+        "the",
+        "prime",
+        "basics",
+        "after",
+        "which",
+        "you",
+        "will",
+        "be",
+        "required",
+        "to"
+      ],
+      "choice_word_position_1": 257,
+      "fixed_OR_tests": {
+        "ASCII-initial/ASCII-initial": {
+          "color": "BBBBBYYBYBBYBBBYYBBBBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "ASCII-initial/ASCII-final": {
+          "color": "YBBBBYYBYBBBBYYBBBBBBYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "ASCII-initial/A1-initial": {
+          "color": "BBBBBYYBYBBYBBBYYBBBBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "ASCII-initial/A1-final": {
+          "color": "YBBBBYYBYBBBBYYBBBBBBYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "ASCII-initial/word-length": {
+          "color": "YBBBBYYBYBBYBYYYYBBBBYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "ASCII-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBBBYBYBBBBBBBYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "ASCII-final/ASCII-initial": {
+          "color": "BBBBBBYBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-final/ASCII-final": {
+          "color": "BBBBBBYYBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "ASCII-final/A1-initial": {
+          "color": "BBBBBBYBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-final/A1-final": {
+          "color": "BBBBBBYYBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "ASCII-final/word-length": {
+          "color": "BBBBBBYYBBBBBBBBBYYBYBY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "ASCII-final/letter-sum-mod256": {
+          "color": "BBBBBBBYBBBBBBBBBBBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-initial/ASCII-initial": {
+          "color": "BBBBBYYBYBBYBBBYYBBBBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "A1-initial/ASCII-final": {
+          "color": "YBBBBYYBYBBBBYYBBBBBBYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "A1-initial/A1-initial": {
+          "color": "BBBBBYYBYBBYBBBYYBBBBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "A1-initial/A1-final": {
+          "color": "YBBBBYYBYBBBBYYBBBBBBYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "A1-initial/word-length": {
+          "color": "YBBBBYYBYBBYBYYYYBBBBYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "A1-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBBBYBYBBBBBBBYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "A1-final/ASCII-initial": {
+          "color": "BBBBBBYBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-final/ASCII-final": {
+          "color": "BBBBBBYYBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-final/A1-initial": {
+          "color": "BBBBBBYBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-final/A1-final": {
+          "color": "BBBBBBYYBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-final/word-length": {
+          "color": "BBBBBBYYBBBBBBBBBYYBYBY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "A1-final/letter-sum-mod256": {
+          "color": "BBBBBBBYBBBBBBBBBBBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "word-length/ASCII-initial": {
+          "color": "BYBYBBBBBBBBBBBBYBBBYBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "word-length/ASCII-final": {
+          "color": "BBBYBBBYBBBBBBBBBBBBYYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "word-length/A1-initial": {
+          "color": "BYBYBBBBBBBBBBBBYBBBYBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "word-length/A1-final": {
+          "color": "BBBYBBBYBBBBBBBBBBBBYYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "word-length/word-length": {
+          "color": "BYBYBBBYBYBBBBBBYBBBYYY",
+          "match-83": 13,
+          "match-84": 12
+        },
+        "word-length/letter-sum-mod256": {
+          "color": "BYBYBBBYBBBBBBBBBBBBYYY",
+          "match-83": 13,
+          "match-84": 12
+        },
+        "letter-sum-mod256/ASCII-initial": {
+          "color": "BBYBBBBBBBBYBBBBBBBBYBB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "letter-sum-mod256/ASCII-final": {
+          "color": "BBYBBBBBBBBBBYBBBYBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "letter-sum-mod256/A1-initial": {
+          "color": "BBYBBBBBBBBYBBBBBBBBYBB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "letter-sum-mod256/A1-final": {
+          "color": "BBYBBBBBBBBBBYBBBYBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "letter-sum-mod256/word-length": {
+          "color": "BBYBBBBBBBBYBYBBBYBBYBB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "letter-sum-mod256/letter-sum-mod256": {
+          "color": "BBBBBBBBBBBYBYBBBBBBYBB",
+          "match-83": 12,
+          "match-84": 13
+        }
+      },
+      "maximum_83": 15,
+      "maximum_84": 14,
+      "arbitrary_pair_map": {
+        "84": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        },
+        "83": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        }
+      }
+    },
+    "old-verified/ends-on-select": {
+      "words": [
+        "codes",
+        "allowing",
+        "a",
+        "temporary",
+        "dissemination",
+        "of",
+        "the",
+        "code",
+        "you",
+        "hope",
+        "fully",
+        "carry",
+        "reinserting",
+        "the",
+        "prime",
+        "basics",
+        "after",
+        "which",
+        "you",
+        "will",
+        "be",
+        "required",
+        "to",
+        "select"
+      ],
+      "choice_word_position_1": 263,
+      "fixed_OR_tests": {
+        "ASCII-initial/ASCII-initial": {
+          "color": "BBBYYBYBBYYBBBYYBBBBBBB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "ASCII-initial/ASCII-final": {
+          "color": "BBBYYBYBBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "ASCII-initial/A1-initial": {
+          "color": "BBBYYBYBBYYBBBYYBBBBBBB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "ASCII-initial/A1-final": {
+          "color": "BBBYYBYBBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "ASCII-initial/word-length": {
+          "color": "BBBYYBYBBYYBYYYYBBBBYYY",
+          "match-83": 13,
+          "match-84": 12
+        },
+        "ASCII-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBYYBYBBBBBBBYYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "ASCII-final/ASCII-initial": {
+          "color": "BBBBYBBBBBBBBBBBBBBYBBB",
+          "match-83": 15,
+          "match-84": 16
+        },
+        "ASCII-final/ASCII-final": {
+          "color": "BBBBYYBBBBBBBBBBYBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "ASCII-final/A1-initial": {
+          "color": "BBBBYBBBBBBBBBBBBBBYBBB",
+          "match-83": 15,
+          "match-84": 16
+        },
+        "ASCII-final/A1-final": {
+          "color": "BBBBYYBBBBBBBBBBYBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "ASCII-final/word-length": {
+          "color": "BBBBYYBBBBBBBBBBYYBYBYB",
+          "match-83": 15,
+          "match-84": 16
+        },
+        "ASCII-final/letter-sum-mod256": {
+          "color": "BBBBBYBBBBBBBBBBBBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "A1-initial/ASCII-initial": {
+          "color": "BBBYYBYBBYYBBBYYBBBBBBB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "A1-initial/ASCII-final": {
+          "color": "BBBYYBYBBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "A1-initial/A1-initial": {
+          "color": "BBBYYBYBBYYBBBYYBBBBBBB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "A1-initial/A1-final": {
+          "color": "BBBYYBYBBBBBYYBBBBBBYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "A1-initial/word-length": {
+          "color": "BBBYYBYBBYYBYYYYBBBBYYY",
+          "match-83": 13,
+          "match-84": 12
+        },
+        "A1-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBYYBYBBBBBBBYYY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "A1-final/ASCII-initial": {
+          "color": "BBBBYBBBBBBBBBBBBBBYBBB",
+          "match-83": 15,
+          "match-84": 16
+        },
+        "A1-final/ASCII-final": {
+          "color": "BBBBYYBBBBBBBBBBYBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "A1-final/A1-initial": {
+          "color": "BBBBYBBBBBBBBBBBBBBYBBB",
+          "match-83": 15,
+          "match-84": 16
+        },
+        "A1-final/A1-final": {
+          "color": "BBBBYYBBBBBBBBBBYBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "A1-final/word-length": {
+          "color": "BBBBYYBBBBBBBBBBYYBYBYB",
+          "match-83": 15,
+          "match-84": 16
+        },
+        "A1-final/letter-sum-mod256": {
+          "color": "BBBBBYBBBBBBBBBBBBBYBYB",
+          "match-83": 14,
+          "match-84": 15
+        },
+        "word-length/ASCII-initial": {
+          "color": "BYBBBBBBBYBBBBBYBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "word-length/ASCII-final": {
+          "color": "BYBBBYBBBBBBBBBBBBBYYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "word-length/A1-initial": {
+          "color": "BYBBBBBBBYBBBBBYBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "word-length/A1-final": {
+          "color": "BYBBBYBBBBBBBBBBBBBYYYB",
+          "match-83": 12,
+          "match-84": 13
+        },
+        "word-length/word-length": {
+          "color": "BYBBBYBYBYBBBBBYBBBYYYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "word-length/letter-sum-mod256": {
+          "color": "BYBBBYBBBYBBBBBBBBBYYYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "letter-sum-mod256/ASCII-initial": {
+          "color": "YBBBBBBBBYYBBBBBBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "letter-sum-mod256/ASCII-final": {
+          "color": "YBBBBBBBBBBBYBBBYBBYBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/A1-initial": {
+          "color": "YBBBBBBBBYYBBBBBBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "letter-sum-mod256/A1-final": {
+          "color": "YBBBBBBBBBBBYBBBYBBYBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/word-length": {
+          "color": "YBBBBBBBBYYBYBBBYBBYBBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/letter-sum-mod256": {
+          "color": "BBBBBBBBBYYBYBBBBBBYBBB",
+          "match-83": 13,
+          "match-84": 14
+        }
+      },
+      "maximum_83": 15,
+      "maximum_84": 16,
+      "arbitrary_pair_map": {
+        "84": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        },
+        "83": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        }
+      }
+    },
+    "old-verified/ends-before-select": {
+      "words": [
+        "source",
+        "codes",
+        "allowing",
+        "a",
+        "temporary",
+        "dissemination",
+        "of",
+        "the",
+        "code",
+        "you",
+        "hope",
+        "fully",
+        "carry",
+        "reinserting",
+        "the",
+        "prime",
+        "basics",
+        "after",
+        "which",
+        "you",
+        "will",
+        "be",
+        "required",
+        "to"
+      ],
+      "choice_word_position_1": 263,
+      "fixed_OR_tests": {
+        "ASCII-initial/ASCII-initial": {
+          "color": "BBBBYYBYBBYYBBBYYBBBBBB",
+          "match-83": 10,
+          "match-84": 11
+        },
+        "ASCII-initial/ASCII-final": {
+          "color": "BBBBYYBYBBBBBYYBBBBBBYY",
+          "match-83": 16,
+          "match-84": 15
+        },
+        "ASCII-initial/A1-initial": {
+          "color": "BBBBYYBYBBYYBBBYYBBBBBB",
+          "match-83": 10,
+          "match-84": 11
+        },
+        "ASCII-initial/A1-final": {
+          "color": "BBBBYYBYBBBBBYYBBBBBBYY",
+          "match-83": 16,
+          "match-84": 15
+        },
+        "ASCII-initial/word-length": {
+          "color": "BBBBYYBYBBYYBYYYYBBBBYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "ASCII-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBBYYBYBBBBBBBYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "ASCII-final/ASCII-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-final/ASCII-final": {
+          "color": "BBBBBYYBBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "ASCII-final/A1-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "ASCII-final/A1-final": {
+          "color": "BBBBBYYBBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "ASCII-final/word-length": {
+          "color": "BBBBBYYBBBBBBBBBBYYBYBY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "ASCII-final/letter-sum-mod256": {
+          "color": "BBBBBBYBBBBBBBBBBBBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-initial/ASCII-initial": {
+          "color": "BBBBYYBYBBYYBBBYYBBBBBB",
+          "match-83": 10,
+          "match-84": 11
+        },
+        "A1-initial/ASCII-final": {
+          "color": "BBBBYYBYBBBBBYYBBBBBBYY",
+          "match-83": 16,
+          "match-84": 15
+        },
+        "A1-initial/A1-initial": {
+          "color": "BBBBYYBYBBYYBBBYYBBBBBB",
+          "match-83": 10,
+          "match-84": 11
+        },
+        "A1-initial/A1-final": {
+          "color": "BBBBYYBYBBBBBYYBBBBBBYY",
+          "match-83": 16,
+          "match-84": 15
+        },
+        "A1-initial/word-length": {
+          "color": "BBBBYYBYBBYYBYYYYBBBBYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "A1-initial/letter-sum-mod256": {
+          "color": "BBBBBBBBBBYYBYBBBBBBBYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-final/ASCII-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-final/ASCII-final": {
+          "color": "BBBBBYYBBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-final/A1-initial": {
+          "color": "BBBBBYBBBBBBBBBBBBBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "A1-final/A1-final": {
+          "color": "BBBBBYYBBBBBBBBBBYBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "A1-final/word-length": {
+          "color": "BBBBBYYBBBBBBBBBBYYBYBY",
+          "match-83": 15,
+          "match-84": 14
+        },
+        "A1-final/letter-sum-mod256": {
+          "color": "BBBBBBYBBBBBBBBBBBBBYBY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "word-length/ASCII-initial": {
+          "color": "YBYBBBBBBBYBBBBBYBBBYBB",
+          "match-83": 10,
+          "match-84": 11
+        },
+        "word-length/ASCII-final": {
+          "color": "BBYBBBYBBBBBBBBBBBBBYYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "word-length/A1-initial": {
+          "color": "YBYBBBBBBBYBBBBBYBBBYBB",
+          "match-83": 10,
+          "match-84": 11
+        },
+        "word-length/A1-final": {
+          "color": "BBYBBBYBBBBBBBBBBBBBYYY",
+          "match-83": 14,
+          "match-84": 13
+        },
+        "word-length/word-length": {
+          "color": "YBYBBBYBYBYBBBBBYBBBYYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "word-length/letter-sum-mod256": {
+          "color": "YBYBBBYBBBYBBBBBBBBBYYY",
+          "match-83": 12,
+          "match-84": 11
+        },
+        "letter-sum-mod256/ASCII-initial": {
+          "color": "BYBBBBBBBBYYBBBBBBBBYBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/ASCII-final": {
+          "color": "BYBBBBBBBBBBBYBBBYBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "letter-sum-mod256/A1-initial": {
+          "color": "BYBBBBBBBBYYBBBBBBBBYBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/A1-final": {
+          "color": "BYBBBBBBBBBBBYBBBYBBYBB",
+          "match-83": 13,
+          "match-84": 14
+        },
+        "letter-sum-mod256/word-length": {
+          "color": "BYBBBBBBBBYYBYBBBYBBYBB",
+          "match-83": 11,
+          "match-84": 12
+        },
+        "letter-sum-mod256/letter-sum-mod256": {
+          "color": "BBBBBBBBBBYYBYBBBBBBYBB",
+          "match-83": 11,
+          "match-84": 12
+        }
+      },
+      "maximum_83": 16,
+      "maximum_84": 15,
+      "arbitrary_pair_map": {
+        "84": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        },
+        "83": {
+          "correct_with_any_fixed_pair_lookup": 23,
+          "conflicts": []
+        }
+      }
+    }
+  },
+  "blind_all_word_windows": {
+    "current-verified": {
+      "windows": 311,
+      "comparisons": 11196,
+      "exact_84_matches": [],
+      "best_84_agreement": 20
+    },
+    "old-verified": {
+      "windows": 321,
+      "comparisons": 11556,
+      "exact_84_matches": [],
+      "best_84_agreement": 20
+    }
+  },
+  "candidate_materials": 104,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 208,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 208,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 104,
+        "decryptions": 416
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 104,
+        "decryptions": 416,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 104,
+        "decryptions": 416,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Current and historical word divisions preserve every letter of the independently decrypted original.",
+    "Both readings contain the untouched sequence be required to select on slots 21\u201324 when anchored at select."
+  ]
+}

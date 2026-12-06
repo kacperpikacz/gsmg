@@ -1,0 +1,387 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-poster-palette-audit.json"
+  ],
+  "poster_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "anchor": {
+    "coordinates": [
+      8,
+      5
+    ],
+    "source_bit": 164,
+    "poster_byte": 21,
+    "marker_in_that_byte": [
+      10,
+      7
+    ]
+  },
+  "nearest_yellow_markers": {
+    "squared-Euclidean": [
+      [
+        8,
+        21
+      ],
+      [
+        8,
+        24
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        34,
+        22
+      ],
+      [
+        40,
+        19
+      ],
+      [
+        50,
+        9
+      ],
+      [
+        50,
+        15
+      ],
+      [
+        64,
+        10
+      ],
+      [
+        130,
+        5
+      ]
+    ],
+    "Manhattan": [
+      [
+        4,
+        21
+      ],
+      [
+        4,
+        24
+      ],
+      [
+        6,
+        18
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        8,
+        19
+      ],
+      [
+        8,
+        22
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        16,
+        5
+      ]
+    ],
+    "Chebyshev": [
+      [
+        2,
+        21
+      ],
+      [
+        2,
+        24
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        22
+      ],
+      [
+        6,
+        19
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        9,
+        5
+      ]
+    ]
+  },
+  "symmetries_of_byte_marker_about_anchor": {
+    "across-row": {
+      "coordinates": [
+        6,
+        7
+      ],
+      "marker": [
+        24,
+        "Y"
+      ]
+    },
+    "across-column": {
+      "coordinates": [
+        10,
+        3
+      ],
+      "marker": [
+        13,
+        "B"
+      ]
+    },
+    "point-mirror": {
+      "coordinates": [
+        6,
+        3
+      ],
+      "marker": null
+    },
+    "main-diagonal": {
+      "coordinates": [
+        10,
+        7
+      ],
+      "marker": [
+        21,
+        "Y"
+      ]
+    },
+    "opposite-diagonal": {
+      "coordinates": [
+        6,
+        3
+      ],
+      "marker": null
+    },
+    "quarter-turn-clockwise": {
+      "coordinates": [
+        10,
+        3
+      ],
+      "marker": [
+        13,
+        "B"
+      ]
+    },
+    "quarter-turn-counterclockwise": {
+      "coordinates": [
+        6,
+        7
+      ],
+      "marker": [
+        24,
+        "Y"
+      ]
+    }
+  },
+  "poster_only_prediction": {
+    "flip_marker": 21,
+    "drop_same_yellow_at_reflection": 24,
+    "output": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "string_compared_after_prediction": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "match": true
+  },
+  "poster_internal_controls": {
+    "anchors_in_complete_original_URL_bytes": 192,
+    "in_yellow_bytes_with_same_color_reflection": 20,
+    "any_same_color_reflection_giving_exact_mask": [
+      {
+        "point": [
+          8,
+          5
+        ],
+        "source_bit": 164,
+        "marker_of_same_byte": 21,
+        "candidate_same_yellow_reflections": [
+          24
+        ],
+        "reflected_is_equidistant_nearest_pair": true
+      }
+    ],
+    "has_unique_mate_and_is_equidistant_nearest_yellow_pair": [
+      {
+        "point": [
+          8,
+          5
+        ],
+        "source_bit": 164,
+        "marker_of_same_byte": 21,
+        "candidate_same_yellow_reflections": [
+          24
+        ],
+        "reflected_is_equidistant_nearest_pair": true
+      }
+    ]
+  },
+  "alternative_serial_bit_removal": {
+    "URL-only": {
+      "as-is": {
+        "tested": 1508
+      },
+      "flip-exact-gray-pixel": {
+        "tested": 1508
+      },
+      "flip-low-bit-of-gray-byte": {
+        "tested": 1508,
+        "matches": 60,
+        "span_contains_FEFEFE": 0
+      }
+    },
+    "all-cells": {
+      "as-is": {
+        "tested": 1508
+      },
+      "flip-exact-gray-pixel": {
+        "tested": 1508
+      },
+      "flip-low-bit-of-gray-byte": {
+        "tested": 1508,
+        "matches": 44,
+        "span_contains_FEFEFE": 0
+      }
+    }
+  },
+  "bytewise_variant": "gsmg.io/theseedisplaote",
+  "variant_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 8,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 8,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "variant_matches": [],
+  "variant_AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 4,
+        "decryptions": 16
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 4,
+        "decryptions": 16
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 4,
+        "decryptions": 16
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The palette flag and all 24 marker coordinates were read from the original raster before the DBBI comparison."
+  ],
+  "interpretation_limit": "The two-yellow reflection is a geometric way to locate both edits, not proof the author instructed this operation. The candidate bytewise interpretation produced no verified key."
+}

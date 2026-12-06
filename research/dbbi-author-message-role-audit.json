@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "research/sowut_messages.json",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "creator_message_id": 8446,
+  "author_note_shape": [
+    7,
+    23
+  ],
+  "author_note_decoded_sha256": "d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018",
+  "literal_operand_lengths": {
+    "yellowblueprimes": 16,
+    "yinyang": 7
+  },
+  "84_interleave": "yellyowbinluepyrianmegs",
+  "role_tests": [
+    {
+      "recipe": "84-slots/row-major/B",
+      "shape": [
+        7,
+        16
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    },
+    {
+      "recipe": "84-slots/row-major/Y",
+      "shape": [
+        7,
+        7
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    },
+    {
+      "recipe": "83-slots/row-major/B",
+      "shape": [
+        7,
+        15
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    },
+    {
+      "recipe": "83-slots/row-major/Y",
+      "shape": [
+        7,
+        8
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    },
+    {
+      "recipe": "84-slots/column-major/B",
+      "shape": [
+        7,
+        16
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    },
+    {
+      "recipe": "84-slots/column-major/Y",
+      "shape": [
+        7,
+        7
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    },
+    {
+      "recipe": "83-slots/column-major/B",
+      "shape": [
+        7,
+        15
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    },
+    {
+      "recipe": "83-slots/column-major/Y",
+      "shape": [
+        7,
+        8
+      ],
+      "contains_yellowblueprimes": false,
+      "contains_yinyang": false
+    }
+  ],
+  "scalars_checked": 72,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 144,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 144,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_checks": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 72,
+        "decryptions": 288,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 72,
+        "decryptions": 288,
+        "valid_padding": 2,
+        "padding_1": 1,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 72,
+        "decryptions": 288
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Exact round trip for all 161 bytes of creator message 8446."
+  ],
+  "interpretation_limit": "The length identities are exact and use the original message. Splitting the message as 7 by 23 and treating the literal words as operands are hypotheses; neither proved DBBI\u2019s function."
+}

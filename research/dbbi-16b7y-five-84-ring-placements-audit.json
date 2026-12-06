@@ -1,0 +1,191 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-unfixed-decoded-length-audit.json"
+  ],
+  "scope": "Place the 84 DBBI slots on each complete-ring subset of the original 14\u00d714 poster that has exactly 84 cells. Test both directions, every cyclic phase and every square orientation. Score prime-position colors using the native poster palette and all 32 binary shade assignments. Separately count where the prime slots actually touch blue or yellow poster paint, and bound a literal ordinary-letter decoding from a constant physical shade map. Compare the maximum score to equal-count shuffled DBBI schedules. No reordering individual pixels or adding colors to the perimeter.",
+  "results_by_ring_subset": {
+    "2,3,4": {
+      "number_of_geometries": 1344,
+      "colored_cells_in_the_subset": 10,
+      "contains_nearwhite_tile": true,
+      "score_profiles": {
+        "native binary palette": {
+          "max_colored_placement_overlap": 8,
+          "best_binary_color_score": 18,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 1,
+            "backwards": false,
+            "offset": 31,
+            "shade_bits": 6
+          }
+        },
+        "all binary palettes": {
+          "max_colored_placement_overlap": 8,
+          "best_binary_color_score": 20,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 1,
+            "backwards": true,
+            "offset": 76,
+            "shade_bits": 7
+          }
+        }
+      },
+      "ordinary_letters_predictable_by_best_fixed_shade_map": 21,
+      "distinct_color_masks_found": 12980
+    },
+    "1,3,5": {
+      "number_of_geometries": 1344,
+      "colored_cells_in_the_subset": 12,
+      "contains_nearwhite_tile": false,
+      "score_profiles": {
+        "native binary palette": {
+          "max_colored_placement_overlap": 10,
+          "best_binary_color_score": 20,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 1,
+            "backwards": false,
+            "offset": 77,
+            "shade_bits": 6
+          }
+        },
+        "all binary palettes": {
+          "max_colored_placement_overlap": 10,
+          "best_binary_color_score": 20,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 1,
+            "backwards": false,
+            "offset": 77,
+            "shade_bits": 6
+          }
+        }
+      },
+      "ordinary_letters_predictable_by_best_fixed_shade_map": 20,
+      "distinct_color_masks_found": 8834
+    },
+    "0,4,5": {
+      "number_of_geometries": 1344,
+      "colored_cells_in_the_subset": 10,
+      "contains_nearwhite_tile": true,
+      "score_profiles": {
+        "native binary palette": {
+          "max_colored_placement_overlap": 9,
+          "best_binary_color_score": 19,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 7,
+            "backwards": true,
+            "offset": 10,
+            "shade_bits": 6
+          }
+        },
+        "all binary palettes": {
+          "max_colored_placement_overlap": 9,
+          "best_binary_color_score": 21,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 3,
+            "backwards": true,
+            "offset": 69,
+            "shade_bits": 14
+          }
+        }
+      },
+      "ordinary_letters_predictable_by_best_fixed_shade_map": 23,
+      "distinct_color_masks_found": 12348
+    },
+    "1,2,6": {
+      "number_of_geometries": 1344,
+      "colored_cells_in_the_subset": 10,
+      "contains_nearwhite_tile": false,
+      "score_profiles": {
+        "native binary palette": {
+          "max_colored_placement_overlap": 8,
+          "best_binary_color_score": 19,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 2,
+            "backwards": false,
+            "offset": 4,
+            "shade_bits": 6
+          }
+        },
+        "all binary palettes": {
+          "max_colored_placement_overlap": 8,
+          "best_binary_color_score": 20,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 2,
+            "backwards": true,
+            "offset": 15,
+            "shade_bits": 11
+          }
+        }
+      },
+      "ordinary_letters_predictable_by_best_fixed_shade_map": 21,
+      "distinct_color_masks_found": 8468
+    },
+    "0,3,6": {
+      "number_of_geometries": 1344,
+      "colored_cells_in_the_subset": 10,
+      "contains_nearwhite_tile": false,
+      "score_profiles": {
+        "native binary palette": {
+          "max_colored_placement_overlap": 9,
+          "best_binary_color_score": 19,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 3,
+            "backwards": false,
+            "offset": 60,
+            "shade_bits": 6
+          }
+        },
+        "all binary palettes": {
+          "max_colored_placement_overlap": 9,
+          "best_binary_color_score": 20,
+          "exact_color_count": 0,
+          "top_layout": {
+            "dihedral": 2,
+            "backwards": false,
+            "offset": 80,
+            "shade_bits": 11
+          }
+        }
+      },
+      "ordinary_letters_predictable_by_best_fixed_shade_map": 21,
+      "distinct_color_masks_found": 8556
+    }
+  },
+  "distinct_projected_color_masks": 45872,
+  "best_prime_score_any_ring_subset": 21,
+  "equal_count_control": {
+    "shuffles": 1500,
+    "shuffles_at_least_as_high_as_observed": 1139,
+    "max_score_histogram": {
+      "19": 1,
+      "20": 360,
+      "21": 870,
+      "22": 261,
+      "23": 8
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit places source colors on the original poster and generates no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit places source colors on the original poster and generates no private-key candidates."
+    }
+  }
+}

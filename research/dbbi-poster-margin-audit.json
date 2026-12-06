@@ -1,0 +1,76 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "shape": [
+    7,
+    13
+  ],
+  "model": "The original 14x14 raster is reduced to 7x13 by taking disjoint adjacent row pairs and sliding adjacent column pairs. Compare the resulting 7 row sums and 13 column sums to a 7x13 DBBI field. Test all cyclic starts, both fills and both mirrors, all poster symmetries, both interpretations of FEFEFE, and either common glyph weights or separate weights for the selected prime symbols.",
+  "target_margin_lists": 16,
+  "source_templates": 2184,
+  "physical_pairs": 34944,
+  "rank_histogram": {
+    "(9, 9)": 728,
+    "(11, 11)": 1456
+  },
+  "linear_checks": {
+    "anchor_templates": 2184,
+    "modular_compatible": 0,
+    "rank_certified_modular_exclusions": 34944
+  },
+  "matches": [],
+  "one_exact_inconsistency_certificate": {
+    "source": [
+      "raw-A-I",
+      "row",
+      4,
+      false,
+      false
+    ],
+    "target": [
+      false,
+      false,
+      false,
+      0
+    ],
+    "coefficient_rank_over_rationals": 9,
+    "left_null_coefficients": [
+      "54/83",
+      "110/83",
+      "-391/581",
+      "38/581",
+      "-768/581",
+      "423/581",
+      "-499/581",
+      "-573/581",
+      "1/7",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "nonzero_target_dot_product": "-3618/581"
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed-weight sum-list test. No candidate private scalar is derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed-weight sum-list test. No candidate private scalar is derived here."
+    }
+  }
+}

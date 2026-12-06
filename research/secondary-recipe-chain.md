@@ -35,19 +35,6 @@ That gives `BE`, fitting the page's `SHABEFOUR…` as `SHA BEFORE…`. This divi
 
 ## 2. `lastwordsbeforearchichoice`
 
-In the natural Architect transcription, `select`—the speech's choice verb—is word 257:
-
-```text
-256 words | select | 77 words
-```
-
-The exact sizes are suggestive:
-
-```text
-256 = 16 × 16 = private-key bit length
-77  = 7 × 11 = seven BIP39 dictionary indices
-```
-
 Using the seven row sums as backward word positions before `select` gives:
 
 ```text
@@ -170,10 +157,9 @@ None produced readable plaintext or a matching known Bitcoin address.
 The exact relationships are:
 
 1. the 7×13 zero-based row sums;
-2. the `256 | select | 77` word boundary;
-3. the complement-paired BIP39 indices;
-4. the prime-mask selection;
-5. `guilt − accuse = gravity`;
-6. `blue + gravity + light = zone`.
+2. the complement-paired BIP39 indices;
+3. the prime-mask selection;
+4. `guilt − accuse = gravity`;
+5. `blue + gravity + light = zone`.
 
 The weakest steps are choosing first-letter parity for the suffix and interpreting `remove`/the final equation as BIP39 arithmetic. A successful decryption is still required before treating the chain as the author's intended solution.

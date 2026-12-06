@@ -1,0 +1,423 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "FAED_SHA256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "reference_bits": 104,
+  "raw_DBBI_len": 91,
+  "scope": "Read the 104 glyphs at raw prime positions, both origins and raw/selected reversal options, then try the previously discovered low-ternary-digit-is-one flag without refitting. Also compare fixed predicates involving adjacent glyphs. After removing the 13 high-bit locations in the literal instruction, compare the 91 surviving glyphs to DBBI under all common affine maps over F3.",
+  "key_conventions": [
+    "prime_index_origin",
+    "reverse_source_before_prime_selection",
+    "reverse_selected_slots",
+    "literal-bit-layout"
+  ],
+  "best_low_trit_is_one_direct": 59,
+  "common_color_rule_on_prime_records_native_orientation": {
+    "matches": 49,
+    "ones": 37,
+    "expected_ones": 56
+  },
+  "direct_literal_by_layout": {
+    "(0, False, False, 'native')": {
+      "matches": 53,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, False, 'bytes-backward')": {
+      "matches": 53,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, False, 'bits-backward')": {
+      "matches": 47,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, False, 'whole-backward')": {
+      "matches": 49,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, False, 'transposed')": {
+      "matches": 49,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, True, 'native')": {
+      "matches": 49,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, True, 'bytes-backward')": {
+      "matches": 47,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, True, 'bits-backward')": {
+      "matches": 53,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, True, 'whole-backward')": {
+      "matches": 53,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, False, True, 'transposed')": {
+      "matches": 49,
+      "ones": 37,
+      "expected_ones": 56
+    },
+    "(0, True, False, 'native')": {
+      "matches": 47,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, False, 'bytes-backward')": {
+      "matches": 51,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, False, 'bits-backward')": {
+      "matches": 57,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, False, 'whole-backward')": {
+      "matches": 53,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, False, 'transposed')": {
+      "matches": 55,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, True, 'native')": {
+      "matches": 53,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, True, 'bytes-backward')": {
+      "matches": 57,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, True, 'bits-backward')": {
+      "matches": 51,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, True, 'whole-backward')": {
+      "matches": 47,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(0, True, True, 'transposed')": {
+      "matches": 43,
+      "ones": 33,
+      "expected_ones": 56
+    },
+    "(1, False, False, 'native')": {
+      "matches": 56,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, False, 'bytes-backward')": {
+      "matches": 56,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, False, 'bits-backward')": {
+      "matches": 44,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, False, 'whole-backward')": {
+      "matches": 44,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, False, 'transposed')": {
+      "matches": 50,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, True, 'native')": {
+      "matches": 44,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, True, 'bytes-backward')": {
+      "matches": 44,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, True, 'bits-backward')": {
+      "matches": 56,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, True, 'whole-backward')": {
+      "matches": 56,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, False, True, 'transposed')": {
+      "matches": 54,
+      "ones": 28,
+      "expected_ones": 56
+    },
+    "(1, True, False, 'native')": {
+      "matches": 51,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, False, 'bytes-backward')": {
+      "matches": 53,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, False, 'bits-backward')": {
+      "matches": 49,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, False, 'whole-backward')": {
+      "matches": 47,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, False, 'transposed')": {
+      "matches": 55,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, True, 'native')": {
+      "matches": 47,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, True, 'bytes-backward')": {
+      "matches": 49,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, True, 'bits-backward')": {
+      "matches": 53,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, True, 'whole-backward')": {
+      "matches": 51,
+      "ones": 31,
+      "expected_ones": 56
+    },
+    "(1, True, True, 'transposed')": {
+      "matches": 59,
+      "ones": 31,
+      "expected_ones": 56
+    }
+  },
+  "best_expanded_ternary_rule": {
+    "matches": 68,
+    "recipe": [
+      [
+        0,
+        false,
+        true,
+        "transposed"
+      ],
+      1,
+      0,
+      "current",
+      true
+    ]
+  },
+  "exact_literal_matches": {},
+  "DBBI_from_compacted_raw_primes": {
+    "(0, False, False, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        38
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 31
+    },
+    "(0, False, True, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        38
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 30
+    },
+    "(0, True, False, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        39
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 30
+    },
+    "(0, True, True, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        39
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 30
+    },
+    "(1, False, False, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        42
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 33
+    },
+    "(1, False, True, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        38
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 29
+    },
+    "(1, True, False, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        37
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 28
+    },
+    "(1, True, True, 'native')": {
+      "max_low_and_high_trit_matches": [
+        51,
+        40
+      ],
+      "joint_exact_possible": false,
+      "match_ceiling_for_any_glyph_lookup": 31
+    }
+  },
+  "hashed_material_count": 96,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 192,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 192,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 96,
+        "decryptions": 384,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.002,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

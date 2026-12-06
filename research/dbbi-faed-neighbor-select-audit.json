@@ -1,0 +1,478 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "For every one of the 23 open FAED record boundaries, let its DBBI color select its left or right record. Test both color polarities and directions of the validated 24-record carrier. Try the selections with duplicates, without duplicates, unused records, reused records, or one original boundary endpoint. Decode only using declared natural ternary flags, raw glyphs, or base-nine numerals.",
+  "route_fields": [
+    "DBBI_length",
+    "reverse_carrier",
+    "blue_selects_right"
+  ],
+  "routes": {
+    "(84, False, False)": {
+      "chosen_record_positions_in_carrier": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        9,
+        10,
+        10,
+        11,
+        12,
+        13,
+        15,
+        15,
+        16,
+        18,
+        19,
+        19,
+        20,
+        22,
+        22
+      ],
+      "distinct_count": 18,
+      "missing_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21,
+        23
+      ],
+      "reused_record_positions_in_carrier": [
+        5,
+        10,
+        15,
+        19,
+        22
+      ]
+    },
+    "(84, False, True)": {
+      "chosen_record_positions_in_carrier": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        6,
+        7,
+        8,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        14,
+        16,
+        17,
+        17,
+        18,
+        20,
+        21,
+        21,
+        23
+      ],
+      "distinct_count": 18,
+      "missing_record_positions_in_carrier": [
+        0,
+        5,
+        10,
+        15,
+        19,
+        22
+      ],
+      "reused_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21
+      ]
+    },
+    "(84, True, False)": {
+      "chosen_record_positions_in_carrier": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        9,
+        10,
+        10,
+        11,
+        12,
+        13,
+        15,
+        15,
+        16,
+        18,
+        19,
+        19,
+        20,
+        22,
+        22
+      ],
+      "distinct_count": 18,
+      "missing_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21,
+        23
+      ],
+      "reused_record_positions_in_carrier": [
+        5,
+        10,
+        15,
+        19,
+        22
+      ]
+    },
+    "(84, True, True)": {
+      "chosen_record_positions_in_carrier": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        6,
+        7,
+        8,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        14,
+        16,
+        17,
+        17,
+        18,
+        20,
+        21,
+        21,
+        23
+      ],
+      "distinct_count": 18,
+      "missing_record_positions_in_carrier": [
+        0,
+        5,
+        10,
+        15,
+        19,
+        22
+      ],
+      "reused_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21
+      ]
+    },
+    "(83, False, False)": {
+      "chosen_record_positions_in_carrier": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        9,
+        10,
+        10,
+        11,
+        12,
+        13,
+        15,
+        15,
+        16,
+        18,
+        19,
+        19,
+        20,
+        22,
+        23
+      ],
+      "distinct_count": 19,
+      "missing_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21
+      ],
+      "reused_record_positions_in_carrier": [
+        5,
+        10,
+        15,
+        19
+      ]
+    },
+    "(83, False, True)": {
+      "chosen_record_positions_in_carrier": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        6,
+        7,
+        8,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        14,
+        16,
+        17,
+        17,
+        18,
+        20,
+        21,
+        21,
+        22
+      ],
+      "distinct_count": 18,
+      "missing_record_positions_in_carrier": [
+        0,
+        5,
+        10,
+        15,
+        19,
+        23
+      ],
+      "reused_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21
+      ]
+    },
+    "(83, True, False)": {
+      "chosen_record_positions_in_carrier": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        6,
+        7,
+        9,
+        10,
+        10,
+        11,
+        12,
+        13,
+        15,
+        15,
+        16,
+        18,
+        19,
+        19,
+        20,
+        22,
+        23
+      ],
+      "distinct_count": 19,
+      "missing_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21
+      ],
+      "reused_record_positions_in_carrier": [
+        5,
+        10,
+        15,
+        19
+      ]
+    },
+    "(83, True, True)": {
+      "chosen_record_positions_in_carrier": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        6,
+        7,
+        8,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        14,
+        16,
+        17,
+        17,
+        18,
+        20,
+        21,
+        21,
+        22
+      ],
+      "distinct_count": 18,
+      "missing_record_positions_in_carrier": [
+        0,
+        5,
+        10,
+        15,
+        19,
+        23
+      ],
+      "reused_record_positions_in_carrier": [
+        4,
+        8,
+        14,
+        17,
+        21
+      ]
+    }
+  },
+  "known_literal_or_block_matches": [],
+  "distinct_materials": 2940,
+  "direct_scalar_checks": 2940,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 5880,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 5880,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 2940,
+        "decryptions": 11760,
+        "valid_padding": 34,
+        "padding_1": 34
+      },
+      "elapsed_seconds": 0.09,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 136,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 136,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 2940,
+        "decryptions": 11760,
+        "valid_padding": 49,
+        "padding_1": 49
+      },
+      "elapsed_seconds": 0.085,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 196,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 196,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 2940,
+        "decryptions": 11760,
+        "valid_padding": 37,
+        "padding_1": 37
+      },
+      "elapsed_seconds": 0.067,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

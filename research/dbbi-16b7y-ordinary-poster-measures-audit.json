@@ -1,0 +1,289 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Place the 91 raw DBBI glyphs on the 91 poster URL zeros in spiral order and keep the 61 ordinary slots. Test simple scalar measures for a deterministic assignment to the ordinary letters. Report the upper bound when arbitrary mappings are fitted within each feature; then infer the most frequent label based on every other original URL byte value and predict all positions for the omitted value. Compare with controls preserving the ordinary letter inventory globally or within each original byte.",
+  "ordinary_count": 61,
+  "feature_count": 34,
+  "results": {
+    "bit from left": {
+      "resubstitution_correct": 16,
+      "heldout_correct": 5,
+      "coverage": 61,
+      "different_feature_values": 6
+    },
+    "zeros in byte": {
+      "resubstitution_correct": 19,
+      "heldout_correct": 15,
+      "coverage": 59,
+      "different_feature_values": 4
+    },
+    "ones before zero in byte": {
+      "resubstitution_correct": 18,
+      "heldout_correct": 11,
+      "coverage": 59,
+      "different_feature_values": 6
+    },
+    "ones after zero in byte": {
+      "resubstitution_correct": 18,
+      "heldout_correct": 7,
+      "coverage": 60,
+      "different_feature_values": 7
+    },
+    "zero ordinal from left": {
+      "resubstitution_correct": 18,
+      "heldout_correct": 13,
+      "coverage": 61,
+      "different_feature_values": 5
+    },
+    "zero ordinal from right": {
+      "resubstitution_correct": 17,
+      "heldout_correct": 6,
+      "coverage": 61,
+      "different_feature_values": 5
+    },
+    "zeros in previous byte": {
+      "resubstitution_correct": 18,
+      "heldout_correct": 6,
+      "coverage": 59,
+      "different_feature_values": 5
+    },
+    "zeros in next byte": {
+      "resubstitution_correct": 20,
+      "heldout_correct": 10,
+      "coverage": 55,
+      "different_feature_values": 5
+    },
+    "byte parity": {
+      "resubstitution_correct": 15,
+      "heldout_correct": 3,
+      "coverage": 61,
+      "different_feature_values": 2
+    },
+    "previous spiral zero distance": {
+      "resubstitution_correct": 16,
+      "heldout_correct": 7,
+      "coverage": 61,
+      "different_feature_values": 5
+    },
+    "next spiral zero distance": {
+      "resubstitution_correct": 16,
+      "heldout_correct": 3,
+      "coverage": 60,
+      "different_feature_values": 5
+    },
+    "total adjacent zero distance": {
+      "resubstitution_correct": 20,
+      "heldout_correct": 11,
+      "coverage": 59,
+      "different_feature_values": 8
+    },
+    "product of adjacent zero distances": {
+      "resubstitution_correct": 23,
+      "heldout_correct": 7,
+      "coverage": 56,
+      "different_feature_values": 12
+    },
+    "zeros in radius four spiral window": {
+      "resubstitution_correct": 15,
+      "heldout_correct": 8,
+      "coverage": 61,
+      "different_feature_values": 5
+    },
+    "black/blue cardinal neighbors": {
+      "resubstitution_correct": 15,
+      "heldout_correct": 0,
+      "coverage": 61,
+      "different_feature_values": 5
+    },
+    "black/blue diagonal neighbors": {
+      "resubstitution_correct": 15,
+      "heldout_correct": 5,
+      "coverage": 61,
+      "different_feature_values": 5
+    },
+    "black/blue all neighbors": {
+      "resubstitution_correct": 15,
+      "heldout_correct": 0,
+      "coverage": 60,
+      "different_feature_values": 7
+    },
+    "painted cardinal neighbors": {
+      "resubstitution_correct": 15,
+      "heldout_correct": 11,
+      "coverage": 61,
+      "different_feature_values": 3
+    },
+    "painted all neighbors": {
+      "resubstitution_correct": 15,
+      "heldout_correct": 7,
+      "coverage": 61,
+      "different_feature_values": 3
+    },
+    "near-white Manhattan distance": {
+      "resubstitution_correct": 24,
+      "heldout_correct": 2,
+      "coverage": 58,
+      "different_feature_values": 14
+    },
+    "left edge distance": {
+      "resubstitution_correct": 21,
+      "heldout_correct": 3,
+      "coverage": 58,
+      "different_feature_values": 14
+    },
+    "right edge distance": {
+      "resubstitution_correct": 21,
+      "heldout_correct": 3,
+      "coverage": 58,
+      "different_feature_values": 14
+    },
+    "top edge distance": {
+      "resubstitution_correct": 27,
+      "heldout_correct": 8,
+      "coverage": 58,
+      "different_feature_values": 14
+    },
+    "bottom edge distance": {
+      "resubstitution_correct": 27,
+      "heldout_correct": 8,
+      "coverage": 58,
+      "different_feature_values": 14
+    },
+    "nearest edge distance": {
+      "resubstitution_correct": 22,
+      "heldout_correct": 7,
+      "coverage": 57,
+      "different_feature_values": 6
+    },
+    "horizontal row one count": {
+      "resubstitution_correct": 20,
+      "heldout_correct": 6,
+      "coverage": 61,
+      "different_feature_values": 7
+    },
+    "vertical column one count": {
+      "resubstitution_correct": 17,
+      "heldout_correct": 4,
+      "coverage": 61,
+      "different_feature_values": 7
+    },
+    "horizontal row zero position": {
+      "resubstitution_correct": 20,
+      "heldout_correct": 6,
+      "coverage": 60,
+      "different_feature_values": 9
+    },
+    "vertical column zero position": {
+      "resubstitution_correct": 26,
+      "heldout_correct": 11,
+      "coverage": 58,
+      "different_feature_values": 11
+    },
+    "raw ordinal mod nine": {
+      "resubstitution_correct": 21,
+      "heldout_correct": 7,
+      "coverage": 61,
+      "different_feature_values": 9
+    },
+    "spiral ordinal mod nine": {
+      "resubstitution_correct": 22,
+      "heldout_correct": 8,
+      "coverage": 61,
+      "different_feature_values": 9
+    },
+    "eight-bit row offset and byte parity": {
+      "resubstitution_correct": 20,
+      "heldout_correct": 4,
+      "coverage": 60,
+      "different_feature_values": 11
+    },
+    "zero ordinal and byte zero count": {
+      "resubstitution_correct": 26,
+      "heldout_correct": 10,
+      "coverage": 58,
+      "different_feature_values": 14
+    },
+    "four orthogonal and four diagonal counts": {
+      "resubstitution_correct": 22,
+      "heldout_correct": 0,
+      "coverage": 57,
+      "different_feature_values": 16
+    }
+  },
+  "best_fitted": 27,
+  "best_heldout": 15,
+  "no_feature_heldout_baseline": 6,
+  "controls": {
+    "global_letter_multiset": {
+      "max_heldout_distribution": {
+        "10": 5,
+        "11": 29,
+        "12": 64,
+        "13": 124,
+        "14": 151,
+        "15": 160,
+        "16": 141,
+        "17": 112,
+        "18": 59,
+        "19": 25,
+        "20": 14,
+        "21": 11,
+        "22": 2,
+        "23": 1,
+        "24": 2
+      },
+      "max_fitted_distribution": {
+        "23": 2,
+        "24": 17,
+        "25": 129,
+        "26": 242,
+        "27": 230,
+        "28": 167,
+        "29": 68,
+        "30": 31,
+        "31": 11,
+        "32": 3
+      },
+      "max_heldout_at_least_observed": 527,
+      "max_fit_at_least_observed": 510
+    },
+    "shuffle_ordinary_letters_only_within_the_same_url_byte": {
+      "max_heldout_distribution": {
+        "15": 729,
+        "16": 85,
+        "17": 46,
+        "18": 20,
+        "19": 14,
+        "20": 4,
+        "21": 2
+      },
+      "max_fitted_distribution": {
+        "23": 1,
+        "24": 23,
+        "25": 151,
+        "26": 291,
+        "27": 254,
+        "28": 123,
+        "29": 50,
+        "30": 7
+      },
+      "max_heldout_at_least_observed": 900,
+      "max_fit_at_least_observed": 434
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests predictability of source glyphs, not candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests predictability of source glyphs, not candidate private keys."
+    }
+  }
+}

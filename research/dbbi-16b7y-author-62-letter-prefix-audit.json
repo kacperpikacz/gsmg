@@ -1,0 +1,151 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/sowut_messages.json"
+  ],
+  "scope": "Match the literal four instruction strings from the front of original message 8446 to the 61 ordinary DBBI letters or the first 60 ordinary letters. Omit any one or two of the original 62 characters respectively. Compare the native four labels, arbitrary whole-label order or reversal, and a stable interleaving of just the exact sixteen-character and seven-character labels according to the actual DBBI colors. The fit allows an unconstrained but fixed many-to-one substitution, which is an exact upper bound for a single deterministic alphabet key in these orders.",
+  "label_lengths": [
+    16,
+    13,
+    26,
+    7
+  ],
+  "creator_prefix_sha256": "93887fa98fbc4cf0f073498a442cf7b995aa6b4021879bdd5676c95ad438a493",
+  "original_DBBI_ordinary_glyph_counts": {
+    "full": 61,
+    "perimeter": 60
+  },
+  "results": {
+    "original author note only": {
+      "61": {
+        "texts_considered_before_omissions": 1,
+        "total_omission_cases": 62,
+        "highest_characters_agreeing_under_arbitrary_fixed_symbol_substitution": 31,
+        "exact": 0,
+        "example_best_rule": {
+          "literal_order": true
+        },
+        "example_removed_positions_one_based": [
+          36
+        ]
+      },
+      "60": {
+        "texts_considered_before_omissions": 1,
+        "total_omission_cases": 1891,
+        "highest_characters_agreeing_under_arbitrary_fixed_symbol_substitution": 32,
+        "exact": 0,
+        "example_best_rule": {
+          "literal_order": true
+        },
+        "example_removed_positions_one_based": [
+          36,
+          47
+        ]
+      }
+    },
+    "all four whole-label arrangements": {
+      "61": {
+        "texts_considered_before_omissions": 384,
+        "total_omission_cases": 23808,
+        "highest_characters_agreeing_under_arbitrary_fixed_symbol_substitution": 36,
+        "exact": 0,
+        "example_best_rule": {
+          "order": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "reversed_each": [
+            true,
+            true,
+            true,
+            false
+          ]
+        },
+        "example_removed_positions_one_based": [
+          4
+        ]
+      },
+      "60": {
+        "texts_considered_before_omissions": 384,
+        "total_omission_cases": 726144,
+        "highest_characters_agreeing_under_arbitrary_fixed_symbol_substitution": 37,
+        "exact": 0,
+        "example_best_rule": {
+          "order": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "reversed_each": [
+            false,
+            true,
+            false,
+            true
+          ]
+        },
+        "example_removed_positions_one_based": [
+          13,
+          60
+        ]
+      }
+    },
+    "mix only the two color labels by DBBI schedule": {
+      "61": {
+        "texts_considered_before_omissions": 48,
+        "total_omission_cases": 2976,
+        "highest_characters_agreeing_under_arbitrary_fixed_symbol_substitution": 35,
+        "exact": 0,
+        "example_best_rule": {
+          "span_orders_reversed": [
+            false,
+            false
+          ],
+          "color_mask_reversed": false,
+          "other_segments_reversed_in_order": false,
+          "insert_color_label_mix_at": 0,
+          "reverse_merged_line": true
+        },
+        "example_removed_positions_one_based": [
+          54
+        ]
+      },
+      "60": {
+        "texts_considered_before_omissions": 48,
+        "total_omission_cases": 90768,
+        "highest_characters_agreeing_under_arbitrary_fixed_symbol_substitution": 35,
+        "exact": 0,
+        "example_best_rule": {
+          "span_orders_reversed": [
+            false,
+            false
+          ],
+          "color_mask_reversed": false,
+          "other_segments_reversed_in_order": false,
+          "insert_color_label_mix_at": 0,
+          "reverse_merged_line": true
+        },
+        "example_removed_positions_one_based": [
+          49,
+          50
+        ]
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests an exact relation in source text, with no matching material to verify as a private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests an exact relation in source text, with no matching material to verify as a private key."
+    }
+  },
+  "independent_fixture": "Exact synthetic shared letter substitution reaches six of six. Replacing just one symbol at a repeated key lowers the optimum to five."
+}

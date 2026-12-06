@@ -1,0 +1,626 @@
+{
+  "scope": "Project each of the 104 raw FAED prime positions and its paired literal matrixsumlist bit through 95 six-symbol records onto the 95 poster zero tiles. Ask whether the exact 23 DBBI labels can be predicted from the resulting per-byte loads. An unconstrained lookup from the specified feature values is an upper bound on all fixed thresholds, sum/parity formulas or Boolean rules that use only those features. Candidate results do not depend on FAED symbol values. Controls shuffle seven yellows among 23 boundaries, refit every lookup and repeat layout selection.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "dimensions": {
+    "faed_glyphs": 570,
+    "FAED_prime_slots": 104,
+    "tile_records": 95,
+    "URL_bytes": 24,
+    "boundaries": 23
+  },
+  "native_order": {
+    "all_primes": {
+      "byte_loads": [
+        7,
+        4,
+        5,
+        4,
+        4,
+        6,
+        2,
+        3,
+        5,
+        6,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3,
+        3,
+        5,
+        4,
+        6,
+        4,
+        3,
+        3,
+        3
+      ],
+      "matched_best_lookup": 20,
+      "conflicting_lookup_inputs": [
+        {
+          "adjacent_counts": [
+            5,
+            4
+          ],
+          "boundaries": [
+            [
+              3,
+              "B"
+            ],
+            [
+              14,
+              "B"
+            ],
+            [
+              18,
+              "Y"
+            ]
+          ]
+        },
+        {
+          "adjacent_counts": [
+            4,
+            3
+          ],
+          "boundaries": [
+            [
+              15,
+              "Y"
+            ],
+            [
+              21,
+              "B"
+            ]
+          ]
+        },
+        {
+          "adjacent_counts": [
+            3,
+            3
+          ],
+          "boundaries": [
+            [
+              16,
+              "B"
+            ],
+            [
+              22,
+              "Y"
+            ],
+            [
+              23,
+              "B"
+            ]
+          ]
+        }
+      ]
+    },
+    "instruction_zero": {
+      "byte_loads": [
+        3,
+        1,
+        4,
+        1,
+        3,
+        3,
+        1,
+        1,
+        3,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        3,
+        1,
+        2,
+        1,
+        0
+      ],
+      "matched_best_lookup": 22,
+      "conflicting_lookup_inputs": [
+        {
+          "adjacent_counts": [
+            2,
+            1
+          ],
+          "boundaries": [
+            [
+              13,
+              "B"
+            ],
+            [
+              15,
+              "Y"
+            ],
+            [
+              22,
+              "Y"
+            ]
+          ]
+        }
+      ]
+    },
+    "instruction_one": {
+      "byte_loads": [
+        4,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        2,
+        2,
+        4,
+        0,
+        3,
+        2,
+        4,
+        2,
+        2,
+        2,
+        3,
+        1,
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      "matched_best_lookup": 18,
+      "conflicting_lookup_inputs": [
+        {
+          "adjacent_counts": [
+            3,
+            1
+          ],
+          "boundaries": [
+            [
+              2,
+              "B"
+            ],
+            [
+              4,
+              "B"
+            ],
+            [
+              6,
+              "B"
+            ],
+            [
+              18,
+              "Y"
+            ],
+            [
+              21,
+              "B"
+            ]
+          ]
+        },
+        {
+          "adjacent_counts": [
+            1,
+            3
+          ],
+          "boundaries": [
+            [
+              3,
+              "B"
+            ],
+            [
+              5,
+              "Y"
+            ],
+            [
+              19,
+              "Y"
+            ]
+          ]
+        },
+        {
+          "adjacent_counts": [
+            1,
+            2
+          ],
+          "boundaries": [
+            [
+              7,
+              "B"
+            ],
+            [
+              22,
+              "Y"
+            ]
+          ]
+        },
+        {
+          "adjacent_counts": [
+            2,
+            2
+          ],
+          "boundaries": [
+            [
+              8,
+              "B"
+            ],
+            [
+              15,
+              "Y"
+            ],
+            [
+              16,
+              "B"
+            ]
+          ]
+        },
+        {
+          "adjacent_counts": [
+            2,
+            4
+          ],
+          "boundaries": [
+            [
+              9,
+              "Y"
+            ],
+            [
+              13,
+              "B"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "unique_feature_partitions": 209,
+  "best_matches": 22,
+  "solutions_at_best": 3,
+  "exact": 0,
+  "examples_at_best": [
+    {
+      "layout": {
+        "lane_major": false,
+        "reverse_faed": false,
+        "reverse_zeros": false
+      },
+      "metric": "instruction_zero",
+      "aggregation": "total",
+      "feature": "pair",
+      "values": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "layout": {
+        "lane_major": false,
+        "reverse_faed": false,
+        "reverse_zeros": true
+      },
+      "metric": "all_primes",
+      "aggregation": "occupied_tiles",
+      "feature": "pair",
+      "values": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "layout": {
+        "lane_major": true,
+        "reverse_faed": false,
+        "reverse_zeros": true
+      },
+      "metric": "all_primes",
+      "aggregation": "total",
+      "feature": "pair",
+      "values": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    }
+  ],
+  "shuffle_control": {
+    "trials": 4000,
+    "at_or_above_best": 2419,
+    "exact": 407
+  },
+  "repeated_feature_only": {
+    "partitions": 82,
+    "observed_best": 20,
+    "at_or_above_best": 971,
+    "exact": 0
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests labels and generates no candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests labels and generates no candidate private keys."
+    }
+  }
+}

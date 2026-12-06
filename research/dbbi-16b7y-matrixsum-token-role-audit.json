@@ -1,0 +1,174 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "scope": "Place the 91 seven-bit ASCII data bits of the original matrixsumlist over the 91 raw DBBI positions. Distinguish the raw b that starts a blue token, the raw b that starts a yellow token, and the extra e that finishes a yellow token. Require a constant assigned bit for each of the three roles, and optionally impose a fixed mapping on all ordinary letters. Compare both matrix fills, both directions, possible polarities, and every circular phase. Only test structural alignment; the random baseline repeats the same role optimization while preserving the number of ones.",
+  "positions": 91,
+  "role_counts": {
+    "ordinary d": 4,
+    "blue b": 16,
+    "ordinary i": 5,
+    "ordinary f": 10,
+    "ordinary h": 8,
+    "ordinary c": 8,
+    "yellow b": 7,
+    "yellow e": 7,
+    "ordinary g": 10,
+    "ordinary a": 3,
+    "ordinary e": 11,
+    "ordinary b": 2
+  },
+  "distinct_layouts": 728,
+  "comparisons": {
+    "three color-token roles only": {
+      "positions": 30,
+      "native_layout_score": 18,
+      "maximum": 25,
+      "exact_matches": 0,
+      "some_best_variants": [
+        [
+          "byte-major data",
+          false,
+          false,
+          43
+        ],
+        [
+          "byte-major data",
+          false,
+          false,
+          49
+        ],
+        [
+          "byte-major data",
+          false,
+          true,
+          43
+        ],
+        [
+          "byte-major data",
+          false,
+          true,
+          49
+        ],
+        [
+          "bit-major data",
+          true,
+          false,
+          72
+        ],
+        [
+          "bit-major data",
+          true,
+          true,
+          72
+        ]
+      ]
+    },
+    "all roles, keeping ordinary glyph types distinct": {
+      "positions": 91,
+      "native_layout_score": 57,
+      "maximum": 68,
+      "exact_matches": 0,
+      "some_best_variants": [
+        [
+          "byte-major data",
+          false,
+          false,
+          13
+        ],
+        [
+          "byte-major data",
+          false,
+          true,
+          13
+        ],
+        [
+          "byte-major data",
+          true,
+          false,
+          43
+        ],
+        [
+          "byte-major data",
+          true,
+          true,
+          43
+        ]
+      ]
+    },
+    "all roles, treating ordinary glyphs as one class": {
+      "positions": 91,
+      "native_layout_score": 57,
+      "maximum": 64,
+      "exact_matches": 0,
+      "some_best_variants": [
+        [
+          "byte-major data",
+          false,
+          false,
+          9
+        ],
+        [
+          "byte-major data",
+          false,
+          true,
+          9
+        ],
+        [
+          "byte-major data",
+          true,
+          false,
+          77
+        ],
+        [
+          "byte-major data",
+          true,
+          true,
+          77
+        ]
+      ]
+    }
+  },
+  "controls": {
+    "seven_extra_e_all_zero_in_native_layout": false,
+    "extra_e_sites_1_based": [
+      12,
+      25,
+      32,
+      51,
+      66,
+      73,
+      86
+    ],
+    "instruction_payload_ones_of_marker_roles": {
+      "blue b": 9,
+      "yellow b": 5,
+      "yellow e": 3
+    },
+    "number_of_91_bit_layouts_with_all_yellow_tails_zero_in_each_layout_sense": 14,
+    "number_of_noninverted_layouts_with_all_yellow_tails_zero": 0,
+    "null_same_length_sequence_fixed_ones_probability_all_seven_zero_for_one_layout": 0.0008308040709399476,
+    "optimized_prime_role_score_histogram_under_random_shuffles": {
+      "23": 5,
+      "24": 354,
+      "25": 685,
+      "26": 295,
+      "27": 50,
+      "28": 11
+    },
+    "shuffles_with_best_score_at_least_observed": 1041
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a structural fit between command bits and raw roles, not candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests a structural fit between command bits and raw roles, not candidate private keys."
+    }
+  }
+}

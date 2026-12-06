@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Characters between DBBI markers · GSMG Puzzle Research</title>
+<style>
+:root { color-scheme: dark; background: #0b1117; color: #eff5fa; font: 16px/1.55 system-ui, sans-serif }
+body { margin: 0 }
+main { max-width: 46rem; margin: auto; padding: 1.25rem clamp(1rem, 5vw, 3rem) 3rem }
+a { color: #a4d5ff; text-underline-offset: .2em }
+h1 { margin: 1.3rem 0 .55rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1 }
+h2 { margin: 1.5rem 0 .35rem; font-size: 1.25rem }
+p { margin: .55rem 0; color: #adbfcc }
+code { font-family: ui-monospace, monospace }
+mark { padding: .08em .15em; border-radius: .2em; background: #ffe294; color: #241e0f }
+table { width: 100%; margin-top: .8rem; border-collapse: collapse; font-variant-numeric: tabular-nums }
+th, td { padding: .33rem .45rem; border-bottom: 1px solid #304353; text-align: left }
+thead th { color: #adbfcc; font-size: .85rem }
+tbody th { font-weight: 500 }
+tbody .yellow { background: #3a3019; color: #ffe294 }
+.addresses { overflow-wrap: anywhere }
+@media (max-width: 480px) { th, td { padding-inline: .25rem } }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Puzzle research"><a href="dbbi.html">← DBBI</a></nav>
+<h1>Characters between DBBI markers</h1>
+<p>The 84-letter reading has 23 prime-position markers. Removing their raw <code>b</code> and <code>be</code> tokens leaves 59 characters in 22 gaps, plus <code>d</code> before the first marker and <code>e</code> after the last.</p>
+
+<h2 id="route-and-flag">Recovering the route and the near-white square</h2>
+<p>I sampled the original poster in 75-pixel squares and treated the near-white square as plain white before testing. The search covered all cyclic starts, both directions, and all rotations and reflections of the square spiral. The 3,136 distinct routes were tested with all 14 nonconstant assignments of black, white, blue, and yellow to bits. The poster URL, the position of the near-white square, and the alignment of the painted byte ends were withheld as filters. <a href="../src/primary-path/phase0/puzzle.png">Original poster</a></p>
+<table aria-labelledby="route-and-flag">
+  <thead>
+    <tr><th scope="col">Condition on the 43,904 route and palette choices</th><th scope="col">Matches</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Count of 16 blue and 7 yellow, using OR and the fourth bit</th><td>1,622</td></tr>
+    <tr><th scope="row">Same count, with four trailing zero bits</th><td>50</td></tr>
+    <tr><th scope="row">Exact 23-marker order, using OR and the fourth bit</th><td>1</td></tr>
+  </tbody>
+</table>
+<p>The exact match starts at the top left and spirals counterclockwise. It reads <code>gsmg.io/theseedisplanted</code>, places all 24 painted squares at byte ends, and leaves four trailing white squares. The last painted square is fifth from the end, consistent with the final ordinary <code>e</code> as a reverse count. Allowing all 16 Boolean rules and all eight right-bit columns gives four matches with different palette and rule choices. Every match uses the same spiral route and the fourth bit. None of the other three recorded DBBI parses matches anywhere in that expanded sweep. <a href="../research/dbbi-full-grammar-census.json">Recorded parses</a></p>
+<p>With the route recovered, the first 23 painted markers differ from DBBI only at marker 21. The fourth bits of the two bytes at that boundary are spiral position 164 in <code>n</code>, which is nominally white, and position 172 in <code>t</code>, which is black. If the flag belongs to that pair and occupies a nominally white fourth bit, position 164 is the sole candidate. The original poster confirms it at row 8, column 5. <a href="../research/dbbi-16b7y-forward-palette-reconstruction-audit.json">Flag reconstruction</a></p>
+<p>The ordered markers work as a signature for selecting the route. They are weaker at verifying individual letters. Of 400 single-letter lowercase substitutions in <code>theseedisplanted</code>, 206 preserve the full DBBI marker order, and 153 also preserve the original painted parity. The tests establish a use for the marker sequence. The purpose of the remaining ordinary letters is unresolved.</p>
+
+<h2 id="poster-prediction">The poster predicts the marker glyphs</h2>
+<p>Sampling the original poster in 75-pixel squares and reading from the top left counterclockwise puts a blue or yellow square at the end of each of the 24 bytes. Their text is <code>gsmg.io/theseedisplanted</code>. The near-white square is the fourth bit of byte 21 and lies in ring 4, counting the outer ring as 0. DBBI begins with <code>d</code>, worth 4 when A = 1. <a href="../src/primary-path/phase0/puzzle.png">Original poster</a></p>
+<p>For each of the 23 byte boundaries, use blue when either the last bit of the left byte or the fourth bit of the right byte is 1. The same 23 colors come from the painted squares by using blue when the left marker is blue or the right marker lies in the near-white square’s ring. Both rules give <code>BBBBYBBBYYBBBBYBBYYBBYB</code>. At boundary 21, the last bit of <code>n</code> is 0 and the fourth bit of <code>t</code> is 1. This gives blue where the left painted marker is yellow.</p>
+<p>In a retrospective holdout, the first five poster colors and the first 12 raw DBBI glyphs leave one codebook out of 1,300 tested. It uses primes counted from 1, with <code>b</code> for blue and <code>be</code> for yellow. Keeping that codebook fixed, the remaining 18 poster colors specify 24 raw glyphs after tile 12, and all 24 match. The six required <code>e</code> glyphs land at tiles 25, 32, 51, 66, 73, and 86. <a href="../research/dbbi-16b7y-codebook-prefix-audit.json">Codebook test</a></p>
+<p>In an exact shuffle control, keep tiles 1–12, every <code>b</code> position, and each 13-tile row’s <code>e</code> counts split by whether the preceding raw character is <code>b</code>. The six held-out <code>e</code> positions match in 1 out of 48 assignments under those constraints. This control measures the placement of the six <code>e</code> glyphs given the fixed <code>b</code> positions.</p>
+<p>For the ordinary letters, there are 28 pairs of nonprime slots around 45. Four pairs have identical letters. The sums of all 28 letter values fall between 7 and 16. The outer 14 pairs give that range, and the inner 14 also fit. Under an exact shuffle of the inner 28 letters, roughly 24% of pairings keep every sum in the range.</p>
+
+<h3 id="unused-poster-bits">Can the unused bits predict the gaps?</h3>
+<p>Each boundary leaves 14 bits outside the OR rule. There are seven on the left and two groups of three and four on the right. At boundary 1 the three groups are <code>0110011</code>, <code>011</code>, and <code>0011</code>. To predict a gap, I tried the unused bits at its left boundary, at its right boundary, or at both. With both, the shared middle byte can be reconstructed because each boundary omits a different bit of it. This gives 22 distinct bits.</p>
+<table aria-labelledby="unused-poster-bits">
+  <thead>
+    <tr><th scope="col">Input for each gap</th><th scope="col">Best fit over all 59 letters</th><th scope="col">Held-out letters correct</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Left boundary</th><td>14 of 59</td><td>1 of 35</td></tr>
+    <tr><th scope="row">Right boundary</th><td>14 of 59</td><td>3 of 35</td></tr>
+    <tr><th scope="row">Both boundaries</th><td>17 of 59</td><td>5 of 35</td></tr>
+  </tbody>
+</table>
+<p>The 3,780 distinct predictions use base-nine and decimal readings of the bit groups, group reversals and reorderings, or simple measures such as sums and bit counts. Each held-out result uses a single rule selected from the first 11 gaps, based on their 24 ordinary glyphs. In 34 of 199 shuffled controls that kept the same overall letter counts and gap lengths, the best full fit was at least 17 of 59. A separate test of the sum of each gap’s letters modulo nine matched only one of 11 held-out gap sums.</p>
+<p>Two boundaries have identical unused bits. At boundaries 14 and 23 the bytes are both <code>ed</code>, and the groups are <code>0110010</code>, <code>011</code>, and <code>0100</code>. The gaps before them are <code>a</code> and <code>eea</code>. They share a final <code>a</code>. Among all 56 pairings of a one-letter gap and a three-letter gap in DBBI, six share a final letter. A rule using only the 14 bits would have to predict the same output at both boundaries. A rule that also uses the known gap length could still produce different lengths.</p>
+
+<h3 id="fixed-gap-suffix">Testing one fixed rule for the last letter</h3>
+<p>If the bits give a value and the gap length says how many digits to take from its end, the final letter must come from the right boundary’s 14 unused bits. There are 21 nonempty gaps. I fitted all 6,561 affine rules modulo nine on the three highlighted groups using the first 10 suffixes. The best training rule got six right and predicted three of the 11 held-out suffixes, at boundaries 14, 18, and 23. Thus two of its three held-out hits come from the same <code>ed</code> input. In 18 of 199 controls that shuffled letters within each gap-length group, the rule selected from training did as well or better on the remaining suffixes.</p>
+<p>Four observed boundaries rule out giving the left and right groups separate scores and then adding the scores modulo nine. The last letters below come from the gaps immediately before each boundary.</p>
+<table aria-labelledby="fixed-gap-suffix">
+  <thead>
+    <tr><th scope="col">Left seven bits</th><th scope="col">Right <code>011 0011</code></th><th scope="col">Right <code>011 0101</code></th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row"><code>0110010</code></th><td><code>b</code> at boundary 11</td><td><code>f</code> at boundary 13</td></tr>
+    <tr><th scope="row"><code>0110100</code></th><td><code>b</code> at boundary 16</td><td><code>e</code> at boundary 10</td></tr>
+  </tbody>
+</table>
+<p>In the first data column, changing the left bits leaves the suffix at <code>b</code>. With separate additive scores, that would force those left scores to be equal. But the second data column needs the same left bits to give different suffixes, <code>f</code> and <code>e</code>. This contradiction holds even with a one-to-one relabeling of the alphabet. An independent modular-equation check also eliminated arbitrary affine weights on all 14 bits, testing all 1,680 balanced assignments of the nine letters to residues modulo three.</p>
+<p>An arbitrary lookup keyed by selected bits can fit all 21 suffixes retrospectively with at least seven input bits. When fitted only to the first 10 suffixes, the simplest exact lookups predict at most one held-out suffix correctly. Direct base-nine and decimal readings of either the first or the last glyph from each gap produced no printable message.</p>
+
+<h2 id="downstream-matrix">Testing a downstream matrix role</h2>
+<p>In the SalPhaseIon source, the 91 DBBI glyphs are followed by 104 bits that read <code>matrixsumlist</code>, then 570 FAED glyphs. The instruction has 13 ASCII characters, each with seven data bits after its leading zero. This gives a 7 × 13 mask, the same size as the raw DBBI field. <a href="../src/secondary-path/phase.html">SalPhaseIon source</a></p>
+<p>FAED supplies two disjoint selections of 91 glyphs. Counting from the start of FAED gives 104 prime positions. Splitting those into 13 groups of eight and dropping the first glyph of each group leaves 91. Counting from the start of the full SalPhaseIon stream gives another 91 prime positions within FAED. Before dropping the headers, the lists share only FAED glyph 2, which is the first header dropped. The resulting 91-glyph selections share no positions.</p>
+<table aria-labelledby="downstream-matrix">
+  <thead>
+    <tr><th scope="col">Test</th><th scope="col">Cases</th><th scope="col">Best result</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Compare DBBI sums directly with either FAED selection, using all cells or the instruction’s 0/1 masks</th><td>384 layouts and masks</td><td>3 of 13 columns match</td></tr>
+    <tr><th scope="row">Use each instruction bit to choose between the two FAED selections, then compare the sums with DBBI</th><td>1,024 layouts and switch directions</td><td>3 of 13 columns match</td></tr>
+    <tr><th scope="row">Map DBBI sums, FAED sums, or their sum or difference to <code>matrixsumlist</code> using a shared affine rule modulo 26</th><td>636 distinct input lists</td><td>6 of 13 letters match. No model fits the first six in order.</td></tr>
+  </tbody>
+</table>
+<p>The first two tests used both fills and both directions along each axis for each input matrix. For each case I also solved the exact column equations with a single shared value for each glyph <code>a</code> through <code>i</code>. Every solution would give at least two different glyphs the same value. Thus a one-to-one relabeling cannot make any of those tested cases match all 13 sums. These tests leave DBBI’s downstream role open.</p>
+
+<h3 id="faed-reading-key">DBBI column sums as FAED record indices</h3>
+<p>FAED’s 570 glyphs can be divided into 95 records of six glyphs. I tested whether DBBI’s 13 column sums point to 13 of those records. The test used both DBBI fills and directions, both digit origins and index origins, and sums over all cells or the instruction’s 0/1 selections. There were 80 distinct lists of valid record indices. For each list I read a fixed glyph within each selected record, allowing each of the six positions, both record directions, and adjacent or parallel record layouts.</p>
+<p>There were 1,920 distinct 13-glyph readings. None could reproduce the repetition pattern of <code>matrixsumlist</code> under a fixed one-to-one alphabet substitution. In every index list, some repeated record falls at two positions where that text requires different letters. This rules out that specific readback even before choosing a glyph position within each record. It leaves open a reading that produces a different text.</p>
+<p>I also tried all 1,920 readings as passphrases for both archived SalPhaseIon envelopes, using lowercase SHA-256 hexadecimal followed by OpenSSL’s SHA-256 password derivation for AES-256-CBC. The known Phase 2 passphrase served as a positive control for the same procedure. The short embedded envelope gave six padding-valid results and Cosmic Duality gave ten. None produced readable UTF-8 plaintext. <a href="../src/primary-path/phase2/README.md">Phase 2 password convention</a> · <a href="../src/secondary-path/phase.html">Original envelopes</a></p>
+
+<h3 id="faed-message-search">Testing the striped FAED map for a message</h3>
+<p>The stripes come from wrapping the map every 30 positions. A prime above 5 cannot be divisible by 2, 3, or 5, so it can occupy only columns 1, 7, 11, 13, 17, 19, 23, and 29. Counting from SalPhaseIon adds 195, which shifts those columns by 15 modulo 30. The yellow columns are 16, 22, 26, 28, 2, 4, 8, and 14 in the same order. Blue positions 3 and 5 are the two small-prime exceptions. FAED position 2 is the only overlap before the 13 headers are dropped. These locations follow from the indexing rules alone. <a href="dbbi.html#faed-selections">FAED map and paired columns</a></p>
+<p>I tested six readings of the two glyph streams, including source order, reverse, reading across the 7 × 13 matrices, and sorting by the visible columns. The search mapped each glyph to a fixed bit and tried XOR or a switch controlled by the 91 data bits of <code>matrixsumlist</code>, assembling each seven output bits as one ASCII character. A planted 13-letter message was recovered by the same search. Direct XOR without the instruction produced no all-lowercase 13-letter result.</p>
+<p>The highest-scoring candidate with the instruction enabled was <code>matrixruelist</code>, two bits away from the known <code>matrixsumlist</code>. This candidate uses the known instruction itself as the switch. When the yellow glyphs were shuffled while their positions and counts stayed fixed, 890 of 999 controls could get equally close or closer under that switch, including nine exact copies. The near-match offers no evidence for a new message.</p>
+<p>I also tested 5,582 distinct outputs from base-nine or decimal packing, adding or subtracting digits or packed values, XOR, and selecting between the two streams. Their best 13-letter score was met or exceeded in 18 of 99 shuffled controls. I tried all 5,582 outputs against each archived SalPhaseIon envelope with the same AES-256-CBC password convention that opened Phase 2. The embedded envelope gave 25 padding-valid results and Cosmic Duality gave 26. None yielded readable plaintext.</p>
+
+<h2 id="yellow-reflection">Six yellow markers mirror each other</h2>
+<p>Six of the seven yellow markers form three pairs. Their raw <code>be</code> start positions each sum to 96. In the 84-letter reading their prime positions each sum to 90, so the pairs reflect around slot 45.</p>
+<table aria-labelledby="yellow-reflection">
+  <thead>
+    <tr><th scope="col">Raw <code>be</code> starts</th><th scope="col">Prime positions</th></tr>
+  </thead>
+  <tbody>
+    <tr class="yellow"><td>11 ↔ 85</td><td>11 ↔ 79</td></tr>
+    <tr class="yellow"><td>24 ↔ 72</td><td>23 ↔ 67</td></tr>
+    <tr class="yellow"><td>31 ↔ 65</td><td>29 ↔ 61</td></tr>
+  </tbody>
+</table>
+<p>Slot 45 admits nine prime-position pairs, the most around any center in this reading. Three pairs are yellow on both sides and five are blue on both sides. The sole mismatch is blue at 43 and yellow at 47, with the latter starting at raw position 50. The two gaps containing <code>gge</code> sit between reflected pairs of yellow markers. Both 83-slot and both 84-slot readings in the cited grammar census contain the same six reflected yellow positions. <a href="../research/dbbi-full-grammar-census.json">DBBI readings</a></p>
+<p>Among all 245,157 ways to assign seven yellows to the 23 prime slots, 1,281 (0.52%) have three reflected outer yellow pairs around some center. At slot 45 specifically, 1,428 (0.58%) have at least eight same-color pairs including at least three yellow pairs. These counts describe the patterns found during inspection.</p>
+<p>On the 13-column grid, rows 2 and 4 also place every color in the same columns. Some two rows share a color pattern containing yellow in 24,861 of the same 245,157 assignments (10.14%), using the two-character <code>be</code> for each yellow.</p>
+
+<h2 id="byte-21-reflection">Byte 21 and the mirror</h2>
+<p>The original spiral places <code>#FEFEFE</code> at bit 164, the fourth bit of byte 21. In the adjacent-byte rule, flipping this bit still produces the complete 16/7 sequence. The preceding byte is <code>a</code>, whose final bit is already 1, so the OR result at boundary 20 stays blue. Boundary 21 also stays blue because the rule takes the final bit of byte 21.</p>
+<p>Flipping each of the 192 payload bits separately leaves the full sequence unchanged in 167 cases. Even among the 23 fourth bits that the rule uses, 15 flips leave the sequence unchanged. The effect occurs whenever the other input to OR is already 1.</p>
+<table aria-labelledby="byte-21-reflection">
+  <thead>
+    <tr><th scope="col">Change</th><th scope="col">Matching pairs around slot 45</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Original 84-slot DBBI reading</th><td>8 of 9</td></tr>
+    <tr><th scope="row">Flip the <code>#FEFEFE</code> bit</th><td>8 of 9</td></tr>
+    <tr><th scope="row">Use painted yellow at marker 21</th><td>7 of 9</td></tr>
+    <tr><th scope="row">Omit marker 21 and leave its slot empty</th><td>7 of 8</td></tr>
+    <tr><th scope="row">Delete byte 21 and map the remaining boundaries onto the first 22 prime slots</th><td>5 of 8</td></tr>
+    <tr><th scope="row">Delete bit 164 and regroup into bytes from the start</th><td>6 of 9</td></tr>
+    <tr><th scope="row">Alternate 84-slot DBBI reading</th><td>9 of 9</td></tr>
+  </tbody>
+</table>
+<p>The alternate reading reaches 9 of 9 by regrouping raw characters 50–58. The 16/7 reading groups them as <code>be f f c d b b f</code>. The alternate groups them as <code>b e f f c d b bf</code>, where <code>bf</code> is 26 (Z) at ordinary slot 54. This makes slot 47 blue and leaves marker 21 untouched. The resulting 84-slot reading has 17 blue and 6 yellow markers. Both recorded 16/7 readings score 8 of 9. <a href="../research/dbbi-full-grammar-census.json">DBBI readings</a></p>
+
+<h2>Repeated characters</h2>
+<p>The only three-character sequence found in two different gaps is <code>gge</code>. It appears in <code><mark>gge</mark>ge</code> at prime positions 23–29 and <code>e<mark>gge</mark>c</code> at 61–67. These are the only two yellow-to-yellow gaps. Both occurrences also appear in the alternate 83-slot reading with the same 16 blue and 7 yellow count. <a href="../research/dbbi-full-grammar-census.json">DBBI readings</a></p>
+<p>All six five-character gaps contain adjacent identical letters. Across the 22 gaps, there are ten adjacent equal pairs, counting two overlapping pairs in <code>ccc</code>. The gap lengths are 0, 1, 3, or 5 because the markers sit at consecutive primes through 83.</p>
+
+<h2>Shuffle checks</h2>
+<p>In 100,000 shuffles of the 59 characters, keeping the gap lengths fixed, the two yellow-to-yellow gaps shared some trigram 1,496 times. Some two gaps shared a trigram 39,199 times. When only the order of the letters inside each yellow-to-yellow gap was shuffled, the two shared some trigram in 126 of 300 possible orders (42%).</p>
+<p>All six five-character gaps contained adjacent identical letters in 402 of the 100,000 pooled shuffles. Keeping the exact letters in each gap and changing only their order gives a probability of about 7.0%. The patterns were identified by inspecting this data, and the checks measure how often they arise under these particular shuffle rules.</p>
+<p class="addresses">Address checks for the poster, unused-bit and suffix, matrix, FAED message and reading-key, gap, symmetry, and byte 21 tests: <code>1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe</code> and <code>17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa</code> each had zero comparisons because these tests did not derive private key candidates.</p>
+
+<h2 id="gaps-title">All 22 gaps</h2>
+<p id="gap-key">B and Y are the colors of the markers that enclose each gap. Prime positions refer to the 84-letter reading.</p>
+<table aria-labelledby="gaps-title" aria-describedby="gap-key">
+  <thead>
+    <tr><th scope="col">Markers</th><th scope="col">Prime positions</th><th scope="col">Colors</th><th scope="col">Characters</th><th scope="col">Equal neighbors</th></tr>
+  </thead>
+  <tbody>
+      <tr><th scope="row">1–2</th><td>2–3</td><td>BB</td><td>None</td><td>0</td></tr>
+      <tr><th scope="row">2–3</th><td>3–5</td><td>BB</td><td><code>i</code></td><td>0</td></tr>
+      <tr><th scope="row">3–4</th><td>5–7</td><td>BB</td><td><code>f</code></td><td>0</td></tr>
+      <tr><th scope="row">4–5</th><td>7–11</td><td>BY</td><td><code>hcc</code></td><td>1</td></tr>
+      <tr><th scope="row">5–6</th><td>11–13</td><td>YB</td><td><code>g</code></td><td>0</td></tr>
+      <tr><th scope="row">6–7</th><td>13–17</td><td>BB</td><td><code>iha</code></td><td>0</td></tr>
+      <tr><th scope="row">7–8</th><td>17–19</td><td>BB</td><td><code>e</code></td><td>0</td></tr>
+      <tr><th scope="row">8–9</th><td>19–23</td><td>BY</td><td><code>eih</code></td><td>0</td></tr>
+      <tr class="yellow"><th scope="row">9–10</th><td>23–29</td><td>YY</td><td><code><mark>gge</mark>ge</code></td><td>1</td></tr>
+      <tr><th scope="row">10–11</th><td>29–31</td><td>YB</td><td><code>b</code></td><td>0</td></tr>
+      <tr><th scope="row">11–12</th><td>31–37</td><td>BB</td><td><code>gehhe</code></td><td>1</td></tr>
+      <tr><th scope="row">12–13</th><td>37–41</td><td>BB</td><td><code>hhf</code></td><td>1</td></tr>
+      <tr><th scope="row">13–14</th><td>41–43</td><td>BB</td><td><code>a</code></td><td>0</td></tr>
+      <tr><th scope="row">14–15</th><td>43–47</td><td>BY</td><td><code>fdh</code></td><td>0</td></tr>
+      <tr><th scope="row">15–16</th><td>47–53</td><td>YB</td><td><code>ffcdb</code></td><td>1</td></tr>
+      <tr><th scope="row">16–17</th><td>53–59</td><td>BB</td><td><code>fcccg</code></td><td>2</td></tr>
+      <tr><th scope="row">17–18</th><td>59–61</td><td>BY</td><td><code>f</code></td><td>0</td></tr>
+      <tr class="yellow"><th scope="row">18–19</th><td>61–67</td><td>YY</td><td><code>e<mark>gge</mark>c</code></td><td>1</td></tr>
+      <tr><th scope="row">19–20</th><td>67–71</td><td>YB</td><td><code>dci</code></td><td>0</td></tr>
+      <tr><th scope="row">20–21</th><td>71–73</td><td>BB</td><td><code>f</code></td><td>0</td></tr>
+      <tr><th scope="row">21–22</th><td>73–79</td><td>BY</td><td><code>ffgig</code></td><td>1</td></tr>
+      <tr><th scope="row">22–23</th><td>79–83</td><td>YB</td><td><code>eea</code></td><td>1</td></tr>
+  </tbody>
+</table>
+</main>
+</body>
+</html>

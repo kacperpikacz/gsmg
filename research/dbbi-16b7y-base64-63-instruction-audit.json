@@ -1,0 +1,57 @@
+{
+  "scope": "An 84-glyph Base64 stream represents 63 bytes, the length of the original encoded lastwordsbeforearchichoice field. Check the original 84-token reading in fixed rectangular traversals, at cyclic offsets zero and four, against 63 source glyphs, the corresponding digit ASCII bytes, or the digit values themselves. A necessary condition for any constant mapping of DBBI symbols to Base64 sextets is sufficient input alphabet size. Also give the optimal glyph-by-glyph agreement for arbitrary fixed mappings, covering non-bijective maps too.",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "decoded_slots": 84,
+  "instruction_raw_glyphs": 63,
+  "layouts": 284,
+  "results": {
+    "literal_source_glyphs": {
+      "comparisons": 1704,
+      "maximum_exact_bytes": 3,
+      "maximum_sextets_with_arbitrary_fixed_lookup": 27,
+      "target_number_of_sextet_values": [
+        22
+      ],
+      "max_available_symbols": 11,
+      "full_result_matches": 0,
+      "full_sextet_fit_matches": 0
+    },
+    "decimal_digits_as_ASCII": {
+      "comparisons": 1704,
+      "maximum_exact_bytes": 1,
+      "maximum_sextets_with_arbitrary_fixed_lookup": 28,
+      "target_number_of_sextet_values": [
+        23,
+        24
+      ],
+      "max_available_symbols": 11,
+      "full_result_matches": 0,
+      "full_sextet_fit_matches": 0
+    },
+    "decimal_digits_as_bytes": {
+      "comparisons": 1704,
+      "maximum_exact_bytes": 5,
+      "maximum_sextets_with_arbitrary_fixed_lookup": 31,
+      "target_number_of_sextet_values": [
+        17
+      ],
+      "max_available_symbols": 11,
+      "full_result_matches": 0,
+      "full_sextet_fit_matches": 0
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares known instruction encodings and does not derive candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares known instruction encodings and does not derive candidate private keys."
+    }
+  }
+}

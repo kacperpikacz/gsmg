@@ -1,0 +1,202 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/sowut_messages.json"
+  ],
+  "scope": "At every retained 16B/7Y boundary use the six remaining nibble bits plus its DBBI color bit to form a seven-bit value. Use the actual 16- and 7-letter phrases of first-party message 8446 as the predeclared targets, in DBBI order. Test all common seven-bit lane permutations and independent complements, and each reading direction for the two color rows. Also bound any arbitrary single input-symbol-to-letter function.",
+  "target_phrases": {
+    "B": "yellowblueprimes",
+    "Y": "yinyang"
+  },
+  "distinct_lane_orders_per_direction": 5040,
+  "per_lane_complement_masks": 128,
+  "best_results_by_color_lane_directions": {
+    "(False, False)": {
+      "best_exact_letters_using_shared_7bit_permutation": 5,
+      "best_recipe": [
+        [
+          3,
+          4,
+          1,
+          5,
+          2,
+          0,
+          6
+        ],
+        17
+      ],
+      "arbitrary_fixed_symbol_map_bound": 14
+    },
+    "(False, True)": {
+      "best_exact_letters_using_shared_7bit_permutation": 5,
+      "best_recipe": [
+        [
+          3,
+          4,
+          0,
+          2,
+          6,
+          1,
+          5
+        ],
+        45
+      ],
+      "arbitrary_fixed_symbol_map_bound": 15
+    },
+    "(True, False)": {
+      "best_exact_letters_using_shared_7bit_permutation": 5,
+      "best_recipe": [
+        [
+          0,
+          3,
+          4,
+          2,
+          5,
+          1,
+          6
+        ],
+        46
+      ],
+      "arbitrary_fixed_symbol_map_bound": 16
+    },
+    "(True, True)": {
+      "best_exact_letters_using_shared_7bit_permutation": 7,
+      "best_recipe": [
+        [
+          3,
+          4,
+          0,
+          2,
+          6,
+          1,
+          5
+        ],
+        45
+      ],
+      "arbitrary_fixed_symbol_map_bound": 17
+    }
+  },
+  "exact_affine_bit_maps": [],
+  "exact_arbitrary_symbol_maps": [],
+  "fixed_candidate_materials": 128,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 256,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 256,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 128,
+        "decryptions": 512,
+        "valid_padding": 4,
+        "padding_1": 4
+      },
+      "elapsed_seconds": 0.006,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 16,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 128,
+        "decryptions": 512
+      },
+      "elapsed_seconds": 0.003,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 128,
+        "decryptions": 512,
+        "valid_padding": 5,
+        "padding_1": 5
+      },
+      "elapsed_seconds": 0.004,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

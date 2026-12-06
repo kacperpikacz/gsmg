@@ -1,0 +1,181 @@
+{
+  "scope": "Measure independent information in the four color initials after the canonical prime-slot count, seven yellows, and the full ordered b/be marker grammar are fixed. Raw b and ordinary b differ by exactly the total number of prime slots, so those two blue counts encode one ordinary-letter count. The raw e count adds a second ordinary-letter count. Calculate the exact number of allowed ordinary streams and test every one-glyph deletion, insertion or replacement, with or without these two counts. This is a checksum experiment conditional on the inferred meanings, not proof of author intent.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/sowut_messages.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "independent_ordinary_counts": {
+    "b": 2,
+    "e": 11
+  },
+  "ordinary_slots": 61,
+  "allowed_ordinary_streams_without_letter_counts": 16173092699229880893718618465586445357583280647840659957609,
+  "allowed_ordinary_streams_with_letter_counts": 18798192961619608584209117349147537913646728051185740850,
+  "additional_information_bits_under_uniform_ordinary_streams": 9.748785884433318,
+  "letter_count_condition_fraction_with_W_and_16_7_fixed": 0.0011623128186555641,
+  "word_sources_are_original": true,
+  "tests": {
+    "ordered_color_tokens_only": {
+      "known_location_deletions": {
+        "trials": 91,
+        "unique": 30,
+        "ambiguous": 61,
+        "unrepairable": 0,
+        "max_candidates": 9,
+        "distribution": {
+          "1": 30,
+          "9": 61
+        }
+      },
+      "unknown_location_deletions": {
+        "trials": 76,
+        "unique": 25,
+        "ambiguous": 51,
+        "unrepairable": 0,
+        "max_candidates": 81,
+        "distribution": {
+          "1": 25,
+          "9": 10,
+          "25": 18,
+          "41": 16,
+          "49": 4,
+          "81": 3
+        }
+      },
+      "unknown_location_insertions": {
+        "trials": 737,
+        "unique": 66,
+        "ambiguous": 671,
+        "unrepairable": 0,
+        "max_candidates": 9,
+        "distribution": {
+          "1": 66,
+          "2": 144,
+          "3": 82,
+          "4": 186,
+          "5": 176,
+          "6": 41,
+          "7": 5,
+          "8": 29,
+          "9": 8
+        }
+      },
+      "substitutions_detected": 240,
+      "total_substitutions": 728,
+      "detected_substitutions_recovered_with_unknown_location": {
+        "trials": 240,
+        "unique": 240,
+        "ambiguous": 0,
+        "unrepairable": 0,
+        "max_candidates": 1,
+        "distribution": {
+          "1": 240
+        }
+      },
+      "detected_substitutions_recovered_with_known_location": {
+        "trials": 240,
+        "unique": 240,
+        "ambiguous": 0,
+        "unrepairable": 0,
+        "max_candidates": 1,
+        "distribution": {
+          "1": 240
+        }
+      }
+    },
+    "ordered_tokens_and_four_color_histogram": {
+      "known_location_deletions": {
+        "trials": 91,
+        "unique": 43,
+        "ambiguous": 48,
+        "unrepairable": 0,
+        "max_candidates": 7,
+        "distribution": {
+          "1": 43,
+          "7": 48
+        }
+      },
+      "unknown_location_deletions": {
+        "trials": 76,
+        "unique": 28,
+        "ambiguous": 48,
+        "unrepairable": 0,
+        "max_candidates": 62,
+        "distribution": {
+          "1": 28,
+          "2": 1,
+          "3": 1,
+          "4": 4,
+          "5": 3,
+          "7": 7,
+          "19": 13,
+          "20": 2,
+          "21": 1,
+          "31": 4,
+          "32": 3,
+          "33": 4,
+          "40": 2,
+          "62": 3
+        }
+      },
+      "unknown_location_insertions": {
+        "trials": 737,
+        "unique": 220,
+        "ambiguous": 517,
+        "unrepairable": 0,
+        "max_candidates": 8,
+        "distribution": {
+          "1": 220,
+          "2": 135,
+          "3": 177,
+          "4": 129,
+          "5": 39,
+          "6": 9,
+          "7": 22,
+          "8": 6
+        }
+      },
+      "substitutions_detected": 440,
+      "total_substitutions": 728,
+      "detected_substitutions_recovered_with_unknown_location": {
+        "trials": 440,
+        "unique": 240,
+        "ambiguous": 200,
+        "unrepairable": 0,
+        "max_candidates": 84,
+        "distribution": {
+          "1": 240,
+          "3": 11,
+          "12": 2,
+          "21": 48,
+          "49": 91,
+          "84": 48
+        }
+      },
+      "detected_substitutions_recovered_with_known_location": {
+        "trials": 440,
+        "unique": 344,
+        "ambiguous": 96,
+        "unrepairable": 0,
+        "max_candidates": 7,
+        "distribution": {
+          "1": 344,
+          "7": 96
+        }
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit evaluates symbol-level checking or repair and does not derive candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit evaluates symbol-level checking or repair and does not derive candidate private keys."
+    }
+  }
+}

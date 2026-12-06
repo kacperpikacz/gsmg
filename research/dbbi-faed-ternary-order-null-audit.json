@@ -1,0 +1,144 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "record_mode": "Consecutive six-glyph records, original zero-based prime positions, reversed order. Low ternary digit equal to one, first glyph on the left and second on the right, with OR.",
+  "left_and_right_flag_counts": {
+    "00": 12,
+    "01": 2,
+    "10": 4,
+    "11": 6
+  },
+  "prime_records_one_based_in_reading_order": [
+    90,
+    84,
+    80,
+    74,
+    72,
+    68,
+    62,
+    60,
+    54,
+    48,
+    44,
+    42,
+    38,
+    32,
+    30,
+    24,
+    20,
+    18,
+    14,
+    12,
+    8,
+    6,
+    4,
+    3
+  ],
+  "last_two_records": [
+    [
+      4,
+      "gcadcf",
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      3,
+      "dabhhg",
+      [
+        0,
+        0
+      ]
+    ]
+  ],
+  "counts": {
+    "full_83": {
+      "target": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "selected_record_reordering": {
+        "numerator": 34002,
+        "denominator": 37479602160,
+        "exact_reduced": "1889/2082200120",
+        "fraction": 9.07213471873203e-07
+      },
+      "native_95_order_preserving_record_subselection": {
+        "numerator": 6662092996835639,
+        "denominator": 19576288764830064381075,
+        "exact_reduced": "6662092996835639/19576288764830064381075",
+        "fraction": 3.4031440161449163e-07
+      }
+    },
+    "full_84": {
+      "target": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "selected_record_reordering": {
+        "numerator": 16073,
+        "denominator": 37479602160,
+        "exact_reduced": "16073/37479602160",
+        "fraction": 4.2884660118281256e-07
+      },
+      "native_95_order_preserving_record_subselection": {
+        "numerator": 13443662550048166,
+        "denominator": 19576288764830064381075,
+        "exact_reduced": "13443662550048166/19576288764830064381075",
+        "fraction": 6.867319292000067e-07
+      }
+    },
+    "shared_prefix_22": {
+      "target": "BBBBYBBBYYBBBBYBBYYBBY",
+      "selected_record_reordering": {
+        "numerator": 50075,
+        "denominator": 37479602160,
+        "exact_reduced": "10015/7495920432",
+        "fraction": 1.3360600730560157e-06,
+        "conditional_last_yellow": {
+          "numerator": 34002,
+          "denominator": 50075,
+          "exact_reduced": "34002/50075",
+          "fraction": 0.6790214677983025
+        }
+      },
+      "native_95_order_preserving_record_subselection": {
+        "numerator": 20105755546883805,
+        "denominator": 19576288764830064381075,
+        "exact_reduced": "446794567708529/435028639218445875135",
+        "fraction": 1.0270463308144984e-06,
+        "conditional_last_yellow": {
+          "numerator": 6662092996835639,
+          "denominator": 20105755546883805,
+          "exact_reduced": "6662092996835639/20105755546883805",
+          "fraction": 0.33135253143312976
+        }
+      }
+    },
+    "common_first_15": {
+      "target": "BBBBYBBBYYBBBBY",
+      "selected_record_reordering": {
+        "numerator": 5030575,
+        "denominator": 37479602160,
+        "exact_reduced": "91465/681447312",
+        "fraction": 0.00013422167552698484
+      },
+      "native_95_order_preserving_record_subselection": {
+        "numerator": 2197431191404280910,
+        "denominator": 19576288764830064381075,
+        "exact_reduced": "11268877904637338/100391224435025971185",
+        "fraction": 0.00011224963106143454
+      }
+    }
+  },
+  "scope": "Exact counts conditional on this specific record layout, glyph columns, and modulo-three flag. Control one permutes the actual 24 selected records, holding all four paired flag frequencies fixed. Control two chooses any 24 of the native 95 records in the same reverse order without changing their contents. Neither probability corrects for discovering the tested rule from the existing sources.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts alternatives for the marker sequence. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts alternatives for the marker sequence. No private scalar was derived."
+    }
+  }
+}

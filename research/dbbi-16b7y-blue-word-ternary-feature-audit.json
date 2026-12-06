@@ -1,0 +1,91 @@
+{
+  "scope": "Recover the three operand pairs that generate a blue OR boundary on the original poster. Ask whether the corresponding 16 source Architect words predict the exact pair through one shared function of base-three BIP39 digits, word length, letter values, vowels or the first appearance in the verified transcript. Allow any linear combination of up to three features modulo three followed by a fixed permutation of the three outcomes. Score all 16 words and separately fit on the first eight and inspect the other eight. In particular test whether the single 01 state at marker 21 is accounted for by a general rule.",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/assets/bip39-english.txt",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "counts": {
+    "00": 7,
+    "01": 1,
+    "10": 10,
+    "11": 5
+  },
+  "only_blue_pair_created_by_01": [
+    [
+      21,
+      "process"
+    ]
+  ],
+  "results": {
+    "0": {
+      "tested_models": 44616,
+      "max_matches": 13,
+      "winner": [
+        [
+          "dictionary_index_mod3",
+          "initial_mod3",
+          "bip39_base3_digit_2"
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "number_of_exact_models": 0,
+      "best_first8_training": 8,
+      "held_out_distribution_given_best_training": {
+        "2": 2,
+        "3": 4
+      },
+      "best_training_models_that_predict_the_held_out_01": 2
+    },
+    "1": {
+      "tested_models": 44616,
+      "max_matches": 13,
+      "winner": [
+        [
+          "dictionary_index_mod3",
+          "initial_mod3",
+          "bip39_base3_digit_2"
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "number_of_exact_models": 0,
+      "best_first8_training": 8,
+      "held_out_distribution_given_best_training": {
+        "2": 2,
+        "3": 4
+      },
+      "best_training_models_that_predict_the_held_out_01": 2
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares word properties and source-bit classes, without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares word properties and source-bit classes, without deriving candidate private keys."
+    }
+  }
+}

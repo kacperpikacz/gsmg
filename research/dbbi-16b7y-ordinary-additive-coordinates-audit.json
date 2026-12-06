@@ -1,0 +1,858 @@
+{
+  "scope": "Place the 91 raw DBBI glyphs on the 91 zero URL bits in spiral order and keep the 61 ordinary slots only. Test whether the glyph is a sum of independent lookups on two geometric coordinates, or on two features of the containing URL byte, modulo nine and modulo three. Additive separability requires all cycles in the bipartite graph to sum to zero. A 2x2 rectangle already supplies an exact counterexample if its diagonals differ. A leave-one-out check predicts a glyph only when its two feature nodes stay connected by other glyphs; where multiple conflicting paths exist, the first available path is used.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "samples": 61,
+  "models": {
+    "row_plus_column": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 32,
+        "inconsistent_rectangles": 56,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 5,
+            "raw_position": 21,
+            "decoded_slot": 20,
+            "glyph": "e"
+          },
+          {
+            "row": 1,
+            "column": 14,
+            "raw_position": 16,
+            "decoded_slot": 15,
+            "glyph": "h"
+          },
+          {
+            "row": 5,
+            "column": 5,
+            "raw_position": 76,
+            "decoded_slot": 70,
+            "glyph": "i"
+          },
+          {
+            "row": 5,
+            "column": 14,
+            "raw_position": 15,
+            "decoded_slot": 14,
+            "glyph": "i"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 6
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 23,
+        "inconsistent_rectangles": 40,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 1,
+            "raw_position": 1,
+            "decoded_slot": 1,
+            "glyph": "d"
+          },
+          {
+            "row": 1,
+            "column": 13,
+            "raw_position": 17,
+            "decoded_slot": 16,
+            "glyph": "a"
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 9,
+            "column": 13,
+            "raw_position": 33,
+            "decoded_slot": 30,
+            "glyph": "b"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 24
+      }
+    },
+    "diagonal_plus_antidiagonal": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 16,
+        "inconsistent_rectangles": 27,
+        "first_rectangle": [
+          {
+            "row": 2,
+            "column": 12,
+            "raw_position": 38,
+            "decoded_slot": 35,
+            "glyph": "h"
+          },
+          {
+            "row": 3,
+            "column": 13,
+            "raw_position": 37,
+            "decoded_slot": 34,
+            "glyph": "h"
+          },
+          {
+            "row": 5,
+            "column": 9,
+            "raw_position": 83,
+            "decoded_slot": 77,
+            "glyph": "i"
+          },
+          {
+            "row": 6,
+            "column": 10,
+            "raw_position": 81,
+            "decoded_slot": 75,
+            "glyph": "f"
+          }
+        ],
+        "unique_leave_one_out_paths": 42,
+        "correct_leave_one_out_predictions": 5
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 13,
+        "inconsistent_rectangles": 21,
+        "first_rectangle": [
+          {
+            "row": 3,
+            "column": 12,
+            "raw_position": 56,
+            "decoded_slot": 52,
+            "glyph": "b"
+          },
+          {
+            "row": 4,
+            "column": 13,
+            "raw_position": 36,
+            "decoded_slot": 33,
+            "glyph": "e"
+          },
+          {
+            "row": 5,
+            "column": 10,
+            "raw_position": 82,
+            "decoded_slot": 76,
+            "glyph": "g"
+          },
+          {
+            "row": 6,
+            "column": 11,
+            "raw_position": 70,
+            "decoded_slot": 65,
+            "glyph": "e"
+          }
+        ],
+        "unique_leave_one_out_paths": 42,
+        "correct_leave_one_out_predictions": 22
+      }
+    },
+    "ring_plus_side": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 48,
+        "inconsistent_rectangles": 3669,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 1,
+            "raw_position": 1,
+            "decoded_slot": 1,
+            "glyph": "d"
+          },
+          {
+            "row": 14,
+            "column": 7,
+            "raw_position": 8,
+            "decoded_slot": 8,
+            "glyph": "h"
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "raw_position": 23,
+            "decoded_slot": 22,
+            "glyph": "h"
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "raw_position": 26,
+            "decoded_slot": 24,
+            "glyph": "g"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 12
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 37,
+        "inconsistent_rectangles": 2715,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 1,
+            "raw_position": 1,
+            "decoded_slot": 1,
+            "glyph": "d"
+          },
+          {
+            "row": 14,
+            "column": 7,
+            "raw_position": 8,
+            "decoded_slot": 8,
+            "glyph": "h"
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "raw_position": 23,
+            "decoded_slot": 22,
+            "glyph": "h"
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "raw_position": 26,
+            "decoded_slot": 24,
+            "glyph": "g"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 19
+      }
+    },
+    "side_plus_corner_distance": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 35,
+        "inconsistent_rectangles": 937,
+        "first_rectangle": [
+          {
+            "row": 5,
+            "column": 4,
+            "raw_position": 61,
+            "decoded_slot": 57,
+            "glyph": "c"
+          },
+          {
+            "row": 6,
+            "column": 3,
+            "raw_position": 43,
+            "decoded_slot": 40,
+            "glyph": "f"
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "raw_position": 26,
+            "decoded_slot": 24,
+            "glyph": "g"
+          },
+          {
+            "row": 12,
+            "column": 6,
+            "raw_position": 48,
+            "decoded_slot": 45,
+            "glyph": "d"
+          }
+        ],
+        "unique_leave_one_out_paths": 57,
+        "correct_leave_one_out_predictions": 11
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 30,
+        "inconsistent_rectangles": 714,
+        "first_rectangle": [
+          {
+            "row": 5,
+            "column": 4,
+            "raw_position": 61,
+            "decoded_slot": 57,
+            "glyph": "c"
+          },
+          {
+            "row": 6,
+            "column": 3,
+            "raw_position": 43,
+            "decoded_slot": 40,
+            "glyph": "f"
+          },
+          {
+            "row": 9,
+            "column": 7,
+            "raw_position": 87,
+            "decoded_slot": 80,
+            "glyph": "e"
+          },
+          {
+            "row": 12,
+            "column": 6,
+            "raw_position": 48,
+            "decoded_slot": 45,
+            "glyph": "d"
+          }
+        ],
+        "unique_leave_one_out_paths": 57,
+        "correct_leave_one_out_predictions": 17
+      }
+    },
+    "ring_plus_corner_distance": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 36,
+        "inconsistent_rectangles": 401,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 13,
+            "raw_position": 17,
+            "decoded_slot": 16,
+            "glyph": "a"
+          },
+          {
+            "row": 14,
+            "column": 7,
+            "raw_position": 8,
+            "decoded_slot": 8,
+            "glyph": "h"
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "raw_position": 26,
+            "decoded_slot": 24,
+            "glyph": "g"
+          },
+          {
+            "row": 7,
+            "column": 13,
+            "raw_position": 35,
+            "decoded_slot": 32,
+            "glyph": "g"
+          }
+        ],
+        "unique_leave_one_out_paths": 57,
+        "correct_leave_one_out_predictions": 13
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 29,
+        "inconsistent_rectangles": 301,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 13,
+            "raw_position": 17,
+            "decoded_slot": 16,
+            "glyph": "a"
+          },
+          {
+            "row": 14,
+            "column": 7,
+            "raw_position": 8,
+            "decoded_slot": 8,
+            "glyph": "h"
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "raw_position": 26,
+            "decoded_slot": 24,
+            "glyph": "g"
+          },
+          {
+            "row": 7,
+            "column": 13,
+            "raw_position": 35,
+            "decoded_slot": 32,
+            "glyph": "g"
+          }
+        ],
+        "unique_leave_one_out_paths": 57,
+        "correct_leave_one_out_predictions": 27
+      }
+    },
+    "byte_plus_bit": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 28,
+        "inconsistent_rectangles": 103,
+        "first_rectangle": [
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "raw_position": 6,
+            "decoded_slot": 6,
+            "glyph": "f"
+          },
+          {
+            "row": 1,
+            "column": 13,
+            "raw_position": 17,
+            "decoded_slot": 16,
+            "glyph": "a"
+          },
+          {
+            "row": 1,
+            "column": 8,
+            "raw_position": 19,
+            "decoded_slot": 18,
+            "glyph": "e"
+          }
+        ],
+        "unique_leave_one_out_paths": 58,
+        "correct_leave_one_out_predictions": 4
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 23,
+        "inconsistent_rectangles": 85,
+        "first_rectangle": [
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "raw_position": 6,
+            "decoded_slot": 6,
+            "glyph": "f"
+          },
+          {
+            "row": 1,
+            "column": 13,
+            "raw_position": 17,
+            "decoded_slot": 16,
+            "glyph": "a"
+          },
+          {
+            "row": 1,
+            "column": 8,
+            "raw_position": 19,
+            "decoded_slot": 18,
+            "glyph": "e"
+          }
+        ],
+        "unique_leave_one_out_paths": 58,
+        "correct_leave_one_out_predictions": 9
+      }
+    },
+    "byte_plus_zero_rank_in_byte": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 28,
+        "inconsistent_rectangles": 169,
+        "first_rectangle": [
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "raw_position": 6,
+            "decoded_slot": 6,
+            "glyph": "f"
+          },
+          {
+            "row": 8,
+            "column": 14,
+            "raw_position": 13,
+            "decoded_slot": 12,
+            "glyph": "g"
+          },
+          {
+            "row": 5,
+            "column": 14,
+            "raw_position": 15,
+            "decoded_slot": 14,
+            "glyph": "i"
+          }
+        ],
+        "unique_leave_one_out_paths": 58,
+        "correct_leave_one_out_predictions": 7
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 20,
+        "inconsistent_rectangles": 135,
+        "first_rectangle": [
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "raw_position": 6,
+            "decoded_slot": 6,
+            "glyph": "f"
+          },
+          {
+            "row": 8,
+            "column": 14,
+            "raw_position": 13,
+            "decoded_slot": 12,
+            "glyph": "g"
+          },
+          {
+            "row": 5,
+            "column": 14,
+            "raw_position": 15,
+            "decoded_slot": 14,
+            "glyph": "i"
+          }
+        ],
+        "unique_leave_one_out_paths": 58,
+        "correct_leave_one_out_predictions": 22
+      }
+    },
+    "byte_zero_count_plus_bit": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 44,
+        "inconsistent_rectangles": 3883,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 5,
+            "raw_position": 21,
+            "decoded_slot": 20,
+            "glyph": "e"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "raw_position": 22,
+            "decoded_slot": 21,
+            "glyph": "i"
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 7,
+            "raw_position": 8,
+            "decoded_slot": 8,
+            "glyph": "h"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 5
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 38,
+        "inconsistent_rectangles": 2909,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 5,
+            "raw_position": 21,
+            "decoded_slot": 20,
+            "glyph": "e"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "raw_position": 22,
+            "decoded_slot": 21,
+            "glyph": "i"
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 7,
+            "raw_position": 8,
+            "decoded_slot": 8,
+            "glyph": "h"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 16
+      }
+    },
+    "byte_size_plus_zero_rank_in_byte": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 42,
+        "inconsistent_rectangles": 5832,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 5,
+            "raw_position": 21,
+            "decoded_slot": 20,
+            "glyph": "e"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "raw_position": 22,
+            "decoded_slot": 21,
+            "glyph": "i"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "raw_position": 1,
+            "decoded_slot": 1,
+            "glyph": "d"
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "raw_position": 60,
+            "decoded_slot": 56,
+            "glyph": "c"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 14
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 34,
+        "inconsistent_rectangles": 4385,
+        "first_rectangle": [
+          {
+            "row": 1,
+            "column": 5,
+            "raw_position": 21,
+            "decoded_slot": 20,
+            "glyph": "e"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "raw_position": 22,
+            "decoded_slot": 21,
+            "glyph": "i"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "raw_position": 1,
+            "decoded_slot": 1,
+            "glyph": "d"
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "raw_position": 60,
+            "decoded_slot": 56,
+            "glyph": "c"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 22
+      }
+    },
+    "zero_ordinal_mod9_plus_spiral_mod9": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 43,
+        "inconsistent_rectangles": 209,
+        "first_rectangle": [
+          {
+            "row": 5,
+            "column": 10,
+            "raw_position": 82,
+            "decoded_slot": 76,
+            "glyph": "g"
+          },
+          {
+            "row": 14,
+            "column": 12,
+            "raw_position": 10,
+            "decoded_slot": 10,
+            "glyph": "c"
+          },
+          {
+            "row": 4,
+            "column": 7,
+            "raw_position": 74,
+            "decoded_slot": 68,
+            "glyph": "d"
+          },
+          {
+            "row": 3,
+            "column": 12,
+            "raw_position": 56,
+            "decoded_slot": 52,
+            "glyph": "b"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 3
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 36,
+        "inconsistent_rectangles": 152,
+        "first_rectangle": [
+          {
+            "row": 5,
+            "column": 10,
+            "raw_position": 82,
+            "decoded_slot": 76,
+            "glyph": "g"
+          },
+          {
+            "row": 14,
+            "column": 12,
+            "raw_position": 10,
+            "decoded_slot": 10,
+            "glyph": "c"
+          },
+          {
+            "row": 4,
+            "column": 7,
+            "raw_position": 74,
+            "decoded_slot": 68,
+            "glyph": "d"
+          },
+          {
+            "row": 3,
+            "column": 12,
+            "raw_position": 56,
+            "decoded_slot": 52,
+            "glyph": "b"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 13
+      }
+    },
+    "DBBI_matrix_row_plus_column": {
+      "9": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 39,
+        "inconsistent_rectangles": 352,
+        "first_rectangle": [
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "raw_position": 6,
+            "decoded_slot": 6,
+            "glyph": "f"
+          },
+          {
+            "row": 1,
+            "column": 13,
+            "raw_position": 17,
+            "decoded_slot": 16,
+            "glyph": "a"
+          },
+          {
+            "row": 1,
+            "column": 8,
+            "raw_position": 19,
+            "decoded_slot": 18,
+            "glyph": "e"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 4
+      },
+      "3": {
+        "exact_solution_exists": false,
+        "num_conflicts_for_spanning_tree_fit": 33,
+        "inconsistent_rectangles": 281,
+        "first_rectangle": [
+          {
+            "row": 9,
+            "column": 1,
+            "raw_position": 4,
+            "decoded_slot": 4,
+            "glyph": "i"
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "raw_position": 6,
+            "decoded_slot": 6,
+            "glyph": "f"
+          },
+          {
+            "row": 1,
+            "column": 13,
+            "raw_position": 17,
+            "decoded_slot": 16,
+            "glyph": "a"
+          },
+          {
+            "row": 1,
+            "column": 8,
+            "raw_position": 19,
+            "decoded_slot": 18,
+            "glyph": "e"
+          }
+        ],
+        "unique_leave_one_out_paths": 61,
+        "correct_leave_one_out_predictions": 14
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical explanations of the ordinary letters without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests physical explanations of the ordinary letters without deriving candidate private keys."
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "native_poster_visual_marker_sequence": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "poster_OR_open": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "FAED_OR_open": "BBBBYBBBYYBBBBYBBYYBBYY",
+  "poster_OR_circular": "BBBBYBBBYYBBBBYBBYYBBYBY",
+  "FAED_OR_circular": "BBBBYBBBYYBBBBYBBYYBBYYB",
+  "poster_cyclic_boundary": {
+    "text": "dg",
+    "flags": [
+      0,
+      0
+    ],
+    "result": "Y"
+  },
+  "FAED_cyclic_boundary": {
+    "record_indices_zero_based": [
+      2,
+      89
+    ],
+    "raw_glyphs": "de",
+    "flags": [
+      0,
+      1
+    ],
+    "result": "B"
+  },
+  "cyclic_poster_differences_from_painted_marker_palette": [
+    21
+  ],
+  "cyclic_FAED_differences_from_painted_marker_palette": [
+    21,
+    23,
+    24
+  ],
+  "continuation_test": {
+    "scope": "Treat the exact two observed parses as frozen prefixes ending at 83 and 84 respectively. Ask for the shortest common append-only glyph suffix that produces the two corresponding circular colors at the next prime slot, 89. Allow up to slot 96 (the last slot before the next, 25th prime position) and compare strictly unary ordinary tokens with relaxed A1Z26 ordinary digit tokens.",
+    "strict": {
+      "shortest_common_continuation": null,
+      "examined_states": 6
+    },
+    "relaxed": {
+      "shortest_common_continuation": "aaaaabe",
+      "examined_states": 69,
+      "short_widths": [
+        90
+      ],
+      "long_widths": [
+        89
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This checks circular geometry and syntax, not any private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This checks circular geometry and syntax, not any private scalar."
+    }
+  }
+}

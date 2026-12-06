@@ -1,0 +1,382 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-adjacent-byte-predicate-audit.json",
+    "research/dbbi-nearwhite-reflection-audit.json"
+  ],
+  "poster_SHA256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "exact_target_locations": [
+    {
+      "left_position": 5,
+      "right_position": 6,
+      "left": ".",
+      "right": "i",
+      "required_flag": 0
+    },
+    {
+      "left_position": 9,
+      "right_position": 10,
+      "left": "t",
+      "right": "h",
+      "required_flag": 0
+    },
+    {
+      "left_position": 10,
+      "right_position": 11,
+      "left": "h",
+      "right": "e",
+      "required_flag": 0
+    },
+    {
+      "left_position": 15,
+      "right_position": 16,
+      "left": "d",
+      "right": "i",
+      "required_flag": 0
+    },
+    {
+      "left_position": 18,
+      "right_position": 19,
+      "left": "p",
+      "right": "l",
+      "required_flag": 0
+    },
+    {
+      "left_position": 19,
+      "right_position": 20,
+      "left": "l",
+      "right": "a",
+      "required_flag": 0
+    },
+    {
+      "left_position": 21,
+      "right_position": 22,
+      "left": "n",
+      "right": "t",
+      "required_flag": 1
+    },
+    {
+      "left_position": 22,
+      "right_position": 23,
+      "left": "t",
+      "right": "e",
+      "required_flag": 0
+    }
+  ],
+  "reference_models": {
+    "whole-URL-letter-multiset": {
+      "movable_segments": [
+        [
+          1,
+          24,
+          "gsmg.io/theseedisplanted"
+        ]
+      ],
+      "fixed_FEFEFE_column_exact_match": {
+        "numerator": 30,
+        "denominator": 637,
+        "approximate": 0.04709576138147567
+      },
+      "fixed_FEFEFE_column_exactly_one_changed_marker_anywhere": {
+        "numerator": 165,
+        "denominator": 637,
+        "approximate": 0.25902668759811615
+      },
+      "conditional_exact_location_given_exactly_one_change": {
+        "numerator": 2,
+        "denominator": 11,
+        "approximate": 0.18181818181818182
+      },
+      "any_of_eight_columns_exact_match": {
+        "numerator": 24047,
+        "denominator": 378378,
+        "approximate": 0.06355284926713498
+      },
+      "exact_per_single_column": {
+        "0": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "1": {
+          "numerator": 4,
+          "denominator": 1287,
+          "approximate": 0.003108003108003108
+        },
+        "2": {
+          "numerator": 1,
+          "denominator": 18018,
+          "approximate": 5.55000555000555e-05
+        },
+        "3": {
+          "numerator": 40,
+          "denominator": 3003,
+          "approximate": 0.01332001332001332
+        },
+        "4": {
+          "numerator": 30,
+          "denominator": 637,
+          "approximate": 0.04709576138147567
+        },
+        "5": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "6": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "7": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        }
+      }
+    },
+    "known-host-and-slash": {
+      "movable_segments": [
+        [
+          9,
+          24,
+          "theseedisplanted"
+        ]
+      ],
+      "fixed_FEFEFE_column_exact_match": {
+        "numerator": 15,
+        "denominator": 392,
+        "approximate": 0.03826530612244898
+      },
+      "fixed_FEFEFE_column_exactly_one_changed_marker_anywhere": {
+        "numerator": 85,
+        "denominator": 392,
+        "approximate": 0.21683673469387754
+      },
+      "conditional_exact_location_given_exactly_one_change": {
+        "numerator": 3,
+        "denominator": 17,
+        "approximate": 0.17647058823529413
+      },
+      "any_of_eight_columns_exact_match": {
+        "numerator": 257,
+        "denominator": 3920,
+        "approximate": 0.06556122448979591
+      },
+      "exact_per_single_column": {
+        "0": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "1": {
+          "numerator": 3,
+          "denominator": 112,
+          "approximate": 0.026785714285714284
+        },
+        "2": {
+          "numerator": 1,
+          "denominator": 1960,
+          "approximate": 0.0005102040816326531
+        },
+        "3": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "4": {
+          "numerator": 15,
+          "denominator": 392,
+          "approximate": 0.03826530612244898
+        },
+        "5": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "6": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "7": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        }
+      }
+    },
+    "known-host-plus-final-d": {
+      "movable_segments": [
+        [
+          9,
+          23,
+          "theseedisplante"
+        ]
+      ],
+      "fixed_FEFEFE_column_exact_match": {
+        "numerator": 9,
+        "denominator": 245,
+        "approximate": 0.036734693877551024
+      },
+      "fixed_FEFEFE_column_exactly_one_changed_marker_anywhere": {
+        "numerator": 43,
+        "denominator": 245,
+        "approximate": 0.17551020408163265
+      },
+      "conditional_exact_location_given_exactly_one_change": {
+        "numerator": 9,
+        "denominator": 43,
+        "approximate": 0.20930232558139536
+      },
+      "any_of_eight_columns_exact_match": {
+        "numerator": 10,
+        "denominator": 147,
+        "approximate": 0.06802721088435375
+      },
+      "exact_per_single_column": {
+        "0": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "1": {
+          "numerator": 3,
+          "denominator": 98,
+          "approximate": 0.030612244897959183
+        },
+        "2": {
+          "numerator": 1,
+          "denominator": 1470,
+          "approximate": 0.0006802721088435374
+        },
+        "3": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "4": {
+          "numerator": 9,
+          "denominator": 245,
+          "approximate": 0.036734693877551024
+        },
+        "5": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "6": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "7": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        }
+      }
+    },
+    "known-host-and-path-segments": {
+      "movable_segments": [
+        [
+          9,
+          11,
+          "the"
+        ],
+        [
+          12,
+          15,
+          "seed"
+        ],
+        [
+          16,
+          17,
+          "is"
+        ],
+        [
+          18,
+          24,
+          "planted"
+        ]
+      ],
+      "fixed_FEFEFE_column_exact_match": {
+        "numerator": 3,
+        "denominator": 40,
+        "approximate": 0.075
+      },
+      "fixed_FEFEFE_column_exactly_one_changed_marker_anywhere": {
+        "numerator": 3,
+        "denominator": 10,
+        "approximate": 0.3
+      },
+      "conditional_exact_location_given_exactly_one_change": {
+        "numerator": 1,
+        "denominator": 4,
+        "approximate": 0.25
+      },
+      "any_of_eight_columns_exact_match": {
+        "numerator": 7,
+        "denominator": 40,
+        "approximate": 0.175
+      },
+      "exact_per_single_column": {
+        "0": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "1": {
+          "numerator": 1,
+          "denominator": 10,
+          "approximate": 0.1
+        },
+        "2": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "3": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "4": {
+          "numerator": 3,
+          "denominator": 40,
+          "approximate": 0.075
+        },
+        "5": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "6": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        },
+        "7": {
+          "numerator": 0,
+          "denominator": 1,
+          "approximate": 0.0
+        }
+      }
+    }
+  },
+  "scope": "All original low bits and the byte framing are held fixed. Within the declared contiguous regions, permute the original characters only among same-parity slots. The combinatorial probabilities use draws without replacement and exact inclusion-exclusion for choosing any of eight OR columns.",
+  "interpretation_limit": "The source URL is natural text, and the OR rule and the flip position were investigated before these controls. The shuffle probabilities are references for the local match, not probabilities of author intention.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Counts alternative designs and does not derive a private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "Counts alternative designs and does not derive a private key."
+    }
+  }
+}

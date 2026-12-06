@@ -1,0 +1,170 @@
+{
+  "scope": "Sample all 33\u00d733 modules of the original QR with the independently verified 7-pixel pitch. Extract its data and correction bytes with the original QR mask removed and require an exact hash match to the prior source audit. Separately test every 14\u00d714 crop of the visible or unmasked QR modules using 24-byte row, snake or spiral readings, both directions, and four unused cells before or after. Apply the fixed poster OR taps to every candidate and compare with the exact canonical DBBI sequence. No QR color or parity parameters are fitted.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/poster-qr-payload.json",
+    "research/qr-seven-pixel-cells.json"
+  ],
+  "module_dimensions": [
+    33,
+    33
+  ],
+  "layouts_per_crop": 32,
+  "crop_origins": 400,
+  "codeword_hash_validated": true,
+  "native_poster_matches": 23,
+  "results": {
+    "visible_QR_modules": {
+      "distinct_24_byte_inputs": 25600,
+      "distinct_16B7Y_masks": 3816,
+      "maximum_color_agreement": 22,
+      "number_of_exact_mask_hits": 0,
+      "exact_hits": [],
+      "top_hits": [
+        [
+          1,
+          19,
+          [
+            "snake",
+            false,
+            false,
+            false,
+            true
+          ],
+          0
+        ],
+        [
+          8,
+          19,
+          [
+            "spiral",
+            false,
+            true,
+            true,
+            true
+          ],
+          0
+        ]
+      ],
+      "score_distribution": {
+        "5": 1,
+        "6": 13,
+        "7": 39,
+        "8": 151,
+        "9": 405,
+        "10": 1023,
+        "11": 2015,
+        "12": 3434,
+        "13": 4468,
+        "14": 4832,
+        "15": 4223,
+        "16": 2799,
+        "17": 1437,
+        "18": 577,
+        "19": 141,
+        "20": 33,
+        "21": 7,
+        "22": 2
+      }
+    },
+    "unmasked_QR_modules": {
+      "distinct_24_byte_inputs": 25600,
+      "distinct_16B7Y_masks": 3728,
+      "maximum_color_agreement": 21,
+      "number_of_exact_mask_hits": 0,
+      "exact_hits": [],
+      "top_hits": [
+        [
+          11,
+          9,
+          [
+            "spiral",
+            true,
+            true,
+            true,
+            true
+          ],
+          0
+        ],
+        [
+          14,
+          8,
+          [
+            "spiral",
+            false,
+            false,
+            true,
+            false
+          ],
+          4
+        ]
+      ],
+      "score_distribution": {
+        "4": 3,
+        "5": 6,
+        "6": 20,
+        "7": 88,
+        "8": 222,
+        "9": 578,
+        "10": 1223,
+        "11": 2369,
+        "12": 3544,
+        "13": 4508,
+        "14": 4788,
+        "15": 3934,
+        "16": 2559,
+        "17": 1184,
+        "18": 434,
+        "19": 114,
+        "20": 24,
+        "21": 2
+      }
+    },
+    "codeword_windows": {
+      "distinct_24_byte_inputs": 154,
+      "distinct_16B7Y_masks": 30,
+      "maximum_color_agreement": 19,
+      "number_of_exact_mask_hits": 0,
+      "exact_hits": [],
+      "top_hits": [
+        [
+          "data_and_check",
+          false,
+          8
+        ],
+        [
+          "data_and_check",
+          false,
+          60
+        ]
+      ],
+      "score_distribution": {
+        "8": 1,
+        "9": 4,
+        "10": 4,
+        "11": 12,
+        "12": 28,
+        "13": 31,
+        "14": 19,
+        "15": 26,
+        "16": 14,
+        "17": 8,
+        "18": 5,
+        "19": 2
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares physical QR and poster masks and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit compares physical QR and poster masks and derives no private key candidates."
+    }
+  }
+}

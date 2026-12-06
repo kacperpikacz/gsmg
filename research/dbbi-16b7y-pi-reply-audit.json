@@ -1,0 +1,228 @@
+{
+  "scope": "Creator reply #32671 is two messages down from another user saying DBBI uses pi. Verify authorship and reply chain in the archived export, compare explicit prefixes of pi with DBBI raw digits and ordinary letters, and test decimal digit parity, primality, half-range, and the strongest fixed digit-to-color lookup. No arbitrary offset or shift is inferred from the conversation. These are prefix tests only. Pi has no last digit in its decimal expansion.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/sowut_messages.json",
+    "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json"
+  ],
+  "chain": [
+    {
+      "id": 32660,
+      "author_is_creator": false,
+      "reply_to": 32650,
+      "text": "dbbi is decoded using pi"
+    },
+    {
+      "id": 32666,
+      "author_is_creator": false,
+      "reply_to": 32660,
+      "text": "That's actually a good idea. It's an infinite key"
+    },
+    {
+      "id": 32671,
+      "author_is_creator": true,
+      "reply_to": 32666,
+      "text": "You only need the last number of pi and it might get you somewhere."
+    }
+  ],
+  "digit_matches": [
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": false,
+      "channel": "raw",
+      "exact_numeric_glyph_matches": 8,
+      "best_fixed_digit_substitution_matches": 31,
+      "length": 91
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": false,
+      "channel": "ordinary_first61",
+      "exact_numeric_glyph_matches": 5,
+      "best_fixed_digit_substitution_matches": 21,
+      "length": 61
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": false,
+      "channel": "ordinary_skip_prime_slots",
+      "exact_numeric_glyph_matches": 3,
+      "best_fixed_digit_substitution_matches": 22,
+      "length": 61
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": true,
+      "channel": "raw",
+      "exact_numeric_glyph_matches": 8,
+      "best_fixed_digit_substitution_matches": 30,
+      "length": 91
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": true,
+      "channel": "ordinary_first61",
+      "exact_numeric_glyph_matches": 6,
+      "best_fixed_digit_substitution_matches": 20,
+      "length": 61
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": true,
+      "channel": "ordinary_skip_prime_slots",
+      "exact_numeric_glyph_matches": 6,
+      "best_fixed_digit_substitution_matches": 25,
+      "length": 61
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": false,
+      "channel": "raw",
+      "exact_numeric_glyph_matches": 6,
+      "best_fixed_digit_substitution_matches": 30,
+      "length": 91
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": false,
+      "channel": "ordinary_first61",
+      "exact_numeric_glyph_matches": 3,
+      "best_fixed_digit_substitution_matches": 21,
+      "length": 61
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": false,
+      "channel": "ordinary_skip_prime_slots",
+      "exact_numeric_glyph_matches": 6,
+      "best_fixed_digit_substitution_matches": 21,
+      "length": 61
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": true,
+      "channel": "raw",
+      "exact_numeric_glyph_matches": 6,
+      "best_fixed_digit_substitution_matches": 35,
+      "length": 91
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": true,
+      "channel": "ordinary_first61",
+      "exact_numeric_glyph_matches": 4,
+      "best_fixed_digit_substitution_matches": 19,
+      "length": 61
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": true,
+      "channel": "ordinary_skip_prime_slots",
+      "exact_numeric_glyph_matches": 4,
+      "best_fixed_digit_substitution_matches": 20,
+      "length": 61
+    }
+  ],
+  "color_matches": [
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": false,
+      "channel": "prime_slots",
+      "best_fixed_digit_to_color_matches": 18,
+      "simple_matches": {
+        "odd": 12,
+        "prime": 17,
+        "five_or_more": 12
+      }
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": false,
+      "channel": "first23",
+      "best_fixed_digit_to_color_matches": 17,
+      "simple_matches": {
+        "odd": 13,
+        "prime": 15,
+        "five_or_more": 12
+      }
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": true,
+      "channel": "prime_slots",
+      "best_fixed_digit_to_color_matches": 17,
+      "simple_matches": {
+        "odd": 13,
+        "prime": 14,
+        "five_or_more": 12
+      }
+    },
+    {
+      "omit_integer_digit": false,
+      "omit_zeros": true,
+      "channel": "first23",
+      "best_fixed_digit_to_color_matches": 17,
+      "simple_matches": {
+        "odd": 13,
+        "prime": 15,
+        "five_or_more": 12
+      }
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": false,
+      "channel": "prime_slots",
+      "best_fixed_digit_to_color_matches": 19,
+      "simple_matches": {
+        "odd": 13,
+        "prime": 12,
+        "five_or_more": 17
+      }
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": false,
+      "channel": "first23",
+      "best_fixed_digit_to_color_matches": 17,
+      "simple_matches": {
+        "odd": 12,
+        "prime": 12,
+        "five_or_more": 12
+      }
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": true,
+      "channel": "prime_slots",
+      "best_fixed_digit_to_color_matches": 18,
+      "simple_matches": {
+        "odd": 15,
+        "prime": 14,
+        "five_or_more": 14
+      }
+    },
+    {
+      "omit_integer_digit": true,
+      "omit_zeros": true,
+      "channel": "first23",
+      "best_fixed_digit_to_color_matches": 17,
+      "simple_matches": {
+        "odd": 12,
+        "prime": 12,
+        "five_or_more": 12
+      }
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This source and symbol audit derives no candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This source and symbol audit derives no candidate private keys."
+    }
+  }
+}

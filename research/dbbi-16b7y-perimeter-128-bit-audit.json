@@ -1,0 +1,163 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "The first 60 ordinary letters of the retained reading fit the perimeter. Their two prime flags have 30 ones each. Pad the two separate 60-bit lanes with the four actual poster zero bits each, or pack both flags in pairs and add one marked byte. Check against all original encrypted blocks and use as a direct AES-128 key or an AES IV/derived key in the declared controls.",
+  "original_envelope_blocks_compared": 548,
+  "distinct_16_byte_candidates": 768,
+  "exact_native_block_matches": [],
+  "direct_candidate_scalars": 2304,
+  "direct_scalar_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 4608,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 4608,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "direct_scalar_matches": [],
+  "raw_AES_decryptions_by_variant": {
+    "phase32-final / AES128_zero_IV": 768,
+    "phase32-final / AES128_salt_twice_IV": 768,
+    "phase32-final / AES128_same_block_IV": 768,
+    "phase32-final / AES256_digest_key_same_block_IV": 768,
+    "salphaseion-inner / AES128_zero_IV": 768,
+    "salphaseion-inner / AES128_salt_twice_IV": 768,
+    "salphaseion-inner / AES128_same_block_IV": 768,
+    "salphaseion-inner / AES256_digest_key_same_block_IV": 768,
+    "cosmic-duality / AES128_zero_IV": 768,
+    "cosmic-duality / AES128_salt_twice_IV": 768,
+    "cosmic-duality / AES128_same_block_IV": 768,
+    "cosmic-duality / AES256_digest_key_same_block_IV": 768
+  },
+  "raw_AES_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 96,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 96,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "raw_AES_verified_or_readable_results": [],
+  "as_password_AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 768,
+        "decryptions": 6144,
+        "valid_padding": 31,
+        "padding_1": 30,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.052,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        128,
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 124,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 124,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 768,
+        "decryptions": 6144,
+        "valid_padding": 29,
+        "padding_1": 29
+      },
+      "elapsed_seconds": 0.051,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        128,
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 116,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 116,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 768,
+        "decryptions": 6144,
+        "valid_padding": 33,
+        "padding_1": 33
+      },
+      "elapsed_seconds": 0.038,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        128,
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

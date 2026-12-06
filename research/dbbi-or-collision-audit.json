@@ -1,0 +1,198 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-adjacent-byte-predicate-audit.json",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "poster_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "source_URL_bytes": "gsmg.io/theseedisplanted",
+  "mask": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "scope": "Hold the raster route and flagged bit column fixed. A simulated perturbation changes the binary data value, not the position or RGB label of the FEFEFE anchor. Padding positions 193\u2013196 are outside the URL operator.",
+  "OR_input_pattern_counts": {
+    "00": 7,
+    "01": 1,
+    "10": 10,
+    "11": 5
+  },
+  "one_bit_outcomes": [
+    {
+      "DBBI_changed": false,
+      "original_twentyfour_colors_changed": false,
+      "number_of_changes": 164
+    },
+    {
+      "DBBI_changed": false,
+      "original_twentyfour_colors_changed": true,
+      "number_of_changes": 7
+    },
+    {
+      "DBBI_changed": true,
+      "original_twentyfour_colors_changed": false,
+      "number_of_changes": 8
+    },
+    {
+      "DBBI_changed": true,
+      "original_twentyfour_colors_changed": true,
+      "number_of_changes": 17
+    }
+  ],
+  "two_bit_outcomes": [
+    {
+      "DBBI_changed": false,
+      "original_twentyfour_colors_changed": false,
+      "number_of_changes": 13366
+    },
+    {
+      "DBBI_changed": false,
+      "original_twentyfour_colors_changed": true,
+      "number_of_changes": 1175
+    },
+    {
+      "DBBI_changed": true,
+      "original_twentyfour_colors_changed": false,
+      "number_of_changes": 1340
+    },
+    {
+      "DBBI_changed": true,
+      "original_twentyfour_colors_changed": true,
+      "number_of_changes": 3229
+    }
+  ],
+  "unique_detectable_single_flip_locations": 11,
+  "single_flip_sites_by_affected_boundary": {
+    "2": [
+      16
+    ],
+    "3": [
+      24
+    ],
+    "4": [
+      32
+    ],
+    "5": [
+      40,
+      44
+    ],
+    "6": [
+      48
+    ],
+    "7": [
+      56
+    ],
+    "9": [
+      72,
+      76
+    ],
+    "10": [
+      80,
+      84
+    ],
+    "12": [
+      96
+    ],
+    "13": [
+      104
+    ],
+    "14": [
+      112
+    ],
+    "15": [
+      120,
+      124
+    ],
+    "18": [
+      144,
+      148
+    ],
+    "19": [
+      152,
+      156
+    ],
+    "20": [
+      160
+    ],
+    "21": [
+      172
+    ],
+    "22": [
+      176,
+      180
+    ],
+    "23": [
+      184
+    ]
+  },
+  "observations_at_three relevant_positions": {
+    "actual FEFEFE bit 164": {
+      "row": 8,
+      "column": 5,
+      "original_shade": "4",
+      "marker_changes": [],
+      "original_LSB_mask_changes": false
+    },
+    "LSB of byte 21 at 168": {
+      "row": 10,
+      "column": 7,
+      "original_shade": "3",
+      "marker_changes": [],
+      "original_LSB_mask_changes": true
+    },
+    "right neighbor bit 172": {
+      "row": 9,
+      "column": 10,
+      "original_shade": "1",
+      "marker_changes": [
+        21
+      ],
+      "original_LSB_mask_changes": false
+    }
+  },
+  "terminal_byte_positions_detectable": [],
+  "number_of_24_byte_streams_preserving_DBBI_only": 3839895826612949377319326304069183795420315196063744,
+  "log2_number_preserving_DBBI_only": 171.3594000115385,
+  "number_of_24_byte_streams_preserving_both_marker_sequences": 1461501637330902918203684832716283019655932542976,
+  "free_binary_positions_with_both_masks": 160,
+  "assuming_known_host_and_lowercase_path": {
+    "possible_letters_per_path_position": [
+      "bdfhjlnprtvxz",
+      "bdfhjln",
+      "acegikmo",
+      "acegikmoqsuwy",
+      "acegikmoqsuwy",
+      "acegikmoqsuwy",
+      "bdfhjlnprtvxz",
+      "acegikmo",
+      "acegikmoqsuwy",
+      "bdfhjlnprtvxz",
+      "bdfhjln",
+      "acegikmo",
+      "bdfhjlnprtvxz",
+      "prtvxz",
+      "acegikmo",
+      "bdfhjlnprtvxz"
+    ],
+    "number_of_exact_paths": 12770192652951552,
+    "one_small_collision": {
+      "original": "gsmg.io/theseedisplanted",
+      "alternate": "gsmg.io/theseedisplanteb"
+    }
+  },
+  "controls": [
+    "All 196 single-bit flips and all 19,110 pairs were enumerated.",
+    "The independent two-OR-gate truth-table counts confirm the multiplicative preimage formula.",
+    "An explicit one-byte ASCII collision preserves both marker streams."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The test measures whether labels distinguish raster input, without deriving a private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "The test measures whether labels distinguish raster input, without deriving a private key."
+    }
+  }
+}

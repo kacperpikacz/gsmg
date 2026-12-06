@@ -225,40 +225,6 @@
       "alignment_audit": {
         "row_statistic": 414.9997558,
         "row_statistic_after_Z": 350.79972285,
-        "alignment_tests": {
-          "Architect-prefix-BIP39-membership": {
-            "statistic": 55.21254518,
-            "seed": 27192,
-            "equal_or_greater": 8388,
-            "p": 0.8388161183881612
-          },
-          "Architect-prefix-zero-based-prime": {
-            "statistic": 70.28021577,
-            "seed": 27193,
-            "equal_or_greater": 1780,
-            "p": 0.1780821917808219
-          },
-          "Architect-prefix-one-based-prime": {
-            "statistic": 69.20090879,
-            "seed": 27194,
-            "equal_or_greater": 2968,
-            "p": 0.29687031296870314
-          },
-          "Architect-prefix-first-letter-parity": {
-            "statistic": 53.39122687,
-            "seed": 27195,
-            "equal_or_greater": 9500,
-            "p": 0.95000499950005
-          },
-          "Architect-suffix-first-256": {
-            "statistic": 60.66198866,
-            "seed": 27196,
-            "equal_or_greater": 7606,
-            "p": 0.7606239376062394
-          }
-        },
-        "shuffle_trials_per_mask": 10000,
-        "shuffle_strata": "original 16-position row \u00d7 aligned odd symbol",
         "source_half_tests_after_Z": {
           "left_source_columns": {
             "statistic": 61.98138032,

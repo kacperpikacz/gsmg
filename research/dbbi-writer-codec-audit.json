@@ -1,0 +1,662 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase2/phase.html"
+  ],
+  "known_decimal_controls": [
+    {
+      "plaintext": "lastwordsbeforearchichoice",
+      "source_length": 63,
+      "zero_symbols": 3
+    },
+    {
+      "plaintext": "thispassword",
+      "source_length": 29,
+      "zero_symbols": 7
+    }
+  ],
+  "raw_decimal_integer_bytes": 38,
+  "prefix_trials": {
+    "Salted__-binary/whole": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 2,
+      "comparisons": 252
+    },
+    "Salted__-base64-prefix/whole": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 4,
+      "comparisons": 1004
+    },
+    "gsmg.io-link/whole": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 3,
+      "comparisons": 4022
+    },
+    "https-gsmg.io-link/whole": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 3,
+      "comparisons": 4022
+    },
+    "Bitcoin-mainnet-WIF-version-byte/whole": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 0,
+      "comparisons": 2
+    },
+    "Salted__-binary/ordinary-84": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 4,
+      "comparisons": 254
+    },
+    "Salted__-base64-prefix/ordinary-84": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 3,
+      "comparisons": 1004
+    },
+    "gsmg.io-link/ordinary-84": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 4,
+      "comparisons": 4046
+    },
+    "https-gsmg.io-link/ordinary-84": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 4,
+      "comparisons": 4046
+    },
+    "Bitcoin-mainnet-WIF-version-byte/ordinary-84": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 0,
+      "comparisons": 4
+    },
+    "Salted__-binary/ordinary-83": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 3,
+      "comparisons": 254
+    },
+    "Salted__-base64-prefix/ordinary-83": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 3,
+      "comparisons": 1004
+    },
+    "gsmg.io-link/ordinary-83": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 3,
+      "comparisons": 4048
+    },
+    "https-gsmg.io-link/ordinary-83": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 3,
+      "comparisons": 4048
+    },
+    "Bitcoin-mainnet-WIF-version-byte/ordinary-83": {
+      "matches": [],
+      "maximum_required_prefix_agreement": 1,
+      "comparisons": 4
+    }
+  },
+  "prefix_test_scope": "Fixed natural digit names. Both numeral directions. Any number of omitted zeros consistent with the named prefix and restored width, up to 2,048 bytes. WIF version-byte tests alone do not validate WIF.",
+  "prefix_address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "A prefix-only test does not derive or validate a private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "A prefix-only test does not derive or validate a private key."
+    }
+  },
+  "checkerboard": {
+    "color_codes": {
+      "B": "3",
+      "Y": "19"
+    },
+    "verified_plaintext_chars": 60,
+    "controls": [
+      "Exact known checkerboard plaintext recovered with its fixed table.",
+      "Both zero-restoring and literal parsers recover a synthetic FBY on the same table."
+    ],
+    "tested_schedules": [
+      {
+        "schedule": "poster-24",
+        "direction": "forward",
+        "allow_arbitrary_omitted_zeros": false,
+        "widths": {
+          "89": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "90": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "91": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "92": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "93": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "94": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "95": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "96": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "poster-24",
+        "direction": "forward",
+        "allow_arbitrary_omitted_zeros": true,
+        "widths": {
+          "89": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "90": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "91": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "92": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "93": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "94": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "95": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "96": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "poster-24",
+        "direction": "reversed",
+        "allow_arbitrary_omitted_zeros": false,
+        "widths": {
+          "89": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "90": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "91": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "92": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "93": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "94": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "95": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "96": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "poster-24",
+        "direction": "reversed",
+        "allow_arbitrary_omitted_zeros": true,
+        "widths": {
+          "89": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "90": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "91": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "92": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "93": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "94": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "95": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "96": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-84",
+        "direction": "forward",
+        "allow_arbitrary_omitted_zeros": false,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-84",
+        "direction": "forward",
+        "allow_arbitrary_omitted_zeros": true,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-84",
+        "direction": "reversed",
+        "allow_arbitrary_omitted_zeros": false,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-84",
+        "direction": "reversed",
+        "allow_arbitrary_omitted_zeros": true,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-83",
+        "direction": "forward",
+        "allow_arbitrary_omitted_zeros": false,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-83",
+        "direction": "forward",
+        "allow_arbitrary_omitted_zeros": true,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-83",
+        "direction": "reversed",
+        "allow_arbitrary_omitted_zeros": false,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      },
+      {
+        "schedule": "DBBI-83",
+        "direction": "reversed",
+        "allow_arbitrary_omitted_zeros": true,
+        "widths": {
+          "83": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "84": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "85": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "86": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "87": {
+            "complete": false,
+            "lasting_tokens": 1
+          },
+          "88": {
+            "complete": false,
+            "lasting_tokens": 1
+          }
+        }
+      }
+    ],
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "No matching decoded color schedule produced a key candidate."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "No matching decoded color schedule produced a key candidate."
+      }
+    }
+  },
+  "chunked_decimal": {
+    "materials": 184,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 368,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 368,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 184,
+          "decryptions": 736,
+          "valid_padding": 2,
+          "padding_1": 2
+        },
+        "elapsed_seconds": 0.005,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 8,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 8,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 184,
+          "decryptions": 736,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.005,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 12,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 184,
+          "decryptions": 736,
+          "valid_padding": 3,
+          "padding_1": 3
+        },
+        "elapsed_seconds": 0.004,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    },
+    "controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ],
+    "printable_complete": []
+  }
+}

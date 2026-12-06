@@ -1,0 +1,259 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-interleaved-actions-audit.json",
+    "research/dbbi-omission-prediction-audit.json",
+    "src/secondary-path/phase.html"
+  ],
+  "model": "Apply 16 AES-256-CBC layers to a single binary payload in reverse encryption order. Blue provides or joins a round word. Yellow updates the active password. Derive each layer through the known OpenSSL legacy KDF; the container salt is reused in one variant and omitted in the other.",
+  "padding_models": [
+    "A single PKCS#7 pad is removed in the final decryption",
+    "PKCS#7 padding per layer, without per-layer Salted__ headers"
+  ],
+  "DBBI_order": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "poster_alternative_schedules_tested": 42,
+  "schedules": {
+    "DBBI": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "transcript": "YBYYBBBYBBBBBBYBBBYBBBY",
+    "grouped-blue-first": "BBBBBBBBBBBBBBBBYYYYYYY",
+    "grouped-yellow-first": "YYYYYYYBBBBBBBBBBBBBBBB",
+    "poster-omit-5-flip-9": "BBBBBBBBYBBBBYBBYYBYYBY",
+    "poster-omit-5-flip-10": "BBBBBBBYBBBBBYBBYYBYYBY",
+    "poster-omit-5-flip-15": "BBBBBBBYYBBBBBBBYYBYYBY",
+    "poster-omit-5-flip-18": "BBBBBBBYYBBBBYBBBYBYYBY",
+    "poster-omit-5-flip-19": "BBBBBBBYYBBBBYBBYBBYYBY",
+    "poster-omit-5-flip-21": "BBBBBBBYYBBBBYBBYYBBYBY",
+    "poster-omit-5-flip-22": "BBBBBBBYYBBBBYBBYYBYBBY",
+    "poster-omit-5-flip-24": "BBBBBBBYYBBBBYBBYYBYYBB",
+    "poster-omit-9-flip-10": "BBBBYBBBBBBBBYBBYYBYYBY",
+    "poster-omit-9-flip-15": "BBBBYBBBYBBBBBBBYYBYYBY",
+    "poster-omit-9-flip-18": "BBBBYBBBYBBBBYBBBYBYYBY",
+    "poster-omit-9-flip-19": "BBBBYBBBYBBBBYBBYBBYYBY",
+    "poster-omit-9-flip-21": "BBBBYBBBYBBBBYBBYYBBYBY",
+    "poster-omit-9-flip-22": "BBBBYBBBYBBBBYBBYYBYBBY",
+    "poster-omit-9-flip-24": "BBBBYBBBYBBBBYBBYYBYYBB",
+    "poster-omit-15-flip-5": "BBBBBBBBYYBBBBBBYYBYYBY",
+    "poster-omit-15-flip-9": "BBBBYBBBBYBBBBBBYYBYYBY",
+    "poster-omit-15-flip-18": "BBBBYBBBYYBBBBBBBYBYYBY",
+    "poster-omit-15-flip-19": "BBBBYBBBYYBBBBBBYBBYYBY",
+    "poster-omit-15-flip-21": "BBBBYBBBYYBBBBBBYYBBYBY",
+    "poster-omit-15-flip-22": "BBBBYBBBYYBBBBBBYYBYBBY",
+    "poster-omit-15-flip-24": "BBBBYBBBYYBBBBBBYYBYYBB",
+    "poster-omit-18-flip-5": "BBBBBBBBYYBBBBYBBYBYYBY",
+    "poster-omit-18-flip-9": "BBBBYBBBBYBBBBYBBYBYYBY",
+    "poster-omit-18-flip-10": "BBBBYBBBYBBBBBYBBYBYYBY",
+    "poster-omit-18-flip-19": "BBBBYBBBYYBBBBYBBBBYYBY",
+    "poster-omit-18-flip-21": "BBBBYBBBYYBBBBYBBYBBYBY",
+    "poster-omit-18-flip-22": "BBBBYBBBYYBBBBYBBYBYBBY",
+    "poster-omit-18-flip-24": "BBBBYBBBYYBBBBYBBYBYYBB",
+    "poster-omit-21-flip-5": "BBBBBBBBYYBBBBYBBYYBYBY",
+    "poster-omit-21-flip-9": "BBBBYBBBBYBBBBYBBYYBYBY",
+    "poster-omit-21-flip-10": "BBBBYBBBYBBBBBYBBYYBYBY",
+    "poster-omit-21-flip-15": "BBBBYBBBYYBBBBBBBYYBYBY",
+    "poster-omit-21-flip-18": "BBBBYBBBYYBBBBYBBBYBYBY",
+    "poster-omit-21-flip-22": "BBBBYBBBYYBBBBYBBYYBBBY",
+    "poster-omit-21-flip-24": "BBBBYBBBYYBBBBYBBYYBYBB",
+    "poster-omit-24-flip-5": "BBBBBBBBYYBBBBYBBYYBYYB",
+    "poster-omit-24-flip-9": "BBBBYBBBBYBBBBYBBYYBYYB",
+    "poster-omit-24-flip-10": "BBBBYBBBYBBBBBYBBYYBYYB",
+    "poster-omit-24-flip-15": "BBBBYBBBYYBBBBBBBYYBYYB",
+    "poster-omit-24-flip-18": "BBBBYBBBYYBBBBYBBBYBYYB",
+    "poster-omit-24-flip-19": "BBBBYBBBYYBBBBYBBYBBYYB"
+  },
+  "unique_password_sequences_all_masks": 2626,
+  "unique_password_sequences_by_schedule": {
+    "DBBI": 76,
+    "transcript": 40,
+    "grouped-blue-first": 30,
+    "grouped-yellow-first": 30,
+    "poster-omit-5-flip-9": 58,
+    "poster-omit-5-flip-10": 58,
+    "poster-omit-5-flip-15": 58,
+    "poster-omit-5-flip-18": 58,
+    "poster-omit-5-flip-19": 58,
+    "poster-omit-5-flip-21": 58,
+    "poster-omit-5-flip-22": 58,
+    "poster-omit-5-flip-24": 76,
+    "poster-omit-9-flip-10": 58,
+    "poster-omit-9-flip-15": 58,
+    "poster-omit-9-flip-18": 58,
+    "poster-omit-9-flip-19": 58,
+    "poster-omit-9-flip-21": 58,
+    "poster-omit-9-flip-22": 58,
+    "poster-omit-9-flip-24": 76,
+    "poster-omit-15-flip-5": 58,
+    "poster-omit-15-flip-9": 58,
+    "poster-omit-15-flip-18": 58,
+    "poster-omit-15-flip-19": 58,
+    "poster-omit-15-flip-21": 58,
+    "poster-omit-15-flip-22": 58,
+    "poster-omit-15-flip-24": 76,
+    "poster-omit-18-flip-5": 58,
+    "poster-omit-18-flip-9": 58,
+    "poster-omit-18-flip-10": 58,
+    "poster-omit-18-flip-19": 58,
+    "poster-omit-18-flip-21": 58,
+    "poster-omit-18-flip-22": 58,
+    "poster-omit-18-flip-24": 76,
+    "poster-omit-21-flip-5": 58,
+    "poster-omit-21-flip-9": 58,
+    "poster-omit-21-flip-10": 58,
+    "poster-omit-21-flip-15": 58,
+    "poster-omit-21-flip-18": 58,
+    "poster-omit-21-flip-22": 58,
+    "poster-omit-21-flip-24": 76,
+    "poster-omit-24-flip-5": 76,
+    "poster-omit-24-flip-9": 76,
+    "poster-omit-24-flip-10": 76,
+    "poster-omit-24-flip-15": 76,
+    "poster-omit-24-flip-18": 76,
+    "poster-omit-24-flip-19": 76
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Independent openssl encryptions reproduce a 16-round packet for both padding layouts."
+  ],
+  "results": {
+    "phase32-final": {
+      "whole_packet_bytes": 96,
+      "ciphertext_bytes": 80,
+      "counts": {
+        "DBBI": {
+          "attempts": 304,
+          "AES_rounds": 4864,
+          "reached_final_round": 304,
+          "excluded_by_length": 304,
+          "valid_plaintext_padding": 1
+        },
+        "other-schedules": {
+          "attempts": 10216,
+          "AES_rounds": 163456,
+          "reached_final_round": 10216,
+          "excluded_by_length": 10216,
+          "valid_plaintext_padding": 42
+        }
+      },
+      "address_results": {
+        "DBBI": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 4,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 4,
+            "matches": 0,
+            "status": "no-match"
+          }
+        },
+        "other-schedules": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 168,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 168,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "reviews": []
+    },
+    "salphaseion-inner": {
+      "whole_packet_bytes": 96,
+      "ciphertext_bytes": 80,
+      "counts": {
+        "DBBI": {
+          "attempts": 304,
+          "AES_rounds": 4864,
+          "reached_final_round": 304,
+          "excluded_by_length": 304
+        },
+        "other-schedules": {
+          "attempts": 10216,
+          "AES_rounds": 163456,
+          "reached_final_round": 10216,
+          "excluded_by_length": 10216,
+          "valid_plaintext_padding": 39
+        }
+      },
+      "address_results": {
+        "DBBI": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        },
+        "other-schedules": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 156,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 156,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "reviews": []
+    },
+    "cosmic-duality": {
+      "whole_packet_bytes": 1344,
+      "ciphertext_bytes": 1328,
+      "counts": {
+        "DBBI": {
+          "attempts": 608,
+          "AES_rounds": 5168,
+          "reached_final_round": 304,
+          "valid_plaintext_padding": 1
+        },
+        "other-schedules": {
+          "attempts": 20432,
+          "AES_rounds": 173672,
+          "reached_final_round": 10216,
+          "valid_plaintext_padding": 38
+        }
+      },
+      "address_results": {
+        "DBBI": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        },
+        "other-schedules": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      },
+      "reviews": []
+    }
+  }
+}

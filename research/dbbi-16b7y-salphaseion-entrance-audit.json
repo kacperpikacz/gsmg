@@ -1,0 +1,64 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/source-secondary-audio.mp3",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "saved_entrance_audit": "research/dbbi-16b7y-salphaseion-dating-audit.json",
+  "scope": "Independently read stereo audio as the difference of the two channels and transcribe the hexadecimal spectrogram letters. Read the original address printed on the poster and verify it against the QR payload. Test normalization families, both field orders, and literal insertion of DBBI and other data. Completely removing the gridded image leaves the two necessary poster fields intact. Check the authentic URL digest itself against both prize addresses in case it has both roles.",
+  "audio": {
+    "audio_SHA256": "ef17a96dce37b4dd7cbf79f210c5cbaf37fcae60e5faf8004de4e0832bd0dfee",
+    "PCM_f32le_SHA256": "b08d5b96b0597a30b578bbd4ce9ec6f7dbf9ee488165893c6d4ab879d9031619",
+    "decoded_sample_count_per_channel": 229248,
+    "sample_rate_Hz": 44100,
+    "channel_operation": "left minus right",
+    "STFT_window_samples": 1024,
+    "STFT_hop_samples": 256,
+    "spectrogram_hex_transcription": "48 41 53 48 54 48 45 54 45 58 54",
+    "literal_command": "HASHTHETEXT"
+  },
+  "caption": "GSMG.IO 5 BTC PUZZLE CHALLENGE",
+  "QR_payload": "https://www.blockchain.com/btc/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+  "normalization_tests": 64,
+  "matching_preimages": [
+    [
+      "GSMGIO5BTCPUZZLECHALLENGE1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+      [
+        false,
+        false,
+        true,
+        "",
+        false
+      ]
+    ]
+  ],
+  "additional_field_trials_per_name": 24,
+  "matching_with_extra_field": {
+    "hidden poster URL": [],
+    "DBBI raw": [],
+    "DBBI colors": [],
+    "decoded QR URL": []
+  },
+  "verified_official_door": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "verified_door_content_contains_original_DBBI": true,
+  "poster_text_and_QR_stay_identical_with_whole_grid_filled_white": true,
+  "digest_scalar_address_matches": [],
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 2,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 2,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "sources": [
+    "research/dbbi-16b7y-forward-palette-reconstruction-audit.json",
+    "research/dbbi-adjacent-byte-null-audit.json"
+  ],
+  "scope": "Keep the original host and slash, path letter multiset, and all byte parity markers. For every path permutation try all eight OR right-bit columns. Reproduce the 16B/7Y sequence, then require the putative anchor bit in the left byte of boundary 21 to be nominally zero. Record whether the predicted location is uniquely the actual fourth bit of byte 21.",
+  "models": {
+    "native": "original URL only",
+    "one": "parity-preserving shuffles of the 16 path letters",
+    "four": "parity-preserving shuffle within each of the four original path segments"
+  },
+  "results": {
+    "native": {
+      "counts": 1,
+      "exact_any_column": 1,
+      "any_white_candidate": 1,
+      "exact_column_4": 1,
+      "exact_column_4_and_nominal_white": 1,
+      "uniquely_predicts_actual_white_cell": 1,
+      "exactly_one_white_candidate": 1,
+      "white_prediction_counts_by_LSB_column_index": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "exact_any_column_fraction": "1",
+      "any_white_candidate_fraction": "1",
+      "exact_column_4_fraction": "1",
+      "exact_column_4_and_nominal_white_fraction": "1",
+      "uniquely_predicts_actual_white_cell_fraction": "1",
+      "exactly_one_white_candidate_fraction": "1"
+    },
+    "one": {
+      "counts": 8467200,
+      "exact_any_column": 555120,
+      "any_white_candidate": 421200,
+      "exact_column_4": 324000,
+      "exact_column_4_and_nominal_white": 194400,
+      "uniquely_predicts_actual_white_cell": 194400,
+      "exactly_one_white_candidate": 421200,
+      "white_prediction_counts_by_LSB_column_index": [
+        0,
+        226800,
+        0,
+        0,
+        194400,
+        0,
+        0,
+        0
+      ],
+      "exact_any_column_fraction": "257/3920",
+      "any_white_candidate_fraction": "39/784",
+      "exact_column_4_fraction": "15/392",
+      "exact_column_4_and_nominal_white_fraction": "9/392",
+      "uniquely_predicts_actual_white_cell_fraction": "9/392",
+      "exactly_one_white_candidate_fraction": "39/784"
+    },
+    "four": {
+      "counts": 2880,
+      "exact_any_column": 504,
+      "any_white_candidate": 432,
+      "exact_column_4": 216,
+      "exact_column_4_and_nominal_white": 144,
+      "uniquely_predicts_actual_white_cell": 144,
+      "exactly_one_white_candidate": 432,
+      "white_prediction_counts_by_LSB_column_index": [
+        0,
+        288,
+        0,
+        0,
+        144,
+        0,
+        0,
+        0
+      ],
+      "exact_any_column_fraction": "7/40",
+      "any_white_candidate_fraction": "3/20",
+      "exact_column_4_fraction": "3/40",
+      "exact_column_4_and_nominal_white_fraction": "1/20",
+      "uniquely_predicts_actual_white_cell_fraction": "1/20",
+      "exactly_one_white_candidate_fraction": "3/20"
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source permutations predicting a palette position. No scalar is derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts source permutations predicting a palette position. No scalar is derived here."
+    }
+  }
+}

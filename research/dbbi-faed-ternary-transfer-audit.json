@@ -1,0 +1,384 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "FAED_SHA256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "scope": "Interpret A-I as radix-nine digits with either standard origin and test each of the two ternary digits for equality or inequality with each residue. This finite family replaces all arbitrary symbol-to-bit assignments. Apply the same predicate on both sides of each 23-boundary sequence and combine by OR.",
+  "fixed_alphabet_count": 18,
+  "physical_contexts": 432,
+  "distinct_output_sequences": 5745,
+  "exact_models": {
+    "84": [],
+    "83": [
+      [
+        146,
+        [
+          [
+            0,
+            "units",
+            1,
+            false
+          ],
+          [
+            1,
+            "units",
+            2,
+            false
+          ]
+        ],
+        [
+          "six-consecutive-glyphs",
+          0,
+          true,
+          0,
+          1
+        ]
+      ]
+    ]
+  },
+  "minimum_distance": {
+    "84": 1,
+    "83": 0
+  },
+  "same_count_output_sets": {
+    "84": {
+      "matching_any_fixed_rule": 358,
+      "all_masks": 245157
+    },
+    "83": {
+      "matching_any_fixed_rule": 424,
+      "all_masks": 490314
+    }
+  },
+  "prefix_holdouts": {
+    "84": {
+      "4": {
+        "candidate_masks": 1413,
+        "candidate_rules": 2995,
+        "predicts_all_held_out": 0
+      },
+      "5": {
+        "candidate_masks": 389,
+        "candidate_rules": 509,
+        "predicts_all_held_out": 0
+      },
+      "6": {
+        "candidate_masks": 262,
+        "candidate_rules": 374,
+        "predicts_all_held_out": 0
+      },
+      "7": {
+        "candidate_masks": 210,
+        "candidate_rules": 320,
+        "predicts_all_held_out": 0
+      },
+      "8": {
+        "candidate_masks": 150,
+        "candidate_rules": 252,
+        "predicts_all_held_out": 0
+      },
+      "9": {
+        "candidate_masks": 30,
+        "candidate_rules": 36,
+        "predicts_all_held_out": 0
+      },
+      "10": {
+        "candidate_masks": 10,
+        "candidate_rules": 11,
+        "predicts_all_held_out": 0
+      },
+      "11": {
+        "candidate_masks": 7,
+        "candidate_rules": 8,
+        "predicts_all_held_out": 0
+      },
+      "12": {
+        "candidate_masks": 6,
+        "candidate_rules": 7,
+        "predicts_all_held_out": 0
+      },
+      "13": {
+        "candidate_masks": 4,
+        "candidate_rules": 5,
+        "predicts_all_held_out": 0
+      },
+      "14": {
+        "candidate_masks": 4,
+        "candidate_rules": 5,
+        "predicts_all_held_out": 0
+      },
+      "15": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "16": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "17": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "18": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "19": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "20": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "21": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "22": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 0
+      },
+      "23": {
+        "candidate_masks": 0,
+        "candidate_rules": 0,
+        "predicts_all_held_out": 0
+      }
+    },
+    "83": {
+      "4": {
+        "candidate_masks": 1413,
+        "candidate_rules": 2995,
+        "predicts_all_held_out": 1
+      },
+      "5": {
+        "candidate_masks": 389,
+        "candidate_rules": 509,
+        "predicts_all_held_out": 1
+      },
+      "6": {
+        "candidate_masks": 262,
+        "candidate_rules": 374,
+        "predicts_all_held_out": 1
+      },
+      "7": {
+        "candidate_masks": 210,
+        "candidate_rules": 320,
+        "predicts_all_held_out": 1
+      },
+      "8": {
+        "candidate_masks": 150,
+        "candidate_rules": 252,
+        "predicts_all_held_out": 1
+      },
+      "9": {
+        "candidate_masks": 30,
+        "candidate_rules": 36,
+        "predicts_all_held_out": 1
+      },
+      "10": {
+        "candidate_masks": 10,
+        "candidate_rules": 11,
+        "predicts_all_held_out": 1
+      },
+      "11": {
+        "candidate_masks": 7,
+        "candidate_rules": 8,
+        "predicts_all_held_out": 1
+      },
+      "12": {
+        "candidate_masks": 6,
+        "candidate_rules": 7,
+        "predicts_all_held_out": 1
+      },
+      "13": {
+        "candidate_masks": 4,
+        "candidate_rules": 5,
+        "predicts_all_held_out": 1
+      },
+      "14": {
+        "candidate_masks": 4,
+        "candidate_rules": 5,
+        "predicts_all_held_out": 1
+      },
+      "15": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "16": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "17": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "18": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "19": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "20": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "21": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "22": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      },
+      "23": {
+        "candidate_masks": 1,
+        "candidate_rules": 1,
+        "predicts_all_held_out": 1
+      }
+    }
+  },
+  "numeric_materials": 305,
+  "literal_signatures": [],
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 610,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 610,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 305,
+        "decryptions": 1220,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 305,
+        "decryptions": 1220,
+        "valid_padding": 2,
+        "padding_1": 2
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 8,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 305,
+        "decryptions": 1220,
+        "valid_padding": 5,
+        "padding_1": 5
+      },
+      "elapsed_seconds": 0.007,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ],
+  "interpretation_limit": "The ternary family was motivated by the discovered beh match. Coverage counts are conditional on this finite family, not a discovery p-value."
+}

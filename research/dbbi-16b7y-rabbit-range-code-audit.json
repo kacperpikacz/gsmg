@@ -1,0 +1,75 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-rabbit-eye-ray-audit.json",
+    "src/primary-path/phase0/README.md"
+  ],
+  "scope": "Read the original URL independently of the flag location. Compare the number of horizontal cells from the pixel-art eye or approximate front outline to the gray tile with the zero- or one-based choice of the right-hand bit in the native adjacent-byte OR model. In reverse, try every visually white candidate tile to the left of the eye in the same row.",
+  "eye_column_one_based": 8,
+  "gray_column_one_based": 5,
+  "horizontal_difference": 3,
+  "actual_FLAG_offset_in_its_byte_zero_based_from_left": 3,
+  "eye_and_outline_geometry_tests": {
+    "eye-distance-zero-based": {
+      "bit_offset_zero_based_from_left": 3,
+      "matched_boundary_count": 23,
+      "matches_exactly": true
+    },
+    "eye-distance-one-based": {
+      "bit_offset_zero_based_from_left": 2,
+      "matched_boundary_count": 16,
+      "matches_exactly": false
+    },
+    "front-outline-distance-zero-based": {
+      "bit_offset_zero_based_from_left": 2,
+      "matched_boundary_count": 16,
+      "matches_exactly": false
+    },
+    "front-outline-distance-one-based": {
+      "bit_offset_zero_based_from_left": 1,
+      "matched_boundary_count": 16,
+      "matches_exactly": false
+    }
+  },
+  "white_tiles_predicted_by_given_conventions": {
+    "distance-as-zero-based": [
+      {
+        "row": 8,
+        "col": 5,
+        "actual_color": "4"
+      }
+    ],
+    "distance-as-one-based": [
+      {
+        "row": 8,
+        "col": 4,
+        "actual_color": "0"
+      }
+    ]
+  },
+  "all_right_bit_scores": {
+    "0": 22,
+    "1": 16,
+    "2": 16,
+    "3": 23,
+    "4": 18,
+    "5": 20,
+    "6": 22,
+    "7": 17
+  },
+  "interpretation_limit": "The eye-distance indexing is a discovered fit. It gives a second way to locate the same physical cell only under the chosen zero-based explicit geometric rule. Other conventions give different predictions.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This predicts a geometric offset, not a candidate private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This predicts a geometric offset, not a candidate private scalar."
+    }
+  }
+}

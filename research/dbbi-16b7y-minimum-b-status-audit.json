@@ -1,0 +1,165 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-fixed-b-conditional-null-audit.json"
+  ],
+  "scope": "Among the 245,157 schedules having 16 blue and seven yellow on the 23 first one-based primes in 84 slots, each requires 23 raw b glyphs and seven raw e glyphs. Compare only which source sites contain b, without looking at whether other sites contain e. Solve an exact minimum hitting-set problem for a set of observed b/non-b statuses that rules out all competing schedules. Then erase or flip one or two such status observations in all possible ways and compare the closest surviving schedules. This characterizes recoverability of the known structure, not the author\u2019s next operation.",
+  "only_non_b_observations_certificate": null,
+  "wrong_schedules_unexcluded_by_non_b_sites_alone": [
+    {
+      "schedule": "BBBBYBBBYYBBBBBYBYYBBYB",
+      "requires_e_where_actual_b_occurs": [
+        57
+      ]
+    },
+    {
+      "schedule": "BBBBYBBBYBYBBBYBBYYBBYB",
+      "requires_e_where_actual_b_occurs": [
+        34
+      ]
+    },
+    {
+      "schedule": "BBBBYBBBYBYBBBBYBYYBBYB",
+      "requires_e_where_actual_b_occurs": [
+        34,
+        57
+      ]
+    }
+  ],
+  "mixed_b_and_non_b_observations_certificate": {
+    "minimum_positions": 15,
+    "positions_forced_by_a_single_witness": [
+      12,
+      25,
+      34,
+      51,
+      57,
+      66,
+      86
+    ],
+    "one_minimal_certificate_positions": [
+      12,
+      13,
+      25,
+      32,
+      34,
+      39,
+      51,
+      57,
+      62,
+      66,
+      67,
+      71,
+      76,
+      86,
+      89
+    ],
+    "number_of_independent_constraints_after_forced_positions": 357
+  },
+  "other_schedules_by_number_of_conflicting_glyph_statuses": {
+    "1": 7,
+    "2": 32,
+    "3": 108,
+    "4": 300,
+    "5": 705,
+    "6": 1456,
+    "7": 2683,
+    "8": 4488,
+    "9": 6903,
+    "10": 9820,
+    "11": 13050,
+    "12": 16218,
+    "13": 19114,
+    "14": 21499,
+    "15": 23391,
+    "16": 24555,
+    "17": 24586,
+    "18": 22959,
+    "19": 19480,
+    "20": 14709,
+    "21": 9690,
+    "22": 5451,
+    "23": 2570,
+    "24": 992,
+    "25": 305,
+    "26": 72,
+    "27": 12,
+    "28": 1
+  },
+  "minimum_distance_to_other_schedules": 1,
+  "exhaustive_measurement_corruption_results": {
+    "1": {
+      "erasures": {
+        "same_unique_schedule": 84,
+        "ambiguous": 7
+      },
+      "raw_b_classification_errors": {
+        "same_unique_schedule": 72,
+        "tied": 12,
+        "different_schedule_nearer": 7
+      },
+      "example_counterfactual_competitors": {
+        "tied": {
+          "raw_positions_one_based": [
+            11
+          ],
+          "original_error_score": 1,
+          "candidate_error_score": 1,
+          "one_other_84_slot_schedule": "BBBYBBBBYYBBBBYBBYYBBYB"
+        },
+        "different_schedule_nearer": {
+          "raw_positions_one_based": [
+            12
+          ],
+          "original_error_score": 1,
+          "candidate_error_score": 0,
+          "one_other_84_slot_schedule": "BBBYBBBBYYBBBBYBBYYBBYB"
+        }
+      }
+    },
+    "2": {
+      "erasures": {
+        "same_unique_schedule": 3481,
+        "ambiguous": 614
+      },
+      "raw_b_classification_errors": {
+        "same_unique_schedule": 2548,
+        "tied": 929,
+        "different_schedule_nearer": 618
+      },
+      "example_counterfactual_competitors": {
+        "tied": {
+          "raw_positions_one_based": [
+            1,
+            11
+          ],
+          "original_error_score": 1,
+          "candidate_error_score": 1,
+          "one_other_84_slot_schedule": "BBBYBBBBYYBBBBYBBYYBBYB"
+        },
+        "different_schedule_nearer": {
+          "raw_positions_one_based": [
+            1,
+            12
+          ],
+          "original_error_score": 1,
+          "candidate_error_score": 0,
+          "one_other_84_slot_schedule": "BBBYBBBBYYBBBBYBBYYBBYB"
+        }
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers an encoded color schedule and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit infers an encoded color schedule and does not derive private keys."
+    }
+  }
+}

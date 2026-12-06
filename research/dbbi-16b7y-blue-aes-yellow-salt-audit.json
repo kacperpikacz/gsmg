@@ -1,0 +1,59 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Split the retained 23 original byte boundaries into sixteen blue and seven yellow. Map each boundary to a byte from its left or right input or a fixed arithmetic combination. Append one end byte to the yellow series. Use the resulting lengths of sixteen and eight as direct AES-128 key and IV operand with an authentic envelope salt or simple repetition. Check corresponding 32-byte concatenations and hashes against both prize addresses.",
+  "native_blue_bytes_hex": "67736d67696f2f657365656973616e65",
+  "native_yellow_and_terminal_bytes_hex": "2e746864706c7464",
+  "candidate_16_and_8_byte_pairs": 992,
+  "actual_envelope_salt_matches": [],
+  "direct_candidate_scalars": 16864,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 33728,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 33728,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "attempts_by_AES128_variant": {
+    "phase32-final/selected_before_authentic_salt": 992,
+    "phase32-final/authentic_salt_before_selected": 992,
+    "phase32-final/selected_repeated": 992,
+    "phase32-final/selected_then_zeros": 992,
+    "salphaseion-inner/selected_before_authentic_salt": 992,
+    "salphaseion-inner/authentic_salt_before_selected": 992,
+    "salphaseion-inner/selected_repeated": 992,
+    "salphaseion-inner/selected_then_zeros": 992,
+    "cosmic-duality/selected_before_authentic_salt": 992,
+    "cosmic-duality/authentic_salt_before_selected": 992,
+    "cosmic-duality/selected_repeated": 992,
+    "cosmic-duality/selected_then_zeros": 992
+  },
+  "decoded_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "verified_or_readable_results": [],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

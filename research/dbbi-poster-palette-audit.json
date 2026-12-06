@@ -1,0 +1,207 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "https://lospec.com/palette-list/mspaint-windows-7"
+  ],
+  "source_hashes": {
+    "src/primary-path/phase0/puzzle.png": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830"
+  },
+  "dominant_grid_cells": {
+    "ffffff": 85,
+    "000000": 86,
+    "3f48cc": 15,
+    "fff200": 9,
+    "fefefe": 1
+  },
+  "reference_palette_colors": [
+    "000000",
+    "7f7f7f",
+    "c3c3c3",
+    "ffffff",
+    "880015",
+    "ed1c24",
+    "b97a57",
+    "ff7f27",
+    "ffc90e",
+    "fff200",
+    "efe4b0",
+    "b5e61d",
+    "22b14c",
+    "99d9ea",
+    "7092be",
+    "00a2e8",
+    "3f48cc",
+    "a349a4",
+    "ffaec9",
+    "c8bfe7"
+  ],
+  "off_palette_grid_pixels": {
+    "fefefe": 5625
+  },
+  "FEFEFE_bounds_zero_based": {
+    "top": 525,
+    "bottom": 599,
+    "left": 300,
+    "right": 374
+  },
+  "FEFEFE_pixels_anywhere_in_original": 5625,
+  "blue_yellow_binary_signature": {
+    "blue_ones": 12,
+    "yellow_ones": 13,
+    "one_bits_shared": 7
+  },
+  "ordered_pairs_in_control_palette": 380,
+  "pairs_with_same_two_popcounts": [
+    [
+      "c3c3c3",
+      "fff200"
+    ],
+    [
+      "7092be",
+      "fff200"
+    ],
+    [
+      "3f48cc",
+      "fff200"
+    ]
+  ],
+  "pairs_with_same_popcounts_and_overlap": [
+    [
+      "c3c3c3",
+      "fff200"
+    ],
+    [
+      "3f48cc",
+      "fff200"
+    ]
+  ],
+  "bit_selectors": {
+    "different_masks": 120,
+    "best_against_yellows": 17,
+    "candidate_materials": 233,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 466,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 466,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": [],
+    "AES": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 233,
+          "decryptions": 932,
+          "valid_padding": 4,
+          "padding_1": 4
+        },
+        "elapsed_seconds": 0.007,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 16,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 16,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 233,
+          "decryptions": 932,
+          "valid_padding": 5,
+          "padding_1": 5
+        },
+        "elapsed_seconds": 0.007,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 20,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 20,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 233,
+          "decryptions": 932,
+          "valid_padding": 2,
+          "padding_1": 2
+        },
+        "elapsed_seconds": 0.005,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The exact unusual color is confined to the full 75-by-75 cell on the unresized original PNG."
+  ],
+  "interpretation_limit": "Palette membership is a provenance control, not a way to identify the editor used. Reference pair counts are descriptive because the color bit-count signature was noticed after inspection."
+}

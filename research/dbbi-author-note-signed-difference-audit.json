@@ -1,0 +1,2015 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/sowut_messages.json"
+  ],
+  "note_id": 8446,
+  "decoded_note_length": 161,
+  "note_decoded_sha256": "d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018",
+  "decoded_A1Z26_signed_sums": {
+    "84": 101,
+    "83": 262
+  },
+  "poster_ones": 101,
+  "difference": 161,
+  "difference_algebra": "2*83-5: change the sign of the fixed prime position then add ordinary E in the long reading.",
+  "target_shape": [
+    7,
+    13
+  ],
+  "note_shape": [
+    7,
+    23
+  ],
+  "possible_order_preserving_column_selections_per_layout": 1144066,
+  "aggregation_scope": "The 161-character author note is read through the two axis fills and row/column reflections. Test selecting 13 of its 23 columns in order and converting each note letter by one global map to the original DBBI, with its native start and after the raw dbbi prefix. Allow many-to-one and bijective substitutions. Every rejected prefix forbids all extensions.",
+  "layout_fields": [
+    "note_column_fill",
+    "note_rev_rows",
+    "note_rev_columns",
+    "DBBI_column_fill",
+    "DBBI_rev_rows",
+    "DBBI_rev_columns",
+    "DBBI_raw_start",
+    "require_bijective_mapping"
+  ],
+  "structural_search_cases": 256,
+  "matched_layouts": [],
+  "results": {
+    "(False, False, False, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 9,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 8,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, False, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, False, True, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 8,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 9,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6,
+        "2": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, False, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 2
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 3
+      },
+      "full_matches": 0
+    },
+    "(False, True, True, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 10
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 8
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, False, False, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, False, True, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5,
+        "2": 2
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 10
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 8
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 4
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, False, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, False, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, False, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 6
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, False, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, False, 0, False)": {
+      "validated_prefix_column_count": 2,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7,
+        "2": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, False, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, False, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, False, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, True, 0, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 7
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, True, 0, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, True, 4, False)": {
+      "validated_prefix_column_count": 1,
+      "candidate_prefix_counts": {
+        "0": 1,
+        "1": 5
+      },
+      "full_matches": 0
+    },
+    "(True, True, True, True, True, True, 4, True)": {
+      "validated_prefix_column_count": 0,
+      "candidate_prefix_counts": {
+        "0": 1
+      },
+      "full_matches": 0
+    }
+  },
+  "limit": "The checksum difference is determined as soon as the terminal be can split at prime position 83. It is not independent evidence for the 22 shared colors or an established instruction.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed text and matrix correspondence test. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed text and matrix correspondence test. No private scalar was derived."
+    }
+  }
+}

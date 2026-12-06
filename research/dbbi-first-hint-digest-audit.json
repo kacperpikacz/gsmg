@@ -1,0 +1,197 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/secondary-path/README.md",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "exact_poster_text_length": 59,
+  "independently_recomputed_original_hash": "89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "scope": "Compare original ordinary DBBI streams to known 64-nibble digests, allowing any fixed many-to-one mapping from hex characters to letters and exactly enough input omissions to reach the output length. Include declared byte/nibble/geometric readings.",
+  "total_digest_layout_comparisons": 6800,
+  "digest_results": {
+    "exact-original-poster-text": {
+      "84": {
+        "comparisons": 40,
+        "best_prefix": 14,
+        "best_case": {
+          "digest_layout": "width-8/True/True/True",
+          "DBBI_layout": "native",
+          "matches": false,
+          "longest_target_prefix": 14,
+          "retained_input_positions_1": null,
+          "visited_states": 795
+        },
+        "exact_matches": 0
+      },
+      "83": {
+        "comparisons": 1320,
+        "best_prefix": 18,
+        "best_case": {
+          "digest_layout": "width-2/True/True/False",
+          "DBBI_layout": "width-20/False/True/False",
+          "matches": false,
+          "longest_target_prefix": 18,
+          "retained_input_positions_1": null,
+          "visited_states": 909
+        },
+        "exact_matches": 0
+      }
+    },
+    "phase3-password": {
+      "84": {
+        "comparisons": 40,
+        "best_prefix": 16,
+        "best_case": {
+          "digest_layout": "width-2/False/True/False",
+          "DBBI_layout": "reverse",
+          "matches": false,
+          "longest_target_prefix": 16,
+          "retained_input_positions_1": null,
+          "visited_states": 378
+        },
+        "exact_matches": 0
+      },
+      "83": {
+        "comparisons": 1320,
+        "best_prefix": 19,
+        "best_case": {
+          "digest_layout": "width-2/False/True/False",
+          "DBBI_layout": "width-3/False/True/False",
+          "matches": false,
+          "longest_target_prefix": 19,
+          "retained_input_positions_1": null,
+          "visited_states": 1051
+        },
+        "exact_matches": 0
+      }
+    },
+    "phase32-password": {
+      "84": {
+        "comparisons": 40,
+        "best_prefix": 15,
+        "best_case": {
+          "digest_layout": "width-2/True/True/True",
+          "DBBI_layout": "native",
+          "matches": false,
+          "longest_target_prefix": 15,
+          "retained_input_positions_1": null,
+          "visited_states": 940
+        },
+        "exact_matches": 0
+      },
+      "83": {
+        "comparisons": 1320,
+        "best_prefix": 20,
+        "best_case": {
+          "digest_layout": "width-2/False/True/True",
+          "DBBI_layout": "width-15/True/False/True",
+          "matches": false,
+          "longest_target_prefix": 20,
+          "retained_input_positions_1": null,
+          "visited_states": 903
+        },
+        "exact_matches": 0
+      }
+    },
+    "solved-URL": {
+      "84": {
+        "comparisons": 40,
+        "best_prefix": 13,
+        "best_case": {
+          "digest_layout": "width-2/False/True/False",
+          "DBBI_layout": "native",
+          "matches": false,
+          "longest_target_prefix": 13,
+          "retained_input_positions_1": null,
+          "visited_states": 282
+        },
+        "exact_matches": 0
+      },
+      "83": {
+        "comparisons": 1320,
+        "best_prefix": 20,
+        "best_case": {
+          "digest_layout": "width-2/True/False/False",
+          "DBBI_layout": "width-30/True/False/True",
+          "matches": false,
+          "longest_target_prefix": 20,
+          "retained_input_positions_1": null,
+          "visited_states": 520
+        },
+        "exact_matches": 0
+      }
+    },
+    "solved-URL-path": {
+      "84": {
+        "comparisons": 40,
+        "best_prefix": 16,
+        "best_case": {
+          "digest_layout": "width-2/True/True/False",
+          "DBBI_layout": "reverse",
+          "matches": false,
+          "longest_target_prefix": 16,
+          "retained_input_positions_1": null,
+          "visited_states": 441
+        },
+        "exact_matches": 0
+      },
+      "83": {
+        "comparisons": 1320,
+        "best_prefix": 21,
+        "best_case": {
+          "digest_layout": "width-2/False/True/False",
+          "DBBI_layout": "width-5/True/True/False",
+          "matches": false,
+          "longest_target_prefix": 21,
+          "retained_input_positions_1": null,
+          "visited_states": 2035
+        },
+        "exact_matches": 0
+      }
+    }
+  },
+  "exact_matches": [],
+  "poster_text_direct": [
+    {
+      "DBBI_reading": 84,
+      "full_poster_text_chars": 59,
+      "max_equal_under_any_fixed_character_map": 44,
+      "witness": {
+        "DBBI_layout": "native",
+        "source_direction": "forward",
+        "separator_slots_1": [
+          28,
+          45
+        ]
+      }
+    },
+    {
+      "DBBI_reading": 83,
+      "full_poster_text_chars": 59,
+      "max_equal_under_any_fixed_character_map": 44,
+      "witness": {
+        "DBBI_layout": "width-2/True/False/True",
+        "source_direction": "forward",
+        "separator_slots_1": [
+          5
+        ]
+      }
+    }
+  ],
+  "controls": [
+    "The canonical text reproduces the published first-stage SHA-256.",
+    "Three planted mapper fixtures check positive and negative outcomes."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests direct equivalence to known source strings and does not derive a new private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests direct equivalence to known source strings and does not derive a new private key."
+    }
+  }
+}

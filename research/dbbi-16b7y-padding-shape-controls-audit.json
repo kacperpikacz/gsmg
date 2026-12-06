@@ -1,0 +1,334 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-16b7y-free-padding-audit.json",
+    "research/dbbi-16b7y-rabbit-padding-filter-audit.json"
+  ],
+  "scope": "Starting from the 330 matching 16B/7Y readouts and allowing any four omissions, test simple geometric priors about the omitted cells before considering the actual rabbit stroke. Compare physical adjacency, a contiguous spiral segment, any square, white color and a white square.",
+  "results": {
+    "all_matching_omissions": {
+      "matching_physical_reads": 330,
+      "distinct_sets_of_omitted_cells": 330,
+      "distinct_resulting_24_byte_strings": 17,
+      "some_spiral_omission_sets_one_based": [
+        [
+          193,
+          194,
+          195,
+          196
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          2,
+          3,
+          5,
+          7
+        ]
+      ],
+      "printed_strings": [
+        "'smg.io/theseedisplanted",
+        "3smg.io/theseedisplanted",
+        "7smg.io/theseedisplanted",
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "contiguous_along_native_spiral": {
+      "matching_physical_reads": 5,
+      "distinct_sets_of_omitted_cells": 5,
+      "distinct_resulting_24_byte_strings": 2,
+      "some_spiral_omission_sets_one_based": [
+        [
+          193,
+          194,
+          195,
+          196
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "printed_strings": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "four_connected_cells": {
+      "matching_physical_reads": 5,
+      "distinct_sets_of_omitted_cells": 5,
+      "distinct_resulting_24_byte_strings": 2,
+      "some_spiral_omission_sets_one_based": [
+        [
+          193,
+          194,
+          195,
+          196
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "printed_strings": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "any_2x2_square": {
+      "matching_physical_reads": 1,
+      "distinct_sets_of_omitted_cells": 1,
+      "distinct_resulting_24_byte_strings": 1,
+      "some_spiral_omission_sets_one_based": [
+        [
+          193,
+          194,
+          195,
+          196
+        ]
+      ],
+      "printed_strings": [
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "four_actual_white_cells": {
+      "matching_physical_reads": 35,
+      "distinct_sets_of_omitted_cells": 35,
+      "distinct_resulting_24_byte_strings": 3,
+      "some_spiral_omission_sets_one_based": [
+        [
+          193,
+          194,
+          195,
+          196
+        ],
+        [
+          1,
+          4,
+          5,
+          196
+        ],
+        [
+          1,
+          4,
+          5,
+          195
+        ],
+        [
+          4,
+          5,
+          195,
+          196
+        ],
+        [
+          1,
+          5,
+          195,
+          196
+        ],
+        [
+          1,
+          4,
+          195,
+          196
+        ],
+        [
+          1,
+          4,
+          5,
+          194
+        ],
+        [
+          4,
+          5,
+          194,
+          196
+        ],
+        [
+          1,
+          5,
+          194,
+          196
+        ],
+        [
+          1,
+          4,
+          194,
+          196
+        ],
+        [
+          4,
+          5,
+          194,
+          195
+        ],
+        [
+          1,
+          5,
+          194,
+          195
+        ]
+      ],
+      "printed_strings": [
+        "7smg.io/theseedisplanted",
+        "gsmg.io/theseedisplanted"
+      ]
+    },
+    "a_white_2x2_square": {
+      "matching_physical_reads": 1,
+      "distinct_sets_of_omitted_cells": 1,
+      "distinct_resulting_24_byte_strings": 1,
+      "some_spiral_omission_sets_one_based": [
+        [
+          193,
+          194,
+          195,
+          196
+        ]
+      ],
+      "printed_strings": [
+        "gsmg.io/theseedisplanted"
+      ]
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed geometry control without deriving a private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This is a fixed geometry control without deriving a private scalar."
+    }
+  },
+  "prior_geometry_counts": {
+    "all_matching_omissions": {
+      "physical_readouts_before_DBBI": 63360,
+      "distinct_omission_sets_before_DBBI": 655,
+      "matching_DBBI": 330
+    },
+    "contiguous_along_native_spiral": {
+      "physical_readouts_before_DBBI": 672,
+      "distinct_omission_sets_before_DBBI": 6,
+      "matching_DBBI": 5
+    },
+    "four_connected_cells": {
+      "physical_readouts_before_DBBI": 1632,
+      "distinct_omission_sets_before_DBBI": 16,
+      "matching_DBBI": 5
+    },
+    "any_2x2_square": {
+      "physical_readouts_before_DBBI": 288,
+      "distinct_omission_sets_before_DBBI": 2,
+      "matching_DBBI": 1
+    },
+    "four_actual_white_cells": {
+      "physical_readouts_before_DBBI": 10080,
+      "distinct_omission_sets_before_DBBI": 100,
+      "matching_DBBI": 35
+    },
+    "a_white_2x2_square": {
+      "physical_readouts_before_DBBI": 192,
+      "distinct_omission_sets_before_DBBI": 1,
+      "matching_DBBI": 1
+    }
+  }
+}

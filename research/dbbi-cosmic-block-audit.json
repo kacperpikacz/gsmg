@@ -1,0 +1,547 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-phase-layout-audit.json"
+  ],
+  "packet_bytes": 1344,
+  "ciphertext_bytes": 1328,
+  "packet_16_byte_blocks": 84,
+  "ciphertext_16_byte_blocks": 83,
+  "strong_size_identity": "The 83-letter reading can index the ciphertext blocks alone. The 84-letter reading can include the header and salt together as one block. The independent rephasing moves E to position 0 while preserving every prime marker in 1\u201383.",
+  "tested_layouts": {
+    "84-letters-BBBBYBBBYYBBBBBBBYYBBYB": {
+      "prime_slot_numbers": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "source_packet_block_indices": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        12,
+        16,
+        18,
+        22,
+        28,
+        30,
+        36,
+        40,
+        42,
+        46,
+        52,
+        58,
+        60,
+        66,
+        70,
+        72,
+        78,
+        82
+      ],
+      "blue_blocks": 17,
+      "yellow_blocks": 6,
+      "ordinary_blocks": 61,
+      "blue_run_lengths": [
+        4,
+        3,
+        0,
+        7,
+        0,
+        2,
+        1
+      ]
+    },
+    "83-letters-BBBBYBBBYYBBBBBBBYYBBYY": {
+      "prime_slot_numbers": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "source_packet_block_indices": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "blue_blocks": 16,
+      "yellow_blocks": 7,
+      "ordinary_blocks": 60,
+      "blue_run_lengths": [
+        4,
+        3,
+        0,
+        7,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    "84-letters-BBBBYBBBYYBBBBYBBYYBBYB": {
+      "prime_slot_numbers": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "source_packet_block_indices": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        12,
+        16,
+        18,
+        22,
+        28,
+        30,
+        36,
+        40,
+        42,
+        46,
+        52,
+        58,
+        60,
+        66,
+        70,
+        72,
+        78,
+        82
+      ],
+      "blue_blocks": 16,
+      "yellow_blocks": 7,
+      "ordinary_blocks": 61,
+      "blue_run_lengths": [
+        4,
+        3,
+        0,
+        4,
+        2,
+        0,
+        2,
+        1
+      ]
+    },
+    "83-letters-BBBBYBBBYYBBBBYBBYYBBYY": {
+      "prime_slot_numbers": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "source_packet_block_indices": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "blue_blocks": 15,
+      "yellow_blocks": 8,
+      "ordinary_blocks": 60,
+      "blue_run_lengths": [
+        4,
+        3,
+        0,
+        4,
+        2,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    "DBBI84-E-at-header": {
+      "prime_slot_numbers": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "source_packet_block_indices": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "blue_blocks": 16,
+      "yellow_blocks": 7,
+      "ordinary_blocks": 61,
+      "blue_run_lengths": [
+        4,
+        3,
+        0,
+        4,
+        2,
+        0,
+        2,
+        1
+      ]
+    }
+  },
+  "duplicate_ciphertext_blocks": 0,
+  "raw_32_byte_keys": 328,
+  "raw_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 654,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 654,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "raw_address_matches": [],
+  "password_materials": 378,
+  "hashed_address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 756,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 756,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "hashed_address_matches": [],
+  "all_ordered_ciphertext_block_pairs": {
+    "distinct_keys_including_zero_padded_single_blocks": 7055,
+    "address_results": {
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 14110,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 14110,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "matches": []
+  },
+  "password_AES": {
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 378,
+        "decryptions": 1512,
+        "valid_padding": 6,
+        "padding_1": 6
+      },
+      "elapsed_seconds": 0.01,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 378,
+        "decryptions": 1512,
+        "valid_padding": 8,
+        "padding_1": 8
+      },
+      "elapsed_seconds": 0.014,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 32,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 32,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 378,
+        "decryptions": 1512,
+        "valid_padding": 5,
+        "padding_1": 5
+      },
+      "elapsed_seconds": 0.011,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 20,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 20,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "direct_block_key_and_iv_AES": {
+    "cosmic-duality": {
+      "attempts": 158,
+      "padding_counts": {},
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      },
+      "review_candidates": []
+    },
+    "phase32-final": {
+      "attempts": 158,
+      "padding_counts": {},
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      },
+      "review_candidates": []
+    },
+    "salphaseion-inner": {
+      "attempts": 158,
+      "padding_counts": {},
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      },
+      "review_candidates": []
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The E-at-zero header mapping preserved all 23 prime block ordinals.",
+    "XOR fold verified with independent constant blocks."
+  ],
+  "interpretation_limit": "The lengths agree exactly; none of the tested block identities or combinations was authenticated as the puzzle solution. This does not exhaust arbitrary reorderings or unknown passwords."
+}

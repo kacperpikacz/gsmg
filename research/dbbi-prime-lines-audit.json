@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "hypothesis": "84 DBBI slots could describe six prime-numbered lines of the 14 by 14 poster. Independent comparisons use physical colors, original URL bits, and eight-neighbor bit counts.",
+  "prime_line_numbers": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "max_colored_cells_on_either_prime_board": 12,
+  "max_exact_prime_color_matches": 3,
+  "max_bit_matches_under_B_1_Y_0": 16,
+  "all_geometry_matches": [
+    {
+      "layout": "prime rows/reverse-rows=False/reverse-columns=False/column-major=False",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 1,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 13,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 11
+    },
+    {
+      "layout": "prime rows/reverse-rows=False/reverse-columns=False/column-major=True",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 13,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 12
+    },
+    {
+      "layout": "prime rows/reverse-rows=False/reverse-columns=True/column-major=False",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 3,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 9,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 8
+    },
+    {
+      "layout": "prime rows/reverse-rows=False/reverse-columns=True/column-major=True",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 1,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 10,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 8
+    },
+    {
+      "layout": "prime rows/reverse-rows=True/reverse-columns=False/column-major=False",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 9,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 9
+    },
+    {
+      "layout": "prime rows/reverse-rows=True/reverse-columns=False/column-major=True",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 1,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 11,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 9
+    },
+    {
+      "layout": "prime rows/reverse-rows=True/reverse-columns=True/column-major=False",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 13,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 7
+    },
+    {
+      "layout": "prime rows/reverse-rows=True/reverse-columns=True/column-major=True",
+      "colored_cells_in_whole_84": 10,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 15,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 4
+    },
+    {
+      "layout": "prime columns/reverse-rows=False/reverse-columns=False/column-major=False",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 12,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 7
+    },
+    {
+      "layout": "prime columns/reverse-rows=False/reverse-columns=False/column-major=True",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 14,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 7
+    },
+    {
+      "layout": "prime columns/reverse-rows=False/reverse-columns=True/column-major=False",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 9,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 12
+    },
+    {
+      "layout": "prime columns/reverse-rows=False/reverse-columns=True/column-major=True",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 1,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 10,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 11
+    },
+    {
+      "layout": "prime columns/reverse-rows=True/reverse-columns=False/column-major=False",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 3,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 16,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 7
+    },
+    {
+      "layout": "prime columns/reverse-rows=True/reverse-columns=False/column-major=True",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 3,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 14,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 9
+    },
+    {
+      "layout": "prime columns/reverse-rows=True/reverse-columns=True/column-major=False",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 15,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 8
+    },
+    {
+      "layout": "prime columns/reverse-rows=True/reverse-columns=True/column-major=True",
+      "colored_cells_in_whole_84": 12,
+      "matching_exact_B_or_Y_in_23_prime_positions": 2,
+      "matching_prime_bit_of_23_when_B_1_Y_0": 15,
+      "matching_DBBl_ordinary_value_to_eight_neighbour_sum": 11
+    }
+  ],
+  "ordinary_neighbours": {
+    "observed": 12,
+    "shuffles": 4000,
+    "shuffles_with_equal_or_higher_maximum": 3197
+  },
+  "unordered_sum_multiset_tests": [
+    {
+      "three_colour_or_bit_channels": [
+        "black",
+        "white",
+        "blue"
+      ],
+      "origin": 0,
+      "minimum_unmatchable_ordinary_symbols": 10
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "black",
+        "white",
+        "blue"
+      ],
+      "origin": 1,
+      "minimum_unmatchable_ordinary_symbols": 13
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "black",
+        "white",
+        "yellow"
+      ],
+      "origin": 0,
+      "minimum_unmatchable_ordinary_symbols": 14
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "black",
+        "white",
+        "yellow"
+      ],
+      "origin": 1,
+      "minimum_unmatchable_ordinary_symbols": 14
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "black",
+        "blue",
+        "yellow"
+      ],
+      "origin": 0,
+      "minimum_unmatchable_ordinary_symbols": 21
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "black",
+        "blue",
+        "yellow"
+      ],
+      "origin": 1,
+      "minimum_unmatchable_ordinary_symbols": 27
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "white",
+        "blue",
+        "yellow"
+      ],
+      "origin": 0,
+      "minimum_unmatchable_ordinary_symbols": 22
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "white",
+        "blue",
+        "yellow"
+      ],
+      "origin": 1,
+      "minimum_unmatchable_ordinary_symbols": 28
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "URL ones",
+        "blue",
+        "yellow"
+      ],
+      "origin": 0,
+      "minimum_unmatchable_ordinary_symbols": 27
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "URL ones",
+        "blue",
+        "yellow"
+      ],
+      "origin": 1,
+      "minimum_unmatchable_ordinary_symbols": 30
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "URL zeros",
+        "blue",
+        "yellow"
+      ],
+      "origin": 0,
+      "minimum_unmatchable_ordinary_symbols": 24
+    },
+    {
+      "three_colour_or_bit_channels": [
+        "URL zeros",
+        "blue",
+        "yellow"
+      ],
+      "origin": 1,
+      "minimum_unmatchable_ordinary_symbols": 29
+    }
+  ],
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "Poster colors sampled in original PNG, with exactly six prime-numbered lines."
+  ],
+  "candidate_count": 8,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 16,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 16,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES_checks": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 8,
+        "decryptions": 32,
+        "valid_padding": 1,
+        "padding_1": 1
+      },
+      "elapsed_seconds": 0.001,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 4,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 8,
+        "decryptions": 32
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 8,
+        "decryptions": 32
+      },
+      "elapsed_seconds": 0.0,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "alternate_23_from_dibits": {
+    "source_URL": "gsmg.io/theseedisplanted",
+    "full_spiral_nonoverlapping_two_bit_counts": {
+      "01": 40,
+      "10": 23,
+      "11": 19,
+      "00": 16
+    },
+    "URL_byte_colors_for_each_10_pair": "BBBYYBBBBYYBBBYBBYBYYBY",
+    "sequence_agreement_with_16B7Y_DBBI": 15,
+    "contains_pair_in_URL_byte_24": true,
+    "URL_bytes_with_no_10_pair": [
+      2,
+      9,
+      12,
+      17,
+      18,
+      22
+    ],
+    "slot_list": [
+      {
+        "url_byte": 1,
+        "character": "g",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 3,
+        "character": "m",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 4,
+        "character": "g",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 5,
+        "character": ".",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 5,
+        "character": ".",
+        "bit_offset_in_byte": 7,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 6,
+        "character": "i",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 6,
+        "character": "i",
+        "bit_offset_in_byte": 5,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 7,
+        "character": "o",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 8,
+        "character": "/",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 10,
+        "character": "h",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 10,
+        "character": "h",
+        "bit_offset_in_byte": 5,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 11,
+        "character": "e",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 13,
+        "character": "e",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 14,
+        "character": "e",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 15,
+        "character": "d",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 16,
+        "character": "i",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 16,
+        "character": "i",
+        "bit_offset_in_byte": 5,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 19,
+        "character": "l",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 20,
+        "character": "a",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 21,
+        "character": "n",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 21,
+        "character": "n",
+        "bit_offset_in_byte": 7,
+        "color_of_original_byte_end": "Y"
+      },
+      {
+        "url_byte": 23,
+        "character": "e",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "B"
+      },
+      {
+        "url_byte": 24,
+        "character": "d",
+        "bit_offset_in_byte": 3,
+        "color_of_original_byte_end": "Y"
+      }
+    ],
+    "conditional_random_partner_probability_at_least_23": 0.007866159665468976,
+    "scope": "The random-pair model fixes 42 odd and 59 even ones but discards ASCII structure. Changing the order of whole URL bytes keeps the pair counts exactly. The count 23 alone is not evidence that DBBI selects these pairs.",
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "This alternative only compares the marker schedule, which did not match."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": false,
+        "comparisons": 0,
+        "reason": "This alternative only compares the marker schedule, which did not match."
+      }
+    }
+  }
+}

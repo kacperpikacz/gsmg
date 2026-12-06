@@ -1,0 +1,136 @@
+{
+  "sources": {
+    "src/primary-path/phase0/puzzle.png": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "research/dbbi-purpose-poster-blind-audit.json": "9be0b1384c6dac11de26c5f525b37466096693bcf83f1b34d92524d73c8315ec",
+    "research/dbbi-adjacent-byte-null-audit.json": "f18943f8fbcf60593803aaf06f2ffd98d745080e870a13bb3e5ebce23cb21d48"
+  },
+  "original_url": "gsmg.io/theseedisplanted",
+  "masks": {
+    "84": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "83": "BBBBYBBBYYBBBBYBBYYBBYY"
+  },
+  "scope": "Each candidate is a pair of physical consecutive URL bytes in the known spiral. There are 64 choices of physical bit positions and 16 deterministic truth tables for each pair. The ruler, byte boundaries, original parity at every position, and domain with slash stay fixed. Color B is one.",
+  "models": {
+    "native": "original URL only",
+    "one": "shuffle the sixteen path characters within parity classes",
+    "segments": "preserve theseed, is, planted boundaries and shuffle within each parity class in each segment",
+    "four": "preserve the, seed, is, planted boundaries and shuffle within each parity class in each segment"
+  },
+  "counting_method": "Enumerate unique character permutations within each class. For each of the 64 pairs split the 23 positions into four input-state groups. A deterministic rule exists precisely when each nonempty group has only one target color. Every empty group doubles the number of compatible tables.",
+  "counts": {
+    "84": {
+      "native": {
+        "arrangements": 1,
+        "fixed_left_lsb_OR_flag_bit": 1,
+        "any_OR_right_bit": 1,
+        "any_16_truth_tables_with_left_LSB": 1,
+        "any_16_truth_tables_and_pair_of_bit_positions": 1,
+        "flag_OR_and_no_other_OR": 1,
+        "unique_truth_table_rule_at_left_LSB": 1,
+        "unique_truth_table_rule_with_any_pair": 1,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 1,
+        "flag_OR_and_unique_truth_table_with_any_pair": 1
+      },
+      "one": {
+        "arrangements": 8467200,
+        "fixed_left_lsb_OR_flag_bit": 324000,
+        "any_OR_right_bit": 555120,
+        "any_16_truth_tables_with_left_LSB": 555120,
+        "any_16_truth_tables_and_pair_of_bit_positions": 555120,
+        "flag_OR_and_no_other_OR": 324000,
+        "unique_truth_table_rule_at_left_LSB": 555120,
+        "unique_truth_table_rule_with_any_pair": 555120,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 324000,
+        "flag_OR_and_unique_truth_table_with_any_pair": 324000
+      },
+      "segments": {
+        "arrangements": 11520,
+        "fixed_left_lsb_OR_flag_bit": 864,
+        "any_OR_right_bit": 1728,
+        "any_16_truth_tables_with_left_LSB": 1728,
+        "any_16_truth_tables_and_pair_of_bit_positions": 1728,
+        "flag_OR_and_no_other_OR": 864,
+        "unique_truth_table_rule_at_left_LSB": 1728,
+        "unique_truth_table_rule_with_any_pair": 1728,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 864,
+        "flag_OR_and_unique_truth_table_with_any_pair": 864
+      },
+      "four": {
+        "arrangements": 2880,
+        "fixed_left_lsb_OR_flag_bit": 216,
+        "any_OR_right_bit": 504,
+        "any_16_truth_tables_with_left_LSB": 504,
+        "any_16_truth_tables_and_pair_of_bit_positions": 504,
+        "flag_OR_and_no_other_OR": 216,
+        "unique_truth_table_rule_at_left_LSB": 504,
+        "unique_truth_table_rule_with_any_pair": 504,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 216,
+        "flag_OR_and_unique_truth_table_with_any_pair": 216
+      }
+    },
+    "83": {
+      "native": {
+        "arrangements": 1,
+        "fixed_left_lsb_OR_flag_bit": 0,
+        "any_OR_right_bit": 0,
+        "any_16_truth_tables_with_left_LSB": 0,
+        "any_16_truth_tables_and_pair_of_bit_positions": 0,
+        "flag_OR_and_no_other_OR": 0,
+        "unique_truth_table_rule_at_left_LSB": 0,
+        "unique_truth_table_rule_with_any_pair": 0,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 0,
+        "flag_OR_and_unique_truth_table_with_any_pair": 0
+      },
+      "one": {
+        "arrangements": 8467200,
+        "fixed_left_lsb_OR_flag_bit": 0,
+        "any_OR_right_bit": 0,
+        "any_16_truth_tables_with_left_LSB": 0,
+        "any_16_truth_tables_and_pair_of_bit_positions": 0,
+        "flag_OR_and_no_other_OR": 0,
+        "unique_truth_table_rule_at_left_LSB": 0,
+        "unique_truth_table_rule_with_any_pair": 0,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 0,
+        "flag_OR_and_unique_truth_table_with_any_pair": 0
+      },
+      "segments": {
+        "arrangements": 11520,
+        "fixed_left_lsb_OR_flag_bit": 0,
+        "any_OR_right_bit": 0,
+        "any_16_truth_tables_with_left_LSB": 0,
+        "any_16_truth_tables_and_pair_of_bit_positions": 0,
+        "flag_OR_and_no_other_OR": 0,
+        "unique_truth_table_rule_at_left_LSB": 0,
+        "unique_truth_table_rule_with_any_pair": 0,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 0,
+        "flag_OR_and_unique_truth_table_with_any_pair": 0
+      },
+      "four": {
+        "arrangements": 2880,
+        "fixed_left_lsb_OR_flag_bit": 0,
+        "any_OR_right_bit": 0,
+        "any_16_truth_tables_with_left_LSB": 0,
+        "any_16_truth_tables_and_pair_of_bit_positions": 0,
+        "flag_OR_and_no_other_OR": 0,
+        "unique_truth_table_rule_at_left_LSB": 0,
+        "unique_truth_table_rule_with_any_pair": 0,
+        "flag_OR_and_unique_truth_table_at_left_LSB": 0,
+        "flag_OR_and_unique_truth_table_with_any_pair": 0
+      }
+    }
+  },
+  "limit": "These are conditional shuffle frequencies for a single fixed URL raster reading and a local rule family. They do not measure prior probabilities for author intention or survey other key derivations.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Statistical control of the marker derivation. No candidate private scalars were generated."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Statistical control of the marker derivation. No candidate private scalars were generated."
+    }
+  }
+}

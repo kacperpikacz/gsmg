@@ -1,0 +1,1348 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json",
+    "research/dbbi-raster-unrestricted-rule-audit.json"
+  ],
+  "scope": "For each byte stream matching all original palette boundary positions, ask whether the two adjacent bytes alone can determine each DBBI color. If yes, find the smallest subset of the 16 input bits sufficient for any deterministic truth table.",
+  "known_URL": "gsmg.io/theseedisplanted",
+  "palette_locked_candidate_streams": [
+    {
+      "index": 1,
+      "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+      "physical_byte_hex": "67736d672e696f2f746865736565646973706c616e746564",
+      "is_reference_URL": true,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 2,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "6564",
+              "required_outputs_at": {
+                "true": [
+                  14
+                ],
+                "false": [
+                  23
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 2,
+      "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+      "physical_byte_hex": "988c9298d19690d08b979a8c9a9a9b968c8f939e918b9a9b",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 2,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "9a9b",
+              "required_outputs_at": {
+                "true": [
+                  14
+                ],
+                "false": [
+                  23
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 3,
+      "route": "spiral/d4-(False, False, False)/reversed-False/start-7",
+      "physical_byte_hex": "9d6dcde92cede95d2c4c9d4d4d4d2c9d1d6c0ced5c4c4dc0",
+      "is_reference_URL": false,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 2,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              8,
+              12
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 3,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              3,
+              8,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "index": 4,
+      "route": "spiral/d4-(False, False, False)/reversed-False/start-7",
+      "physical_byte_hex": "62923216d31216a2d3b362b2b2b2d362e293f312a3b3b23f",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 2,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              8,
+              12
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 3,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              3,
+              8,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "index": 5,
+      "route": "spiral/d4-(False, False, False)/reversed-True/start-4",
+      "physical_byte_hex": "6465746e616c707369646565736568742f6f692e676d7367",
+      "is_reference_URL": false,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "6465",
+              "required_outputs_at": {
+                "true": [
+                  1
+                ],
+                "false": [
+                  10
+                ]
+              }
+            }
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "6465",
+              "required_outputs_at": {
+                "true": [
+                  1
+                ],
+                "false": [
+                  10
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 6,
+      "route": "spiral/d4-(False, False, False)/reversed-True/start-4",
+      "physical_byte_hex": "9b9a8b919e938f8c969b9a9a8c9a978bd09096d198928c98",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "9b9a",
+              "required_outputs_at": {
+                "true": [
+                  1
+                ],
+                "false": [
+                  10
+                ]
+              }
+            }
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "9b9a",
+              "required_outputs_at": {
+                "true": [
+                  1
+                ],
+                "false": [
+                  10
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 7,
+      "route": "spiral/d4-(False, False, False)/reversed-True/start-193",
+      "physical_byte_hex": "c04d4c5ced0c6c1d9d2c4d4d4d9d4c2c5de9ed2ce9cd6d9d",
+      "is_reference_URL": false,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 5,
+          "distinct_minimum_bit_sets": 5,
+          "examples": [
+            [
+              0,
+              4,
+              5,
+              14,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              8,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              12,
+              14
+            ],
+            [
+              4,
+              5,
+              6,
+              13,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              14,
+              15
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 9,
+          "examples": [
+            [
+              2,
+              4,
+              5,
+              6,
+              8,
+              13
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              8,
+              13
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              13,
+              14
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              13,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              8,
+              12,
+              13
+            ],
+            [
+              4,
+              5,
+              6,
+              8,
+              13,
+              15
+            ],
+            [
+              4,
+              5,
+              7,
+              8,
+              13,
+              14
+            ],
+            [
+              4,
+              5,
+              7,
+              12,
+              13,
+              14
+            ],
+            [
+              4,
+              5,
+              7,
+              13,
+              14,
+              15
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "index": 8,
+      "route": "spiral/d4-(False, False, False)/reversed-True/start-193",
+      "physical_byte_hex": "3fb2b3a312f393e262d3b2b2b262b3d3a21612d316329262",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 5,
+          "distinct_minimum_bit_sets": 5,
+          "examples": [
+            [
+              0,
+              4,
+              5,
+              14,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              8,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              12,
+              14
+            ],
+            [
+              4,
+              5,
+              6,
+              13,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              14,
+              15
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 9,
+          "examples": [
+            [
+              2,
+              4,
+              5,
+              6,
+              8,
+              13
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              8,
+              13
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              13,
+              14
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              13,
+              15
+            ],
+            [
+              4,
+              5,
+              6,
+              8,
+              12,
+              13
+            ],
+            [
+              4,
+              5,
+              6,
+              8,
+              13,
+              15
+            ],
+            [
+              4,
+              5,
+              7,
+              8,
+              13,
+              14
+            ],
+            [
+              4,
+              5,
+              7,
+              12,
+              13,
+              14
+            ],
+            [
+              4,
+              5,
+              7,
+              13,
+              14,
+              15
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "index": 9,
+      "route": "spiral/d4-(True, False, False)/reversed-False/start-5",
+      "physical_byte_hex": "692e676d73e7736568742f7769646565616c7063746e6405",
+      "is_reference_URL": false,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 11,
+          "examples": [
+            [
+              0,
+              1,
+              2,
+              3,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              8,
+              12
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              8,
+              9
+            ],
+            [
+              0,
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              11
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              12
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              14
+            ],
+            [
+              0,
+              2,
+              3,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              2,
+              7,
+              8,
+              9,
+              12
+            ],
+            [
+              1,
+              2,
+              6,
+              8,
+              9,
+              10
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              1,
+              2,
+              6,
+              8,
+              9,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "index": 10,
+      "route": "spiral/d4-(True, False, False)/reversed-False/start-5",
+      "physical_byte_hex": "96d198928c188c9a978bd088969b9a9a9e938f9c8b919bfa",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 11,
+          "examples": [
+            [
+              0,
+              1,
+              2,
+              3,
+              8,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              8,
+              12
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              8,
+              9
+            ],
+            [
+              0,
+              1,
+              2,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              10
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              11
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              12
+            ],
+            [
+              0,
+              1,
+              2,
+              8,
+              9,
+              14
+            ],
+            [
+              0,
+              2,
+              3,
+              7,
+              8,
+              9
+            ],
+            [
+              0,
+              2,
+              7,
+              8,
+              9,
+              12
+            ],
+            [
+              1,
+              2,
+              6,
+              8,
+              9,
+              10
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 1,
+          "examples": [
+            [
+              1,
+              2,
+              6,
+              8,
+              9,
+              10
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "index": 11,
+      "route": "spiral/d4-(True, False, False)/reversed-False/start-194",
+      "physical_byte_hex": "0d2ce9cd6d9dcf9d4c2c5de9dd2c4d4d4d0c6c1d8c5cec4d",
+      "is_reference_URL": false,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "4d4d",
+              "required_outputs_at": {
+                "false": [
+                  15
+                ],
+                "true": [
+                  16
+                ]
+              }
+            }
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "4d4d",
+              "required_outputs_at": {
+                "false": [
+                  15
+                ],
+                "true": [
+                  16
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 12,
+      "route": "spiral/d4-(True, False, False)/reversed-False/start-194",
+      "physical_byte_hex": "f2d3163292623062b3d3a21622d3b2b2b2f393e273a313b2",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "b2b2",
+              "required_outputs_at": {
+                "false": [
+                  15
+                ],
+                "true": [
+                  16
+                ]
+              }
+            }
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "b2b2",
+              "required_outputs_at": {
+                "false": [
+                  15
+                ],
+                "true": [
+                  16
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 13,
+      "route": "spiral/d4-(True, False, False)/reversed-True/start-6",
+      "physical_byte_hex": "4dec5c8c1d6c0c4d4d4d2cdde95d2c4c9dcf9d6dcde92c0d",
+      "is_reference_URL": false,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "4d4d",
+              "required_outputs_at": {
+                "true": [
+                  8
+                ],
+                "false": [
+                  9
+                ]
+              }
+            }
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "4d4d",
+              "required_outputs_at": {
+                "true": [
+                  8
+                ],
+                "false": [
+                  9
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 14,
+      "route": "spiral/d4-(True, False, False)/reversed-True/start-6",
+      "physical_byte_hex": "b213a373e293f3b2b2b2d32216a2d3b3623062923216d3f2",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "b2b2",
+              "required_outputs_at": {
+                "true": [
+                  8
+                ],
+                "false": [
+                  9
+                ]
+              }
+            }
+          ]
+        },
+        "83": {
+          "possible": false,
+          "conflicts": [
+            {
+              "same_full_input": "b2b2",
+              "required_outputs_at": {
+                "true": [
+                  8
+                ],
+                "false": [
+                  9
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 15,
+      "route": "spiral/d4-(True, False, False)/reversed-True/start-195",
+      "physical_byte_hex": "05646e7463706c6165656469772f74686573e7736d672e69",
+      "is_reference_URL": false,
+      "original_color_polarity": true,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 6,
+          "examples": [
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              13
+            ],
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              14
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              13
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              14
+            ],
+            [
+              1,
+              8,
+              9,
+              10,
+              12,
+              13
+            ],
+            [
+              1,
+              8,
+              9,
+              10,
+              12,
+              14
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 5,
+          "examples": [
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              13
+            ],
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              14
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              13
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              14
+            ],
+            [
+              1,
+              8,
+              9,
+              10,
+              12,
+              14
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "index": 16,
+      "route": "spiral/d4-(True, False, False)/reversed-True/start-195",
+      "physical_byte_hex": "fa9b918b9c8f939e9a9a9b9688d08b979a8c188c9298d196",
+      "is_reference_URL": false,
+      "original_color_polarity": false,
+      "masked_results": {
+        "84": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 6,
+          "examples": [
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              13
+            ],
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              14
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              13
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              14
+            ],
+            [
+              1,
+              8,
+              9,
+              10,
+              12,
+              13
+            ],
+            [
+              1,
+              8,
+              9,
+              10,
+              12,
+              14
+            ]
+          ]
+        },
+        "83": {
+          "possible": true,
+          "minimum_input_bits": 6,
+          "distinct_minimum_bit_sets": 5,
+          "examples": [
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              13
+            ],
+            [
+              0,
+              1,
+              2,
+              9,
+              10,
+              14
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              13
+            ],
+            [
+              1,
+              2,
+              9,
+              10,
+              12,
+              14
+            ],
+            [
+              1,
+              8,
+              9,
+              10,
+              12,
+              14
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "reference_URL_result": {
+    "index": 1,
+    "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+    "physical_byte_hex": "67736d672e696f2f746865736565646973706c616e746564",
+    "is_reference_URL": true,
+    "original_color_polarity": true,
+    "masked_results": {
+      "84": {
+        "possible": true,
+        "minimum_input_bits": 2,
+        "distinct_minimum_bit_sets": 1,
+        "examples": [
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      "83": {
+        "possible": false,
+        "conflicts": [
+          {
+            "same_full_input": "6564",
+            "required_outputs_at": {
+              "true": [
+                14
+              ],
+              "false": [
+                23
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "equivalent_two_input_descriptions": {
+    "physical_tap_pattern_count": 1,
+    "physical_taps_1_based": [
+      [
+        8,
+        12
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        24,
+        28
+      ],
+      [
+        32,
+        36
+      ],
+      [
+        40,
+        44
+      ],
+      [
+        48,
+        52
+      ],
+      [
+        56,
+        60
+      ],
+      [
+        64,
+        68
+      ],
+      [
+        72,
+        76
+      ],
+      [
+        80,
+        84
+      ],
+      [
+        88,
+        92
+      ],
+      [
+        96,
+        100
+      ],
+      [
+        104,
+        108
+      ],
+      [
+        112,
+        116
+      ],
+      [
+        120,
+        124
+      ],
+      [
+        128,
+        132
+      ],
+      [
+        136,
+        140
+      ],
+      [
+        144,
+        148
+      ],
+      [
+        152,
+        156
+      ],
+      [
+        160,
+        164
+      ],
+      [
+        168,
+        172
+      ],
+      [
+        176,
+        180
+      ],
+      [
+        184,
+        188
+      ]
+    ],
+    "framing_variants": [
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+        "reflected_bits": false,
+        "inverted_colors": false,
+        "logical_bit_positions": [
+          4,
+          8
+        ]
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-0",
+        "reflected_bits": false,
+        "inverted_colors": true,
+        "logical_bit_positions": [
+          4,
+          8
+        ]
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-7",
+        "reflected_bits": true,
+        "inverted_colors": false,
+        "logical_bit_positions": [
+          8,
+          12
+        ]
+      },
+      {
+        "route": "spiral/d4-(False, False, False)/reversed-False/start-7",
+        "reflected_bits": true,
+        "inverted_colors": true,
+        "logical_bit_positions": [
+          8,
+          12
+        ]
+      }
+    ]
+  },
+  "83_counterfactual_context_bits": {
+    "end_flag_only": {
+      "possible": true,
+      "minimum_input_bits": 3,
+      "distinct_minimum_bit_sets": 1,
+      "examples": [
+        [
+          0,
+          5,
+          9
+        ]
+      ]
+    },
+    "FEFEFE_left_byte_flag": {
+      "possible": false,
+      "conflicts": [
+        {
+          "same_full_input": "cac8",
+          "required_outputs_at": {
+            "true": [
+              14
+            ],
+            "false": [
+              23
+            ]
+          }
+        }
+      ]
+    },
+    "FEFEFE_right_byte_flag": {
+      "possible": false,
+      "conflicts": [
+        {
+          "same_full_input": "cac8",
+          "required_outputs_at": {
+            "true": [
+              14
+            ],
+            "false": [
+              23
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "interpretation_limit": "A fixed function of the two neighboring bytes is one explicit class of interpretations. A rule with a separate final-position flag represents a different mechanism.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests existence of color functions and has no new private-key candidate."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit tests existence of color functions and has no new private-key candidate."
+    }
+  },
+  "controls": [
+    "A planted two-variable OR has minimum support size two, and an identical-input contradiction is rejected."
+  ]
+}

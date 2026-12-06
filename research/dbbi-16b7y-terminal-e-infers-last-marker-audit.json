@@ -1,0 +1,88 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-16b7y-extra-b-prime-and-window-audit.json",
+    "research/dbbi-16b7y-next-ring-rule-audit.json"
+  ],
+  "scope": "Treat the final ordinary E as a one-based reverse count of the last painted marker. Keep it separate from the OR model or any assumed bit length. In each geometry that yields the exact 23 DBBI colors under the previously defined right-ring rule, look up the last painted position and ask whether it is exactly fifth from the end. Verify the resulting endpoint against the last zero carrying the raw DBBI glyphs. Compare the nine ordinary terminal letter values as a bookkeeping control. The equality between the extra raw b indices and the next prime was found after examining the puzzle.",
+  "decoded_end_original": 84,
+  "first_unused_prime_one_based": 89,
+  "final_ordinary_symbol": "E",
+  "E_reverse_distance": 5,
+  "predicted_last_painted_spiral_position_one_based": 192,
+  "actual_last_painted_coordinate_one_based": [
+    6,
+    7
+  ],
+  "last_ordinary_E_lands_here_when_raw_field_fills_URL_zeros": true,
+  "all_geometric_matches": 12,
+  "routes_by_distance_of_last_paint": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1
+  },
+  "routes_with_E_endpoint": [
+    {
+      "kind": "spiral",
+      "t": 0,
+      "rev": false,
+      "offset": 0,
+      "distance_to_last_painted_cell": 5,
+      "terminal_position_implied_by_E": true,
+      "last_painted_coordinate": [
+        6,
+        7
+      ],
+      "first_192_bits_decode_to_original": true,
+      "full_paint_byte_alignment": true
+    }
+  ],
+  "ordinary_letter_shuffle_reference": {
+    "letter_histogram": {
+      "D": 4,
+      "I": 5,
+      "F": 10,
+      "H": 8,
+      "C": 8,
+      "G": 10,
+      "A": 3,
+      "E": 11,
+      "B": 2
+    },
+    "terminal_E_probability_if_resampled_unconditionally": 0.18032786885245902,
+    "both_specific_extra_b_positions_and_terminal_E_probability_if_all_ordinary_glyphs_shuffled": 0.00010188015189404464,
+    "caution": "Post hoc numerical relations, not probabilities of author intention."
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This selects a visible end marker and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This selects a visible end marker and does not derive private keys."
+    }
+  },
+  "source_png_independent_control": {
+    "last_five_colors_in_spiral": [
+      "3",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "original_marker_24_is_yellow": true
+  }
+}

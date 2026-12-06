@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "research/dbbi-original-24-markers.json",
+    "output/original-grid.js",
+    "research/signed-hill-42.json"
+  ],
+  "poster": {
+    "odd_spiral_ones": 42,
+    "even_spiral_ones": 59,
+    "total_ones": 101,
+    "first23_colors": "BBBBYBBBYYBBBBYBBYYBYYB"
+  },
+  "signed_dbbi": {
+    "raw_A1_sum": 422,
+    "unmodified_poster_colors_signed_total": 242,
+    "all_one_marker_changes": [
+      {
+        "marker": 1,
+        "prime_slot": 2,
+        "signed_sum": 241
+      },
+      {
+        "marker": 2,
+        "prime_slot": 3,
+        "signed_sum": 243
+      },
+      {
+        "marker": 3,
+        "prime_slot": 5,
+        "signed_sum": 247
+      },
+      {
+        "marker": 4,
+        "prime_slot": 7,
+        "signed_sum": 251
+      },
+      {
+        "marker": 5,
+        "prime_slot": 11,
+        "signed_sum": 225
+      },
+      {
+        "marker": 6,
+        "prime_slot": 13,
+        "signed_sum": 263
+      },
+      {
+        "marker": 7,
+        "prime_slot": 17,
+        "signed_sum": 271
+      },
+      {
+        "marker": 8,
+        "prime_slot": 19,
+        "signed_sum": 275
+      },
+      {
+        "marker": 9,
+        "prime_slot": 23,
+        "signed_sum": 201
+      },
+      {
+        "marker": 10,
+        "prime_slot": 29,
+        "signed_sum": 189
+      },
+      {
+        "marker": 11,
+        "prime_slot": 31,
+        "signed_sum": 299
+      },
+      {
+        "marker": 12,
+        "prime_slot": 37,
+        "signed_sum": 311
+      },
+      {
+        "marker": 13,
+        "prime_slot": 41,
+        "signed_sum": 319
+      },
+      {
+        "marker": 14,
+        "prime_slot": 43,
+        "signed_sum": 323
+      },
+      {
+        "marker": 15,
+        "prime_slot": 47,
+        "signed_sum": 153
+      },
+      {
+        "marker": 16,
+        "prime_slot": 53,
+        "signed_sum": 343
+      },
+      {
+        "marker": 17,
+        "prime_slot": 59,
+        "signed_sum": 355
+      },
+      {
+        "marker": 18,
+        "prime_slot": 61,
+        "signed_sum": 125
+      },
+      {
+        "marker": 19,
+        "prime_slot": 67,
+        "signed_sum": 113
+      },
+      {
+        "marker": 20,
+        "prime_slot": 71,
+        "signed_sum": 379
+      },
+      {
+        "marker": 21,
+        "prime_slot": 73,
+        "signed_sum": 101
+      },
+      {
+        "marker": 22,
+        "prime_slot": 79,
+        "signed_sum": 89
+      },
+      {
+        "marker": 23,
+        "prime_slot": 83,
+        "signed_sum": 403
+      }
+    ],
+    "matrix_rows": 7,
+    "matrix_columns": 12,
+    "column_sums": [
+      -45,
+      34,
+      37,
+      37,
+      -73,
+      30,
+      49,
+      38,
+      32,
+      44,
+      -124,
+      42
+    ],
+    "column_text_mod26_A0": "HILLFEXMGSGQ",
+    "models_matching_odd_even_pair": [
+      {
+        "length": 84,
+        "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+        "ordinary_origin": 1,
+        "blue": -1,
+        "yellow": 1,
+        "width": 12
+      }
+    ]
+  },
+  "triangular_ordinary_sums": [
+    {
+      "length": 84,
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYB",
+      "ordinary_letters": 61,
+      "A0_ordinary_sum": 303,
+      "triangular_number_of_prime_slots": 276,
+      "equal": false
+    },
+    {
+      "length": 83,
+      "prime_colors": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "ordinary_letters": 60,
+      "A0_ordinary_sum": 299,
+      "triangular_number_of_prime_slots": 276,
+      "equal": false
+    },
+    {
+      "length": 84,
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "ordinary_letters": 61,
+      "A0_ordinary_sum": 280,
+      "triangular_number_of_prime_slots": 276,
+      "equal": false
+    },
+    {
+      "length": 83,
+      "prime_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+      "ordinary_letters": 60,
+      "A0_ordinary_sum": 276,
+      "triangular_number_of_prime_slots": 276,
+      "equal": true
+    }
+  ],
+  "limits": {
+    "signed_match": "Independent reproduction of an existing match under a chosen signed-value and 7\u00d712 model. The one-flip test checks every aligned marker but does not independently confirm the model.",
+    "triangular_match": "Found after inspection. The total follows algebraically from the raw A=0 sum and the 15/8 partition, so it is not independent evidence."
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit checks structural equalities and derives no private scalar."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "This audit checks structural equalities and derives no private scalar."
+    }
+  }
+}

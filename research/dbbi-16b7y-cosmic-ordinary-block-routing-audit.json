@@ -1,0 +1,36 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "scope": "The 84 positions of the retained DBBI are assigned to the 84 Cosmic Duality blocks. Preserve the verified Salted__ header and salt, and interpret each ordinary A-I glyph as a byte rotation within its corresponding encrypted block. Check keeping prime blocks fixed or rotating them also, physical versus sorted order and seven-row column order, zero/one-based rotation and the native or four-shifted DBBI alignment. Try only declared known clue/password strings, raw or SHA-256 hex.",
+  "ciphertext_shuffles_and_rotations": 64,
+  "password_materials": 22,
+  "decryptions_by_AES_and_KDF": {
+    "sha256/AES-128": 1408,
+    "sha256/AES-256": 1408,
+    "md5/AES-128": 1408,
+    "md5/AES-256": 1408
+  },
+  "valid_padding_count": 27,
+  "verified_or_readable_results": [],
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "matches": 0,
+      "status": "not-run"
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

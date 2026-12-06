@@ -1,0 +1,180 @@
+{
+  "scope": "Compare every possible 23-bit pattern with exactly 16 ones against every established physical route. For each mask count the number of distinct routes and byte strings accepted. Repeat under the fixed flagged OR rule with and without aligning painted byte ends, then in the declared painted comparisons with relaxed palettes and tables. Ordinary URL syntax is checked separately. This is a uniform combinatorial reference, not a probability that the observed relationship was deliberate.",
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json"
+  ],
+  "total_16B7Y_patterns": 245157,
+  "physical_routes": 9408,
+  "physically_framed_routes": 8,
+  "results": {
+    "unframed_flagged_OR": {
+      "reachable_masks": 1964,
+      "masks_with_exactly_one_physical_route": 1808,
+      "masks_with_exactly_one_byte_stream": 1808,
+      "masks_with_original_URL": 1,
+      "masks_with_original_URL_as_only_readout": 1,
+      "masks_with_any_valid_URL": 1,
+      "masks_with_unique_valid_URL": 1,
+      "masks_with_original_as_unique_valid_URL": 1,
+      "route_count_histogram": {
+        "0": 243193,
+        "1": 1808,
+        "2": 143,
+        "3": 6,
+        "4": 7
+      },
+      "stream_count_histogram": {
+        "0": 243193,
+        "1": 1808,
+        "2": 143,
+        "3": 6,
+        "4": 7
+      },
+      "canonical_DBBI_route_count": 1,
+      "canonical_DBBI_stream_count": 1
+    },
+    "any_palette_or_table": {
+      "reachable_masks": 138,
+      "masks_with_exactly_one_physical_route": 132,
+      "masks_with_exactly_one_byte_stream": 0,
+      "masks_with_original_URL": 9,
+      "masks_with_original_URL_as_only_readout": 0,
+      "masks_with_any_valid_URL": 9,
+      "masks_with_unique_valid_URL": 9,
+      "masks_with_original_as_unique_valid_URL": 9,
+      "route_count_histogram": {
+        "0": 245019,
+        "1": 132,
+        "2": 6
+      },
+      "stream_count_histogram": {
+        "0": 245019,
+        "4": 8,
+        "8": 84,
+        "16": 44,
+        "32": 2
+      },
+      "canonical_DBBI_route_count": 1,
+      "canonical_DBBI_stream_count": 8
+    },
+    "original_blue_yellow_polarity": {
+      "reachable_masks": 138,
+      "masks_with_exactly_one_physical_route": 132,
+      "masks_with_exactly_one_byte_stream": 0,
+      "masks_with_original_URL": 9,
+      "masks_with_original_URL_as_only_readout": 0,
+      "masks_with_any_valid_URL": 9,
+      "masks_with_unique_valid_URL": 9,
+      "masks_with_original_as_unique_valid_URL": 9,
+      "route_count_histogram": {
+        "0": 245019,
+        "1": 132,
+        "2": 6
+      },
+      "stream_count_histogram": {
+        "0": 245019,
+        "2": 52,
+        "4": 84,
+        "8": 2
+      },
+      "canonical_DBBI_route_count": 1,
+      "canonical_DBBI_stream_count": 4
+    },
+    "original_palette_free_table": {
+      "reachable_masks": 110,
+      "masks_with_exactly_one_physical_route": 108,
+      "masks_with_exactly_one_byte_stream": 108,
+      "masks_with_original_URL": 9,
+      "masks_with_original_URL_as_only_readout": 9,
+      "masks_with_any_valid_URL": 9,
+      "masks_with_unique_valid_URL": 9,
+      "masks_with_original_as_unique_valid_URL": 9,
+      "route_count_histogram": {
+        "0": 245047,
+        "1": 108,
+        "2": 2
+      },
+      "stream_count_histogram": {
+        "0": 245047,
+        "1": 108,
+        "2": 2
+      },
+      "canonical_DBBI_route_count": 1,
+      "canonical_DBBI_stream_count": 1
+    },
+    "fixed_OR_any_input_offsets": {
+      "reachable_masks": 22,
+      "masks_with_exactly_one_physical_route": 22,
+      "masks_with_exactly_one_byte_stream": 22,
+      "masks_with_original_URL": 2,
+      "masks_with_original_URL_as_only_readout": 2,
+      "masks_with_any_valid_URL": 2,
+      "masks_with_unique_valid_URL": 2,
+      "masks_with_original_as_unique_valid_URL": 2,
+      "route_count_histogram": {
+        "0": 245135,
+        "1": 22
+      },
+      "stream_count_histogram": {
+        "0": 245135,
+        "1": 22
+      },
+      "canonical_DBBI_route_count": 1,
+      "canonical_DBBI_stream_count": 1
+    },
+    "fixed_OR_left_end_any_right_offset": {
+      "reachable_masks": 7,
+      "masks_with_exactly_one_physical_route": 7,
+      "masks_with_exactly_one_byte_stream": 7,
+      "masks_with_original_URL": 1,
+      "masks_with_original_URL_as_only_readout": 1,
+      "masks_with_any_valid_URL": 1,
+      "masks_with_unique_valid_URL": 1,
+      "masks_with_original_as_unique_valid_URL": 1,
+      "route_count_histogram": {
+        "0": 245150,
+        "1": 7
+      },
+      "stream_count_histogram": {
+        "0": 245150,
+        "1": 7
+      },
+      "canonical_DBBI_route_count": 1,
+      "canonical_DBBI_stream_count": 1
+    },
+    "fixed_OR_left_end_flagged_right": {
+      "reachable_masks": 2,
+      "masks_with_exactly_one_physical_route": 2,
+      "masks_with_exactly_one_byte_stream": 2,
+      "masks_with_original_URL": 1,
+      "masks_with_original_URL_as_only_readout": 1,
+      "masks_with_any_valid_URL": 1,
+      "masks_with_unique_valid_URL": 1,
+      "masks_with_original_as_unique_valid_URL": 1,
+      "route_count_histogram": {
+        "0": 245155,
+        "1": 2
+      },
+      "stream_count_histogram": {
+        "0": 245155,
+        "1": 2
+      },
+      "canonical_DBBI_route_count": 1,
+      "canonical_DBBI_stream_count": 1
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts raster readouts for fixed masks and derives no private key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This counts raster readouts for fixed masks and derives no private key candidates."
+    }
+  }
+}

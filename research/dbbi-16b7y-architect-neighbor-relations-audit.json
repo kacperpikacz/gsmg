@@ -1,0 +1,64 @@
+{
+  "scope": "Compare adjacent selected Architect words using their dictionary indices. Keep each of the verified blue and yellow groups in speech order and exhaust all stable merges using dynamic programming. Compare a cyclic closing edge or use seed as an external final endpoint. Test indices under standard bases and the mixed color convention, comparison direction, thresholds on index distance and signed difference, primality, parity, gcd, and two bit-distance relations. No target is used to choose the first word. The unmodified DBBI interleaving is scored separately from the best merge.",
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/assets/bip39-english.txt"
+  ],
+  "merge_count_per_case": 245157,
+  "results": {
+    "zero:cycle": {
+      "predicate_variants": 1436,
+      "matches_all_edges_by_ANY_stable_merge": 0,
+      "maximum_agreement_any_merge": 22,
+      "best_native_score": 18,
+      "full_match_examples": []
+    },
+    "zero:seed_last": {
+      "predicate_variants": 1550,
+      "matches_all_edges_by_ANY_stable_merge": 0,
+      "maximum_agreement_any_merge": 22,
+      "best_native_score": 17,
+      "full_match_examples": []
+    },
+    "one:cycle": {
+      "predicate_variants": 1436,
+      "matches_all_edges_by_ANY_stable_merge": 0,
+      "maximum_agreement_any_merge": 22,
+      "best_native_score": 18,
+      "full_match_examples": []
+    },
+    "one:seed_last": {
+      "predicate_variants": 1550,
+      "matches_all_edges_by_ANY_stable_merge": 0,
+      "maximum_agreement_any_merge": 22,
+      "best_native_score": 17,
+      "full_match_examples": []
+    },
+    "same_prime_rule:cycle": {
+      "predicate_variants": 1304,
+      "matches_all_edges_by_ANY_stable_merge": 0,
+      "maximum_agreement_any_merge": 22,
+      "best_native_score": 16,
+      "full_match_examples": []
+    },
+    "same_prime_rule:seed_last": {
+      "predicate_variants": 1424,
+      "matches_all_edges_by_ANY_stable_merge": 0,
+      "maximum_agreement_any_merge": 22,
+      "best_native_score": 16,
+      "full_match_examples": []
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests ordering relations between known indices without deriving private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests ordering relations between known indices without deriving private-key candidates."
+    }
+  }
+}

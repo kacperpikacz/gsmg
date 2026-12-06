@@ -1,0 +1,973 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-adjacent-byte-predicate-audit.json",
+    "research/sowut_messages.json",
+    "src/primary-path/phase3/assets/architect_word_message.txt"
+  ],
+  "packet_bytes": 1344,
+  "record_layout": [
+    56,
+    24
+  ],
+  "output_bits": [
+    56,
+    23
+  ],
+  "packed_byte_shape": [
+    7,
+    23
+  ],
+  "author_message_8446_sha256": "d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018",
+  "author_message_8446_ones": 705,
+  "bit_weight_obstruction": {
+    "consecutive-24-byte-records/right-to-left-False/OR": {
+      "ones": 953,
+      "complement_ones": 335,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 21
+    },
+    "consecutive-24-byte-records/right-to-left-False/XOR-control": {
+      "ones": 621,
+      "complement_ones": 667,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 17
+    },
+    "consecutive-24-byte-records/right-to-left-True/OR": {
+      "ones": 980,
+      "complement_ones": 308,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 18
+    },
+    "consecutive-24-byte-records/right-to-left-True/XOR-control": {
+      "ones": 669,
+      "complement_ones": 619,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 15
+    },
+    "56-position-byte-lanes/right-to-left-False/OR": {
+      "ones": 972,
+      "complement_ones": 316,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 17
+    },
+    "56-position-byte-lanes/right-to-left-False/XOR-control": {
+      "ones": 652,
+      "complement_ones": 636,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 16
+    },
+    "56-position-byte-lanes/right-to-left-True/OR": {
+      "ones": 958,
+      "complement_ones": 330,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 18
+    },
+    "56-position-byte-lanes/right-to-left-True/XOR-control": {
+      "ones": 630,
+      "complement_ones": 658,
+      "could_match_author_under_arbitrary_bit_permutation_even_with_complement": false,
+      "best_original_DBBI_color_match_of_23": 16
+    }
+  },
+  "exact_comparison_count": 192,
+  "distinct_packed_strings": 192,
+  "best_equal_author_bytes_out_of_161": 4,
+  "exact_author_matches": [],
+  "layouts": [
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/OR/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-False/XOR-control/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/OR/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "consecutive-24-byte-records/right-to-left-True/XOR-control/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/OR/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 3
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 4
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 3
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-False/XOR-control/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/OR/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 2
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-False/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-False,False/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-False,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-False,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-False,True/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-False,True/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-False,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-True,False/straight-56x23",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-True,False/whole-column-major",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-True,False/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-True,True/straight-56x23",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-True,True/whole-column-major",
+      "equal_author_bytes": 1
+    },
+    {
+      "route": "56-position-byte-lanes/right-to-left-True/XOR-control/complement-True/reverse-axes-True,True/seven-blocks-of-eight-maps",
+      "equal_author_bytes": 0
+    }
+  ],
+  "candidate_materials": 2240,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 4480,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 4480,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "literal_fragments": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 2240,
+        "decryptions": 8960,
+        "valid_padding": 36,
+        "padding_1": 36
+      },
+      "elapsed_seconds": 0.062,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 144,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 144,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 2240,
+        "decryptions": 8960,
+        "valid_padding": 38,
+        "padding_1": 37,
+        "padding_2": 1
+      },
+      "elapsed_seconds": 0.063,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 152,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 152,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 2240,
+        "decryptions": 8960,
+        "valid_padding": 34,
+        "padding_1": 34
+      },
+      "elapsed_seconds": 0.051,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "The author binary yields exactly 161 bytes and the original instruction labels.",
+    "An independent eight-bit fixture verifies the bit packing."
+  ]
+}

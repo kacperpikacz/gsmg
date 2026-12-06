@@ -1,0 +1,195 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt"
+  ],
+  "scope": "Take original prime positions in the retained reading as literal backward word distances from select or other declared semantic endpoints. Also test zero-based positions, gaps, complementary positions and two color-code increments. Read 16 or 7 color-selected words or the full sequence; try joined and spaced text, initials and last letters, or packed BIP39 indices when all words qualify.",
+  "direct_prime_distances": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83
+  ],
+  "eligible_word_sequences": 80,
+  "best_BIP39_occurrences_any_path": 17,
+  "canonical_direct_prime_sequence": {
+    "BIP39_occurrences": 9,
+    "distinct_tokens": 23,
+    "native_sequence": [
+      "required",
+      "be",
+      "you",
+      "after",
+      "reinserting",
+      "hopefully",
+      "of",
+      "temporary",
+      "source",
+      "is",
+      "the",
+      "efficient",
+      "i",
+      "soul",
+      "have",
+      "not",
+      "responses",
+      "all",
+      "denial",
+      "to",
+      "expect",
+      "never",
+      "this"
+    ],
+    "yellow_selected_words": [
+      "reinserting",
+      "source",
+      "is",
+      "have",
+      "all",
+      "denial",
+      "never"
+    ]
+  },
+  "hashed_material_count": 864,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 1728,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 1728,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 864,
+        "decryptions": 3456,
+        "valid_padding": 8,
+        "padding_1": 8
+      },
+      "elapsed_seconds": 0.027,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 32,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 32,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 864,
+        "decryptions": 3456,
+        "valid_padding": 13,
+        "padding_1": 13
+      },
+      "elapsed_seconds": 0.03,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 52,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 52,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 864,
+        "decryptions": 3456,
+        "valid_padding": 14,
+        "padding_1": 14
+      },
+      "elapsed_seconds": 0.024,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed"
+  ]
+}

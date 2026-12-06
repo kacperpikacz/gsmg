@@ -1,0 +1,117 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-faed-ternary-transfer-audit.json"
+  ],
+  "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "target_sequences": [
+    "BBBBYBBBYYBBBBBBBYYBBYB",
+    "BBBBYBBBYYBBBBBBBYYBBYY",
+    "BBBBYBBBYYBBBBYBBYYBBYB",
+    "BBBBYBBBYYBBBBYBBYYBBYY"
+  ],
+  "actual": {
+    "modeled": [
+      8,
+      1
+    ],
+    "arbitrary": [
+      8,
+      1
+    ]
+  },
+  "trials_per_shuffle_method": 3000,
+  "rng": "AES-256-CTR deterministic stream with rejection-sampled uniform integers",
+  "truth_family_size": 18,
+  "interpretations": {
+    "modeled": "Shared flag given by either ternary digit equal or unequal to a fixed residue, all documented 432 geometric contexts.",
+    "arbitrary": "Any shared binary mapping A-I on both glyph lanes, with the same contexts."
+  },
+  "shuffle_notes": {
+    "shuffled_glyphs": "Preserves the global glyph histogram.",
+    "columns_separately": "Each of the six original consecutive-record columns is shuffled independently, preserving its glyph histogram.",
+    "complete_records": "Permutes the original complete six-glyph records, preserving internal dependence."
+  },
+  "controls": {
+    "shuffled_glyphs": {
+      "modeled": {
+        "anyStrict": 3,
+        "anyFour": 22,
+        "byTarget": [
+          14,
+          5,
+          2,
+          1
+        ]
+      },
+      "arbitrary": {
+        "anyStrict": 224,
+        "anyFour": 659,
+        "byTarget": [
+          343,
+          201,
+          152,
+          91
+        ]
+      }
+    },
+    "columns_separately": {
+      "modeled": {
+        "anyStrict": 3,
+        "anyFour": 14,
+        "byTarget": [
+          9,
+          2,
+          2,
+          1
+        ]
+      },
+      "arbitrary": {
+        "anyStrict": 218,
+        "anyFour": 658,
+        "byTarget": [
+          354,
+          190,
+          142,
+          90
+        ]
+      }
+    },
+    "complete_records": {
+      "modeled": {
+        "anyStrict": 10,
+        "anyFour": 25,
+        "byTarget": [
+          10,
+          5,
+          6,
+          4
+        ]
+      },
+      "arbitrary": {
+        "anyStrict": 225,
+        "anyFour": 708,
+        "byTarget": [
+          379,
+          217,
+          158,
+          82
+        ]
+      }
+    }
+  },
+  "limits": "The test corrects for selection among the declared geometries, maps and target readings, but not the historical decision to study ternary maps, these geometries, or these null models. Monte Carlo counts are estimates under reference models, not probabilities of author intention.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Statistical controls only. No private scalar was derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Statistical controls only. No private scalar was derived."
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "sources": [
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/assets/bip39-english.txt",
+    "research/architect-historical-spacing.json"
+  ],
+  "scope": "Both tokenizations concatenate exactly to the decrypted original. Earlier spacing is reconstructed from the eleven recorded word-boundary changes because the audit commit object is absent in this checkout. For each tokenization, count distinct BIP39 words and prime index membership under fixed 0/1 origins, then compare to seventeen small index shifts. Conditional counts use exact hypergeometric distributions, matching transcript BIP39 membership count and optionally initial letters.",
+  "plaintext_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "critical_fragments": [
+    {
+      "current_fragment": "which despite my sincerest efforts i have",
+      "alternate_spacing": [
+        "since",
+        "rest"
+      ]
+    },
+    {
+      "current_fragment": "if you find a way to complete the",
+      "alternate_spacing": [
+        "away"
+      ]
+    }
+  ],
+  "adjacent_shift_counts": {
+    "current": {
+      "distinct_BIP39_words": 67,
+      "prime_groups": [
+        [
+          "actual",
+          "control",
+          "denial",
+          "just",
+          "measure",
+          "one",
+          "puzzle"
+        ],
+        [
+          "above",
+          "also",
+          "build",
+          "expect",
+          "help",
+          "human",
+          "key",
+          "never",
+          "process",
+          "result",
+          "right",
+          "task",
+          "tell",
+          "three",
+          "time",
+          "what"
+        ]
+      ],
+      "conventional_counts": [
+        7,
+        16
+      ],
+      "exact_size_probability_unrestricted_dictionary": {
+        "exact": "3391290878603755083918837331403524421951972816947660976566577861665999796701931299503044840811735/1554953515683109460308427597143818434189332356429801225190664439665294901451973761757118475164995248",
+        "fraction": 0.0021809596521050476
+      },
+      "exact_size_probability_with_same_bip39_initial_counts": {
+        "exact": "615295397304793116821807705921168998702087830154482047797776647042380930461416287193810236398701/261374952087826905783200177679860286915518208106022891023774407060339901799887621324800000000000000",
+        "fraction": 0.0023540717746283594
+      },
+      "index_shift_counts": {
+        "-8": 10,
+        "-7": 4,
+        "-6": 13,
+        "-5": 13,
+        "-4": 13,
+        "-3": 6,
+        "-2": 15,
+        "-1": 11,
+        "0": 7,
+        "1": 16,
+        "2": 6,
+        "3": 10,
+        "4": 7,
+        "5": 11,
+        "6": 9,
+        "7": 10,
+        "8": 17
+      },
+      "shift_pairs_with_ordered_counts_7_16": [
+        [
+          0,
+          7,
+          16
+        ]
+      ],
+      "shift_pairs_with_unordered_counts_7_16": [
+        [
+          0,
+          7,
+          16
+        ]
+      ]
+    },
+    "reconstructed_earlier_spacing": {
+      "distinct_BIP39_words": 71,
+      "prime_groups": [
+        [
+          "actual",
+          "away",
+          "control",
+          "denial",
+          "just",
+          "measure",
+          "one",
+          "puzzle",
+          "since"
+        ],
+        [
+          "above",
+          "also",
+          "build",
+          "expect",
+          "help",
+          "human",
+          "key",
+          "never",
+          "process",
+          "result",
+          "right",
+          "task",
+          "tell",
+          "three",
+          "time",
+          "what"
+        ]
+      ],
+      "conventional_counts": [
+        9,
+        16
+      ],
+      "exact_size_probability_unrestricted_dictionary": {
+        "exact": "328163054879343636291927859589254989999238922971761018896103438049315983561738719889105870531032775/84308301576352701971243238760208676198922978996563743141159587016373112602012495192255820886343167008",
+        "fraction": 0.0038924168645734975
+      },
+      "exact_size_probability_with_same_bip39_initial_counts": {
+        "exact": "10629874468866686107086080078600931965080211402989153280604607272212630989070889181468644045071795555623/2564962060467564660122717839436492844193627382205447735560579273008958800030766924897263288320000000000000",
+        "fraction": 0.004144261871432506
+      },
+      "index_shift_counts": {
+        "-8": 11,
+        "-7": 6,
+        "-6": 13,
+        "-5": 13,
+        "-4": 14,
+        "-3": 6,
+        "-2": 16,
+        "-1": 12,
+        "0": 9,
+        "1": 16,
+        "2": 6,
+        "3": 10,
+        "4": 8,
+        "5": 12,
+        "6": 10,
+        "7": 12,
+        "8": 18
+      },
+      "shift_pairs_with_ordered_counts_7_16": [],
+      "shift_pairs_with_unordered_counts_7_16": []
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This measures the robustness of a word-group count. No private scalar was derived here."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This measures the robustness of a word-group count. No private scalar was derived here."
+    }
+  }
+}

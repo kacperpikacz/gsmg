@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "hypothesis": "/boost multi-perspective cryptanalysis connecting 16 Blue (b) + 7 Yellow (be) = 23 to the 7 solved passwords/fragments, 23-step hash/yin-yang chains, FAED 19x30 & sum=569 prime partitions, and Phase 0 modified URL/mask encodings.",
+  "positive_controls": [
+    "Phase 2.1 AES-256-CBC decryption",
+    "Phase 3 AES-256-CBC decryption",
+    "Phase 3.2 AES-256-CBC decryption",
+    "Negative PKCS#7 padding control on Phase 2.1",
+    "secp256k1 k=1 compressed & uncompressed"
+  ],
+  "target_blobs": [
+    "phase32_final",
+    "salphaseion_inner",
+    "cosmic_duality"
+  ],
+  "elapsed_seconds": 3.12,
+  "stats": {
+    "distinct_passwords_tested": 2240,
+    "distinct_raw_keys_checked": 4046,
+    "aes_attempts": 13182,
+    "aes_padding_passes": 54,
+    "aes_review_hits": [],
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": true,
+        "comparisons": 8092,
+        "matches": []
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": true,
+        "comparisons": 8092,
+        "matches": []
+      }
+    }
+  }
+}

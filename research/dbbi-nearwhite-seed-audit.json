@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-05",
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/assets/bip39-english.txt",
+    "research/dbbi-purpose-poster-blind-audit.json"
+  ],
+  "original_data": {
+    "source": "src/primary-path/phase0/puzzle.png",
+    "first_URL": "gsmg.io/theseedisplanted",
+    "nearwhite_cell_spiral_position": 164,
+    "nearwhite_one_based_byte": 21,
+    "nearwhite_original_ASCII": 110,
+    "nearwhite_original_letter": "n",
+    "low_three_bits_of_original_nearwhite_byte": 6,
+    "trailing_padding": "0000",
+    "ordinary_24th_marker": "3",
+    "schedule": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "groups": {
+      "B": [
+        "what",
+        "right",
+        "key",
+        "above",
+        "help",
+        "build",
+        "tell",
+        "never",
+        "task",
+        "expect",
+        "human",
+        "time",
+        "three",
+        "also",
+        "process",
+        "result"
+      ],
+      "Y": [
+        "puzzle",
+        "measure",
+        "control",
+        "just",
+        "denial",
+        "actual",
+        "one"
+      ]
+    },
+    "alternative_16_7_sequences": [
+      "BBBBYBBBYYBBBBBBBYYBBYY"
+    ]
+  },
+  "conditional_hypothesis": "Use the three low bits of the original byte marked by the near-white tile as the three missing entropy bits. Calculate normal BIP39 checksum for the final word.",
+  "checksum_endings": [
+    {
+      "tail": 0,
+      "word": "aspect",
+      "index": 107,
+      "zero_based_prime": true,
+      "one_based_prime": false
+    },
+    {
+      "tail": 1,
+      "word": "cherry",
+      "index": 315,
+      "zero_based_prime": false,
+      "one_based_prime": false
+    },
+    {
+      "tail": 2,
+      "word": "fence",
+      "index": 680,
+      "zero_based_prime": false,
+      "one_based_prime": false
+    },
+    {
+      "tail": 3,
+      "word": "lava",
+      "index": 1006,
+      "zero_based_prime": false,
+      "one_based_prime": false
+    },
+    {
+      "tail": 4,
+      "word": "meadow",
+      "index": 1101,
+      "zero_based_prime": false,
+      "one_based_prime": false
+    },
+    {
+      "tail": 5,
+      "word": "polar",
+      "index": 1339,
+      "zero_based_prime": false,
+      "one_based_prime": false
+    },
+    {
+      "tail": 6,
+      "word": "seed",
+      "index": 1559,
+      "zero_based_prime": true,
+      "one_based_prime": false
+    },
+    {
+      "tail": 7,
+      "word": "upon",
+      "index": 1911,
+      "zero_based_prime": false,
+      "one_based_prime": false
+    }
+  ],
+  "selected_word": "seed",
+  "word_is_in_verified_URL": true,
+  "alternate_16_7_grammar_schedules": [
+    {
+      "schedule": "BBBBYBBBYYBBBBBBBYYBBYY",
+      "predicted_word": "spell"
+    }
+  ],
+  "stable_interleaving_control": {
+    "tail": "110",
+    "interleavings": 245157,
+    "produce_seed": 995,
+    "produce_zero_based_prime_word": 34628,
+    "caveat": "Fix both word orders and the same three bits while changing only the 16/7 interleaving. The semantic match was noticed within continued investigation; these are conditional counts, not odds of author intent."
+  },
+  "BIP39_check": {
+    "passphrases": [
+      "",
+      "seed",
+      "theseedisplanted",
+      "the seed is planted",
+      "gsmg.io/theseedisplanted",
+      "matrixsumlist",
+      "thispassword",
+      "enter"
+    ],
+    "paths": [
+      "m",
+      "m/44'/0'/0'/0/0",
+      "m/44'/0'/0'/0/1",
+      "m/44'/0'/0'/1/0",
+      "m/0'/0/0",
+      "m/0/0"
+    ],
+    "unique_candidate_keys": 67,
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "ran": true,
+        "comparisons": 134,
+        "matches": []
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "ran": true,
+        "comparisons": 134,
+        "matches": []
+      }
+    },
+    "controls": [
+      "Known BIP39 vector abandon\u00d711 + about gives the expected legacy m/44 path address",
+      "Scalar 1 matches both public-key encodings"
+    ]
+  },
+  "completion_status": "The exact clue word and its color group are reproduced. The resulting wallet keys did not match in the declared checks.",
+  "literal_AES_tests": {
+    "tested_representations": [
+      "final word",
+      "literal grid path",
+      "mnemonic spaced",
+      "mnemonic compact",
+      "raw entropy",
+      "hex entropy",
+      "64-byte BIP39 seed",
+      "hex BIP39 seed",
+      "first half of BIP39 seed",
+      "second half of BIP39 seed"
+    ],
+    "controls": [
+      "phase2",
+      "phase3",
+      "phase3.2",
+      "secp256k1-key-1-compressed-and-uncompressed"
+    ],
+    "checks": {
+      "phase32-final": {
+        "counts": {
+          "candidate_materials": 10,
+          "decryptions": 40
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      },
+      "salphaseion-inner": {
+        "counts": {
+          "candidate_materials": 10,
+          "decryptions": 40
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      },
+      "cosmic-duality": {
+        "counts": {
+          "candidate_materials": 10,
+          "decryptions": 40
+        },
+        "elapsed_seconds": 0.0,
+        "kdf_modes": [
+          "sha256",
+          "md5"
+        ],
+        "cipher_bits": [
+          256
+        ],
+        "password_transforms": [
+          "raw",
+          "sha256-hex"
+        ],
+        "review_candidates": [],
+        "address_results": {
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          },
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 0,
+            "matches": 0,
+            "status": "not-run"
+          }
+        }
+      }
+    }
+  },
+  "checksum_equals_slot_count": {
+    "DBBI_prime_slots": 23,
+    "matching_endings": [
+      {
+        "tail": 6,
+        "word": "seed",
+        "index": 1559,
+        "zero_based_prime": true,
+        "one_based_prime": false
+      }
+    ],
+    "interpretation": "Within this exact order, matching the checksum byte to the number of DBBI prime slots also selects seed. The byte is part of the word index; once tail 110 and word seed are fixed, this equality is algebraically dependent on that result."
+  }
+}

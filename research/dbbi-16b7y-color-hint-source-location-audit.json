@@ -1,0 +1,217 @@
+{
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png",
+    "research/sowut_messages.json",
+    "research/dbbi-16b7y-four-color-initial-counts-audit.json"
+  ],
+  "scope": "Locate the DBBI field without using its start position or a decoded marker mask. Normalize both original textareas, and scan every contiguous A-I window, from every raw length that allows the W=23 prime slots and Y\u2212R=7 yellow-width tokens. Require the exact 25 raw b and 18 raw e counts inferred from the four-color clue and the standard b/be token grammar. Keep the 91 URL zero cells as a separately measured length constraint. The known source extraction and poster-derived sequence are consulted only for comparison after the search.",
+  "raw_length_predicted_from_original_URL_zero_cells": 91,
+  "grammar_permitted_raw_lengths_from_color_clue_only": [
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "initial_numbers": {
+    "W": 23,
+    "R": 18,
+    "Y": 25,
+    "B": 2
+  },
+  "results_at_each_allowed_length": {
+    "90": {
+      "counts": {
+        "total_windows": 2689,
+        "eligible_alphabet": 676,
+        "b_count_25": 8,
+        "e_count_18": 11,
+        "b_and_e_count": 5,
+        "grammar_readings_before_count_check": 1
+      },
+      "matches_all_clue_counts_and_grammar": [],
+      "sample_grammar_without_counts": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 90,
+          "raw_size": 90,
+          "reverse": false,
+          "decoded_size": 83,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": false,
+          "raw_sha256": "d42ac34ba1b7825c80895291017580a466cace1610454857ce6ca5219e48dbe5"
+        }
+      ]
+    },
+    "91": {
+      "counts": {
+        "total_windows": 2687,
+        "eligible_alphabet": 675,
+        "b_count_25": 9,
+        "e_count_18": 12,
+        "b_and_e_count": 7,
+        "grammar_readings_before_count_check": 1
+      },
+      "matches_all_clue_counts_and_grammar": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 91,
+          "raw_size": 91,
+          "reverse": false,
+          "decoded_size": 84,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": true,
+          "raw_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+          "equals_exact_archived_DBBI_source": true,
+          "has_original_full_color_sequence": true
+        }
+      ],
+      "sample_grammar_without_counts": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 91,
+          "raw_size": 91,
+          "reverse": false,
+          "decoded_size": 84,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": true,
+          "raw_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+          "equals_exact_archived_DBBI_source": true,
+          "has_original_full_color_sequence": true
+        }
+      ]
+    },
+    "92": {
+      "counts": {
+        "total_windows": 2685,
+        "eligible_alphabet": 674,
+        "b_count_25": 4,
+        "e_count_18": 12,
+        "b_and_e_count": 2,
+        "grammar_readings_before_count_check": 1
+      },
+      "matches_all_clue_counts_and_grammar": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 92,
+          "raw_size": 92,
+          "reverse": false,
+          "decoded_size": 85,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": true,
+          "raw_sha256": "43dd1d90239f8ac932ac2ab10680de98c507098c5ad8d2c46cadfc33df530c90",
+          "equals_exact_archived_DBBI_source": false,
+          "has_original_full_color_sequence": true
+        }
+      ],
+      "sample_grammar_without_counts": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 92,
+          "raw_size": 92,
+          "reverse": false,
+          "decoded_size": 85,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": true,
+          "raw_sha256": "43dd1d90239f8ac932ac2ab10680de98c507098c5ad8d2c46cadfc33df530c90",
+          "equals_exact_archived_DBBI_source": false,
+          "has_original_full_color_sequence": true
+        }
+      ]
+    },
+    "93": {
+      "counts": {
+        "total_windows": 2683,
+        "eligible_alphabet": 673,
+        "b_count_25": 2,
+        "e_count_18": 12,
+        "b_and_e_count": 0,
+        "grammar_readings_before_count_check": 1
+      },
+      "matches_all_clue_counts_and_grammar": [],
+      "sample_grammar_without_counts": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 93,
+          "raw_size": 93,
+          "reverse": false,
+          "decoded_size": 86,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": false,
+          "raw_sha256": "af85edd24fab31fcc8a3b9f616c28123ebb55a8dc316a91d0645b3694a22ef10"
+        }
+      ]
+    },
+    "94": {
+      "counts": {
+        "total_windows": 2681,
+        "eligible_alphabet": 672,
+        "b_count_25": 2,
+        "e_count_18": 12,
+        "b_and_e_count": 0,
+        "grammar_readings_before_count_check": 1
+      },
+      "matches_all_clue_counts_and_grammar": [],
+      "sample_grammar_without_counts": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 94,
+          "raw_size": 94,
+          "reverse": false,
+          "decoded_size": 87,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": false,
+          "raw_sha256": "a8fb19ec693dd66e847a14ec284c28e64b23eae55c0cfd638d7b2bc6ccb28523"
+        }
+      ]
+    },
+    "95": {
+      "counts": {
+        "total_windows": 2679,
+        "eligible_alphabet": 671,
+        "b_count_25": 2,
+        "e_count_18": 12,
+        "b_and_e_count": 0,
+        "grammar_readings_before_count_check": 1
+      },
+      "matches_all_clue_counts_and_grammar": [],
+      "sample_grammar_without_counts": [
+        {
+          "textarea": 1,
+          "start_one_based": 1,
+          "last_one_based": 95,
+          "raw_size": 95,
+          "reverse": false,
+          "decoded_size": 88,
+          "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYB",
+          "known_count_checks": false,
+          "raw_sha256": "e913fbb982e9c124fdeb0b71da0846c55f3c936dd9eb999f1c43be84b8f9023e"
+        }
+      ]
+    }
+  },
+  "archive_DBBI_start_position_among_exact_91_glyph_candidates": [
+    1
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit locates a text field in the source and does not derive private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit locates a text field in the source and does not derive private keys."
+    }
+  }
+}

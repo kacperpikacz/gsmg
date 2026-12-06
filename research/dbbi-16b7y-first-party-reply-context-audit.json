@@ -1,0 +1,173 @@
+{
+  "sources": {
+    "local_export": "research/sowut_messages.json",
+    "expanded_snapshot": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "expanded_snapshot_sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "scope": "Identify the creator account by the matching original color clue (message 1710). Scan only messages from that account for explicit byte, direction, color, and prime terminology and printable homogeneous binary runs. Other authors\u2019 messages are consulted only to resolve specific replied-to contexts, never as puzzle clues. A lexical scan does not exclude indirect hints.",
+  "archive_message_count": 61798,
+  "creator_message_count": 492,
+  "creator_messages_missing_from_local_export": 83,
+  "literal_hits": [
+    {
+      "id": 1465,
+      "date_as_exported": "2019-09-22T19:00:48",
+      "terms": [
+        "right"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 1710,
+      "date_as_exported": "2020-01-14T05:38:06",
+      "terms": [
+        "blue",
+        "yellow"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 2002,
+      "date_as_exported": "2020-02-25T13:04:46",
+      "terms": [
+        "right"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 2017,
+      "date_as_exported": "2020-02-25T13:09:10",
+      "terms": [
+        "direction"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 5966,
+      "date_as_exported": "2021-03-01T06:34:42",
+      "terms": [
+        "prime"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 8000,
+      "date_as_exported": "2021-12-26T15:18:32",
+      "terms": [
+        "prime"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 8330,
+      "date_as_exported": "2023-01-09T05:10:46",
+      "terms": [
+        "prime"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 39217,
+      "date_as_exported": "2025-04-28T12:55:14",
+      "terms": [
+        "left"
+      ],
+      "in_local_export": true
+    },
+    {
+      "id": 66564,
+      "date_as_exported": "2026-07-12T20:45:53",
+      "terms": [
+        "right"
+      ],
+      "in_local_export": false
+    },
+    {
+      "id": 66909,
+      "date_as_exported": "2026-07-16T18:25:32",
+      "terms": [
+        "byte",
+        "right"
+      ],
+      "in_local_export": false
+    },
+    {
+      "id": 66931,
+      "date_as_exported": "2026-07-16T18:32:30",
+      "terms": [
+        "prime"
+      ],
+      "in_local_export": false
+    }
+  ],
+  "explicit_number_and_role_matches": [],
+  "printable_binary_checks": [
+    {
+      "id": 8446,
+      "length_in_bits": 1288,
+      "reverse_stream": false,
+      "reverse_bits_in_each_byte": true,
+      "known_commands_present": []
+    },
+    {
+      "id": 8446,
+      "length_in_bits": 1288,
+      "reverse_stream": true,
+      "reverse_bits_in_each_byte": false,
+      "known_commands_present": [
+        "yellowblueprimes",
+        "matrixsumlist",
+        "yinyang"
+      ]
+    },
+    {
+      "id": 53342,
+      "length_in_bits": 616,
+      "reverse_stream": false,
+      "reverse_bits_in_each_byte": false,
+      "known_commands_present": []
+    },
+    {
+      "id": 53342,
+      "length_in_bits": 616,
+      "reverse_stream": true,
+      "reverse_bits_in_each_byte": true,
+      "known_commands_present": []
+    }
+  ],
+  "context": {
+    "2017": {
+      "reply_to": 2016,
+      "interpretation": "Replies to a general complaint about lacking guidance on the next step. Provides no instruction to read in a geometric direction."
+    },
+    "2002": {
+      "reply_to": 1987,
+      "interpretation": "Expresses agreement with a comment about administration, not a reading direction."
+    },
+    "66931": {
+      "reply_to": 66917,
+      "interpretation": "Wordplay responding to a remark about fractions and primality. Gives no prime-index operation."
+    },
+    "66909": {
+      "reply_to": null,
+      "interpretation": "The byte reference is an explanation of BIP 360 and a 32-byte hash."
+    },
+    "53342": {
+      "reply_to": null,
+      "interpretation": "New Year binary greeting, already logged in the local archive. Its printable decoding contains none of the three named SalPhaseIon commands.",
+      "related_local_report": "research/new-year-77-architect.json"
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit identifies firsthand statement context and derives no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit identifies firsthand statement context and derives no private-key candidates."
+    }
+  }
+}

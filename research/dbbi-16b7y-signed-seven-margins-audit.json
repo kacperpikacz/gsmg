@@ -1,0 +1,107 @@
+{
+  "scope": "Test whether the 42/59 split in the signed 7x12 DBBI reading extends to seven corresponding pairs of sums on the poster. Assign ordinary glyphs their A1Z26 values and prime blue/yellow slots negative/positive slot numbers. Use both fills, directions, a distinguished column or equal half/parity column splits. Compare sums from paired rows or columns of the original 14x14 poster, or seven equal segments of the 196-cell spiral. Compare exact sums and separately reduce both sides modulo 15 (poster line counts 0\u201314) or 26. An unordered multiset comparison is an upper bound independent of pair order.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "native_DBBI_seven_pairs": [
+    [
+      7,
+      27
+    ],
+    [
+      7,
+      19
+    ],
+    [
+      5,
+      52
+    ],
+    [
+      6,
+      -33
+    ],
+    [
+      6,
+      -75
+    ],
+    [
+      6,
+      100
+    ],
+    [
+      5,
+      -31
+    ]
+  ],
+  "native_poster_spiral_seven_pairs": [
+    [
+      7,
+      10
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      3,
+      8
+    ]
+  ],
+  "distinct_DBBI_pair_lists": 104,
+  "distinct_poster_pair_lists": 13,
+  "results": {
+    "0": {
+      "comparisons": 2704,
+      "matching_aggregate_sums": 16,
+      "complete_matches_ordered": 0,
+      "complete_matches_free_row_order": 0,
+      "max_pairs_even_with_free_order": 0,
+      "max_pairs_when_both_aggregate_sums_match": 0
+    },
+    "15": {
+      "comparisons": 2704,
+      "matching_aggregate_sums": 36,
+      "complete_matches_ordered": 0,
+      "complete_matches_free_row_order": 0,
+      "max_pairs_even_with_free_order": 3,
+      "max_pairs_when_both_aggregate_sums_match": 2
+    },
+    "26": {
+      "comparisons": 2704,
+      "matching_aggregate_sums": 0,
+      "complete_matches_ordered": 0,
+      "complete_matches_free_row_order": 0,
+      "max_pairs_even_with_free_order": 1,
+      "max_pairs_when_both_aggregate_sums_match": 0
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests signed sums, without deriving candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This audit tests signed sums, without deriving candidate private keys."
+    }
+  }
+}

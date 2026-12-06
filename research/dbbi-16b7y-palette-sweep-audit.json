@@ -1,0 +1,94 @@
+{
+  "sources": [
+    "output/original-grid.js",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-raster-route-audit.json",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "scope": "Keep the original FEFEFE site as the flag bit within a route, and OR the left low bit with that right bit. Generate all 32 binary assignments to five physical shades for every compatible route and byte direction. Compare only against the retained 16B/7Y sequence. No URL syntax or known byte values filter the results.",
+  "palette_bits": [
+    "white",
+    "black",
+    "blue",
+    "yellow",
+    "FEFEFE"
+  ],
+  "record_streams_tested": 589824,
+  "condition_counts": {
+    "all": {
+      "matches": 2,
+      "distinct_palettes": 2,
+      "palettes": [
+        6,
+        22
+      ],
+      "distinct_routes": 1,
+      "distinct_streams": 2
+    },
+    "marker_polarity": {
+      "matches": 2,
+      "distinct_palettes": 2,
+      "palettes": [
+        6,
+        22
+      ],
+      "distinct_routes": 1,
+      "distinct_streams": 2
+    },
+    "exact_painted_framing": {
+      "matches": 2,
+      "distinct_palettes": 2,
+      "palettes": [
+        6,
+        22
+      ],
+      "distinct_routes": 1,
+      "distinct_streams": 2
+    },
+    "exact_framing_and_polarity": {
+      "matches": 2,
+      "distinct_palettes": 2,
+      "palettes": [
+        6,
+        22
+      ],
+      "distinct_routes": 1,
+      "distinct_streams": 2
+    }
+  },
+  "counts_by_numeric_palette": {
+    "6": 1,
+    "22": 1
+  },
+  "passing_streams": [
+    {
+      "route": "spiral/0/false/0/false",
+      "palette": 6,
+      "painted": 24,
+      "bytes": "67736d672e696f2f746865736565646973706c616e746564",
+      "printable": true,
+      "printable_string": "gsmg.io/theseedisplanted"
+    },
+    {
+      "route": "spiral/0/false/0/false",
+      "palette": 22,
+      "painted": 24,
+      "bytes": "67736d672e696f2f746865736565646973706c617e746564",
+      "printable": true,
+      "printable_string": "gsmg.io/theseedispla~ted"
+    }
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This discrimination test enumerates decoded puzzle fields, not private scalar candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "This discrimination test enumerates decoded puzzle fields, not private scalar candidates."
+    }
+  },
+  "source_PNG_palette_grid_matches_browser_grid": true
+}

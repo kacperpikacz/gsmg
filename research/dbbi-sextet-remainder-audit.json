@@ -1,0 +1,151 @@
+{
+  "sources": [
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/dbbi-purpose-poster-blind-audit.json",
+    "research/dbbi-neighbor-minimal-support-audit.json"
+  ],
+  "scope": "Each DBBI boundary consumes the low bits of two physical nibbles. Joining the other three bits of each nibble gives one sextet. Compare standard Base64 in physical order or under the given reversals and color-controlled swaps.",
+  "remaining_nibble_ordinals": [
+    1,
+    48,
+    49
+  ],
+  "remaining_nibble_data_without_low_bits": [
+    "011",
+    "010",
+    "000"
+  ],
+  "physical_left_first_sextets": "bLzZ7j57TjTLTTTjLDzD7TT",
+  "sextet_strings_23": 32,
+  "base64_without_extra_nibble_stats": {
+    "noncanonical-23-character-streams": 26,
+    "canonical-23-character-streams": 6
+  },
+  "sextet_strings_24": 384,
+  "known_headers_literals_or_salts": [],
+  "candidate_materials": 806,
+  "address_results": {
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 1612,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 1612,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "matches": [],
+  "AES": {
+    "phase32-final": {
+      "counts": {
+        "candidate_materials": 806,
+        "decryptions": 3224,
+        "valid_padding": 18,
+        "padding_2": 1,
+        "padding_1": 17
+      },
+      "elapsed_seconds": 0.025,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 72,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 72,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "salphaseion-inner": {
+      "counts": {
+        "candidate_materials": 806,
+        "decryptions": 3224,
+        "valid_padding": 8,
+        "padding_1": 8
+      },
+      "elapsed_seconds": 0.02,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 32,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 32,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "cosmic-duality": {
+      "counts": {
+        "candidate_materials": 806,
+        "decryptions": 3224,
+        "valid_padding": 9,
+        "padding_1": 9
+      },
+      "elapsed_seconds": 0.017,
+      "kdf_modes": [
+        "sha256",
+        "md5"
+      ],
+      "cipher_bits": [
+        256
+      ],
+      "password_transforms": [
+        "raw",
+        "sha256-hex"
+      ],
+      "review_candidates": [],
+      "address_results": {
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        },
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "matches": 0,
+          "status": "not-run"
+        }
+      }
+    }
+  },
+  "controls": [
+    "phase2",
+    "phase3",
+    "phase3.2",
+    "secp256k1-key-1-compressed-and-uncompressed",
+    "All 23 original OR outputs were recomputed from the designated nibble low bits.",
+    "Canonical Base64 verified by independent encode/decode fixtures."
+  ]
+}
