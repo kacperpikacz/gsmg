@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "scope": "Rebuild the original Architect text, compare its XOR alignment with the film, and check boundaries determined by the sizes of the short SalPhaseIon packet from the end of SELECT.",
+  "sources": [
+    "src/primary-path/phase2/phase.html",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "https://www.matrixfans.net/movies/the-matrix-reloaded/transcript/"
+  ],
+  "original_plaintext_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "film_control": {
+    "film_XOR_offset0": 328,
+    "puzzle_XOR_offset0": 330,
+    "edits_before_XOR": [
+      [
+        "the matrix",
+        "this puzzle"
+      ],
+      [
+        "assiduously avoided",
+        "to sedulously avoid it"
+      ]
+    ]
+  },
+  "select": {
+    "start_offset0": 1143,
+    "key_column_segment": "matrix",
+    "suffix_start_offset0": 1149,
+    "suffix_letters": 390,
+    "key_width": 15,
+    "suffix_rows": 26,
+    "last_row": "heoneciaobellao"
+  },
+  "packet_offsets": {
+    "poster_marker_24_prime": 89,
+    "PRIVATE_KEY_relative0": 89,
+    "KEY_relative0": 96,
+    "BE_relative0": 128,
+    "KEY_absolute0": 1245,
+    "BE_absolute0": 1277,
+    "span_length": 32,
+    "window": "keynotethatalsobruteforcingmight",
+    "end_anchor_control": {
+      "eligible_word_ends": 305,
+      "matches": [
+        {
+          "word": "select",
+          "end": 1149
+        }
+      ],
+      "limits": "This retrospective comparison is not a probability that the placement was intentional. PRIVATE and KEY offsets are linked by the length of PRIVATE."
+    }
+  },
+  "row_readouts_before_select": {
+    "complete_rows": 76,
+    "tracks": 18,
+    "directions": 2,
+    "known_text_matches": []
+  },
+  "test_materials": {
+    "32_byte_views": 12,
+    "raw_or_single_sha256_scalar_candidates": 24,
+    "distinct_AES_passphrases_per_KDF": 36,
+    "notes": "Views are plaintext, uppercase plaintext, Beaufort ciphertext and original bytes, each in forward, reversed-byte and reversed-bit order. Passwords are raw, SHA-256 hexadecimal or reversed SHA-256 hexadecimal."
+  },
+  "AES": {
+    "phase32-terminal": {
+      "attempts": 72,
+      "paddingValid": [],
+      "fullyPrintable": 0
+    },
+    "salphaseion-inner": {
+      "attempts": 72,
+      "paddingValid": [],
+      "fullyPrintable": 0
+    },
+    "cosmic-duality": {
+      "attempts": 72,
+      "paddingValid": [],
+      "fullyPrintable": 0
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 48,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 48,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "positive_controls": [
+    "Phase 2, Phase 3 and Phase 3.2 original AES plaintexts",
+    "Complete EBCDIC and Beaufort plaintext matches the transcript",
+    "Base58Check and both standard Bitcoin addresses for scalar one"
+  ]
+}

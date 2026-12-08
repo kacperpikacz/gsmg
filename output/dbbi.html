@@ -113,6 +113,38 @@ mark { color: var(--ink); background: var(--tint); border-bottom: 2px solid var(
   .groups { grid-template-columns: 1fr }
   .readout { grid-template-columns: 1fr 1fr }
 }
+.flag-rule h3 {font-size:1rem;margin:0}
+.flag-layout {display:grid;grid-template-columns:minmax(0,24rem) minmax(0,1fr);gap:clamp(1.1rem,4vw,2.6rem);margin-top:1.35rem}
+.flag-marker-header {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;margin-top:1rem}
+.flag-marker-count {color:var(--muted);font-variant-numeric:tabular-nums}
+.flag-markers {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.4rem,1fr));gap:.3rem;margin-top:.4rem}
+.flag-marker {display:grid;place-items:center;gap:.15rem;min-height:2.9rem;border:1px solid transparent;border-radius:.35rem;background:none;color:inherit;font:inherit;font-size:.75rem;cursor:pointer}
+.flag-marker:hover {background:#16222d}
+.flag-marker[aria-pressed="true"] {background:#16222d;border-color:var(--blue)}
+.flag-rule :focus-visible {outline:2px solid var(--blue);outline-offset:2px}
+.flag-bead {position:relative;display:inline-block;width:1em;aspect-ratio:1;border:1px solid #617484;border-radius:50%;vertical-align:middle}
+.flag-bead.white {background:#fff}
+.flag-bead.black {background:#000}
+.flag-bead.blue {background:#3f48cc}
+.flag-bead.yellow {background:#fff200}
+.flag-bead.near-white {background:#fefefe}
+.flag-bead::after {content:"";position:absolute;inset:34%;border-radius:50%;background:#0b1117}
+.flag-marker .flag-bead {font-size:1rem}
+.flag-board {display:grid;grid-template-columns:repeat(14,minmax(0,1fr));margin-top:.5rem}
+.flag-board-cell,.flag-byte-cell {position:relative;display:grid;place-items:center;aspect-ratio:1}
+.flag-board-cell .flag-bead {width:64%}
+.flag-board-cell[data-active-byte] {background:#16222d}
+.flag-board-cell[data-byte-end]::before,.flag-byte-cell[data-byte-end]::before,
+.flag-board-cell[data-flagged]::before,.flag-byte-cell[data-flagged]::before {content:"";position:absolute;inset:6%;border:1px solid #ff9d61;border-radius:.2rem}
+.flag-board-cell[data-flagged]::before,.flag-byte-cell[data-flagged]::before {inset:16%;border-color:var(--blue);border-radius:0;transform:rotate(45deg)}
+.flag-legend {display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin-top:.5rem;font-size:.875rem}
+.flag-byte {display:grid;grid-template-columns:repeat(8,minmax(0,1fr));max-width:23rem;gap:.2rem;margin:.5rem 0}
+.flag-byte-cell .flag-bead {width:62%}
+.flag-result {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .7rem;min-height:2.5rem;font-variant-numeric:tabular-nums}
+.flag-result span {display:inline-flex;align-items:center;gap:.35rem}
+.flag-result [data-rule-transition] {color:var(--muted)}
+.flag-cell-positions {margin-top:.5rem;color:var(--muted)}
+@media(max-width:690px){.flag-layout{grid-template-columns:minmax(0,1fr)}.flag-selection{grid-row:1}}
 </style>
 </head>
 <body>
@@ -147,6 +179,34 @@ mark { color: var(--ink); background: var(--tint); border-bottom: 2px solid var(
   <div class="source">
     <h3>Original DBBI · 91 characters</h3>
     <code id="raw">dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe</code>
+  </div>
+</section>
+<section class="explorer flag-rule" id="dbbi-flag-rule" aria-labelledby="flag-rule-title">
+  <h2 id="flag-rule-title">DBBI beads and the near-white tile</h2>
+  <p>For each of the 23 boundaries, take the color at the end of the left byte. Flip it if that byte contains <code>#FEFEFE</code>.</p>
+  <div class="flag-marker-header">
+    <h3 id="flag-markers-title">Proposed DBBI sequence</h3>
+    <span class="flag-marker-count" data-flag-count></span>
+  </div>
+  <div class="flag-markers" role="group" aria-labelledby="flag-markers-title"></div>
+  <div class="flag-layout">
+    <div>
+      <h3>Original 14 × 14 grid</h3>
+      <div class="flag-board" role="img"></div>
+      <div class="flag-legend">
+        <span>□ Left byte’s end</span><span>◇ Near-white tile</span>
+      </div>
+    </div>
+    <div class="flag-selection" aria-live="polite">
+      <h3 data-flag-boundary></h3>
+      <div class="flag-byte" aria-hidden="true"></div>
+      <div class="flag-result">
+        <span><i class="flag-bead" data-flag-painted aria-hidden="true"></i>Poster <strong data-flag-before></strong></span>
+        <span data-rule-transition></span>
+        <span><i class="flag-bead" data-flag-output aria-hidden="true"></i>DBBI <strong data-flag-after></strong></span>
+      </div>
+      <p class="flag-cell-positions" data-flag-positions></p>
+    </div>
   </div>
 </section>
 <section class="explorer" id="shared-prime-sums" aria-labelledby="sum-title">
@@ -204,6 +264,13 @@ mark { color: var(--ink); background: var(--tint); border-bottom: 2px solid var(
       second <code>PRIVATE KEY</code></p>
     <p>Count words from 1 in the full speech. Word 274 is <code>PRIVATE</code>, followed by <code>KEY</code>.</p>
   </figure>
+</section>
+<section class="notes" id="prime-gap-bit" aria-labelledby="prime-gap-bit-title">
+  <h2 id="prime-gap-bit-title">Why the fourth bit from the left?</h2>
+  <p>Assign the first 24 primes to the original painted byte ends. Blue sums to <strong>484</strong> and yellow to <strong>479</strong>. The difference is <strong>5</strong>. Count five bits from the right and you reach the same bit column as the poster’s <code>#FEFEFE</code> tile in byte 21.</p>
+  <p>Using that bit of the next byte and the last bit of the current byte, OR is the only Boolean rule that changes marker 21 and preserves the other 22. Its output matches the complete 84-slot DBBI reading.</p>
+  <p>The same bit of <code>enter</code> reads <code>00101</code>, or 5. On <code>matrixsumlist</code>, it selects columns <code>3, 4, 6, 7, 8, 12, 13</code>. The tested column readouts and the resulting selection of seven words before <code>SELECT</code> yielded no verified password or address match.</p>
+  <p><a href="../research/prime-gap-bit-audit.json">Derivation and controls</a></p>
 </section>
 <section class="notes" aria-labelledby="reading-title">
   <h2 id="reading-title">The 84-letter reading</h2>
@@ -395,6 +462,91 @@ function showPrimeSums() {
 }
 
 showPrimeSums();
+
+(() => {
+  const {size, spiral, kinds} = gsmgGrid;
+  const bitValue = kind => Number(kind === '1' || kind === '2');
+  const rule = document.querySelector('#dbbi-flag-rule');
+  const flagIndex = gridColors.indexOf('4');
+  const bytes = Array.from({length: 24}, (_, offset) => {
+    const tileIndices = spiral.slice(offset * 8, offset * 8 + 8);
+    const bits = tileIndices.map(tile => bitValue(gridColors[tile])).join('');
+    return {tileIndices, character: String.fromCharCode(parseInt(bits, 2))};
+  });
+  const boundaries = bytes.slice(0, -1).map(byte => {
+    const end = byte.tileIndices.at(-1);
+    const painted = gridColors[end] === '2' ? 'B' : 'Y';
+    const flagged = byte.tileIndices.includes(flagIndex);
+    const marker = flagged ? (painted === 'B' ? 'Y' : 'B') : painted;
+    return {...byte, end, painted, flagged, marker};
+  });
+  const colorClass = letter => letter === 'B' ? 'blue' : 'yellow';
+  const blueCount = boundaries.filter(({marker}) => marker === 'B').length;
+  rule.querySelector('[data-flag-count]').textContent = `${blueCount} B · ${boundaries.length - blueCount} Y`;
+
+  function bead(color) {
+    const dot = document.createElement('span');
+    dot.className = 'flag-bead ' + color;
+    dot.setAttribute('aria-hidden', 'true');
+    return dot;
+  }
+  function beadCell(tile, className) {
+    const cell = document.createElement('span');
+    cell.className = className;
+    cell.toggleAttribute('data-flagged', tile === flagIndex);
+    cell.append(bead(kinds[gridColors[tile]]));
+    return cell;
+  }
+  const beadBoard = rule.querySelector('.flag-board');
+  const boardBeads = Array.from(gridColors, (_, tile) => beadCell(tile, 'flag-board-cell'));
+  beadBoard.append(...boardBeads);
+
+  const strip = rule.querySelector('.flag-markers');
+  const buttons = boundaries.map(({painted, flagged, marker}, offset) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'flag-marker';
+    button.setAttribute('aria-label', `Boundary ${offset + 1}, poster ${painted}, DBBI ${marker}${flagged ? ', near-white tile' : ''}`);
+    button.append(bead(colorClass(marker)), String(offset + 1));
+    button.addEventListener('click', () => showBoundary(offset));
+    return button;
+  });
+  strip.append(...buttons);
+
+  const beadByte = rule.querySelector('.flag-byte');
+  const boundaryLabel = rule.querySelector('[data-flag-boundary]');
+  const oldBead = rule.querySelector('[data-flag-painted]');
+  const newBead = rule.querySelector('[data-flag-output]');
+  const before = rule.querySelector('[data-flag-before]');
+  const after = rule.querySelector('[data-flag-after]');
+  const transition = rule.querySelector('[data-rule-transition]');
+  const cellPositions = rule.querySelector('[data-flag-positions]');
+  const coordinate = tile => `row ${Math.floor(tile / size) + 1}, column ${tile % size + 1}`;
+  const flagLocation = coordinate(flagIndex);
+
+  function showBoundary(offset) {
+    const {tileIndices, character, end, painted, flagged, marker} = boundaries[offset];
+    buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === offset)));
+    boardBeads.forEach((cell, tile) => {
+      cell.toggleAttribute('data-active-byte', tileIndices.includes(tile));
+      cell.toggleAttribute('data-byte-end', tile === end);
+    });
+    const byteBeads = tileIndices.map(tile => beadCell(tile, 'flag-byte-cell'));
+    byteBeads.at(-1).setAttribute('data-byte-end', '');
+    beadByte.replaceChildren(...byteBeads);
+    boundaryLabel.textContent = `Boundary ${offset + 1} · ${character} → ${bytes[offset + 1].character}`;
+    oldBead.className = 'flag-bead ' + colorClass(painted);
+    newBead.className = 'flag-bead ' + colorClass(marker);
+    before.textContent = painted;
+    after.textContent = marker;
+    transition.textContent = flagged ? '→ Flip →' : '→ Keep →';
+    const endLocation = coordinate(end);
+    cellPositions.textContent = `Byte end at ${endLocation}.${flagged ? ` Near-white tile at ${flagLocation} in this byte.` : ''}`;
+    beadBoard.setAttribute('aria-label', `Original grid. Byte ${offset + 1} ends at ${endLocation}. Near-white tile at ${flagLocation}.`);
+  }
+
+  showBoundary(boundaries.findIndex(({flagged}) => flagged));
+})();
 </script>
 </body>
 </html>

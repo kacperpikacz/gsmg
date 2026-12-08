@@ -42,6 +42,9 @@ aside h3 {margin-top:1.2rem}
 .architect-jumps {display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0 1rem}
 .architect-jumps a {padding:.25rem .55rem;border:1px solid var(--line);border-radius:.3rem}
 .architect-jumps a.be-jump {color:var(--yellow);background:#40351f}
+.select-offsets {margin:.75rem 0 1rem}
+.select-offsets summary {cursor:pointer;font-weight:650}
+.select-offsets .architect-jumps {margin:.4rem 0}
 .architect-lines {max-width:32rem}
 .architect-line {display:grid;grid-template-columns:3rem minmax(0,1fr);align-items:center;
   gap:.35rem;padding:.1rem 0;scroll-margin-top:1rem}
@@ -72,6 +75,16 @@ aside h3 {margin-top:1.2rem}
 <p>Beaufort key <code id="architect-beaufort-key">THEMATRIXHASYOU</code></p>
 <p class="muted">Letter offsets start at 0 and skip spaces. Gold marks the standalone word <code>BE</code>.</p>
 <div class="architect-jumps" data-architect-jumps aria-label="Jump to highlighted words"></div>
+<details class="select-offsets" id="select-relative-offsets" open>
+<summary>Offsets after <code>SELECT</code></summary>
+<p>In the grid, <code>SELECT</code> sits under <code>MATRIX</code>. Start counting again from 0 at the next letter, the <code>F</code> in <code>FROM</code>. The remaining 390 letters fill 26 rows of 15 when laid out from that point.</p>
+<div class="architect-jumps" aria-label="Jump to relative offsets after SELECT">
+<a href="#architect-letters-1230">+89 · PRIVATE KEY</a>
+<a href="#architect-letters-1245">+96 · KEY</a>
+<a href="#architect-letters-1275">+128 · BE</a>
+</div>
+<p class="muted">The short SalPhaseIon packet is 96 bytes, or 128 Base64 characters. The 32-letter span between those offsets was tested as key and password material. <a href="../research/architect-select-offset-audit.json">See the tests and results</a>.</p>
+</details>
 <div class="architect-lines" data-architect-lines></div>
 </section>
 <div class="layout">
@@ -91,6 +104,13 @@ aside h3 {margin-top:1.2rem}
 <div class="weave" data-weave></div>
 </aside>
 </div>
+<section class="results" id="bella-ciao" aria-labelledby="bella-ciao-title">
+<h2 id="bella-ciao-title">The last three words</h2>
+<p><code>CIAO BELLA O</code> becomes <code>O BELLA CIAO</code> when read in reverse word order. The original Beaufort decryption ends in <code>ciaobellao</code>, and the April 2020 transcript already uses this word break.</p>
+<p>The result matches the opening of the <em>Bella ciao</em> refrain. The earlier picture rebus leads to a song, and the SalPhaseIon text tells solvers to reuse a first hint as their last command. A second song reference is plausible here.</p>
+<p>The sign-off, the song title, and selected words and phrases from the song were tried against the three locked AES envelopes. The 3,456 attempts yielded 14 outputs with one byte of valid padding and no readable message.</p>
+<p><a href="https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/c4b6a20e8bff6ae1df1e8b1819b6fd1d27d361df/README.md#L351">April 2020 transcript</a> · <a href="https://www.giorgiogaber.it/discografia-album/o-bella-ciao-testo">Giorgio Gaber Foundation’s song text</a> · <a href="../research/architect-bella-ciao-audit.json">Test results</a></p>
+</section>
 <section class="results">
 <p><a href="../src/primary-path/phase3/assets/architect_word_message.txt">Source transcription</a></p>
 </section>

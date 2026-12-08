@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "scope": "Check whether the 95 six-symbol FAED records can produce the 95 zero tiles and the intervening runs of ones in their original order, without supplying the positions of those zeros.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "output/original-grid.js",
+    "src/primary-path/phase0/puzzle.png",
+    "research/dbbi-faed-poster-holdout-audit.json",
+    "research/dbbi-16b7y-original-song-phrase-audit.json"
+  ],
+  "poster_counts": {
+    "colored_tiles": 24,
+    "non_marker_tiles": 172,
+    "ordinary_black_tiles": 86,
+    "ordinary_white_tiles": 85,
+    "nearwhite_tiles": 1,
+    "parity_only_lowercase_paths_16": "665416609183179841"
+  },
+  "faed_records": 95,
+  "base_raster_zero_count": 95,
+  "base_raster_one_count": 101,
+  "method": "From each six-glyph FAED record extract either one fixed lane or two distinct fixed lanes and map the observed glyph or pair to a gap length using one dictionary shared across the records. Test consecutive and parallel fills, both record directions, and both target directions. The positive control converts the exact measured gap lengths back into the complete mask.",
+  "checks": {
+    "alignments": 168,
+    "reconstructs_whole_grid": false,
+    "best_fit_when_fitted_to_whole_raster": 77,
+    "best_full_layouts": [
+      {
+        "mode": "consecutive",
+        "direction": "reverse",
+        "targetDirection": "reverse",
+        "lanes": [
+          2,
+          6
+        ],
+        "fullFit": 77,
+        "trainFit": 44,
+        "testFit": 15,
+        "unseen": 29
+      }
+    ],
+    "training_records": 48,
+    "held_out_records": 47,
+    "selected_on_training_only": [
+      {
+        "mode": "consecutive",
+        "direction": "reverse",
+        "targetDirection": "reverse",
+        "lanes": [
+          2,
+          6
+        ],
+        "fullFit": 77,
+        "trainFit": 44,
+        "testFit": 15,
+        "unseen": 29
+      }
+    ],
+    "held_out_constant_baselines": [
+      {
+        "direction": "native",
+        "guess": 0,
+        "trainFit": 16,
+        "testFit": 25
+      },
+      {
+        "direction": "reverse",
+        "guess": 0,
+        "trainFit": 25,
+        "testFit": 16
+      }
+    ],
+    "reconstruction_control_exact": true
+  },
+  "conditional_lyric_reconstruction": {
+    "normalization": "16 contiguous letters, case-normalized, from the independently identified song corpus in the earlier report; fixed gsmg.io/ prefix",
+    "lyric_windows": 363,
+    "matching_paths": 1,
+    "predicted_FAED_marker_parities_match_verified_URL": true,
+    "reconstructed_URL": "gsmg.io/theseedisplanted",
+    "reconstructed_binary_URL_bits": 192,
+    "additional_inputs": [
+      "DBBI and the first 15 known poster colors for the FAED color rule",
+      "Candidate lyric corpus and published host",
+      "Spiral direction and start, end-of-byte paint convention, and four background cells"
+    ],
+    "nearwhite_and_artwork": "A binary URL cannot distinguish the near-white tile from another zero or encode the rabbit overlay, footer, or QR typography."
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment compares poster bits and reconstructs the known public URL only."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment compares poster bits and reconstructs the known public URL only."
+    }
+  }
+}

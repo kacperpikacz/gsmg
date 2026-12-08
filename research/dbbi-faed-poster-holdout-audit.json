@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-08",
+  "scope": "Use only the first 15 shared marker colors to match two FAED record constructions, then compare the predicted suffixes to the untouched poster and both exact DBBI grammars.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "output/original-grid.js",
+    "research/dbbi-faed-ternary-transfer-audit.json",
+    "output/faed-record-checkpoint.html",
+    "src/primary-path/phase0/puzzle.png"
+  ],
+  "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "training_colors": "BBBBYBBBYYBBBBY",
+  "poster_target": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "DBBI_parses": [
+    {
+      "slots": 84,
+      "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    {
+      "slots": 83,
+      "sequence": "BBBBYBBBYYBBBBYBBYYBBYY"
+    }
+  ],
+  "variable_width_family": {
+    "contexts": 8,
+    "trained_rule_candidates": [
+      {
+        "mode": "inline",
+        "direction": "reverse",
+        "sign": 1,
+        "series": "BBBBYBBBYYBBBBYBBYYBYYBY",
+        "labels": [
+          [
+            "a/i",
+            "B"
+          ],
+          [
+            "b/h",
+            "B"
+          ],
+          [
+            "c/g",
+            "Y"
+          ],
+          [
+            "d/f",
+            "Y"
+          ],
+          [
+            "e/e",
+            "B"
+          ]
+        ]
+      }
+    ],
+    "exact_poster_candidates": [
+      {
+        "mode": "inline",
+        "direction": "reverse",
+        "sign": 1,
+        "series": "BBBBYBBBYYBBBBYBBYYBYYBY",
+        "labels": [
+          [
+            "a/i",
+            "B"
+          ],
+          [
+            "b/h",
+            "B"
+          ],
+          [
+            "c/g",
+            "Y"
+          ],
+          [
+            "d/f",
+            "Y"
+          ],
+          [
+            "e/e",
+            "B"
+          ]
+        ]
+      }
+    ],
+    "colors_by_orbit": [
+      [
+        "a/i",
+        "B"
+      ],
+      [
+        "b/h",
+        "B"
+      ],
+      [
+        "c/g",
+        "Y"
+      ],
+      [
+        "d/f",
+        "Y"
+      ],
+      [
+        "e/e",
+        "B"
+      ]
+    ],
+    "original_residuals": "hheagaeicciieifihcdadfbc",
+    "symmetry_held_out": "BBYYBYYBY",
+    "arbitrary_held_out": "BBY?B?Y?Y",
+    "unseen_held_out": [
+      {
+        "marker": 19,
+        "letter": "d",
+        "predicted": "Y",
+        "observed": "Y"
+      },
+      {
+        "marker": 21,
+        "letter": "d",
+        "predicted": "Y",
+        "observed": "Y"
+      },
+      {
+        "marker": 23,
+        "letter": "b",
+        "predicted": "B",
+        "observed": "B"
+      }
+    ],
+    "method": "Read 91 records of six symbols with one extra symbol at the 24 one-based prime positions. Compare that layout to leaving the 24 extras at the end. Use the extra minus the matching raw DBBI digit modulo 9 or its negative, in both record directions. Train five mirror residue classes r and 8-r on the first 15 colors only."
+  },
+  "fixed_width_family": {
+    "contexts": 288,
+    "predicate": "A1Z26 congruent to 2 mod 3, or b/e/h, OR on adjacent prime records",
+    "trained_rules": [
+      {
+        "mode": "consecutive",
+        "origin": 0,
+        "direction": "reverse",
+        "leftLane": 1,
+        "rightLane": 2,
+        "series": "BBBBYBBBYYBBBBYBBYYBBYY",
+        "records1": [
+          90,
+          84,
+          80,
+          74,
+          72,
+          68,
+          62,
+          60,
+          54,
+          48,
+          44,
+          42,
+          38,
+          32,
+          30,
+          24,
+          20,
+          18,
+          14,
+          12,
+          8,
+          6,
+          4,
+          3
+        ]
+      }
+    ],
+    "exact_83_candidates": [
+      {
+        "mode": "consecutive",
+        "origin": 0,
+        "direction": "reverse",
+        "leftLane": 1,
+        "rightLane": 2,
+        "series": "BBBBYBBBYYBBBBYBBYYBBYY",
+        "records1": [
+          90,
+          84,
+          80,
+          74,
+          72,
+          68,
+          62,
+          60,
+          54,
+          48,
+          44,
+          42,
+          38,
+          32,
+          30,
+          24,
+          20,
+          18,
+          14,
+          12,
+          8,
+          6,
+          4,
+          3
+        ]
+      }
+    ],
+    "exact_84_candidates": [],
+    "method": "Two placements of 95 six-symbol records, zero- or one-based prime record numbers, both directions, and 36 lane pairs. Retain the rules matching the first 15 colors. Check the remaining eight against both complete DBBI parses."
+  },
+  "conditional_controls": {
+    "six_glyph_records": {
+      "draws": 10000,
+      "variable_poster_whole_match": 0,
+      "fixed_either_DBBI_whole_match": 0,
+      "both": 0
+    },
+    "six_or_seven_glyph_records_shuffled_within_width": {
+      "draws": 10000,
+      "variable_poster_whole_match": 0,
+      "fixed_either_DBBI_whole_match": 0,
+      "both": 0
+    }
+  },
+  "regular_six_lane_followup": {
+    "instruction_target_bits": 91,
+    "distinct_single_or_two_lane_boolean_streams": 326,
+    "exact_instruction": false,
+    "best_agreement": 61,
+    "base64_packings": 8,
+    "base64_length_bytes": [
+      68
+    ],
+    "Salted_header_matches": 0,
+    "fully_printable_ASCII": 0
+  },
+  "control_seed": "0x60921bdc",
+  "interpretation_limit": "The tests were made retrospectively, conditioning on these record families, directions, mod-9 subtraction, the reflected residue mapping class and the b/e/h predicate. The two models use the same FAED glyphs, so their frequencies are not multiplied. Zero simulated joint fits is an observed count, not a zero probability.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment verifies color prediction only and derives no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment verifies color prediction only and derives no private-key candidates."
+    }
+  },
+  "poster_pixel_control": {
+    "source": "src/primary-path/phase0/puzzle.png",
+    "source_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "method": "Decode the original PNG and sample the centers of the 14×14 cells. Compare with the reconstructed board and count every original pixel in the only differing cell.",
+    "colored_marker_cells_matching": 24,
+    "only_discrepancy": {
+      "row1": 8,
+      "column1": 7,
+      "spiral_position1": 194,
+      "center_bit": 1,
+      "reconstructed_bit": 0,
+      "RGB_counts": {
+        "#FFFFFF": 4275,
+        "#000000": 1350
+      },
+      "center_x0": 487,
+      "center_y0": 562
+    },
+    "tail_center_pixels": "0100",
+    "tail_reconstructed": "0000",
+    "first_192_bits_identical": true
+  }
+}

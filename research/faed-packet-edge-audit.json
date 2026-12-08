@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-08",
+  "scope": "Test a visible packet-edge pattern as a source-grounded interpretation of the creator’s zeroing hint. Freeze the same 91 records used for the color prediction; compare long homopolymer positions and ask whether zeroing a repeated glyph yields the independently published binary instruction.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/author-telegram/sowut_messages.json",
+    "research/dbbi-faed-poster-holdout-audit.json"
+  ],
+  "faed_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "author_message_ids": {
+    "matrixsumlist_unforeseen": 6509,
+    "prime_and_zeroing": 8000,
+    "binary_roadmap": 8446
+  },
+  "visible_runs": [
+    {
+      "first_symbol1": 359,
+      "word": "gggg",
+      "packet": 58,
+      "packet_text": "ggggca",
+      "aligned_in_95_equal_sextets": false
+    },
+    {
+      "first_symbol1": 391,
+      "word": "ggggg",
+      "packet": 63,
+      "packet_text": "gggggh",
+      "aligned_in_95_equal_sextets": true
+    }
+  ],
+  "ordinary_glyphs": 546,
+  "edge_pattern": [
+    {
+      "direction": "starts",
+      "glyph": "g",
+      "count4": 2,
+      "count5": 1
+    }
+  ],
+  "comparisons": {
+    "fixed_packet_start_shifts_preserving_both_starts": {
+      "possible_alignments": 570,
+      "matches": 30
+    },
+    "within_packet_shuffle": {
+      "draws": 10000,
+      "selection_scope": "All nine glyphs, either edge: two packets with four or more repeats and at least one with five or more. Preserve each ordinary sextet’s multiset.",
+      "matches_any_glyph_or_edge": 607,
+      "matches_leading_g": 198
+    }
+  },
+  "instruction_probe": {
+    "target": "91 data bits of the original matrixsumlist instruction, without ASCII leading zeros",
+    "train_size": 45,
+    "held_out_size": 46,
+    "distinct_views": 276,
+    "exact_count": 0,
+    "models_selected_by_training_only": [
+      {
+        "glyph": "b",
+        "operation": "sum with leading run zeroed, parity",
+        "within": "native",
+        "order": "reverse",
+        "invert": false,
+        "train": 32,
+        "heldOut": 21
+      },
+      {
+        "glyph": "d",
+        "operation": "sum with all occurrences zeroed, parity",
+        "within": "native",
+        "order": "reverse",
+        "invert": false,
+        "train": 32,
+        "heldOut": 21
+      }
+    ],
+    "baseline_all_ones_held_out": 29
+  },
+  "limits": "This is a retrospective visual discovery and a bounded test. The alignment statistics condition on the tested packet segmentation and edge signature and do not establish that g means zero.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment checks structural patterns only and derives no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment checks structural patterns only and derives no private-key candidates."
+    }
+  },
+  "exact_position_bias_check": {
+    "method": "Choose the globally most frequent ordinary glyph, which does not depend on position. For each packet, condition on its ordinary glyph multiset and calculate the joint probabilities for its leading and trailing position. Convolve all packets exactly. Report the two-edge tail for the observed maximum and repeat after excluding packets 58 and 63.",
+    "selected_glyph": "g",
+    "glyph_counts": {
+      "a": 52,
+      "b": 47,
+      "c": 47,
+      "d": 48,
+      "e": 65,
+      "f": 56,
+      "g": 102,
+      "h": 55,
+      "i": 74
+    },
+    "all": {
+      "packets": 91,
+      "leading_g": 26,
+      "trailing_g": 14,
+      "expected_per_edge": 17,
+      "exact_leading_tail": 0.006159748744078502,
+      "exact_either_edge_tail": 0.012315880726683036
+    },
+    "excluding_the_two_shown_records": {
+      "packets": 89,
+      "leading_g": 24,
+      "trailing_g": 14,
+      "expected_per_edge": 15.499999999999996,
+      "exact_leading_tail": 0.008355307593652068,
+      "exact_either_edge_tail": 0.01670278002428551
+    },
+    "split_first_45": {
+      "packets": 45,
+      "leading_g": 12,
+      "trailing_g": 9,
+      "expected_per_edge": 9.833333333333334,
+      "exact_leading_tail": 0.25008632441453565,
+      "exact_either_edge_tail": 0.45809459304348576
+    },
+    "split_last_46": {
+      "packets": 46,
+      "leading_g": 14,
+      "trailing_g": 5,
+      "expected_per_edge": 7.166666666666669,
+      "exact_leading_tail": 0.002300312068296382,
+      "exact_either_edge_tail": 0.004600486826805216
+    },
+    "prefix_selection_check": {
+      "training_packets": 45,
+      "training_glyph_counts": {
+        "a": 29,
+        "b": 21,
+        "c": 23,
+        "d": 23,
+        "e": 35,
+        "f": 32,
+        "g": 59,
+        "h": 19,
+        "i": 29
+      },
+      "selected_edge": "leading",
+      "held_out": {
+        "packets": 46,
+        "leading_g": 14,
+        "trailing_g": 5,
+        "expected_per_edge": 7.166666666666669,
+        "exact_leading_tail": 0.002300312068296382,
+        "exact_either_edge_tail": 0.004600486826805216
+      },
+      "held_out_without_packets_58_and_63": {
+        "packets": 44,
+        "leading_g": 12,
+        "trailing_g": 5,
+        "expected_per_edge": 5.666666666666666,
+        "exact_leading_tail": 0.0035047407385533883,
+        "exact_either_edge_tail": 0.007009072706512497
+      }
+    },
+    "limits": "This is a retrospective conditional calculation for a fixed partition. It does not show that the glyph changes the actual cipher operation."
+  },
+  "column_sum_tests": {
+    "scope": "Port the literal matrixsumlist and zeroing hints to the confirmed variable-record partition. Map the six ordinary glyphs per packet into seven rows and thirteen columns. Sum either all six digits or the two triples separately, with the color-controlled zeroing masks in the report. Try every bijection from a–i to digits 0–8 and derive a single common alphabet offset from the first output letter. Train on the declared prefix and check the rest of the known neighboring instruction.",
+    "sources": [
+      "src/secondary-path/phase.html",
+      "research/dbbi-faed-poster-holdout-audit.json",
+      "research/author-telegram/sowut_messages.json"
+    ],
+    "bijections_per_case": 362880,
+    "geometry_cases": 24,
+    "results": [
+      {
+        "fill": "row-major",
+        "mask": "all",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "row-major",
+        "mask": "all",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "row-major",
+        "mask": "all",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero yellow",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero yellow",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero yellow",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero blue",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero blue",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero blue",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero all prime",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero all prime",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "row-major",
+        "mask": "zero all prime",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 6
+      },
+      {
+        "fill": "column-major",
+        "mask": "all",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "column-major",
+        "mask": "all",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "column-major",
+        "mask": "all",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero yellow",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero yellow",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero yellow",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero blue",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero blue",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero blue",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 6
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero all prime",
+        "label": "all six, one value per column",
+        "targetText": "matrixsumlist",
+        "train": 6,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero all prime",
+        "label": "first triple then second triple",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 5
+      },
+      {
+        "fill": "column-major",
+        "mask": "zero all prime",
+        "label": "both triples per column",
+        "targetText": "lastwordsbeforearchichoice",
+        "train": 7,
+        "training": 0,
+        "exact": 0,
+        "trainingGZero": 0,
+        "exactGZero": 0,
+        "bestPrefix": 4
+      }
+    ],
+    "limits": "This only tests the specified additive column readouts and cannot rule out using g as a zero with a different operation.",
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "The experiment verifies the visible instruction texts only and derives no private-key candidates."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "The experiment verifies the visible instruction texts only and derives no private-key candidates."
+      }
+    }
+  }
+}

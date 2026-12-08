@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-08",
+  "scope": "Trace exactly what the first six letters and the other 564 letters do in the published full-period Bifid transform and in the two poster marker models. This is a dependency and ablation audit, not a new decrypt of an AES envelope.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-bifid-key-results.json",
+    "research/dbbi-faed-poster-holdout-audit.json",
+    "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md#discovery-73--the-reversed-bifid-rail-explicitly-ends-shakmodest"
+  ],
+  "raw_FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "square_rows": [
+    "DBIFH",
+    "CEGAK",
+    "LMNOP",
+    "QRSTU",
+    "VWXYZ"
+  ],
+  "key_from_DBBI": "DBIFHCEGA",
+  "full_roundtrip": true,
+  "first_six_pairs": [
+    {
+      "left_position1": 1,
+      "left": "F",
+      "right_position1": 286,
+      "right": "A",
+      "decoded_pair": "BT",
+      "right_is_color_extra": false,
+      "left_coordinates": [
+        1,
+        4
+      ]
+    },
+    {
+      "left_position1": 2,
+      "left": "A",
+      "right_position1": 287,
+      "right": "I",
+      "decoded_pair": "CS",
+      "right_is_color_extra": false,
+      "left_coordinates": [
+        2,
+        4
+      ]
+    },
+    {
+      "left_position1": 3,
+      "left": "E",
+      "right_position1": 288,
+      "right": "E",
+      "decoded_pair": "EE",
+      "right_is_color_extra": false,
+      "left_coordinates": [
+        2,
+        2
+      ]
+    },
+    {
+      "left_position1": 4,
+      "left": "D",
+      "right_position1": 289,
+      "right": "D",
+      "decoded_pair": "DD",
+      "right_is_color_extra": false,
+      "left_coordinates": [
+        1,
+        1
+      ]
+    },
+    {
+      "left_position1": 5,
+      "left": "G",
+      "right_position1": 290,
+      "right": "A",
+      "decoded_pair": "EO",
+      "right_is_color_extra": false,
+      "left_coordinates": [
+        2,
+        3
+      ]
+    },
+    {
+      "left_position1": 6,
+      "left": "G",
+      "right_position1": 291,
+      "right": "E",
+      "decoded_pair": "EM",
+      "right_is_color_extra": false,
+      "left_coordinates": [
+        2,
+        3
+      ]
+    }
+  ],
+  "changing_one_of_first_six": {
+    "tested": 48,
+    "keeps_BTCSEED": 20,
+    "keeps_MODEST": 6,
+    "keeps_both": [
+      {
+        "position1": 5,
+        "alternate": "I"
+      },
+      {
+        "position1": 6,
+        "alternate": "I"
+      }
+    ]
+  },
+  "first_six_unique_reorderings": {
+    "checked": 360,
+    "keeps_both": [
+      "FAEDGG"
+    ]
+  },
+  "record_accounting": {
+    "total_input_glyphs": 570,
+    "ordinary_marker_model_glyphs": 546,
+    "extra_color_glyphs": 24,
+    "first_six_used_by_color_rules": false,
+    "known_Bifid_pair_count": 285,
+    "Bifid_odd_rail_alphabet": "BCDE",
+    "Bifid_even_rail_alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ",
+    "extra_glyphs_in_first_half": 14,
+    "extra_glyphs_in_second_half": 10,
+    "Bifid_pairs_touched_by_an_extra": 24,
+    "extra_glyph_positions1_in_first_ten_pairs": [],
+    "Bifid_letters_outside_first_ten_pairs": 550
+  },
+  "layout_checks": {
+    "full_stream": {
+      "length": 570,
+      "prefix": "BTCSEEDDEOEM",
+      "even_lane_reversed_tail": "SHAKMODEST",
+      "keeps_BTCSEED": true,
+      "keeps_MODEST": true
+    },
+    "first_six_as_separate_period": {
+      "length": 6,
+      "prefix": "DQESEG",
+      "even_lane_reversed_tail": "GSQ",
+      "keeps_BTCSEED": false,
+      "keeps_MODEST": false
+    },
+    "period_six_throughout": {
+      "length": 570,
+      "prefix": "DQESEGCAECDB",
+      "even_lane_reversed_tail": "LGUHBCAGSQ",
+      "keeps_BTCSEED": false,
+      "keeps_MODEST": false
+    },
+    "strip_24_extras": {
+      "length": 546,
+      "prefix": "BRCQEABBCPEO",
+      "even_lane_reversed_tail": "QHGKOPBAQR",
+      "keeps_BTCSEED": false,
+      "keeps_MODEST": false
+    },
+    "move_24_extras_to_end": {
+      "length": 570,
+      "prefix": "DQESCKDFCPCM",
+      "even_lane_reversed_tail": "RDGGMPFKSQ",
+      "keeps_BTCSEED": false,
+      "keeps_MODEST": false
+    }
+  },
+  "interpretation_limit": "The named fragments come from the Bifid transform and have been published before. The test attributes them to exact source positions. It does not establish a meaningful decoding for the rest of the output or prove a unique author-intended purpose for the record layout.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment traces public source-letter dependencies and does not derive private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment traces public source-letter dependencies and does not derive private-key candidates."
+    }
+  }
+}

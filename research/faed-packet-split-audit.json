@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-08",
+  "scope": "Test two complementary pools of raw FAED letters: the 24 prime-associated sextets and the 71 remaining sextets. Also compare the four unused columns and the corresponding variable-width splits as controls.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-faed-poster-holdout-audit.json",
+    "output/original-grid.js",
+    "src/primary-path/phase2/phase.html"
+  ],
+  "fixed_rule_controls": {
+    "prime_record_numbering": "zero-based, read in reverse for the boundary color OR",
+    "records1": [
+      90,
+      84,
+      80,
+      74,
+      72,
+      68,
+      62,
+      60,
+      54,
+      48,
+      44,
+      42,
+      38,
+      32,
+      30,
+      24,
+      20,
+      18,
+      14,
+      12,
+      8,
+      6,
+      4,
+      3
+    ],
+    "record_pairs": 23,
+    "color_sequence": "BBBBYBBBYYBBBBYBBYYBBYY",
+    "color_readout_dbbi_slots": 83
+  },
+  "pools": {
+    "fixed prime packets": {
+      "records": 24,
+      "glyphs": 144,
+      "sha256": "ac9c448e577cf452473e328cd669dc817e4baef6a086a9c9986f51ba9efe6b58"
+    },
+    "fixed remaining packets": {
+      "records": 71,
+      "glyphs": 426,
+      "sha256": "670cc46fbb3bb9fd255fa44fa8f8bd99150bfea60c612f891e5ef752e8750d1d"
+    },
+    "fixed prime packets minus two color columns": {
+      "records": 24,
+      "glyphs": 96,
+      "sha256": "bcea8179a2e023f45ac0720583cd22e130b47d733aea3bd15f6334901c8504b8"
+    },
+    "variable prime regular six": {
+      "records": 24,
+      "glyphs": 144,
+      "sha256": "9e25111a3612c18b1f0e667979197fbaa1f62e1cbf560fdadf5b01dbd6b1df14"
+    },
+    "variable nonprime full packets": {
+      "records": 67,
+      "glyphs": 402,
+      "sha256": "5d3ed9698eb0a43284373fef76999093c02cb596fb8280068a3e8a3497427bec"
+    },
+    "variable nonprime packets plus retained extras": {
+      "records": 91,
+      "glyphs": 426,
+      "sha256": "3a040a9b2156b3fc9efd6ce6a0157925e88b8f8d4df0ff93ce2663bab44594a2"
+    }
+  },
+  "prime_144_fixed_mapping_checks": {
+    "matrixsumlist and enter": {
+      "comparisons": 8,
+      "bestMatchedBits": 93,
+      "exactFits": 0
+    },
+    "inner 12 by 12 poster": {
+      "comparisons": 32,
+      "bestMatchedBits": 91,
+      "exactFits": 0
+    }
+  },
+  "formats": [
+    "raw lowercase and uppercase, both packet and within-packet directions",
+    "columnwise order of equal-width records",
+    "whole numbers in radix 9 (a=0) and decimal (a=1)",
+    "packet sums modulo 9 and modulo 26",
+    "canonical Base64 sextets under fixed single-glyph predicates and both polarities"
+  ],
+  "canonical_by_pool": {
+    "fixed prime packets": 64,
+    "fixed remaining packets": 20,
+    "fixed prime packets minus two color columns": 0,
+    "variable prime regular six": 64,
+    "variable nonprime full packets": 20,
+    "variable nonprime packets plus retained extras": 0
+  },
+  "derived_payloads_with_exact_tokens": [],
+  "distinct_materials": 360,
+  "distinct_materials_by_pool": {
+    "fixed prime packets": 100,
+    "fixed remaining packets": 56,
+    "fixed prime packets minus two color columns": 32,
+    "variable prime regular six": 100,
+    "variable nonprime full packets": 56,
+    "variable nonprime packets plus retained extras": 16
+  },
+  "distinct_AES_passphrases_per_KDF": 720,
+  "AES": {
+    "conventions": [
+      "raw or SHA-256 lowercase hex",
+      "EVP_BytesToKey with SHA-256 or MD5"
+    ],
+    "targets": {
+      "SalPhaseIon": {
+        "attempts": 1440,
+        "paddingCounts": {
+          "1": 1
+        },
+        "fullyReadable": 0,
+        "magicHits": 0
+      },
+      "Cosmic Duality": {
+        "attempts": 1440,
+        "paddingCounts": {
+          "1": 7
+        },
+        "fullyReadable": 0,
+        "magicHits": 0
+      },
+      "Phase 3.2 terminal": {
+        "attempts": 1440,
+        "paddingCounts": {
+          "1": 6
+        },
+        "fullyReadable": 0,
+        "magicHits": 0
+      }
+    }
+  },
+  "private_candidate_count": 360,
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 720,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 720,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "limits": "This is a bounded test of the direct split and its tested readouts. It does not rule out a further transform or a dependency between the pools."
+}

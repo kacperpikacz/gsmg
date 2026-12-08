@@ -1,0 +1,45 @@
+{
+  "scope": "Check whether the existing poster and DBBI marker orders agree only in the native alignment within a fixed set of cyclic shifts, reversals, and whole-sequence color swaps. Test the positional comparison suggested by the cover, without using the cover to select or change any marker.",
+  "marker_source": "research/dbbi-16b7y-forward-palette-reconstruction-audit.json",
+  "cover_attachment": "research/author-telegram/sowut_images/8310_image_2022-12-11_07-09-14.png",
+  "book_catalog": "https://openlibrary.org/books/OL1870063M/Cosmic_Duality_(Mysteries_of_the_Unknown)",
+  "book_scan_sha256": "38e28dbd72976ef17c5d4ffdafe4475689f47300da5e2c98e0cb77b578547b04",
+  "book_reference": "Printed pages 9 and 36 describe each lobe containing an element of its opposite.",
+  "poster_first_23": "BBBBYBBBYYBBBBYBBYYBYYB",
+  "dbbi_23": "BBBBYBBBYYBBBBYBBYYBBYB",
+  "native_alignment": {
+    "reverse_dbbi": false,
+    "swap_dbbi_colors": false,
+    "rotate_dbbi_left": 0,
+    "matches": 22
+  },
+  "native_mismatches": [
+    {
+      "marker_one_based": 21,
+      "poster": "Y",
+      "dbbi": "B"
+    }
+  ],
+  "alternative_alignments_checked": 91,
+  "best_alternatives": [
+    {
+      "reverse_dbbi": true,
+      "swap_dbbi_colors": false,
+      "rotate_dbbi_left": 10,
+      "matches": 20
+    }
+  ],
+  "interpretation_limit": "This compares two previously selected marker sequences. It tests their relative order within this family of transformations. It does not show that the book supplies the rule, that the colors are reciprocal at two positions, or that either sequence is a password.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The marker-order control produced no private-key candidate."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The marker-order control produced no private-key candidate."
+    }
+  }
+}

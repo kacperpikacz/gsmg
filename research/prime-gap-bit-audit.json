@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-08",
+  "scope": "Test the relation between the signed prime-sum difference and the physical near-white bit before using any DBBI colors to select an operation.",
+  "sources": [
+    "output/original-grid.js",
+    "src/primary-path/phase0/puzzle.png",
+    "src/secondary-path/phase.html",
+    "research/author-telegram/sowut_messages.json",
+    "research/dbbi-16b7y-recolor-url-history-audit.json"
+  ],
+  "primary_hints": {
+    "colors": 1710,
+    "primes_zeros": 8000,
+    "roadmap": 8446
+  },
+  "original_url": "gsmg.io/theseedisplanted",
+  "painted": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89
+  ],
+  "totals": {
+    "B": 484,
+    "Y": 479
+  },
+  "gap": 5,
+  "flag": {
+    "row1": 8,
+    "col1": 5,
+    "byte1": 21,
+    "spiral_position1": 164,
+    "bit_from_right1": 5,
+    "bit_from_left1": 4
+  },
+  "poster_only_operation": {
+    "condition": "Take the signed gap as bit number from the right, with byte end as bit 1. Keep the 23 first painted colors except for a required change at the byte with the near-white tile. The physical flag is the only allowed differing marker when selecting among the 16 Boolean tables.",
+    "candidates": [
+      {
+        "rightBitFromRight1": 5,
+        "rightIndex0FromLSB": 4,
+        "truthTable": 14,
+        "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+      }
+    ],
+    "candidates_if_try_all_columns": [
+      {
+        "rightBitFromRight1": 5,
+        "rightIndex0FromLSB": 4,
+        "truthTable": 14,
+        "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+      }
+    ]
+  },
+  "held_out_DBBI": {
+    "readings": [
+      {
+        "slots": 84,
+        "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+      },
+      {
+        "slots": 83,
+        "sequence": "BBBBYBBBYYBBBBYBBYYBBYY"
+      }
+    ],
+    "matched": {
+      "slots": 84,
+      "sequence": "BBBBYBBBYYBBBBYBBYYBBYB"
+    },
+    "exact_without_adjusting_DBBI": true
+  },
+  "control_48_rotations": {
+    "signed_gap_equals_native": 1,
+    "absolute_gap_equals_native": 1,
+    "OR_from_derived_position_changes_only_flag": 1
+  },
+  "control_color_masks": {
+    "scope": "Retain the first eight colors for gsmg.io/, the observed 15 B and 9 Y totals and yellow at the marked byte. Enumerate all remaining painted assignments. This is a finite conditional comparison, not a significance test for author intent.",
+    "possible": 6435,
+    "signedGap": 134,
+    "absoluteGap": 134
+  },
+  "derived_URL_mutations": {
+    "right_t_bit_cleared": "gsmg.io/theseedisplanded",
+    "original_flagged_gray_bit_toggled": "gsmg.io/theseedispla~ted",
+    "output_color_written_as_LSB": "gsmg.io/theseedisplaoted",
+    "historical_probe_reference": "research/dbbi-16b7y-recolor-url-history-audit.json",
+    "historical_recolor_test_observed": [
+      "research/dbbi-16b7y-poster-recolor-audit.json",
+      "src/primary-path/phase1/phase.html"
+    ]
+  },
+  "limits": "This is a retrospective connection among earlier observations. The cipher operation is selected from the poster in this replay, but the choice to test this family and subtraction rule was informed by prior work. A recovered DBBI color order does not supply a password.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment traces public source colors and a known URL shape without deriving private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment traces public source colors and a known URL shape without deriving private-key candidates."
+    }
+  },
+  "instruction_column_checks": {
+    "scope": "Take the fifth bit from the right, fixed from the raw poster in the companion audit, and apply it to the literal matrixsumlist and enter strings. Treat the thirteen matrixsumlist bits as a column selector in the two natural fills. Use only declared source readouts, mask orderings, sums and basic representations for the final tests.",
+    "sources": [
+      "src/secondary-path/phase.html",
+      "src/primary-path/phase2/phase.html",
+      "src/primary-path/phase3/assets/architect_word_message.txt",
+      "puzzle_architecture.json"
+    ],
+    "bit_from_right": 5,
+    "enter_checks": [
+      {
+        "column": 1,
+        "bits": "10010",
+        "value": 18
+      },
+      {
+        "column": 2,
+        "bits": "01001",
+        "value": 9
+      },
+      {
+        "column": 3,
+        "bits": "11110",
+        "value": 30
+      },
+      {
+        "column": 4,
+        "bits": "01000",
+        "value": 8
+      },
+      {
+        "column": 5,
+        "bits": "00101",
+        "value": 5
+      },
+      {
+        "column": 6,
+        "bits": "11111",
+        "value": 31
+      },
+      {
+        "column": 7,
+        "bits": "11111",
+        "value": 31
+      },
+      {
+        "column": 8,
+        "bits": "00000",
+        "value": 0
+      }
+    ],
+    "matrixsumlist_bit_column": "0011011100011",
+    "columns_retained1": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      12,
+      13
+    ],
+    "material_counts": {
+      "distinct": 486,
+      "AES_passphrases": 972,
+      "distinct_raw_or_SHA256_scalars": 490
+    },
+    "readout_lengths": {
+      "DBBI/row-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 13,
+        "column_sums_other": 12
+      },
+      "DBBI/column-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED fifth from right of ordinary sextet/row-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED fifth from right of ordinary sextet/column-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED fifth from right of full packet/row-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED fifth from right of full packet/column-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED ordinary minus DBBI/row-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED ordinary minus DBBI/column-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED full minus DBBI/row-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      },
+      "FAED full minus DBBI/column-major": {
+        "keep": 49,
+        "drop": 42,
+        "keep_then_drop": 91,
+        "drop_then_keep": 91,
+        "column_sums_selected": 14,
+        "column_sums_other": 12
+      }
+    },
+    "last_words_before_select": {
+      "window": [
+        "hopefully",
+        "carry",
+        "reinserting",
+        "the",
+        "prime",
+        "basics",
+        "after",
+        "which",
+        "you",
+        "will",
+        "be",
+        "required",
+        "to"
+      ],
+      "projections": [
+        {
+          "mask": "0011011100011",
+          "keep": 1,
+          "words": [
+            "reinserting",
+            "the",
+            "basics",
+            "after",
+            "which",
+            "required",
+            "to"
+          ]
+        },
+        {
+          "mask": "0011011100011",
+          "keep": 0,
+          "words": [
+            "hopefully",
+            "carry",
+            "prime",
+            "you",
+            "will",
+            "be"
+          ]
+        },
+        {
+          "mask": "1100011101100",
+          "keep": 1,
+          "words": [
+            "hopefully",
+            "carry",
+            "basics",
+            "after",
+            "which",
+            "will",
+            "be"
+          ]
+        },
+        {
+          "mask": "1100011101100",
+          "keep": 0,
+          "words": [
+            "reinserting",
+            "the",
+            "prime",
+            "you",
+            "required",
+            "to"
+          ]
+        }
+      ]
+    },
+    "AES": {
+      "SalPhaseIon": {
+        "attempts": 1944,
+        "paddingLengths": {
+          "1": 7
+        },
+        "fullyReadable": 0,
+        "knownAssetMarkers": 0
+      },
+      "Cosmic Duality": {
+        "attempts": 1944,
+        "paddingLengths": {
+          "1": 10
+        },
+        "fullyReadable": 0,
+        "knownAssetMarkers": 0
+      },
+      "Phase 3.2 terminal": {
+        "attempts": 1944,
+        "paddingLengths": {
+          "1": 2
+        },
+        "fullyReadable": 0,
+        "knownAssetMarkers": 0
+      }
+    },
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 980,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 980,
+        "matches": 0,
+        "status": "no-match"
+      }
+    },
+    "limits": "The enter fixed point and seven-column mask are retrospective observations. The tests do not rule out more complicated dependencies or establish an intended key derivation."
+  },
+  "other_raw_structure_tests": {
+    "five_bit_layouts": {
+      "date": "2026-12-08",
+      "scope": "Test the shared ASCII prefix of the two literal binary commands as a possible reading frame for the raw FAED field. No assumed secret text or cipher is used.",
+      "sources": [
+        "src/secondary-path/phase.html",
+        "research/dbbi-faed-poster-holdout-audit.json",
+        "research/author-telegram/sowut_messages.json"
+      ],
+      "original_instructions": [
+        "matrixsumlist",
+        "enter"
+      ],
+      "original_byte_counts": [
+        13,
+        5
+      ],
+      "common_ascii_prefix": "011",
+      "remaining_bits": [
+        65,
+        25
+      ],
+      "interpretation": "Ninety data bits match DBBI minus one letter in length. FAED can be arranged as 90 ordinary five-letter groups plus 24 extra groups of five, one for each prime DBBI position in either of the two contiguous 90-position windows. These equalities choose the tested layouts only.",
+      "DBBI_fixed_glyph_map": {
+        "tested": 182,
+        "exact": 0,
+        "native_drop_first": 52,
+        "best": 60
+      },
+      "FAED_information_bit_prediction": {
+        "scheduled": 1966080,
+        "formation_matches": 0,
+        "heldout_exact": 0,
+        "training_only": [
+          {
+            "layout": "at_tail",
+            "origin": 1,
+            "direction": "reverse",
+            "lanes": [
+              2,
+              3
+            ],
+            "flag": 194,
+            "truth": 6,
+            "fit": 49,
+            "heldOut": 14
+          },
+          {
+            "layout": "at_tail",
+            "origin": 1,
+            "direction": "reverse",
+            "lanes": [
+              2,
+              3
+            ],
+            "flag": 202,
+            "truth": 6,
+            "fit": 49,
+            "heldOut": 15
+          },
+          {
+            "layout": "at_tail",
+            "origin": 1,
+            "direction": "reverse",
+            "lanes": [
+              2,
+              3
+            ],
+            "flag": 309,
+            "truth": 6,
+            "fit": 49,
+            "heldOut": 15
+          },
+          {
+            "layout": "at_tail",
+            "origin": 1,
+            "direction": "reverse",
+            "lanes": [
+              2,
+              3
+            ],
+            "flag": 317,
+            "truth": 6,
+            "fit": 49,
+            "heldOut": 14
+          },
+          {
+            "layout": "at_head",
+            "origin": 1,
+            "direction": "native",
+            "lanes": [
+              2,
+              4
+            ],
+            "flag": 70,
+            "truth": 1,
+            "fit": 49,
+            "heldOut": 12
+          },
+          {
+            "layout": "at_head",
+            "origin": 1,
+            "direction": "native",
+            "lanes": [
+              2,
+              4
+            ],
+            "flag": 71,
+            "truth": 1,
+            "fit": 49,
+            "heldOut": 12
+          },
+          {
+            "layout": "at_head",
+            "origin": 1,
+            "direction": "native",
+            "lanes": [
+              2,
+              4
+            ],
+            "flag": 440,
+            "truth": 8,
+            "fit": 49,
+            "heldOut": 12
+          },
+          {
+            "layout": "at_head",
+            "origin": 1,
+            "direction": "native",
+            "lanes": [
+              2,
+              4
+            ],
+            "flag": 441,
+            "truth": 8,
+            "fit": 49,
+            "heldOut": 12
+          }
+        ],
+        "best_held_out_after_fit": 0,
+        "best_training": 49
+      },
+      "FAED_extra_groups_poster_mask": {
+        "views": 80,
+        "exact": 0,
+        "best": 21
+      },
+      "FAED_five_bit_text": {
+        "readouts": 2042,
+        "recognized_exact_command_fragments": []
+      },
+      "limits": "These are retrospective bounded checks of specific raw layouts. A shared ASCII prefix is a normal property of lower-case text and is not by itself evidence that the author intended the derived shape.",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "status": "not-run",
+          "reason": "The experiment verifies exact source text and binary masks and generates no private-key candidates."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "status": "not-run",
+          "reason": "The experiment verifies exact source text and binary masks and generates no private-key candidates."
+        }
+      }
+    },
+    "yellow_record_insertion": {
+      "scope": "Use only the first 15 known poster markers to associate 95 consecutive six-glyph FAED records with the zero cells in the original poster. Mask the nine later marker colors before placing records. Rank every possible placement of the missing yellow records, conditioned on the ordinary black/white raster and the number of records.",
+      "sources": [
+        "src/secondary-path/phase.html",
+        "output/original-grid.js",
+        "research/author-telegram/sowut_messages.json"
+      ],
+      "known_training_markers": "BBBBYBBBYYBBBBY",
+      "training_records": 54,
+      "training_yellow_records": 4,
+      "heldout_actual": "BBYYBYYBY",
+      "yellow_count_implied_by_length": 5,
+      "possible_heldout_sequences": 126,
+      "comparison": {
+        "glyph histogram": {
+          "best": "BBBBYYYYY",
+          "matches": 5,
+          "actual_rank_first": 27,
+          "actual_rank_last": 27,
+          "exact_top": false
+        },
+        "lane-specific glyphs": {
+          "best": "BYYBBYYBY",
+          "matches": 7,
+          "actual_rank_first": 29,
+          "actual_rank_last": 29,
+          "exact_top": false
+        },
+        "lane-specific b/e/h flags": {
+          "best": "BYYBYBYBY",
+          "matches": 5,
+          "actual_rank_first": 28,
+          "actual_rank_last": 28,
+          "exact_top": false
+        },
+        "paired flags at first two positions": {
+          "best": "YYBBBYYBY",
+          "matches": 5,
+          "actual_rank_first": 45,
+          "actual_rank_last": 65,
+          "exact_top": false
+        },
+        "modulo-three digit count": {
+          "best": "YYBYBBYBY",
+          "matches": 5,
+          "actual_rank_first": 70,
+          "actual_rank_last": 72,
+          "exact_top": false
+        }
+      },
+      "limits": "This is a fixed physical assignment hypothesis. The ordinary raster and marker addresses are provided. No target colors after marker 15 are used in scoring. The conditional remaining yellow count is inferred from FAED length, not additional color predictions.",
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "status": "not-run",
+          "reason": "The experiment predicts held-out poster colors without deriving private-key candidates."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "status": "not-run",
+          "reason": "The experiment predicts held-out poster colors without deriving private-key candidates."
+        }
+      }
+    },
+    "nearwhite_letter_filter": {
+      "rule": "Read e/f only in raw FAED under both polarities and directions, using the hex RGB flag as a source cue.",
+      "length": 126,
+      "ones_in_original_commands_without_ASCII_leading_zero": 77,
+      "possible_one_counts_in_filtered_FAED": [
+        57,
+        69
+      ],
+      "same_bitstream_possible": false,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 0,
+          "status": "not-run",
+          "reason": "The experiment traces public source colors and a known URL shape without deriving private-key candidates."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 0,
+          "status": "not-run",
+          "reason": "The experiment traces public source colors and a known URL shape without deriving private-key candidates."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAED marker predictions · GSMG Puzzle Research</title>
+<meta name="description" content="Inspect how two FAED readings predict the colors withheld from the first 15 poster markers.">
+<style>
+:root {
+  color-scheme: dark;
+  background: #0b1117;
+  color: #eff5fa;
+  font: 14px/1.45 system-ui, sans-serif;
+  --muted: #adbfcc;
+  --line: #304353;
+  --panel: #121e29;
+  --blue: #a4d5ff;
+  --blue-bg: #16344d;
+  --yellow: #ffe294;
+  --yellow-bg: #3a3019;
+  --green: #97e8b6;
+}
+* { box-sizing: border-box }
+body { margin: 0 }
+main { max-width: 82rem; margin: auto; padding: .8rem clamp(.75rem, 3vw, 2rem) 2rem }
+nav { display: flex; flex-wrap: wrap; gap: .25rem .9rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line) }
+nav a:first-child { margin-right: auto; color: inherit; font-weight: 650 }
+a { color: var(--blue); text-underline-offset: .2em }
+h1, h2, h3, p { margin: 0 }
+h1 { margin-top: .75rem; font-size: clamp(1.65rem, 3.8vw, 2.7rem); line-height: 1.06; letter-spacing: -.04em }
+h2 { font-size: 1.15rem; line-height: 1.25 }
+h3 { font-size: 1rem }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere }
+.muted, .lead, .annotation { color: var(--muted) }
+.lead { margin-top: .35rem; max-width: 75ch }
+.section { margin-top: .95rem; border-top: 1px solid var(--line); padding-top: .6rem }
+.source-grids { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: .8rem }
+.source-grids .section { min-width: 0 }
+.section-head, .phase-label { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .45rem .7rem }
+.raw-meta { display: flex; flex-wrap: wrap; gap: .15rem .65rem; margin-top: .22rem; font-size: .8rem; color: var(--muted) }
+.raw-meta .extra-label { color: var(--yellow) }
+.raw-grid {
+  display: grid; grid-template-columns: repeat(30, minmax(0, 1fr));
+  gap: 2px; margin-top: .35rem;
+}
+.raw-grid.dbbi-grid { grid-template-columns: repeat(13, minmax(0, 1fr)) }
+.raw-cell {
+  display: grid; place-items: center; min-width: 0; min-height: 1.25rem; padding: 0;
+  border: 1px solid transparent; border-radius: .18rem; background: var(--panel); color: var(--muted);
+  font: .8rem/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+.raw-cell[data-packet] { background: var(--blue-bg); color: var(--blue) }
+.raw-cell[data-extra] { background: var(--yellow-bg); color: var(--yellow); cursor: pointer }
+.raw-cell[aria-pressed="true"], .raw-cell[data-extra]:hover { border-color: var(--yellow) }
+.dbbi-cell { grid-auto-flow: column; min-height: 1.4rem; justify-content: center; gap: .15rem }
+.dbbi-cell small { color: var(--muted); font-size: .68rem }
+.raw-selection { margin-top: .3rem; font-size: .8rem; color: var(--muted) }
+.score { color: var(--green); font-size: .86rem; font-variant-numeric: tabular-nums }
+.reference-toggle { display: inline-flex; gap: .45rem; align-items: center; font-size: .88rem }
+.reference-toggle input { margin: 0; width: 1rem; height: 1rem; accent-color: var(--blue) }
+.phase-layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr); gap: .65rem; margin-top: .45rem }
+.phase { min-width: 0 }
+.phase-label { margin-bottom: .28rem }
+.phase-label .score { font-size: .82rem }
+.rail { display: grid; grid-template-columns: repeat(auto-fit, minmax(2.25rem, 1fr)); gap: .2rem }
+.marker {
+  display: grid; justify-items: center; align-content: center; gap: .3rem; min-width: 0;
+  min-height: 2.45rem; border: 1px solid var(--line); border-radius: .35rem; padding: .12rem .08rem;
+  color: inherit; background: var(--panel); font: inherit; cursor: pointer;
+}
+.marker:hover { border-color: var(--muted) }
+.marker[aria-pressed="true"] { border-color: var(--blue); background: #192c3d; box-shadow: inset 0 0 0 1px var(--blue) }
+:focus-visible { outline: 2px solid #fff; outline-offset: 3px }
+.marker-number { font-size: .79rem; line-height: 1.15; font-variant-numeric: tabular-nums }
+.results { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .7rem }
+.chip {
+  display: inline-grid; place-items: center; width: .94rem; min-height: .96rem;
+  border-radius: .3rem; background: #24323e; color: var(--muted);
+  font: 700 .63rem/1 ui-monospace, monospace;
+}
+.chip[data-color="B"] { background: var(--blue-bg); color: var(--blue) }
+.chip[data-color="Y"] { background: var(--yellow-bg); color: var(--yellow) }
+.chip[data-reference] { border: 1px solid currentColor; background: transparent }
+.marker .chip { width: 1.18rem; min-height: 1.18rem; border-radius: 50%; font-size: .72rem }
+.walkthrough {
+  display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr) minmax(0, .9fr);
+  gap: .45rem; margin: .45rem 0 0; padding: 0; list-style: none;
+}
+.step { min-width: 0; padding: .55rem .65rem; border: 1px solid var(--line); border-radius: .42rem; background: var(--panel) }
+.step h3 { margin-bottom: .3rem }
+.step-visual { margin: .4rem 0 .28rem }
+.trace-meta, .annotation { font-size: .82rem }
+.trace-meta { color: var(--muted) }
+.glyph-line { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: center; gap: .35rem; margin-top: .4rem }
+.glyphs { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem }
+.glyph { display: grid; place-items: center; width: 1.55rem; height: 1.66rem; background: #0e1821; border-radius: .25rem }
+.step .glyph { width: clamp(1.45rem, 2.4vw, 1.8rem); height: 1.65rem }
+.glyph[data-picked] { color: var(--yellow); background: var(--yellow-bg); outline: 1px solid var(--yellow) }
+.equation { display: flex; flex-wrap: wrap; align-items: end; gap: .35rem }
+.operand { display: grid; gap: .12rem }
+.operand code { padding: .25rem .4rem; border-radius: .25rem; background: #0e1821; color: #eff5fa; white-space: nowrap }
+.equation-sign { padding-bottom: .26rem; color: var(--muted) }
+.color-line { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem }
+.predicted-color {
+  display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .55rem;
+  border-radius: .3rem; background: var(--blue-bg); color: var(--blue); font-weight: 650;
+}
+.predicted-color[data-color="Y"] { background: var(--yellow-bg); color: var(--yellow) }
+.predicted-color .chip { border: 1px solid currentColor }
+.calculation { margin: .55rem 0 .4rem; overflow-wrap: anywhere }
+.orbit-list { display: flex; flex-wrap: wrap; gap: .25rem; margin: .5rem 0 .4rem; padding: 0; list-style: none }
+.orbit-list li { display: inline-flex; align-items: center; gap: .25rem; padding: .15rem .3rem; border: 1px solid var(--line); border-radius: .3rem }
+.orbit-list li[data-picked] { border-color: var(--yellow) }
+.results { margin-top: .55rem; font-size: .85rem }
+.result { display: inline-flex; align-items: center; gap: .3rem }
+.result .chip { font-size: .77rem; width: 1.2rem; min-height: 1.2rem }
+.disclosure summary { cursor: pointer; font-weight: 650 }
+.disclosure > :nth-child(2) { margin-top: .55rem }
+.details-copy { max-width: 84ch }
+.stats-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .75rem; margin: .6rem 0 }
+.stats-grid p { margin-top: .2rem; font-size: .87rem; color: var(--muted) }
+.summary { margin-top: .7rem; max-width: 85ch }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0 }
+[hidden] { display: none !important }
+@media (min-width: 1060px) {
+  #training-rail { grid-template-columns: repeat(15, minmax(0, 1fr)) }
+  #test-rail { grid-template-columns: repeat(9, minmax(0, 1fr)) }
+}
+@media (max-width: 880px) {
+  .source-grids, .walkthrough { grid-template-columns: minmax(0, 1fr); gap: 0 }
+  .walkthrough { gap: .45rem }
+  .raw-grid { grid-template-columns: repeat(24, minmax(0, 1fr)) }
+}
+@media (max-width: 710px) {
+  .phase-layout { grid-template-columns: minmax(0, 1fr) }
+  .raw-grid { grid-template-columns: repeat(19, minmax(0, 1fr)) }
+}
+@media (max-width: 470px) {
+  .stats-grid { grid-template-columns: minmax(0, 1fr); gap: .55rem }
+  .raw-grid { grid-template-columns: repeat(15, minmax(0, 1fr)) }
+  .raw-grid.dbbi-grid { grid-template-columns: repeat(9, minmax(0, 1fr)) }
+  .dbbi-grid { grid-template-columns: repeat(7, minmax(0, 1fr)) }
+}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Puzzle research">
+  <a href="index.html">GSMG Puzzle Research</a>
+  <a href="salphaseion.html#faed-held-out">SalPhaseIon</a>
+  <a href="dbbi.html">DBBI</a>
+</nav>
+<header>
+  <h1>How FAED predicts the poster</h1>
+  <p class="lead">Each DBBI position gets six FAED letters. Prime positions get a seventh. Use those extra letters from last to first.</p>
+</header>
+
+<div class="source-grids">
+<section class="section" aria-labelledby="raw-dbbi-title">
+  <h2 id="raw-dbbi-title">Raw DBBI · 91 letters</h2>
+  <p class="raw-meta"><span class="extra-label">Gold · prime position with a seven-letter FAED packet</span><span>Other positions get six letters</span></p>
+  <p class="sr-only" id="raw-dbbi-text"></p>
+  <div class="raw-grid dbbi-grid" id="raw-dbbi-grid" role="group" aria-labelledby="raw-dbbi-title"></div>
+  <p class="raw-selection" id="raw-dbbi-selection"></p>
+</section>
+
+<section class="section" aria-labelledby="raw-faed-title">
+  <div class="section-head">
+    <h2 id="raw-faed-title">Raw FAED · 570 letters</h2>
+    <a href="#selected-title">Read the selected packet</a>
+  </div>
+  <p class="raw-meta"><span class="extra-label">Gold · extra letter</span><span>Blue · selected packet</span></p>
+  <p class="sr-only" id="raw-faed-text"></p>
+  <div class="raw-grid" id="raw-faed-grid" role="group" aria-labelledby="raw-faed-title"></div>
+  <p class="raw-selection" id="raw-faed-selection"></p>
+</section>
+</div>
+
+<section class="section" aria-labelledby="marker-title">
+  <div class="section-head">
+    <h2 id="marker-title">Pick a marker</h2>
+    <label class="reference-toggle"><input id="show-reference" type="checkbox" checked> Show reference colors for 16–24</label>
+  </div>
+  <div class="phase-layout">
+    <section class="phase" aria-labelledby="training-title">
+      <div class="phase-label"><h3 id="training-title">15 colors used to learn the rule</h3></div>
+      <div class="rail" id="training-rail" role="group" aria-labelledby="training-title"></div>
+    </section>
+    <section class="phase" aria-labelledby="test-title">
+      <div class="phase-label"><h3 id="test-title">9 colors predicted</h3><span class="score"><output id="poster-score"></output> match</span></div>
+      <div class="rail" id="test-rail" role="group" aria-labelledby="test-title"></div>
+    </section>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="selected-title">
+  <div class="section-head">
+    <h2 id="selected-title">Selected marker</h2>
+    <span class="muted" id="selected-phase"></span>
+  </div>
+  <p class="sr-only" id="announcement" aria-live="polite" aria-atomic="true"></p>
+  <ol class="walkthrough">
+    <li class="step">
+      <h3>1. Take the extra FAED letter</h3>
+      <div class="glyphs step-visual" id="variable-glyphs"></div>
+      <p class="trace-meta" id="variable-record"></p>
+    </li>
+    <li class="step">
+      <h3>2. Subtract the DBBI letter</h3>
+      <div class="equation step-visual">
+        <div class="operand"><span class="trace-meta" id="operand-faed-label"></span><code id="operand-faed"></code></div>
+        <span class="equation-sign">−</span>
+        <div class="operand"><span class="trace-meta" id="operand-dbbi-label"></span><code id="operand-dbbi"></code></div>
+        <span class="equation-sign" id="operand-equals"></span>
+        <div class="operand"><span class="trace-meta" id="operand-result-label"></span><code id="operand-result"></code></div>
+      </div>
+      <p class="annotation" id="wrap-note"></p>
+    </li>
+    <li class="step">
+      <h3>3. Read the color</h3>
+      <div class="color-line step-visual">
+        <code id="selected-pair"></code><span>→</span>
+        <span class="predicted-color" id="predicted-color"></span>
+      </div>
+      <p class="annotation" id="mirror-evidence"></p>
+      <div class="results" id="poster-results"></div>
+    </li>
+  </ol>
+  <details class="summary disclosure">
+    <summary>How the colors were learned</summary>
+    <p class="muted details-copy">The first 15 poster colors set the colors for five mirror pairs. Each pair reads the same color from either end of <code>a</code>–<code>i</code>.</p>
+    <ul class="orbit-list" id="mirror-pairs" aria-label="Mirror pairs with the same color"></ul>
+  </details>
+</section>
+
+<details class="section disclosure">
+  <summary>Compare the separate DBBI reading</summary>
+  <p class="muted">Six-glyph packets predict <output id="dbbi83-score"></output> held-out colors in the 83-slot DBBI reading and <output id="dbbi84-score"></output> in the 84-slot reading.</p>
+  <p class="annotation" id="fixed-unavailable" hidden>Poster-only marker 24</p>
+  <div id="fixed-trace">
+    <p class="trace-meta" id="fixed-records"></p>
+    <div class="glyph-line"><span class="trace-meta">Left</span><div class="glyphs" id="fixed-left"></div></div>
+    <div class="glyph-line"><span class="trace-meta">Right</span><div class="glyphs" id="fixed-right"></div></div>
+    <p class="calculation"><code id="fixed-equation"></code></p>
+    <div class="results" id="dbbi-results"></div>
+  </div>
+</details>
+
+<details class="section disclosure">
+  <summary>Prediction checks and whole-poster coverage</summary>
+  <div class="stats-grid">
+    <div><h3>6/7-glyph layout</h3><p>One of 8 layouts fits the training colors with five mirror pairs. Those pairs also classify residuals <code>d</code> and <code>b</code> when they first appear in the held-out markers.</p></div>
+    <div><h3>6-glyph layout</h3><p>One of 288 layouts fits the training colors with the fixed <code>b/e/h</code> flag. It predicts 8/8 for the 83-slot DBBI reading.</p></div>
+    <div><h3>Record shuffles</h3><p>Two controls of 10,000 shuffles each yielded no full matches. The controls apply to the layouts and rules tested.</p></div>
+  </div>
+  <p class="muted summary">The holdout is retrospective. The rest of the FAED record remains unresolved. <a href="../research/dbbi-faed-poster-holdout-audit.json">Audit results</a> · <a href="../src/secondary-path/phase.html">Captured source</a></p>
+  <h3 class="summary">Whole-poster coverage</h3>
+  <p class="muted">The colors describe 24 byte ends in the 196-tile grid. A separate test used the 95 six-glyph FAED records to predict the runs of ones between zero tiles. The selected rule matched 15 of 47 held-out gaps. A constant guess of zero matched 16 in the same direction. <a href="../research/faed-poster-raster-gap-audit.json">Whole-grid test</a></p>
+  <h3 class="summary">Possible roles of the six regular letters</h3>
+  <p class="muted">The six letters fit neither a shared additive check digit modulo 9 nor direct packing as two three-letter base-9 bytes. A repeating pattern across the two triples did not improve prediction on either held-out half. <a href="../research/faed-six-letter-roles-audit.json">Regular-letter tests</a></p>
+  <h3 class="summary">Selected and remaining six-letter packets</h3>
+  <p class="muted">With equal six-letter packets, zero-based prime positions select 24 packets (144 letters) and leave 71 (426 letters). Both pools were tested separately. The direct readouts yielded no verified text or prize-address match. <a href="../research/faed-packet-split-audit.json">Split tests</a></p>
+</details>
+<noscript><p>This comparison needs JavaScript to calculate and inspect the markers.</p></noscript>
+</main>
+<script src="original-grid.js"></script>
+<script id="faed-source" type="application/json">{"dbbi":"dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe","faed":"faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic"}</script>
+<script>
+(() => {
+  const {dbbi, faed} = JSON.parse(document.getElementById('faed-source').textContent);
+  const {rows, spiral} = gsmgGrid;
+  const colors = rows.join('');
+  const poster = spiral.map(cell => colors[cell]).filter(color => color === '2' || color === '3')
+    .map(color => color === '2' ? 'B' : 'Y');
+  const fitCount = 15;
+  const digit = letter => letter.charCodeAt(0) - 97;
+  const letter = value => String.fromCharCode(97 + value);
+  const orbit = value => Math.min(value, 8 - value);
+  const colorName = {B: 'Blue', Y: 'Yellow'};
+  const byId = id => document.getElementById(id);
+
+  function isPrime(number) {
+    if (number < 2) return false;
+    for (let divisor = 2; divisor * divisor <= number; divisor++) {
+      if (number % divisor === 0) return false;
+    }
+    return true;
+  }
+
+  const dbbiColors = new Map();
+  function parseDbbi(offset, slot, markers) {
+    if (offset === dbbi.length) {
+      dbbiColors.set(slot - 1, markers);
+      return;
+    }
+    if (!isPrime(slot)) {
+      parseDbbi(offset + 1, slot + 1, markers);
+      return;
+    }
+    if (dbbi[offset] === 'b') parseDbbi(offset + 1, slot + 1, markers + 'B');
+    if (dbbi.slice(offset, offset + 2) === 'be') parseDbbi(offset + 2, slot + 1, markers + 'Y');
+  }
+  parseDbbi(0, 1, '');
+  const dbbi83 = dbbiColors.get(83);
+  const dbbi84 = dbbiColors.get(84);
+
+  const packets = [];
+  const variable = [];
+  let start = 0;
+  for (const [index, key] of [...dbbi].entries()) {
+    const position = index + 1;
+    const width = isPrime(position) ? 7 : 6;
+    const glyphs = faed.slice(start, start + width);
+    const packet = {position, start, key, glyphs};
+    packets.push(packet);
+    if (width === 7) {
+      const extra = glyphs[6];
+      const remainder = (digit(extra) - digit(key) + 9) % 9;
+      variable.push({...packet, extra, remainder});
+    }
+    start += width;
+  }
+  variable.reverse();
+  const learned = new Map();
+  const seenDuringFit = new Set();
+  variable.slice(0, fitCount).forEach(({remainder}, index) => {
+    const pair = orbit(remainder);
+    seenDuringFit.add(remainder);
+    if (!learned.has(pair)) learned.set(pair, {color: poster[index], marker: index + 1, remainder});
+  });
+  const posterPrediction = variable.map(({remainder}) => learned.get(orbit(remainder))?.color ?? '?');
+
+  const fixed = faed.match(/.{6}/g).map((glyphs, index) => ({glyphs, index}))
+    .filter(({index}) => isPrime(index)).reverse();
+  const flag = glyph => Number('beh'.includes(glyph));
+  const dbbiPrediction = fixed.slice(0, -1).map((left, index) =>
+    flag(left.glyphs[0]) || flag(fixed[index + 1].glyphs[1]) ? 'B' : 'Y');
+
+  const matches = (prediction, reference) => prediction.slice(fitCount)
+    .filter((color, i) => color === reference[fitCount + i]).length;
+  const score = (prediction, reference) => `${matches(prediction, reference)}/${prediction.length - fitCount}`;
+  byId('poster-score').textContent = score(posterPrediction, poster);
+  byId('dbbi83-score').textContent = score(dbbiPrediction, dbbi83);
+  byId('dbbi84-score').textContent = score(dbbiPrediction, dbbi84);
+
+  const checkbox = byId('show-reference');
+  const referenceVisible = index => index < fitCount || checkbox.checked;
+
+  function chip(color, reference = false) {
+    const dot = document.createElement('span');
+    dot.className = 'chip';
+    dot.toggleAttribute('data-reference', reference);
+    dot.dataset.color = color;
+    dot.textContent = color;
+    return dot;
+  }
+
+  function result(container, title, color, reference = false) {
+    const item = document.createElement('span');
+    item.className = 'result';
+    item.append(chip(color, reference), title);
+    container.append(item);
+  }
+
+  function showGlyphs(container, glyphs, pick) {
+    container.replaceChildren(...[...glyphs].map((glyph, index) => {
+      const cell = document.createElement('code');
+      cell.className = 'glyph';
+      cell.toggleAttribute('data-picked', index === pick);
+      cell.textContent = glyph;
+      return cell;
+    }));
+  }
+
+  const mirrorPairs = Array.from({length: 5}, (_, pair) => {
+    const item = document.createElement('li');
+    const names = document.createElement('code');
+    names.textContent = pair === 4 ? letter(pair) : letter(pair) + '/' + letter(8 - pair);
+    item.append(names, chip(learned.get(pair)?.color ?? '?'));
+    return item;
+  });
+  byId('mirror-pairs').append(...mirrorPairs);
+
+  function renderVariable(index, visible) {
+    const {position, start, key, glyphs, extra, remainder} = variable[index];
+    const pair = orbit(remainder);
+    const learnedFrom = learned.get(pair);
+    const resultLetter = letter(remainder);
+    const opposite = letter(8 - remainder);
+    const difference = digit(extra) - digit(key);
+    byId('variable-record').textContent = `FAED letters ${start + 1}–${start + glyphs.length} · DBBI prime position ${position}`;
+    showGlyphs(byId('variable-glyphs'), glyphs, 6);
+    byId('operand-faed-label').textContent = `FAED · ${extra}`;
+    byId('operand-faed').textContent = digit(extra);
+    byId('operand-dbbi-label').textContent = `DBBI · ${key}`;
+    byId('operand-dbbi').textContent = digit(key);
+    byId('operand-equals').textContent = difference < 0 ? '→' : '=';
+    byId('operand-result-label').textContent = `Result · ${resultLetter}`;
+    byId('operand-result').textContent = remainder;
+    byId('wrap-note').textContent = difference < 0
+      ? `${difference} is below 0. Add 9 to get ${remainder}.`
+      : 'Use a = 0 through i = 8.';
+    mirrorPairs.forEach((item, i) => item.toggleAttribute('data-picked', i === pair));
+    byId('selected-pair').textContent = remainder === 4 ? resultLetter : `${resultLetter} ↔ ${opposite}`;
+    const predicted = byId('predicted-color');
+    const color = posterPrediction[index];
+    predicted.dataset.color = color;
+    const bead = chip(color);
+    bead.setAttribute('aria-hidden', 'true');
+    predicted.replaceChildren(bead, colorName[color]);
+    const learnedLetter = letter(learnedFrom.remainder);
+    byId('mirror-evidence').textContent = seenDuringFit.has(remainder)
+      ? `Color learned from ${learnedLetter} at marker ${learnedFrom.marker}.`
+      : `${resultLetter} is new. It takes the color of ${learnedLetter} from marker ${learnedFrom.marker}.`;
+    const results = byId('poster-results');
+    results.replaceChildren();
+    if (visible) result(results, 'Original poster', poster[index], true);
+  }
+
+  function renderFixed(index, visible) {
+    const available = index < dbbiPrediction.length;
+    byId('fixed-unavailable').hidden = available;
+    byId('fixed-trace').hidden = !available;
+    if (!available) return;
+    const left = fixed[index];
+    const right = fixed[index + 1];
+    const leftBit = flag(left.glyphs[0]);
+    const rightBit = flag(right.glyphs[1]);
+    byId('fixed-records').textContent = `Records ${left.index + 1} → ${right.index + 1} · prime indices ${left.index} and ${right.index}, counted from 0`;
+    showGlyphs(byId('fixed-left'), left.glyphs, 0);
+    showGlyphs(byId('fixed-right'), right.glyphs, 1);
+    byId('fixed-equation').textContent = `${left.glyphs[0]} → ${leftBit} OR ${right.glyphs[1]} → ${rightBit} = ${dbbiPrediction[index]} · b/e/h = 1`;
+    const results = byId('dbbi-results');
+    results.replaceChildren();
+    result(results, 'FAED prediction', dbbiPrediction[index]);
+    result(results, '83-slot DBBI', visible ? dbbi83[index] : '?', true);
+    result(results, '84-slot DBBI', visible ? dbbi84[index] : '?', true);
+  }
+
+  function bindSelection(button, index, backwards, focusMarker) {
+    button.addEventListener('click', () => select(index));
+    button.addEventListener('keydown', event => {
+      const direction = backwards ? -1 : 1;
+      const move = {
+        ArrowLeft: index - direction,
+        ArrowRight: index + direction,
+        Home: backwards ? poster.length - 1 : 0,
+        End: backwards ? 0 : poster.length - 1
+      }[event.key];
+      if (move === undefined) return;
+      event.preventDefault();
+      const next = Math.max(0, Math.min(move, poster.length - 1));
+      select(next);
+      focusMarker(next);
+    });
+  }
+
+  const markers = poster.map((_, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'marker';
+    const number = document.createElement('span');
+    number.className = 'marker-number';
+    number.textContent = index + 1;
+    const bead = chip(posterPrediction[index]);
+    bead.setAttribute('aria-hidden', 'true');
+    button.append(number, bead);
+    button.setAttribute('aria-label', `Marker ${index + 1}, predicted ${colorName[posterPrediction[index]].toLowerCase()}`);
+    bindSelection(button, index, false, next => markers[next].focus());
+    byId(index < fitCount ? 'training-rail' : 'test-rail').append(button);
+    return button;
+  });
+
+  const markerByExtra = new Map(variable.map(({start}, index) => [start + 6, index]));
+  const dbbiGrid = byId('raw-dbbi-grid');
+  byId('raw-dbbi-text').textContent = 'Raw DBBI in order. ' + [...dbbi].join(' ');
+  const dbbiCells = packets.map(({position, start, key, glyphs}) => {
+    const marker = markerByExtra.get(start + 6);
+    const cell = document.createElement(marker === undefined ? 'span' : 'button');
+    cell.className = 'raw-cell dbbi-cell';
+    const ordinal = document.createElement('small');
+    ordinal.textContent = position;
+    cell.append(ordinal, key);
+    const location = `DBBI position ${position}, ${key}, FAED letters ${start + 1}–${start + glyphs.length}`;
+    cell.title = location;
+    if (marker === undefined) {
+      cell.setAttribute('aria-hidden', 'true');
+    } else {
+      cell.type = 'button';
+      cell.tabIndex = -1;
+      cell.dataset.extra = '';
+      cell.setAttribute('aria-label', `${location}, marker ${marker + 1}`);
+      cell.setAttribute('aria-pressed', 'false');
+      bindSelection(cell, marker, true, next => dbbiCells[variable[next].position - 1].focus());
+    }
+    return cell;
+  });
+  dbbiGrid.append(...dbbiCells);
+
+  const rawGrid = byId('raw-faed-grid');
+  byId('raw-faed-text').textContent = 'Raw FAED in order. ' + [...faed].join(' ');
+  const rawCells = [...faed].map((glyph, offset) => {
+    const marker = markerByExtra.get(offset);
+    const cell = document.createElement(marker === undefined ? 'span' : 'button');
+    cell.className = 'raw-cell';
+    cell.textContent = glyph;
+    cell.title = `FAED letter ${offset + 1}`;
+    if (marker === undefined) {
+      cell.setAttribute('aria-hidden', 'true');
+    } else {
+      cell.type = 'button';
+      cell.tabIndex = -1;
+      cell.dataset.extra = '';
+      cell.setAttribute('aria-label', `FAED letter ${offset + 1}, ${glyph}, extra for marker ${marker + 1}`);
+      cell.setAttribute('aria-pressed', 'false');
+      bindSelection(cell, marker, true, next => rawCells[variable[next].start + 6].focus());
+    }
+    return cell;
+  });
+  rawGrid.append(...rawCells);
+
+  function markPacket(index, current) {
+    const {position, start, glyphs} = variable[index];
+    for (const cell of rawCells.slice(start, start + glyphs.length)) cell.toggleAttribute('data-packet', current);
+    for (const cell of [dbbiCells[position - 1], rawCells[start + 6]]) {
+      cell.setAttribute('aria-pressed', String(current));
+      cell.tabIndex = current ? 0 : -1;
+    }
+  }
+
+  let selected;
+  function select(index) {
+    if (selected !== index) {
+      if (selected !== undefined) markPacket(selected, false);
+      markPacket(index, true);
+    }
+    selected = index;
+    const {position, start, glyphs} = variable[index];
+    byId('raw-dbbi-selection').textContent = `DBBI ${position} · marker ${index + 1} · FAED packet ${start + 1}–${start + glyphs.length}`;
+    byId('raw-faed-selection').textContent = `Marker ${index + 1} · packet ${start + 1}–${start + glyphs.length} · extra letter ${start + 7}`;
+    markers.forEach((button, i) => {
+      button.setAttribute('aria-pressed', String(i === index));
+      button.tabIndex = i === index ? 0 : -1;
+    });
+    byId('selected-title').textContent = `Marker ${index + 1}`;
+    const phase = index < fitCount ? 'Used to learn the rule' : 'Held-out prediction';
+    byId('selected-phase').textContent = phase;
+    const visible = referenceVisible(index);
+    renderVariable(index, visible);
+    renderFixed(index, visible);
+    byId('announcement').textContent = `Marker ${index + 1}. ${phase}. Predicted color ${colorName[posterPrediction[index]]}.`;
+  }
+  checkbox.addEventListener('change', () => select(selected));
+  select(20);
+})();
+</script>
+</body>
+</html>

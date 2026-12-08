@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-08",
+  "scope": "Check whether reversing the order of the last three Architect words exposes the title/refrain of a second song. Verify the sign-off against original encrypted Phase 3.2 and test a small corpus of title, chorus and motif-derived forms against the three original locked envelopes.",
+  "sources": [
+    "src/primary-path/phase2/phase.html",
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "puzzle_architecture.json",
+    "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/c4b6a20e8bff6ae1df1e8b1819b6fd1d27d361df/README.md#L351",
+    "https://www.giorgiogaber.it/discografia-album/o-bella-ciao-testo",
+    "https://www.ildeposito.org/canti/bella-ciao"
+  ],
+  "controls": [
+    "The original Phase 2 blob opens with the published causality answer under the SHA-256 profile.",
+    "The Phase 3 and Phase 3.2 blobs reproduce the original plaintext under the published SHA-256 profile.",
+    "The CP273 representation repair and Beaufort decryption reproduce all 1539 letters of the saved Architect transcript."
+  ],
+  "architect": {
+    "letters": 1539,
+    "sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+    "ending": "ciaobellao",
+    "segmented": "ciao bella o",
+    "words_reversed": "o bella ciao"
+  },
+  "candidate_scope": {
+    "root_phrases_and_boundary_words": 19,
+    "answer_normalizations": 192,
+    "distinct_passphrases_per_KDF": 576,
+    "forms": [
+      "space-preserving and joined",
+      "uppercase and lowercase",
+      "UTF-8 and accent-stripped",
+      "forward, reversed words, reversed characters",
+      "raw, SHA-256 hex, reversed SHA-256 hex"
+    ],
+    "kdfs": [
+      "EVP_BytesToKey SHA-256, one round",
+      "EVP_BytesToKey MD5, one round"
+    ]
+  },
+  "targets": {
+    "phase32-terminal": {
+      "encrypted_bytes": 80,
+      "packet_sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9",
+      "attempts": 1152,
+      "padding_valid": [
+        {
+          "kdf": "md5",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 33,
+          "bytes": 79
+        },
+        {
+          "kdf": "md5",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 26,
+          "bytes": 79
+        },
+        {
+          "kdf": "md5",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 40,
+          "bytes": 79
+        }
+      ],
+      "fully_readable_ASCII": 0
+    },
+    "salphaseion-inner": {
+      "encrypted_bytes": 80,
+      "packet_sha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+      "attempts": 1152,
+      "padding_valid": [
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 32,
+          "bytes": 79
+        },
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 36,
+          "bytes": 79
+        },
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 34,
+          "bytes": 79
+        },
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 31,
+          "bytes": 79
+        },
+        {
+          "kdf": "md5",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 39,
+          "bytes": 79
+        }
+      ],
+      "fully_readable_ASCII": 0
+    },
+    "cosmic-duality": {
+      "encrypted_bytes": 1328,
+      "packet_sha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805",
+      "attempts": 1152,
+      "padding_valid": [
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 523,
+          "bytes": 1327
+        },
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 501,
+          "bytes": 1327
+        },
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 522,
+          "bytes": 1327
+        },
+        {
+          "kdf": "sha256",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 544,
+          "bytes": 1327
+        },
+        {
+          "kdf": "md5",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 476,
+          "bytes": 1327
+        },
+        {
+          "kdf": "md5",
+          "pad_bytes": 1,
+          "printable_ASCII_bytes": 486,
+          "bytes": 1327
+        }
+      ],
+      "fully_readable_ASCII": 0
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The audit tested passphrases against AES envelopes and recovered no verified key candidate."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The audit tested passphrases against AES envelopes and recovered no verified key candidate."
+    }
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-08",
+  "scope": "Substitute the authenticated full-period Bifid output from the same raw FAED field into the already documented 15/9 poster-color predictor. Keep the 91 record boundaries, 24 prime-associated extras, the reverse order, and the original DBBI digits unchanged. Compare the frozen color rule and a five-orbit refit that sees only the first 15 markers.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-faed-poster-holdout-audit.json",
+    "research/dbbi-bifid-key-results.json"
+  ],
+  "expected": "BBBBYBBBYYBBBBYBBYYBYYBY",
+  "rawControl": {
+    "layout": "raw",
+    "original": {
+      "sequence": "BBBBYBBBYYBBBBYBBYYBYYBY",
+      "trainingMatches": 15,
+      "heldOutMatches": 9,
+      "allMatches": 24,
+      "marker21": "Y"
+    },
+    "refit": {
+      "trainingFits": true,
+      "sequence": "BBBBYBBBYYBBBBYBBYYBYYBY",
+      "trainingMatches": 15,
+      "heldOutMatches": 9,
+      "allMatches": 24,
+      "marker21": "Y"
+    }
+  },
+  "inverseControl": {
+    "layout": "Bifid inverse",
+    "original": {
+      "sequence": "BBBBYBBBYYBBBBYBBYYBYYBY",
+      "trainingMatches": 15,
+      "heldOutMatches": 9,
+      "allMatches": 24,
+      "marker21": "Y"
+    },
+    "refit": {
+      "trainingFits": true,
+      "sequence": "BBBBYBBBYYBBBBYBBYYBYYBY",
+      "trainingMatches": 15,
+      "heldOutMatches": 9,
+      "allMatches": 24,
+      "marker21": "Y"
+    }
+  },
+  "results": [
+    {
+      "layout": "native",
+      "numbers": "A=0 ... Z=25",
+      "original": {
+        "sequence": "YBYYBBYBYBBYYYBYYYYBBBBB",
+        "trainingMatches": 5,
+        "heldOutMatches": 4,
+        "allMatches": 9,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            6
+          ],
+          "class": 1,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "native",
+      "numbers": "I/J merged alphabet index",
+      "original": {
+        "sequence": "YBYYBBYBYBYYBYYYYYYBBBBB",
+        "trainingMatches": 6,
+        "heldOutMatches": 4,
+        "allMatches": 10,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            1,
+            9
+          ],
+          "class": 3,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "native",
+      "numbers": "keyed square index",
+      "original": {
+        "sequence": "YBYYBBBBYBYBBYYBBBYBBBBB",
+        "trainingMatches": 8,
+        "heldOutMatches": 5,
+        "allMatches": 13,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            7
+          ],
+          "class": 0,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "entire-stream reversed",
+      "numbers": "A=0 ... Z=25",
+      "original": {
+        "sequence": "YYBBBYBYBBYBYBYBYYYYYYBB",
+        "trainingMatches": 6,
+        "heldOutMatches": 6,
+        "allMatches": 12,
+        "marker21": "Y"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            4,
+            5
+          ],
+          "class": 0,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "entire-stream reversed",
+      "numbers": "I/J merged alphabet index",
+      "original": {
+        "sequence": "YYBBBBBBBBYBYYYBYYYBYYBB",
+        "trainingMatches": 7,
+        "heldOutMatches": 7,
+        "allMatches": 14,
+        "marker21": "Y"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            4,
+            5
+          ],
+          "class": 0,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "entire-stream reversed",
+      "numbers": "keyed square index",
+      "original": {
+        "sequence": "YBBBBBBBBBYBYYBBYYYBBBBY",
+        "trainingMatches": 7,
+        "heldOutMatches": 6,
+        "allMatches": 13,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            4,
+            5
+          ],
+          "class": 0,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "odd then even",
+      "numbers": "A=0 ... Z=25",
+      "original": {
+        "sequence": "BBBBYBYYYYBBBBYBBBBBBBBB",
+        "trainingMatches": 13,
+        "heldOutMatches": 4,
+        "allMatches": 17,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            7
+          ],
+          "class": 2,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "odd then even",
+      "numbers": "I/J merged alphabet index",
+      "original": {
+        "sequence": "BBYYBBBYBBBBBBYBBBBBBBBB",
+        "trainingMatches": 9,
+        "heldOutMatches": 4,
+        "allMatches": 13,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            1,
+            5
+          ],
+          "class": 1,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "odd then even",
+      "numbers": "keyed square index",
+      "original": {
+        "sequence": "BBYYBBBYBBBBBBBBYYBBBBBB",
+        "trainingMatches": 8,
+        "heldOutMatches": 4,
+        "allMatches": 12,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            6
+          ],
+          "class": 1,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "odd then reversed even",
+      "numbers": "A=0 ... Z=25",
+      "original": {
+        "sequence": "YYBBYYYBBYBBBBYBBBBBBBBB",
+        "trainingMatches": 10,
+        "heldOutMatches": 4,
+        "allMatches": 14,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            6
+          ],
+          "class": 2,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "odd then reversed even",
+      "numbers": "I/J merged alphabet index",
+      "original": {
+        "sequence": "YYBBYBYBBBBBBBYBBBBBBBBB",
+        "trainingMatches": 10,
+        "heldOutMatches": 4,
+        "allMatches": 14,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            1,
+            5
+          ],
+          "class": 3,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "odd then reversed even",
+      "numbers": "keyed square index",
+      "original": {
+        "sequence": "BYBBYBYYBBBBBBBBYYBBBBBB",
+        "trainingMatches": 9,
+        "heldOutMatches": 4,
+        "allMatches": 13,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            8
+          ],
+          "class": 3,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "reversed even then odd",
+      "numbers": "A=0 ... Z=25",
+      "original": {
+        "sequence": "YYBBBBYBBBBYBBBBBYYYBYYY",
+        "trainingMatches": 7,
+        "heldOutMatches": 6,
+        "allMatches": 13,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            4,
+            5
+          ],
+          "class": 0,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "reversed even then odd",
+      "numbers": "I/J merged alphabet index",
+      "original": {
+        "sequence": "YYBBBBYBBBYYBBBBBBBBBYBY",
+        "trainingMatches": 6,
+        "heldOutMatches": 6,
+        "allMatches": 12,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            4,
+            5
+          ],
+          "class": 0,
+          "colors": [
+            "B",
+            "Y"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "reversed even then odd",
+      "numbers": "keyed square index",
+      "original": {
+        "sequence": "BYBYYYBYBBYYYBBBYBBBBYBY",
+        "trainingMatches": 5,
+        "heldOutMatches": 5,
+        "allMatches": 10,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            8
+          ],
+          "class": 3,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    }
+  ],
+  "coordResults": [
+    {
+      "layout": "source-aligned Bifid coordinate",
+      "numbers": "row (zero-based)",
+      "original": {
+        "sequence": "BYBYBYBBBBYYYBBYYBBBBBBB",
+        "trainingMatches": 5,
+        "heldOutMatches": 2,
+        "allMatches": 7,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            8
+          ],
+          "class": 1,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    },
+    {
+      "layout": "source-aligned Bifid coordinate",
+      "numbers": "column (zero-based)",
+      "original": {
+        "sequence": "BYYYBYBBBBYBYYYBYBYBBBBB",
+        "trainingMatches": 5,
+        "heldOutMatches": 4,
+        "allMatches": 9,
+        "marker21": "B"
+      },
+      "refit": {
+        "trainingFits": false,
+        "firstConflict": {
+          "pair": [
+            5,
+            7
+          ],
+          "class": 0,
+          "colors": [
+            "Y",
+            "B"
+          ]
+        }
+      }
+    }
+  ],
+  "arbitraryMapControl": {
+    "inputs_in_training": "BCDEFGILMNS",
+    "training_has_a_solution": true,
+    "complete_has_a_solution": false,
+    "only_predictions_forced_by_training": {
+      "sequence": "BBBBYBBBYYBBBBYB??B?????",
+      "trainingMatches": 15,
+      "heldOutMatches": 1,
+      "allMatches": 16,
+      "marker21": "?"
+    },
+    "held_out_markers_predicted": 2,
+    "total_possible_digit_assignments_for_observed_glyphs_after_training": "27000000"
+  },
+  "marker21": {
+    "FAED_extra_position1": 46,
+    "DBBI_position1": 7,
+    "raw_FAED_glyph": "E",
+    "decoded_glyph_same_offset": "I",
+    "original_poster_color": "Y"
+  },
+  "limits": "The absolute character offsets are a test convention after Bifid, which redistributes coordinates. The two aligned coordinate tests preserve source order but use only one coordinate at a time. The inverse control recovers the raw source exactly and is an identity check. No tested representation rules out all possible uses of Bifid.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment measures color prediction only and creates no candidate private keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment measures color prediction only and creates no candidate private keys."
+    }
+  }
+}

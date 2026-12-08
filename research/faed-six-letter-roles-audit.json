@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-08",
+  "scope": "Test concrete local roles for the six ordinary letters in each of the 91 native variable-width FAED packets. The extra letter is retained as a check target at prime positions, and source order is otherwise fixed.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-faed-poster-holdout-audit.json"
+  ],
+  "ordinary_stream": {
+    "glyphs": 546,
+    "sha256": "f89ac91d979ef153ebc1fd2cdb06f7b1a588bf7a83af170956427de79e1edc0a"
+  },
+  "affine_checks": {
+    "description": "An exact sum of fixed multiples of the six glyph digits plus a constant. For the seventh-letter target, allow the DBBI digit as a seventh input coefficient. The DBBI digit target uses only the six glyphs.",
+    "results": {
+      "extra": {
+        "training": 16,
+        "heldOut": 8,
+        "affine_mod_3_training": false,
+        "affine_mod_9_training": false,
+        "affine_mod_3_full": false,
+        "affine_mod_9_full": false
+      },
+      "DBBI": {
+        "training": 48,
+        "heldOut": 43,
+        "affine_mod_3_training": false,
+        "affine_mod_9_training": false,
+        "affine_mod_3_full": false,
+        "affine_mod_9_full": false
+      }
+    },
+    "solver_controls_passed": true
+  },
+  "direct_integer_bounds": {
+    "description": "A direct byte pair requires both three-letter numbers to be below 256 or the whole six-letter number to be below 65536. Tested consistent order, reversal and digit complement.",
+    "variants": [
+      {
+        "representation": "base 9 A=0",
+        "transform": "native",
+        "triples_within_byte_range": 47,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 10,
+        "total_packets": 91
+      },
+      {
+        "representation": "base 9 A=0",
+        "transform": "reverse",
+        "triples_within_byte_range": 61,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 13,
+        "total_packets": 91
+      },
+      {
+        "representation": "base 9 A=0",
+        "transform": "complement",
+        "triples_within_byte_range": 86,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 15,
+        "total_packets": 91
+      },
+      {
+        "representation": "base 9 A=0",
+        "transform": "reverse_complement",
+        "triples_within_byte_range": 70,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 17,
+        "total_packets": 91
+      },
+      {
+        "representation": "decimal A=1",
+        "transform": "native",
+        "triples_within_byte_range": 22,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 0,
+        "total_packets": 91
+      },
+      {
+        "representation": "decimal A=1",
+        "transform": "reverse",
+        "triples_within_byte_range": 35,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 0,
+        "total_packets": 91
+      },
+      {
+        "representation": "decimal A=1",
+        "transform": "complement",
+        "triples_within_byte_range": 42,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 0,
+        "total_packets": 91
+      },
+      {
+        "representation": "decimal A=1",
+        "transform": "reverse_complement",
+        "triples_within_byte_range": 41,
+        "total_triples": 182,
+        "packets_within_two_byte_range": 0,
+        "total_packets": 91
+      }
+    ]
+  },
+  "within_packet_position_controls": {
+    "description": "Pearson-style discrepancy compared with within-packet shuffled controls. Each control preserves the multiset of glyphs in every individual packet.",
+    "draws": 10000,
+    "observed_statistics": {
+      "all_six": 54.51280257137578,
+      "three_phases": 28.46089269878381,
+      "first_vs_second_triple": 4.220785020659864
+    },
+    "at_least_observed": {
+      "all_six": 465,
+      "three_phases": 225,
+      "first_vs_second_triple": 8286
+    },
+    "seed": "0x5ca7a203"
+  },
+  "direct_byte_pair_bound": {
+    "distinct_glyphs_by_lane": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "max_distinct_high_digit_values_if_every_triplet_is_a_byte": 4,
+    "any_single_lane_can_be_a_high_digit_for_every_packet": false,
+    "explanation": "An unsigned byte written with three base-9 digits has a most-significant digit from 0 to 3. If all nine glyphs occur in a lane, no one-to-one recoding can place that lane within those four values in every packet."
+  },
+  "repeated_three_position_heldout_checks": [
+    {
+      "training_packets": 45,
+      "held_out_packets": 46,
+      "log_score_gain_over_shared_histogram": -3.9768717609021604,
+      "shuffled_held_out_at_least_as_high": 1628,
+      "draws": 10000
+    },
+    {
+      "training_packets": 46,
+      "held_out_packets": 45,
+      "log_score_gain_over_shared_histogram": -9.57926845345565,
+      "shuffled_held_out_at_least_as_high": 1623,
+      "draws": 10000
+    }
+  ],
+  "limits": "The test rejects only these affine checks and these direct numerical encodings. It does not settle whether the six letters carry a more involved payload or merely separate the color digits.",
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment checks numerical packet structure only and derives no private-key candidates."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "The experiment checks numerical packet structure only and derives no private-key candidates."
+    }
+  }
+}
