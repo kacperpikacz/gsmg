@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architect · Full DBBI cell grid</title>
+<style>
+:root {color-scheme:dark; background:#0b1117; color:#edf4f9; font:16px/1.45 system-ui,sans-serif;
+ --ink:#edf4f9; --muted:#a9bdcc; --line:#2c4051; --blue:#a5d6ff; --gold:#ffe092; --teal:#89eaca}
+* {box-sizing:border-box}
+body,h1,h2,p {margin:0}
+main {max-width:107rem; margin:auto; padding:1rem clamp(.8rem,3vw,2.4rem) 2rem}
+nav,.heading,.controls,.modes,.legend,.foot,.cell-top,.tail {display:flex;align-items:center;flex-wrap:wrap}
+nav {gap:.4rem 1rem;border-bottom:1px solid var(--line);padding-bottom:.8rem;font-size:.92rem}
+a {color:var(--blue);text-underline-offset:.2em}
+nav a:first-child {margin-right:auto;font-weight:650;color:var(--ink)}
+.heading {justify-content:space-between;margin:1.15rem 0 .45rem;gap:.45rem 1rem}
+h1 {font-size:clamp(1.9rem,3vw,2.8rem);line-height:1.12;letter-spacing:-.04em}
+.count {color:var(--teal);font-weight:620;font-size:1.05rem}
+.intro {color:var(--muted);max-width:93ch}
+strong {color:var(--ink)}
+code,.digit,.num,.tape,.index,.cell small {font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}
+.controls {gap:.65rem 1.15rem;margin:1.15rem 0 .75rem}
+.modes {gap:.3rem}
+button,select,input {font:inherit;color:inherit}
+button,select,input[type=search] {background:#142332;border:1px solid #425a6e;border-radius:.35rem;padding:.38rem .65rem}
+button,select,label {cursor:pointer}
+.controls {font-size:.92rem}
+button:hover {border-color:var(--blue)}
+button:focus-visible,select:focus-visible,input:focus-visible {outline:2px solid #fefefe;outline-offset:2px}
+button[aria-pressed=true] {background:var(--blue);color:#0b1117;font-weight:650;border-color:var(--blue)}
+input[type=checkbox] {width:1rem;height:1rem;accent-color:var(--teal);vertical-align:middle}
+#query {width:12rem;max-width:100%}
+.search {display:flex;align-items:center;gap:.45rem;margin-left:auto}
+#hits {color:var(--muted);font-size:.88rem}
+.legend {gap:.3rem 1.2rem;font-size:.87rem;color:var(--muted);margin-bottom:1rem}
+.legend b {display:inline-block;width:.8rem;height:.8rem;vertical-align:-1px;margin-right:.35rem;border-radius:.15rem;background:#1a2936;border:1px solid #627483}
+.legend .prime-key {background:#153552;border-color:#5094c8}
+.legend .twin-key {background:#46351a;border-color:#d6a551}
+.legend .empty-key {background:transparent;border:1px dashed #7e94a6}
+#inspect {background:#14242f;border-left:3px solid var(--teal);border-radius:.17rem;padding:.6rem .9rem;margin-bottom:.9rem;display:flex;align-items:baseline;gap:.25rem .9rem;flex-wrap:wrap}
+#inspect strong {font-size:.96rem;color:var(--teal)}
+#equation {color:var(--muted);font-size:.9rem}
+#reading {overflow-wrap:anywhere}
+#board {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.36rem}
+.cell {display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:left;min-width:0;background:#131f2a;border:1px solid #2a3c4a;padding:.59rem .63rem .62rem;border-radius:.35rem;--label:#b5c9d8;--chip:#253644}
+.cell-top {gap:.16rem .45rem;font-size:.77rem;line-height:1.25;color:var(--label)}
+.index {font-weight:600;letter-spacing:-.03em}
+.num {margin-left:auto;white-space:nowrap;font-size:.73rem}
+.digit {border-radius:.2rem;background:var(--chip);font-size:.82rem;color:var(--ink);padding:.13rem .29rem;line-height:1.2;white-space:nowrap}
+.cell.prime {background:#112e47;border-color:#28577c;--chip:#214867;--label:var(--blue)}
+.cell.twin {background:#302817;border-color:#bc9448;--chip:#5a4521;--label:var(--gold)}
+.cell.empty {background:transparent;border:1px dashed #60798b}
+.cell.empty .body {font-style:italic;color:#8da7b7}
+.cell .body {display:block;line-height:1.33;margin:.47rem 0 .5rem;font-size:clamp(.85rem,1.05vw,1.01rem);overflow-wrap:anywhere}
+.tape {display:block;letter-spacing:.11em;line-height:1.3;font-size:.82rem;margin-top:auto;color:var(--label)}
+.cell[aria-current=true] {outline:2px solid var(--teal);outline-offset:-2px}
+.cell:hover {border-color:#e4f2fe}
+mark {background:#245348;color:var(--teal);padding:.01em .18em;border-radius:.18em;font-weight:650}
+.twin .tape {font-weight:600}
+.cell.found {box-shadow:inset 0 0 0 2px var(--gold)}
+.cell.found .body {color:var(--gold)}
+#board.singles {grid-template-columns:repeat(12,minmax(0,1fr));gap:.26rem}
+.singles .cell {padding:.37rem .45rem}
+.singles .body {font-size:.86rem;margin:.27rem 0 0}
+.singles .num {font-size:.69rem}
+.singles .unassigned {background:#20202b;border-color:#615b74;--label:#bdb2df}
+#board.hide-tape .tape {display:none}
+#board.hide-tape:not(.singles) .body {margin-bottom:0}
+.tail {margin-top:.7rem;gap:.5rem 1.2rem;padding:.7rem .85rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-size:.93rem}
+.tail code {color:var(--ink);font-weight:650}
+.foot {gap:.45rem 1.1rem;margin-top:1.1rem;font-size:.89rem}
+@media (max-width:1220px){.cell{padding:.46rem .45rem}.cell-top{gap:.15rem .3rem}.digit{font-size:.74rem}.num{font-size:.68rem}#board.singles{grid-template-columns:repeat(9,minmax(0,1fr))}}
+@media(max-width:1000px){#board{grid-template-columns:repeat(4,minmax(0,1fr))}#board.singles{grid-template-columns:repeat(7,minmax(0,1fr))}.search{margin-left:0}}
+@media(max-width:720px){#board{grid-template-columns:repeat(3,minmax(0,1fr))}#board.singles{grid-template-columns:repeat(4,minmax(0,1fr))}nav a:first-child{width:100%}#query{width:11rem}.controls{gap:.55rem .7rem}.legend{gap:.3rem .8rem}}
+@media(max-width:520px){#board{grid-template-columns:repeat(2,minmax(0,1fr))}#board.singles{grid-template-columns:repeat(3,minmax(0,1fr))}.cell .body{font-size:.85rem}.count{font-size:.97rem}.intro{font-size:.92rem}.legend{font-size:.8rem}.cell{padding:.5rem}.search{width:100%}.controls{font-size:.89rem}}
+@media print{ :root {background:white;color:black;color-scheme:light} main{padding:0} nav,.controls,#inspect,.foot{display:none}.cell{break-inside:avoid} #board{grid-template-columns:repeat(7,minmax(0,1fr))} .cell,.cell.prime,.cell.twin,.cell.empty,.digit,mark {background:white;color:black;--label:#333}.cell .body{font-size:9pt}.intro,.legend,.tail,.tail code,.count,strong{color:#222} }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">GSMG Puzzle Research</a><a href="architect-running-sums.html">Running sums</a><a href="architect.html">Speech</a><a href="faed-marker-predictions.html">FAED markers</a></nav>
+<div class="heading"><h1>The Architect word grid</h1><span class="count">91 groups · 331 assigned words · 3 remaining</span></div>
+<p class="intro">Read across each row. Each cell shows the <strong>group number</strong>, DBBI letter and count, word range, assigned words and FAED packet. Counting starts at <code>a = 0</code>. Select a cell to inspect the running sum.</p>
+<div class="controls">
+<div class="modes" role="group" aria-label="Grid layout"><button type="button" id="groups" aria-pressed="true">91 groups</button><button type="button" id="singles" aria-pressed="false">334 words</button></div>
+<label id="show-packets"><input id="packets" type="checkbox" checked> FAED letters</label>
+<label>Jump to <select id="jump" aria-label="Jump to group"></select></label>
+<div class="search"><input id="query" type="search" aria-label="Find word or FAED packet" placeholder="Find word or packet"><span id="hits" role="status"></span></div>
+</div>
+<div class="legend"><span><b></b>Ordinary group</span><span><b class="prime-key"></b>Prime position</span><span><b class="twin-key"></b>Matching triples · 13 and 71</span><span id="zero-key"><b class="empty-key"></b>Zero words</span></div>
+<div id="inspect" aria-live="polite"><strong id="active"></strong><code id="equation"></code><span id="reading"></span></div>
+<div id="board" aria-label="All DBBI assignments" role="group"></div>
+<div class="tail"><span>After group 91</span><code>332 ciao</code><code>333 bella</code><code>334 o</code><span>Outside the 331-word total</span></div>
+<div class="foot"><a href="architect-running-sums.html">How the two packets select FROM</a><a href="../research/architect-running-sums.json">Data and address checks</a><a href="../src/primary-path/phase3/assets/architect_word_message.txt">Source transcription</a><a href="architect-cell-grid.png">Full-resolution image</a></div>
+</main>
+<script type="application/json" id="source">{"dbbi":"dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe","faed":"faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic","words":["your","life","is","the","sum","of","a","remainder","of","an","unbalanced","equation","inherent","to","the","programming","of","this","puzzle","you","are","the","eventuality","of","an","anomaly","which","despite","my","sincerest","efforts","i","have","been","unable","to","eliminate","from","what","is","otherwise","a","harmony","of","mathematical","precision","while","it","remains","a","burden","to","sedulously","avoid","it","it","is","not","unexpected","and","thus","not","beyond","a","measure","of","control","which","has","led","you","inexorably","here","you","you","havent","answered","my","question","me","quite","right","interesting","that","was","quicker","than","the","others","please","if","you","find","a","way","to","complete","the","last","part","of","the","puzzle","take","the","private","key","youve","earned","it","but","please","take","this","to","heart","that","what","a","wise","man","above","hinted","at","is","worth","hundred","fourty","of","the","investment","thats","what","us","guys","at","gsmg","are","trying","to","accomplish","in","the","end","please","just","help","us","build","it","instead","of","just","waisting","your","lifetime","by","hunting","for","worthless","prices","and","throphies","like","this","im","sorry","to","tell","you","that","youve","come","this","far","but","youll","never","finish","the","last","task","i","expect","you","to","say","bullshit","well","denial","is","the","most","predictable","of","all","human","responses","but","rest","assured","this","will","not","be","the","last","time","i","have","destroyed","a","restless","soul","and","i","have","become","exceedingly","efficient","at","it","the","function","of","the","you","is","now","to","return","to","the","source","codes","allowing","a","temporary","dissemination","of","the","code","you","hopefully","carry","reinserting","the","prime","basics","after","which","you","will","be","required","to","select","from","over","twenty","three","ciphers","sixteen","encryptions","and","or","seven","intertwined","passwords","to","find","the","actual","private","key","note","that","also","brute","forcing","might","be","required","failure","to","comply","with","this","process","will","result","in","a","cataclysmic","system","crash","killing","your","willpower","which","coupled","with","the","extermination","of","your","will","to","live","and","will","ultimately","result","in","the","extinction","of","the","entireness","of","yourself","self","good","luck","nevertheless","i","really","hope","youre","the","one","ciao","bella","o"]}</script>
+<script>
+const $=id=>document.getElementById(id);
+const {dbbi,faed,words}=JSON.parse($('source').textContent);
+const prime=n=>{if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true};
+let word=0,offset=0;
+const records=Array.from(dbbi,(letter,i)=>{
+  const n=i+1, count=letter.charCodeAt(0)-97, start=word, p=prime(n);
+  const packet=faed.slice(offset,offset+6+Number(p)), packetStart=offset;
+  word+=count;
+  offset+=packet.length;
+  const twin=p&&packet.slice(0,3)===packet.slice(4);
+  return {n,letter,count,start,end:word,p,twin,packet,packetStart,items:words.slice(start,word)};
+});
+if(word!==331 || offset!==570 || words.length!==334)throw Error('Source lengths disagree');
+const details=records.flatMap(r=>r.items.map((t,i)=>({r,t,num:r.start+i+1})));
+words.slice(word).forEach((t,i)=>details.push({r:null,t,num:word+i+1}));
+const number=n=>String(n).padStart(2,'0');
+let individual=false,selection=71,wordNo=258;
+function node(tag,cls,value){
+  const el=document.createElement(tag);el.className=cls;el.textContent=value;return el;
+}
+function makeCell(r,entry){
+  const cell=node('button','cell','');
+  if(!r)cell.classList.add('unassigned');
+  else{
+    cell.dataset.group=r.n;
+    if(r.p)cell.classList.add('prime');
+    if(r.twin)cell.classList.add('twin');
+    if(!r.count)cell.classList.add('empty');
+  }
+  const header=node('span','cell-top','');
+  const body=node('span','body','');
+  if(entry){
+    cell.dataset.word=entry.num;
+    header.append(node('span','index',entry.num),node('span','num',r?'G'+number(r.n):'end'));
+    body.append(node(r?.twin && entry.t==='from'?'mark':'span','',entry.t));
+    cell.dataset.terms=entry.t;
+    cell.setAttribute('aria-label','Word '+entry.num+', '+entry.t+(r?', group '+r.n:', unassigned'));
+    cell.append(header,body);
+  }else{
+    const range=r.count>1?(r.start+1)+'–'+r.end:r.count?String(r.end):'—';
+    header.append(node('span','index',number(r.n)),node('span','digit',r.letter+' = '+r.count),node('span','num',range));
+    if(!r.count)body.textContent='No words';
+    r.items.forEach((s,i)=>{
+      if(i)body.append(' ');
+      body.append(node(r.twin&&s==='from'?'mark':'span','',s));
+    });
+    const tape=node('span','tape','');
+    if(r.twin)tape.append(r.packet.slice(0,3)+' ',node('mark','',r.packet[3]),' '+r.packet.slice(4));
+    else tape.textContent=r.packet;
+    cell.append(header,body,tape);
+    cell.dataset.terms=r.items.join(' ');
+    cell.setAttribute('aria-label','Group '+r.n+', '+r.letter+', '+r.count+' words. '+body.textContent+'. FAED '+r.packet);
+  }
+  cell.dataset.fa=r?.packet||'';
+  cell.onclick=()=>choose(r,entry?.num);
+  return cell;
+}
+function choose(r,num){
+  if(r){
+    selection=r.n;
+    wordNo=num??(r.count?r.start+1:0);
+    $('active').textContent='Group '+r.n+(individual?' · Word '+wordNo:'');
+    $('equation').textContent=r.start+' + '+r.count+' = '+r.end;
+    $('reading').textContent=(r.items.join(' ')||'No words')+' · FAED '+(r.packetStart+1)+'–'+(r.packetStart+r.packet.length)+' · '+r.packet;
+  }else{
+    selection=0;wordNo=num;
+    $('active').textContent='Word '+num;
+    $('equation').textContent='Outside DBBI';
+    $('reading').textContent=words[num-1];
+  }
+  $('jump').value=String(selection||0);
+  for(const c of $('board').children)c.setAttribute('aria-current',String(individual?Number(c.dataset.word)===wordNo:Number(c.dataset.group)===selection));
+}
+function draw(){
+  $('board').classList.toggle('singles',individual);
+  $('show-packets').hidden=individual;
+  $('zero-key').hidden=individual;
+  $('groups').setAttribute('aria-pressed',String(!individual));
+  $('singles').setAttribute('aria-pressed',String(individual));
+  $('board').replaceChildren(...(individual?details.map(e=>makeCell(e.r,e)):records.map(r=>makeCell(r))));
+  $('jump').replaceChildren(...records.map(r=>{
+    const opt=new Option(number(r.n)+' · '+r.letter+' = '+r.count,r.n);
+    opt.disabled=individual&&!r.count;return opt;
+  }));
+  if(individual)$('jump').add(new Option('Sign-off','0'));
+  if(individual&&!wordNo){wordNo=records[selection-1].end+1;selection=details[wordNo-1].r.n}
+  if(!individual&&!selection){selection=91;wordNo=331}
+  choose(records[selection-1],wordNo);
+  search(false);
+}
+function scrollToCell(cell){
+  if(!cell)return;
+  cell.focus({preventScroll:true});
+  cell.scrollIntoView({block:'center',inline:'nearest'});
+}
+function search(jump){
+  const query=$('query').value.toLowerCase().trim();
+  const matches=[];
+  for(const c of $('board').children){
+    const yes=query!==''&&((' '+c.dataset.terms+' ').includes(' '+query+' ')||c.dataset.fa===query);
+    c.classList.toggle('found',yes);
+    if(yes)matches.push(c);
+  }
+  $('hits').textContent=query?matches.length+' '+(matches.length===1?'match':'matches'):'';
+  if(jump&&matches.length){
+    const next=matches.findIndex(c=>c.getAttribute('aria-current')==='true');
+    const chosen=matches[(next+1)%matches.length];
+    chosen.click();scrollToCell(chosen);
+  }
+}
+$('groups').onclick=()=>{individual=false;draw()};
+$('singles').onclick=()=>{individual=true;draw()};
+$('query').oninput=()=>search(false);
+$('query').onkeydown=e=>{if(e.key==='Enter')search(true)};
+$('packets').onchange=()=> $('board').classList.toggle('hide-tape',!$('packets').checked);
+$('jump').onchange=()=>{
+  const r=records[Number($('jump').value)-1];
+  choose(r,r?undefined:332);scrollToCell($('board').querySelector('[aria-current=true]'));
+};
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DBBI running sums · GSMG Puzzle Research</title>
+<style>
+:root {color-scheme:dark; background:#0b1117; color:#eff5fa; font:16px/1.5 system-ui,sans-serif; --line:#314554; --muted:#aec1cf; --blue:#a4d5ff; --mint:#91e7ca; --yellow:#ffe294; --panel:#121f2b}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:72rem; margin:auto; padding:1rem clamp(1rem,4vw,2.4rem) 3rem}
+a {color:var(--blue);text-underline-offset:.2em}
+nav, .tools, .legend {display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center}
+nav {border-bottom:1px solid var(--line);padding-bottom:.8rem;font-size:.94rem}
+nav a:first-child {margin-right:auto; font-weight:650;color:inherit}
+h1,h2,h3,p {margin:0}
+h1 {font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.07;letter-spacing:-.04em;margin:1.3rem 0 .65rem}
+h2 {font-size:1.35rem;line-height:1.2;margin-bottom:.6rem}
+h3 {font-size:1.08rem}
+p {max-width:84ch}
+p+p {margin-top:.65rem}
+code,.mono {font-family:ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+section,footer {border-top:1px solid var(--line);padding-top:1.15rem;margin-top:1.45rem}
+footer,.muted,small {color:var(--muted)}
+.compare, .layout {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1rem 0}
+article,aside {background:var(--panel);padding:1rem 1.15rem;border:1px solid var(--line);border-radius:.5rem}
+article h3 {color:var(--blue)}
+.packet {font:600 1.4rem/1.35 ui-monospace,monospace;letter-spacing:.13em;margin:.45rem 0;color:var(--yellow)}
+mark {color:var(--mint);background:#193a34;padding:.03rem .25rem;border-radius:.2rem;font-weight:650}
+article p+p {margin-top:.35rem}
+.caption {font-size:.9rem;color:var(--muted)}
+#gap {color:var(--mint);font-size:1.05rem;font-weight:600}
+.layout {grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:1.6rem}
+button {border:1px solid var(--line);background:#152432;color:inherit;border-radius:.27rem;padding:.3rem .6rem;cursor:pointer;font:inherit}
+button:hover {border-color:var(--blue)}
+button:focus-visible {outline:2px solid white;outline-offset:2px}
+#matrix {display:grid;grid-template-columns:repeat(7,minmax(0,1fr)) 1.2fr 1.35fr;gap:3px;align-items:stretch}
+#matrix button {font:600 1rem ui-monospace,monospace;padding:.36rem .1rem}
+#matrix button[data-prime] {color:var(--blue);background:#1b3650}
+#matrix button[data-twin] {color:var(--yellow);background:#433619;border-color:#ad8e44}
+#matrix button[aria-pressed=true] {outline:2px solid var(--mint);outline-offset:-2px}
+#matrix span {text-align:center;align-self:center;font-size:.86rem;color:var(--muted);font-variant-numeric:tabular-nums}
+#matrix span[data-edge] {color:var(--mint);font-weight:700}
+.tools {gap:.4rem;margin-bottom:.8rem}
+.tools h3 {flex:1}
+aside p {margin-top:.55rem}
+aside hr {border:none;border-top:1px solid var(--line);margin:1rem 0}
+.legend {font-size:.85rem;color:var(--muted);margin:.55rem 0}
+.legend strong {color:var(--blue)}
+.legend b {color:var(--yellow)}
+#range {color:var(--mint)}
+#group {font-size:1.15rem;line-height:1.65}
+#group mark {display:inline}
+summary {cursor:pointer;color:var(--blue)}
+details {margin-top:1rem}
+details p {margin-top:.6rem}
+#twice {scroll-margin-top:1rem}
+#readings {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:.9rem 0}
+.split {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.6rem 0 .2rem}
+.split button {min-width:0;font-size:.95rem;background:#1a2e3e;padding:.4rem .5rem;display:flex;flex-direction:column;text-align:left;overflow-wrap:anywhere}
+.split button span {color:var(--muted);font-size:.77rem;margin-bottom:.3rem}
+.split button:last-child {color:var(--mint);background:#15302d}
+.split button[aria-pressed=true] {border-color:var(--mint)}
+#readings article {padding:.9rem}
+#readings .mono {display:block;font-size:.9rem;color:var(--muted)}
+#ordered {display:flex;flex-wrap:wrap;gap:.3rem;margin:.75rem 0}
+#ordered span {padding:.26rem .46rem;border:1px solid var(--line);border-radius:.32rem;background:var(--panel)}
+#ordered span[data-side=after] {color:var(--blue);background:#162e44}
+#ordered span[data-side=last] {color:var(--mint);background:#15302d}
+#ordered small {font-size:.72rem;margin-right:.35rem}
+@media(max-width:740px){#readings{grid-template-columns:1fr}}
+@media(max-width:740px){.layout,.compare{grid-template-columns:1fr;gap:.85rem}.layout aside{grid-row:1}nav a:first-child{width:100%}#matrix span{font-size:.75rem}article,aside{padding:.85rem}#matrix button{padding:.53rem 0}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">GSMG Puzzle Research</a><a href="architect.html">Architect</a><a href="faed-marker-predictions.html">FAED packets</a><a href="salphaseion.html">SalPhaseIon</a></nav>
+<h1>Two packets point to FROM</h1>
+<p><a href="#twice">Compare the two 32-letter cuts at PRIVATE / KEY and FROM / FIND</a></p>
+<p><a href="architect-cell-grid.html">Open the full cell grid with all 91 groups and 334 words</a> · <a href="architect-cell-grid.png">Full-resolution image</a></p>
+<p>Read DBBI as word counts, starting at <code>a = 0</code> and ending at <code>i = 8</code>. Add each count to the last word position to get the next boundary. This puts <strong>SELECT FROM</strong> in group 71 and leaves only <strong>ciao bella o</strong> after group 91.</p>
+<div class="compare">
+<article>
+<h3>Group 13 · DBBI g · 6 words</h3>
+<div class="packet">ifa <mark>b</mark> ifa</div>
+<p class="caption">Words 37–42 · 36 + 6 = 42</p>
+<p>eliminate <mark>from</mark> what is otherwise a</p>
+<p class="caption">Word 38 · letter offset 173</p>
+<p>Previous group · <strong>have been unable to</strong></p>
+</article>
+<article>
+<h3>Group 71 · DBBI c · 2 words</h3>
+<div class="packet">bei <mark>b</mark> bei</div>
+<p class="caption">Words 257–258 · 256 + 2 = 258</p>
+<p>select <mark>from</mark></p>
+<p class="caption">Word 258 · letter offset 1149</p>
+<p>Previous group · <strong>will be required to</strong></p>
+</article>
+</div>
+<p id="gap">1149 − 173 = 976 · BIP39[976] = key</p>
+<p>These are the only two occurrences of <em>from</em> in the unspaced speech. The difference between their starting positions counts letters, excluding spaces. That difference gives <em>key</em> in the <a href="../src/assets/bip39-english.txt">English word list</a> when counting from zero. Counting from one gives <em>ketchup</em>.</p>
+<section>
+<h2>Follow the running total</h2>
+<p>For example, the first three DBBI letters <code>d b b</code> give groups of 3, 1 and 1 words, ending at <em>is</em>, <em>the</em> and <em>sum</em>. An <code>a</code> leaves the total unchanged. The table shows seven letters per row for readability. Select any letter to inspect its words.</p>
+<div class="layout">
+<div><div id="matrix" role="group" aria-label="DBBI letters and cumulative word positions"></div>
+<div class="legend"><strong>Prime position</strong><b>Matching triples</b><span>Sum · row total</span><span>End · running total</span></div></div>
+<aside>
+<div class="tools"><h3 id="title"></h3><button id="prev" aria-label="Previous group">←</button><button id="next" aria-label="Next group">→</button></div>
+<div aria-live="polite">
+<p id="formula" class="mono"></p>
+<p id="range"></p>
+<p id="group"></p>
+<p id="previous" class="caption"></p>
+<hr>
+<p id="site" class="caption"></p>
+<div id="packet" class="packet"></div>
+<p id="detail"></p>
+</div>
+<div class="tools" style="margin-top:1rem"><button data-go="13">Group 13</button><button data-go="70">70</button><button data-go="71">71</button><button data-go="91">91</button></div>
+</aside>
+</div>
+</section>
+<section>
+<h2>Why these two groups?</h2>
+<p>Give each DBBI position six FAED letters and add one at each prime position. Of the 24 seven-letter packets, only <code>ifa b ifa</code> and <code>bei b bei</code> repeat the first three letters after the middle letter. Both have <code>b</code> in the center. Skipping one word, the value of <code>b</code> under the same numbering, selects the second word.</p>
+<p>Both triples sum to 16 using the separate <code>a = 1</code> convention from the decimal clues. Each preceding group has 16 letters without spaces. That equality depends on switching numbering conventions. With <code>a = 0</code> the sums are 13.</p>
+<details open>
+<summary>What checks out and where the rule fails</summary>
+<p>Only one of the 276 pairs of prime groups has the same second word. Of all 570 circular starts for FAED, only the original start gives two matching-triple packets with the same middle letter. These checks were chosen after inspecting the data.</p>
+<p>The result depends on the transcript’s word breaks. Of 2,048 combinations of documented changes, 56 retain both FROM positions and seven also leave exactly the three sign-off words. These are related versions of the same text. The 976-letter distance itself is independent of spacing.</p>
+<p>Applying the middle-letter rule to every prime group runs past the end 17 times. Only seven selections are valid. In the complete speech another repeated word, <em>the</em>, also occurs 976 letters apart. The alignment gives a possible reading of <code>matrixsumlist</code>, with no confirmed decryption yet.</p>
+</details>
+<details>
+<summary>Verification against the encrypted messages and prize addresses</summary>
+<p>The tests covered group endings, the two 16-letter groups, their joined and interleaved forms, adjacent passages and a 61 × 16 reading of the intervening text. The earlier solved stages reopened as controls. The 1,095 password attempts, 171 direct AES-256 checks and 24 AES-128 checks yielded no readable message. Both published prize addresses had 844 comparisons apiece and zero matches. These counts include repeats across groups.</p>
+</details>
+</section>
+<section id="twice">
+<h2>What happens if we keep only words used twice?</h2>
+<p>Fifteen words occur exactly twice in the Architect speech. Keep one copy of each and remove the spaces. The result has 64 letters. Sorting by first or last appearance gives two different 32-letter boundaries. Select any half to see its exact spelling.</p>
+<div id="readings"></div>
+<p>In the first reading the cut falls between <strong>private</strong> and <strong>key</strong>. In the last reading it falls between <strong>from</strong> and <strong>find</strong>. The six words after that second cut are at positions 271, 274, 275, 283, 302 and 313. They form a selection from the speech, with intervening words omitted.</p>
+<h3 style="margin-top:1rem">Include the nine words that occur three times</h3>
+<p>Sorted by final appearance, 15 of these 24 words end before SELECT and nine end after it. The numbers below are positions in the full speech. Green marks the last seven words.</p>
+<div id="ordered" aria-label="Words by last occurrence"></div>
+<p>Removing <em>from</em> leaves 23 entries, with <em>find</em> in position 16. The last seven read <strong>private key be required with result in</strong>, also 32 letters. Deleting <em>from</em> does not change those last seven words, so their length cannot verify the deletion rule.</p>
+<details>
+<summary>Word-break controls and verification</summary>
+<p>The six-word ending beginning with <em>find</em> appears at the same 32-letter cut in 32 of 2,048 combinations of documented word breaks. These are related versions of the same text. Including the three sign-off words has no effect on the two lists.</p>
+<p>Three of the 24 start-to-start distances divide evenly by 61. FROM spans 16 × 61 letters, FIND spans 13 × 61, and AT spans 7 × 61. We noticed this after examining the distances. There is no confirmed decoding based on the factor.</p>
+<p>The tests included every contiguous 32-letter run of complete words in these lists, the four halves and combinations, and the two right halves and the seven-word ending as optional passphrases with the distance mnemonic. Across these groups 480 password attempts and 78 direct AES key checks produced no readable message. Both prize addresses had 1,824 comparisons each and zero matches. Some inputs repeat across groups.</p>
+<p><a href="../research/architect-double-words.json">Test results and all 32-letter cuts</a> · <a href="../research/architect-double-words.py">Reproduction script</a></p>
+</details>
+</section>
+<section>
+<h2>Do other repeated words give a key?</h2>
+<p>In the 331 assigned words, 15 words occur twice and nine occur three times. In order of first appearance, their first-to-last letter distances give 24 zero-based BIP39 indices. The eight-bit checksum passes. The order of the repeat counts matches only 14 of the 24 poster colors, and 38 of 10,000 shuffled orders also passed the checksum.</p>
+<p>The phrase yielded no readable message. The six direct candidates and 121 derived keys with an empty passphrase yielded 254 comparisons per prize address and no matches. A valid checksum alone does not establish a solution.</p>
+<p><a href="../research/architect-repeat-distances.json">Distances and address checks</a> · <a href="../research/architect-repeat-distances.py">Reproduction script</a></p>
+<h3 id="mnemonic-password" style="margin-top:1.2rem">Does SHA-256 of the mnemonic open a message?</h3>
+<p>OpenSSL confirmed that the lowercase hexadecimal SHA-256 digest failed on the Phase 3.2 terminal, inner SalPhaseIon and Cosmic Duality messages. This held both with single spaces between the 24 words and with all spaces removed. The raw digest also failed as a direct AES-256 key.</p>
+<details>
+<summary>Hash formats, padding and address checks</summary>
+<p>The 324 password tests included alternate encodings, line endings, a second hash and three key derivation settings. OpenSSL independently confirmed all 270 text-password tests. The only padding success used the Base64 digest of the spaced phrase with a trailing CRLF. It produced 79 bytes with no printable run longer than five bytes. That is consistent with a chance padding match.</p>
+<p>We also used each standard hexadecimal digest as the optional BIP39 passphrase with the original 24 words. Across the direct and derived candidates there were 520 comparisons per published address and no matches. These counts include the standard hash checks repeated from the earlier test.</p>
+<p><a href="../research/architect-mnemonic-password.json">Checks by message and address</a> · <a href="../research/architect-mnemonic-password.py">Reproduction script</a></p>
+</details>
+</section>
+<footer><a href="../research/architect-running-sums.json">Data, controls and per-address checks</a> · <a href="../research/architect-running-sums.py">Reproduction script</a> · <a href="../src/primary-path/phase3/assets/architect_word_message.txt">Transcript</a></footer>
+</main>
+<script type="application/json" id="data">{"dbbi":"dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe","faed":"faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic","words":["your","life","is","the","sum","of","a","remainder","of","an","unbalanced","equation","inherent","to","the","programming","of","this","puzzle","you","are","the","eventuality","of","an","anomaly","which","despite","my","sincerest","efforts","i","have","been","unable","to","eliminate","from","what","is","otherwise","a","harmony","of","mathematical","precision","while","it","remains","a","burden","to","sedulously","avoid","it","it","is","not","unexpected","and","thus","not","beyond","a","measure","of","control","which","has","led","you","inexorably","here","you","you","havent","answered","my","question","me","quite","right","interesting","that","was","quicker","than","the","others","please","if","you","find","a","way","to","complete","the","last","part","of","the","puzzle","take","the","private","key","youve","earned","it","but","please","take","this","to","heart","that","what","a","wise","man","above","hinted","at","is","worth","hundred","fourty","of","the","investment","thats","what","us","guys","at","gsmg","are","trying","to","accomplish","in","the","end","please","just","help","us","build","it","instead","of","just","waisting","your","lifetime","by","hunting","for","worthless","prices","and","throphies","like","this","im","sorry","to","tell","you","that","youve","come","this","far","but","youll","never","finish","the","last","task","i","expect","you","to","say","bullshit","well","denial","is","the","most","predictable","of","all","human","responses","but","rest","assured","this","will","not","be","the","last","time","i","have","destroyed","a","restless","soul","and","i","have","become","exceedingly","efficient","at","it","the","function","of","the","you","is","now","to","return","to","the","source","codes","allowing","a","temporary","dissemination","of","the","code","you","hopefully","carry","reinserting","the","prime","basics","after","which","you","will","be","required","to","select","from","over","twenty","three","ciphers","sixteen","encryptions","and","or","seven","intertwined","passwords","to","find","the","actual","private","key","note","that","also","brute","forcing","might","be","required","failure","to","comply","with","this","process","will","result","in","a","cataclysmic","system","crash","killing","your","willpower","which","coupled","with","the","extermination","of","your","will","to","live","and","will","ultimately","result","in","the","extinction","of","the","entireness","of","yourself","self","good","luck","nevertheless","i","really","hope","youre","the","one","ciao","bella","o"]}</script>
+<script>
+const $=id=>document.getElementById(id);
+const {dbbi,faed,words}=JSON.parse($('data').textContent);
+const val=c=>c.charCodeAt(0)-97;
+function prime(n){for(let d=2;d*d<=n;d++)if(n%d===0)return false;return n>1}
+const wrap=$('matrix'), rows=[];
+let total=0, rowSum=0, cursor=0, active=71;
+function numberCell(s,edge=false){
+  const node=document.createElement('span');
+  node.textContent=s;
+  if(edge)node.dataset.edge='';
+  wrap.append(node);
+}
+for(let i=1;i<=7;i++)numberCell(i);
+numberCell('Sum'); numberCell('End');
+for(const [i,c] of [...dbbi].entries()){
+  const n=i+1,count=val(c),start=total,at=cursor;
+  total+=count;
+  rowSum+=count;
+  cursor+=prime(n)?7:6;
+  const packet=faed.slice(at,cursor);
+  const twin=prime(n)&&packet.slice(0,3)===packet.slice(4);
+  const b=document.createElement('button');
+  b.textContent=c;
+  b.setAttribute('aria-label','Group '+n+', '+c+', '+count+' words');
+  b.onclick=()=>pick(n);
+  if(prime(n))b.dataset.prime='';
+  if(twin)b.dataset.twin='';
+  rows.push({n,c,count,start,end:total,at,packet,twin,b});
+  wrap.append(b);
+  if(n%7===0){numberCell(rowSum);numberCell(total,n===70||n===91);rowSum=0}
+}
+if(cursor!==570||total!==331||words.slice(total).join(' ')!=='ciao bella o')throw Error('Source changed');
+function pick(n){
+  active=n;
+  const {c,count,start,end,at,packet,twin}=rows[n-1];
+  rows.forEach(r=>r.b.setAttribute('aria-pressed',String(r.n===n)));
+  $('title').textContent='Group '+n;
+  $('prev').disabled=n===1;
+  $('next').disabled=n===rows.length;
+  $('formula').textContent=c+' = '+count+'  ·  '+start+' + '+count+' = '+end;
+  $('range').textContent=count?(count===1?'Word '+end:'Words '+(start+1)+'–'+end):'Empty group';
+  $('previous').textContent=n===1?'Start of the speech':'Previous group · '+(words.slice(rows[n-2].start,start).join(' ')||'empty');
+  $('group').replaceChildren();
+  $('packet').replaceChildren();
+  const k=prime(n)?val(packet[3]):-1;
+  words.slice(start,end).forEach((w,i)=>{
+    const node=document.createElement(i===k?'mark':'span');
+    node.textContent=w;
+    if(i)$('group').append(' ');
+    $('group').append(node);
+  });
+  $('site').textContent='FAED '+(at+1)+'–'+(at+packet.length);
+  if(!prime(n)){
+    $('packet').textContent=packet;
+    $('detail').textContent='This six-letter packet has no single middle letter.';
+    return;
+  }
+  const m=document.createElement('mark');
+  m.textContent=packet[3];
+  $('packet').append(packet.slice(0,3)+' ',m,' '+packet.slice(4));
+  const lead=twin?'The triples match. ':'The triples differ. ';
+  $('detail').textContent=lead+'Skip '+k+' '+(k===1?'word':'words')+'. '+(k<count?'That gives “'+words[start+k]+'” at word '+(start+k+1)+', letter offset '+words.slice(0,start+k).join('').length+'.':'That leaves no word to select.');
+}
+$('prev').onclick=()=>pick(active-1);
+$('next').onclick=()=>pick(active+1);
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>pick(+b.dataset.go));
+pick(active);
+function showRepeats(){
+  const positions=new Map();
+  for(const [i,w] of words.slice(0,total).entries()){
+    if(!positions.has(w))positions.set(w,[]);
+    positions.get(w).push(i+1);
+  }
+  const entries=[...positions].filter(([,v])=>v.length===2||v.length===3);
+  const byLast=entries.toSorted((a,b)=>a[1].at(-1)-b[1].at(-1));
+  const doubled=entries.filter(([,a])=>a.length===2);
+  for(const [title,items] of [['First appearance',doubled],['Last appearance',byLast.filter(([,p])=>p.length===2)]]){
+    const box=document.createElement('article');
+    const heading=document.createElement('h3');
+    heading.textContent=title;
+    const split=document.createElement('div');
+    split.className='split';
+    const raw=document.createElement('code');
+    raw.className='mono';
+    raw.setAttribute('aria-live','polite');
+    const halves=[[],[]];
+    let length=0;
+    for(const [word] of items){
+      halves[Number(length>=32)].push(word);
+      length+=word.length;
+    }
+    for(const [index,part] of halves.entries()){
+      if(part.join('').length!==32)throw Error('Check the transcript word breaks');
+      const b=document.createElement('button');
+      const label=document.createElement('span');
+      label.textContent=index?'Letters 33–64':'Letters 1–32';
+      b.append(label,part.join(' '));
+      b.onclick=()=>{
+        for(const half of split.children)half.setAttribute('aria-pressed',String(half===b));
+        raw.textContent=part.join('');
+      };
+      split.append(b);
+    }
+    box.append(heading,split,raw);
+    $('readings').append(box);
+    split.lastElementChild.click();
+  }
+  byLast.forEach(([word,occurrences],i)=>{
+    const cell=document.createElement('span');
+    const idx=document.createElement('small');
+    const end=occurrences.at(-1);
+    idx.textContent=end;
+    if(i>=byLast.length-7)cell.dataset.side='last';
+    else if(end>words.indexOf('select')+1)cell.dataset.side='after';
+    cell.title='Word positions '+occurrences.join(', ');
+    cell.append(idx,word);
+    $('ordered').append(cell);
+  });
+}
+showRepeats();
+</script>
+</body>
+</html>

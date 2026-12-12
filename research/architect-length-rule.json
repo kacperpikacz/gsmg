@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-12",
+  "hypothesis": "Give each of the 256 words before SELECT one bit using only its length. Retain the original word order and read each byte most significant bit first.",
+  "controls": [
+    "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+    "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+    "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+  ],
+  "source_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "word_counts_by_length": {
+    "1": 12,
+    "2": 51,
+    "3": 51,
+    "4": 47,
+    "5": 22,
+    "6": 22,
+    "7": 13,
+    "8": 12,
+    "9": 12,
+    "10": 6,
+    "11": 6,
+    "12": 1,
+    "13": 1
+  },
+  "prime_lengths": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "prime_words": 144,
+  "method": "Test prime length and its complement first, then all other nonconstant maps. Each valid 32-byte scalar was checked directly. Every answer was checked via SHA-256, including the corresponding ASCII bit strings. Raw values outside the curve range are recorded separately. The two constant rules are excluded. The separate 16x16 test concatenates row and column sums, with each sum one byte. Every answer follows the solved AES convention on three puzzle messages. Flag any output with at least 80% printable bytes. The imported verifier also checks both forms of scalar one on each call.",
+  "matrix_sums": {
+    "lengths rows then columns": [
+      74,
+      74,
+      82,
+      67,
+      76,
+      69,
+      69,
+      64,
+      65,
+      77,
+      65,
+      65,
+      72,
+      76,
+      70,
+      78,
+      70,
+      64,
+      90,
+      57,
+      75,
+      67,
+      64,
+      60,
+      66,
+      71,
+      88,
+      82,
+      75,
+      68,
+      81,
+      65
+    ],
+    "lengths columns then rows": [
+      70,
+      64,
+      90,
+      57,
+      75,
+      67,
+      64,
+      60,
+      66,
+      71,
+      88,
+      82,
+      75,
+      68,
+      81,
+      65,
+      74,
+      74,
+      82,
+      67,
+      76,
+      69,
+      69,
+      64,
+      65,
+      77,
+      65,
+      65,
+      72,
+      76,
+      70,
+      78
+    ],
+    "prime flag rows then columns": [
+      9,
+      12,
+      6,
+      9,
+      11,
+      10,
+      9,
+      8,
+      10,
+      8,
+      8,
+      8,
+      9,
+      5,
+      11,
+      11,
+      8,
+      8,
+      7,
+      11,
+      9,
+      11,
+      8,
+      9,
+      8,
+      10,
+      9,
+      10,
+      5,
+      10,
+      12,
+      9
+    ],
+    "prime flag columns then rows": [
+      8,
+      8,
+      7,
+      11,
+      9,
+      11,
+      8,
+      9,
+      8,
+      10,
+      9,
+      10,
+      5,
+      10,
+      12,
+      9,
+      9,
+      12,
+      6,
+      9,
+      11,
+      10,
+      9,
+      8,
+      10,
+      8,
+      8,
+      8,
+      9,
+      5,
+      11,
+      11
+    ]
+  },
+  "checks": {
+    "prime_lengths": {
+      "answers": 2,
+      "raw_out_of_range": [],
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 2,
+          "padding": {},
+          "readable": []
+        },
+        "SalPhaseIon": {
+          "attempts": 2,
+          "padding": {},
+          "readable": []
+        },
+        "Cosmic Duality": {
+          "attempts": 2,
+          "padding": {},
+          "readable": []
+        }
+      },
+      "distinct_candidates": 4,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 4,
+          "uncompressed": 4,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 4,
+          "uncompressed": 4,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "remaining_length_rules": {
+      "answers": 8188,
+      "raw_out_of_range": [
+        "(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)"
+      ],
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 8188,
+          "padding": {
+            "1": 27
+          },
+          "readable": []
+        },
+        "SalPhaseIon": {
+          "attempts": 8188,
+          "padding": {
+            "1": 27
+          },
+          "readable": []
+        },
+        "Cosmic Duality": {
+          "attempts": 8188,
+          "padding": {
+            "1": 35
+          },
+          "readable": []
+        }
+      },
+      "distinct_candidates": 16375,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 16375,
+          "uncompressed": 16375,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 16375,
+          "uncompressed": 16375,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "binary_text": {
+      "answers": 8190,
+      "raw_out_of_range": [],
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 8190,
+          "padding": {
+            "1": 25,
+            "2": 1
+          },
+          "readable": []
+        },
+        "SalPhaseIon": {
+          "attempts": 8190,
+          "padding": {
+            "1": 28
+          },
+          "readable": []
+        },
+        "Cosmic Duality": {
+          "attempts": 8190,
+          "padding": {
+            "1": 34,
+            "2": 1
+          },
+          "readable": []
+        }
+      },
+      "distinct_candidates": 8190,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 8190,
+          "uncompressed": 8190,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 8190,
+          "uncompressed": 8190,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "row_and_column_sums": {
+      "answers": 4,
+      "raw_out_of_range": [],
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 4,
+          "padding": {},
+          "readable": []
+        },
+        "SalPhaseIon": {
+          "attempts": 4,
+          "padding": {},
+          "readable": []
+        },
+        "Cosmic Duality": {
+          "attempts": 4,
+          "padding": {},
+          "readable": []
+        }
+      },
+      "distinct_candidates": 8,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 8,
+          "uncompressed": 8,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 8,
+          "uncompressed": 8,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    }
+  }
+}

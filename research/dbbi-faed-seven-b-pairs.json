@@ -1,0 +1,980 @@
+{
+  "date": "2026-12-12",
+  "sources": [
+    "src/secondary-path/phase.html"
+  ],
+  "DBBI_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "FAED_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "raw_parses": {
+    "84": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "83": "BBBBYBBBYYBBBBYBBYYBBYY"
+  },
+  "prime_b_records": [
+    {
+      "position": 2,
+      "key": "b",
+      "letters": "eedfcbd",
+      "start1": 7,
+      "end1": 13,
+      "marker": 24,
+      "extra": "d",
+      "difference": "c"
+    },
+    {
+      "position": 3,
+      "key": "b",
+      "letters": "abhhggc",
+      "start1": 14,
+      "end1": 20,
+      "marker": 23,
+      "extra": "c",
+      "difference": "b"
+    },
+    {
+      "position": 5,
+      "key": "b",
+      "letters": "dgfdgbg",
+      "start1": 27,
+      "end1": 33,
+      "marker": 22,
+      "extra": "g",
+      "difference": "f"
+    },
+    {
+      "position": 7,
+      "key": "b",
+      "letters": "ggiafae",
+      "start1": 40,
+      "end1": 46,
+      "marker": 21,
+      "extra": "e",
+      "difference": "d"
+    },
+    {
+      "position": 11,
+      "key": "b",
+      "letters": "gceifgb",
+      "start1": 65,
+      "end1": 71,
+      "marker": 20,
+      "extra": "b",
+      "difference": "a"
+    },
+    {
+      "position": 31,
+      "key": "b",
+      "letters": "ecbceia",
+      "start1": 191,
+      "end1": 197,
+      "marker": 14,
+      "extra": "a",
+      "difference": "i"
+    },
+    {
+      "position": 79,
+      "key": "b",
+      "letters": "ehceabf",
+      "start1": 490,
+      "end1": 496,
+      "marker": 3,
+      "extra": "f",
+      "difference": "e"
+    }
+  ],
+  "seven_columns_at_prime_b": [
+    "eadggee",
+    "ebggcch",
+    "dhfiebc",
+    "fhdaice",
+    "cggffea",
+    "bgbagib",
+    "dcgebaf"
+  ],
+  "marker_order": "fabegcd",
+  "residuals_reverse": "hheagaeicciieifihcdadfbc",
+  "first_exact_prefix_forcing_one_mirror_map": 15,
+  "mirror_prefix_counts": [
+    {
+      "length": 1,
+      "rules": 16
+    },
+    {
+      "length": 2,
+      "rules": 16
+    },
+    {
+      "length": 3,
+      "rules": 8
+    },
+    {
+      "length": 4,
+      "rules": 4
+    },
+    {
+      "length": 5,
+      "rules": 2
+    },
+    {
+      "length": 6,
+      "rules": 2
+    },
+    {
+      "length": 7,
+      "rules": 2
+    },
+    {
+      "length": 8,
+      "rules": 2
+    },
+    {
+      "length": 9,
+      "rules": 2
+    },
+    {
+      "length": 10,
+      "rules": 2
+    },
+    {
+      "length": 11,
+      "rules": 2
+    },
+    {
+      "length": 12,
+      "rules": 2
+    },
+    {
+      "length": 13,
+      "rules": 2
+    },
+    {
+      "length": 14,
+      "rules": 2
+    },
+    {
+      "length": 15,
+      "rules": 1
+    },
+    {
+      "length": 16,
+      "rules": 1
+    },
+    {
+      "length": 17,
+      "rules": 1
+    },
+    {
+      "length": 18,
+      "rules": 1
+    },
+    {
+      "length": 19,
+      "rules": 1
+    },
+    {
+      "length": 20,
+      "rules": 1
+    },
+    {
+      "length": 21,
+      "rules": 0
+    },
+    {
+      "length": 22,
+      "rules": 0
+    },
+    {
+      "length": 23,
+      "rules": 0
+    }
+  ],
+  "one_error_or_better": {
+    "84": [
+      {
+        "lookup": "BBYYBYYBB",
+        "decoded24": "BBBBYBBBYYBBBBYBBYYBYYBY",
+        "mismatches": [
+          21
+        ]
+      }
+    ],
+    "83": []
+  },
+  "unique_be": {
+    "position": 7,
+    "key": "b",
+    "letters": "ggiafae",
+    "start1": 40,
+    "end1": 46,
+    "marker": 21,
+    "extra": "e",
+    "difference": "d"
+  },
+  "predicted_prime_sums": {
+    "B": 484,
+    "Y": 479
+  },
+  "predicted_bit_from_right1": 5,
+  "predicted_spiral1": 164,
+  "predicted_cell1": [
+    8,
+    5
+  ],
+  "map_from_DBBI_prefix": {
+    "lookup": "BBYYBYYBB",
+    "decoded24": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "mismatches": []
+  },
+  "scope": "Read paired letters at raw prime DBBI positions before loading any poster colors. Hypothesis: the seven b positions give an ordering and the sole b/e pair identifies the changed marker. Cross-check the downstream deductions against the original PNG.",
+  "method": [
+    "Number the raw DBBI positions from one. Packet p has six letters, plus a seventh for a prime p. The extra at the k-th prime is at one-based FAED position 6p+k.",
+    "Take the extras with a b key in increasing p. Compare all seven columns. The poster marker is 25-k in the reversed reading.",
+    "Compute all 24 extra-minus-key residues modulo nine in reverse packet order. Enumerate the 32 binary choices for the five mirror classes of residues r and 8-r.",
+    "Fit only the common first 15 DBBI colors from the two parses, before comparing the predicted colors to the original poster. Also compare both DBBI parses over 23 markers, allowing one error anywhere.",
+    "For the double check, assign 24 successive primes to the recovered color sequence, subtract yellow total from blue, and count that many places from the right within the unique b/e byte. Use the original top-left counterclockwise spiral to locate the tile."
+  ],
+  "poster_comparison": {
+    "source": "src/primary-path/phase0/puzzle.png",
+    "png_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "method": "Original PNG centers at 75-pixel pitch. The candidate calculation used only the two raw source blocks and assumed the known 14×14 counterclockwise geometry.",
+    "painted_sequence": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "poster_matches": 24,
+    "nearwhite_cells1": [
+      [
+        8,
+        5
+      ]
+    ]
+  },
+  "conditioned_extras": {
+    "fixed": "Raw DBBI, all regular FAED letters, inventory of 24 extra letters, exact output colors of BOTH fixed rules. Count distinct assignments of extras at the 24 sites, with indistinguishable copies.",
+    "counts": {
+      "unrestricted": 2245243994,
+      "any_seven": 208562508,
+      "a_g": 13718592,
+      "a_g_and_e_at_21": 4572864
+    },
+    "fractions": {
+      "any_seven": 0.09289079875387476,
+      "a_g": 0.006110067340859347,
+      "a_g_and_e_at_21": 0.0020366891136197824
+    },
+    "limit": "Post-hoc diagnostic. Neither the letter subset nor the reading rule was selected prospectively. This fraction is not a probability that the puzzle creator intended the pattern."
+  },
+  "cyclic_control": {
+    "rule": "Shift the raw FAED stream cyclically with the 24 prime-associated sample positions fixed. Try both orientations. Lists show the shift, seven letters, and markers where the raw pair is b/e.",
+    "orders": {
+      "native": {
+        "distinct_seven": 24,
+        "permutations_of_a_through_g": [
+          [
+            0,
+            "dcgebaf",
+            [
+              21
+            ]
+          ],
+          [
+            291,
+            "fcdagbe",
+            [
+              3
+            ]
+          ]
+        ],
+        "permutations_with_be_at_21": [
+          [
+            0,
+            "dcgebaf",
+            [
+              21
+            ]
+          ]
+        ]
+      },
+      "reverse": {
+        "distinct_seven": 17,
+        "permutations_of_a_through_g": [],
+        "permutations_with_be_at_21": []
+      }
+    },
+    "inference": "Full mirror rule check, allowing at most one mismatch on either DBBI parse.",
+    "fits": {
+      "controls": 1140,
+      "survivors": [
+        {
+          "direction": "native",
+          "shift": 0,
+          "key": "dcgebaf",
+          "lookup": [
+            {
+              "reading": "84",
+              "predicted": "BBBBYBBBYYBBBBYBBYYBYYBY",
+              "changed": [
+                21
+              ],
+              "exact_pair": true
+            }
+          ]
+        },
+        {
+          "direction": "reverse",
+          "shift": 113,
+          "key": "edcfghd",
+          "lookup": [
+            {
+              "reading": "84",
+              "predicted": "BBBBYBBBYYBBBBYBBBYBBYBB",
+              "changed": [
+                18
+              ],
+              "exact_pair": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "structural_address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "The raw pairing, mirror-map inference, alignment and original PNG checks yield colors and coordinates only."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "The raw pairing, mirror-map inference, alignment and original PNG checks yield colors and coordinates only."
+    }
+  },
+  "ordering_tests": {
+    "reference": "The order comes from the actual seventh letters of the seven raw prime-b packets. Candidate orderings are reading the rank sequence as indices and the inverse permutation, in packet and reversed marker order.",
+    "orders_1_based": [
+      [
+        4,
+        3,
+        7,
+        5,
+        2,
+        1,
+        6
+      ],
+      [
+        6,
+        5,
+        2,
+        1,
+        4,
+        7,
+        3
+      ],
+      [
+        6,
+        1,
+        2,
+        5,
+        7,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        4,
+        1,
+        5
+      ]
+    ],
+    "scope": "Test the raw labels, digits, rows of DBBI and six-letter bodies, individual lanes, sorted 7×7 packet square, 7-bit command rows, the seven solved Phase 3 parts (in sequence or interleaved by letter), and seven words immediately preceding SELECT. SHA-256 hex as the password and SHA-256 EVP for AES-256-CBC. Both compressed and uncompressed P2PKH for each SHA-256 candidate. Counts by family overlap.",
+    "controls": [
+      "The three published solved AES gates opened.",
+      "Both P2PKH serializations of scalar 1 passed."
+    ],
+    "groups": {
+      "seven-letter labels": {
+        "materials": 12,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 12,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 12,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 12,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 24,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 24,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "seven packets": {
+        "materials": 56,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 56,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 56,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 56,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 112,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 112,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "seven packet bodies": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 1,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "DBBI rows": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "six-letter bodies in seven rows": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 1,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "FAED body column 1": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "FAED body column 2": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 1,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "FAED body column 3": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "FAED body column 4": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "FAED body column 5": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 1,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "FAED body column 6": {
+        "materials": 40,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 40,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 80,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "seven solved Phase 3 parts": {
+        "materials": 8,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 8,
+            "padding": 1,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 8,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 8,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 16,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 16,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "last seven words before SELECT": {
+        "materials": 16,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 16,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 16,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 16,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 32,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 32,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "seven bit rows of matrixsumlist": {
+        "materials": 4,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 4,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 4,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 4,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 8,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 8,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      },
+      "seven self-indexed packets": {
+        "materials": 16,
+        "plain_signatures": 0,
+        "targets": {
+          "SalPhaseIon": {
+            "attempts": 16,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Cosmic Duality": {
+            "attempts": 16,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          },
+          "Phase 3.2 terminal": {
+            "attempts": 16,
+            "padding": 0,
+            "readable": 0,
+            "recognized": 0
+          }
+        },
+        "address_results": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+            "comparisons": 32,
+            "matches": 0,
+            "status": "no-match"
+          },
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+            "comparisons": 32,
+            "matches": 0,
+            "status": "no-match"
+          }
+        }
+      }
+    },
+    "all_distinct": {
+      "materials": 472,
+      "plain_signatures": 0,
+      "targets": {
+        "SalPhaseIon": {
+          "attempts": 472,
+          "padding": 2,
+          "readable": 0,
+          "recognized": 0
+        },
+        "Cosmic Duality": {
+          "attempts": 472,
+          "padding": 2,
+          "readable": 0,
+          "recognized": 0
+        },
+        "Phase 3.2 terminal": {
+          "attempts": 472,
+          "padding": 1,
+          "readable": 0,
+          "recognized": 0
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 944,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 944,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "sources": [
+      "src/primary-path/phase2/phase.html",
+      "src/primary-path/phase3/assets/architect_word_message.txt",
+      "puzzle_architecture.json",
+      "src/secondary-path/phase.html"
+    ]
+  },
+  "limits": "The page does not specify the packet layout, reflection, or bit direction. Earlier poster work motivated these assumptions. Reproducing the image with the source-only calculation is a retrospective consistency check. It does not show that the author intended a row permutation."
+}

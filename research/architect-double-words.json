@@ -1,0 +1,933 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "architect-repeat-distances.py": "34d233ca1cf0f60e6293664d4622e8e1d10c11425f019721ae72428547ca3ba7",
+    "architect-repeat-distances.json": "fecf0be626a548646f73ca8c349f67b228648bf5d360f6d57085c087636a37ee",
+    "architect-running-sums.py": "6ea7f20fae0beda79969390b14a966c151b7a7719a7b99c144a03c826882775d",
+    "architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "bip39-english.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "architect-historical-spacing.json": "f2f64ffaf137fed9823e226e7d0334c3b3531884f1b0e2034ab475e56f1ae4d1",
+    "phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c"
+  },
+  "formula": "Apply the recorded DBBI endpoint 331 and count complete tokens. Keep each word occurring exactly twice once. Order the 15 retained words by first appearance or by last appearance. Remove spaces. Split the 64 letters in the middle. Including the three sign-off words has no effect.",
+  "halves": {
+    "first": {
+      "left": [
+        "an",
+        "puzzle",
+        "are",
+        "my",
+        "from",
+        "find",
+        "take",
+        "private"
+      ],
+      "right": [
+        "key",
+        "youve",
+        "us",
+        "just",
+        "required",
+        "with",
+        "result"
+      ],
+      "letters": [
+        32,
+        32
+      ]
+    },
+    "last": {
+      "left": [
+        "an",
+        "my",
+        "puzzle",
+        "take",
+        "are",
+        "us",
+        "just",
+        "youve",
+        "from"
+      ],
+      "right": [
+        "find",
+        "private",
+        "key",
+        "required",
+        "with",
+        "result"
+      ],
+      "letters": [
+        32,
+        32
+      ]
+    }
+  },
+  "first_and_last": [
+    {
+      "word": "an",
+      "count": 2,
+      "first": 10,
+      "last": 25,
+      "gap": 78
+    },
+    {
+      "word": "my",
+      "count": 2,
+      "first": 29,
+      "last": 78,
+      "gap": 232
+    },
+    {
+      "word": "puzzle",
+      "count": 2,
+      "first": 19,
+      "last": 103,
+      "gap": 386
+    },
+    {
+      "word": "take",
+      "count": 2,
+      "first": 104,
+      "last": 113,
+      "gap": 39
+    },
+    {
+      "word": "what",
+      "count": 3,
+      "first": 39,
+      "last": 133,
+      "gap": 418
+    },
+    {
+      "word": "are",
+      "count": 2,
+      "first": 21,
+      "last": 138,
+      "gap": 522
+    },
+    {
+      "word": "please",
+      "count": 3,
+      "first": 90,
+      "last": 145,
+      "gap": 219
+    },
+    {
+      "word": "us",
+      "count": 2,
+      "first": 134,
+      "last": 148,
+      "gap": 55
+    },
+    {
+      "word": "just",
+      "count": 2,
+      "first": 146,
+      "last": 153,
+      "gap": 26
+    },
+    {
+      "word": "youve",
+      "count": 2,
+      "first": 108,
+      "last": 172,
+      "gap": 274
+    },
+    {
+      "word": "but",
+      "count": 3,
+      "first": 111,
+      "last": 199,
+      "gap": 379
+    },
+    {
+      "word": "not",
+      "count": 3,
+      "first": 58,
+      "last": 204,
+      "gap": 636
+    },
+    {
+      "word": "last",
+      "count": 3,
+      "first": 99,
+      "last": 207,
+      "gap": 458
+    },
+    {
+      "word": "have",
+      "count": 3,
+      "first": 33,
+      "last": 217,
+      "gap": 802
+    },
+    {
+      "word": "at",
+      "count": 3,
+      "first": 124,
+      "last": 221,
+      "gap": 427
+    },
+    {
+      "word": "from",
+      "count": 2,
+      "first": 38,
+      "last": 258,
+      "gap": 976
+    },
+    {
+      "word": "find",
+      "count": 2,
+      "first": 93,
+      "last": 271,
+      "gap": 793
+    },
+    {
+      "word": "private",
+      "count": 2,
+      "first": 106,
+      "last": 274,
+      "gap": 759
+    },
+    {
+      "word": "key",
+      "count": 2,
+      "first": 107,
+      "last": 275,
+      "gap": 759
+    },
+    {
+      "word": "be",
+      "count": 3,
+      "first": 205,
+      "last": 282,
+      "gap": 371
+    },
+    {
+      "word": "required",
+      "count": 2,
+      "first": 255,
+      "last": 283,
+      "gap": 146
+    },
+    {
+      "word": "with",
+      "count": 2,
+      "first": 287,
+      "last": 302,
+      "gap": 82
+    },
+    {
+      "word": "result",
+      "count": 2,
+      "first": 291,
+      "last": 313,
+      "gap": 116
+    },
+    {
+      "word": "in",
+      "count": 3,
+      "first": 142,
+      "last": 314,
+      "gap": 811
+    }
+  ],
+  "last_order_24": [
+    "an",
+    "my",
+    "puzzle",
+    "take",
+    "what",
+    "are",
+    "please",
+    "us",
+    "just",
+    "youve",
+    "but",
+    "not",
+    "last",
+    "have",
+    "at",
+    "from",
+    "find",
+    "private",
+    "key",
+    "be",
+    "required",
+    "with",
+    "result",
+    "in"
+  ],
+  "third_occurrence_words": [
+    "what",
+    "please",
+    "but",
+    "not",
+    "last",
+    "have",
+    "at",
+    "be",
+    "in"
+  ],
+  "remove_from": {
+    "after_elimination": [
+      "an",
+      "my",
+      "puzzle",
+      "take",
+      "what",
+      "are",
+      "please",
+      "us",
+      "just",
+      "youve",
+      "but",
+      "not",
+      "last",
+      "have",
+      "at",
+      "find",
+      "private",
+      "key",
+      "be",
+      "required",
+      "with",
+      "result",
+      "in"
+    ],
+    "last7": [
+      "private",
+      "key",
+      "be",
+      "required",
+      "with",
+      "result",
+      "in"
+    ],
+    "last7_letters": 32,
+    "unchanged_without_deletion": true
+  },
+  "gap_check": {
+    "width": 61,
+    "hits": [
+      {
+        "word": "from",
+        "count": 2,
+        "first": 38,
+        "last": 258,
+        "gap": 976,
+        "rows": 16
+      },
+      {
+        "word": "find",
+        "count": 2,
+        "first": 93,
+        "last": 271,
+        "gap": 793,
+        "rows": 13
+      },
+      {
+        "word": "at",
+        "count": 3,
+        "first": 124,
+        "last": 221,
+        "gap": 427,
+        "rows": 7
+      }
+    ],
+    "alternative_widths_at_least_61_with_three_matches": {
+      "61": [
+        "from",
+        "find",
+        "at"
+      ]
+    },
+    "reason": "The FROM interval contains 61 rows of 16 letters or 16 rows of 61. This is a divisibility observation, not an instruction."
+  },
+  "controls": {
+    "word_breaks": {
+      "variants": 2048,
+      "exact_331": 10,
+      "right32_unchanged": 32,
+      "last_seven_unchanged": 256,
+      "exact_24": 64,
+      "split_15_9": 16,
+      "checksum_valid": 8,
+      "checksum_valid_and_331": 3,
+      "distinct_vectors_24": 8,
+      "distinct_passing": 1
+    },
+    "caveat": "Every variant has exactly the same underlying letters. The counts measure spacing dependence, not chance of a deliberate construction."
+  },
+  "words_with_32_letters": {
+    "first twice 1-8": [
+      "an",
+      "puzzle",
+      "are",
+      "my",
+      "from",
+      "find",
+      "take",
+      "private"
+    ],
+    "first twice 3-10": [
+      "are",
+      "my",
+      "from",
+      "find",
+      "take",
+      "private",
+      "key",
+      "youve"
+    ],
+    "first twice 9-15": [
+      "key",
+      "youve",
+      "us",
+      "just",
+      "required",
+      "with",
+      "result"
+    ],
+    "first all 2-9": [
+      "puzzle",
+      "are",
+      "my",
+      "have",
+      "from",
+      "what",
+      "not",
+      "please"
+    ],
+    "first all 7-13": [
+      "what",
+      "not",
+      "please",
+      "find",
+      "last",
+      "take",
+      "private"
+    ],
+    "first all 10-17": [
+      "find",
+      "last",
+      "take",
+      "private",
+      "key",
+      "youve",
+      "but",
+      "at"
+    ],
+    "first all 11-19": [
+      "last",
+      "take",
+      "private",
+      "key",
+      "youve",
+      "but",
+      "at",
+      "us",
+      "in"
+    ],
+    "first all 12-20": [
+      "take",
+      "private",
+      "key",
+      "youve",
+      "but",
+      "at",
+      "us",
+      "in",
+      "just"
+    ],
+    "first all 15-23": [
+      "youve",
+      "but",
+      "at",
+      "us",
+      "in",
+      "just",
+      "be",
+      "required",
+      "with"
+    ],
+    "last twice 1-9": [
+      "an",
+      "my",
+      "puzzle",
+      "take",
+      "are",
+      "us",
+      "just",
+      "youve",
+      "from"
+    ],
+    "last twice 3-10": [
+      "puzzle",
+      "take",
+      "are",
+      "us",
+      "just",
+      "youve",
+      "from",
+      "find"
+    ],
+    "last twice 5-12": [
+      "are",
+      "us",
+      "just",
+      "youve",
+      "from",
+      "find",
+      "private",
+      "key"
+    ],
+    "last twice 10-15": [
+      "find",
+      "private",
+      "key",
+      "required",
+      "with",
+      "result"
+    ],
+    "last all 16-22": [
+      "from",
+      "find",
+      "private",
+      "key",
+      "be",
+      "required",
+      "with"
+    ],
+    "last all 18-24": [
+      "private",
+      "key",
+      "be",
+      "required",
+      "with",
+      "result",
+      "in"
+    ]
+  },
+  "method": "Try all first and last lists, their whole-word 32-letter runs, combinations of the four halves, literal deletion of FROM, and fixed color selection. Test both direct and SHA-256 scalars for 32-byte answers and the digest for other answers. Try each value on the three puzzle messages under the solved password convention, and direct 32-byte AES keys. The candidate mnemonic is kept in memory only. Use three 32-letter readings as spaced and unspaced optional passphrases under the same 121 local derivations as the previous repeat-distance audit.",
+  "paths": "Master and first twenty children of m/44'/0'/0'/0, m/44'/0'/0'/1, m/0'/0, m/0'/1, m/0 and m.",
+  "positive_controls": {
+    "reopened_messages": [
+      "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+      "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+      "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    ],
+    "known_BIP44_example": true,
+    "scalar_one_both_forms": true
+  },
+  "counts_only": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Spacing and divisibility controls do not produce keys."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Spacing and divisibility controls do not produce keys."
+    }
+  },
+  "groups": {
+    "lists": {
+      "distinct_answers": 12,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 12,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 12,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 12,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 12,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 12,
+          "uncompressed": 12,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 12,
+          "uncompressed": 12,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "raw_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 0,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 0,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 0,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      }
+    },
+    "whole_word_32": {
+      "distinct_answers": 15,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 15,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 15,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 15,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 485,
+              "sha256": "7a2642102d9019dd580ce212044329153d7273cdabc7f4738d6c02f8fb1e623c",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 30,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 30,
+          "uncompressed": 30,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 30,
+          "uncompressed": 30,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "raw_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 15,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 15,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 15,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      }
+    },
+    "pair_halves": {
+      "distinct_answers": 26,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 26,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "5fc1256f249549438123c918416ed0f5ea398781823f6efa8f0aaffe405d0ecf",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 26,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 26,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 32,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 32,
+          "uncompressed": 32,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 32,
+          "uncompressed": 32,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "raw_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 6,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 6,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 6,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      }
+    },
+    "remove_FROM": {
+      "distinct_answers": 80,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 80,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 80,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 80,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 82,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 82,
+          "uncompressed": 82,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 82,
+          "uncompressed": 82,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "raw_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 2,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 2,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 2,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      }
+    },
+    "combine_with_result": {
+      "distinct_answers": 27,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 27,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 27,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 27,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 30,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 30,
+          "uncompressed": 30,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 30,
+          "uncompressed": 30,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "raw_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 3,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 3,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 3,
+          "valid_padding": 1,
+          "full_attempts": 6,
+          "reviews": []
+        }
+      }
+    }
+  },
+  "derived": {
+    "first right compact": {
+      "distinct_candidates": 121,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "first right spaced": {
+      "distinct_candidates": 121,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "last right compact": {
+      "distinct_candidates": 121,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "last right spaced": {
+      "distinct_candidates": 121,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "last seven compact": {
+      "distinct_candidates": 121,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "last seven spaced": {
+      "distinct_candidates": 121,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 121,
+          "uncompressed": 121,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "totals": {
+    "counting": "Counts include overlaps across families.",
+    "password_attempts": 480,
+    "readable": 0,
+    "direct_AES_keys_by_envelope": 78,
+    "direct_AES_reviews": 0,
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 1824,
+        "matches": 0
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 1824,
+        "matches": 0
+      }
+    }
+  }
+}

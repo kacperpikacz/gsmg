@@ -1,0 +1,1949 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "src/assets/bip39-english.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "research/architect-historical-spacing.json": "f2f64ffaf137fed9823e226e7d0334c3b3531884f1b0e2034ab475e56f1ae4d1",
+    "research/architect-last-occurrences.py": "d7aae57df69adbaa5cf7183add0697fb1d102eb03147213b216a6692196cf7c9",
+    "research/faed-grid-architect.py": "82773457d7299b26a7fe5ead788c3a8d7267009b46670209ffc6663139549112",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c"
+  },
+  "scope": "Does the 67 by six plus 24 by seven split carry the Architect words? Test the reversed sign-off, the SELECT mirror, and other possible choice boundaries.",
+  "counts": {
+    "letters": 570,
+    "short_letters": 402,
+    "long_letters": 168,
+    "distinct_BIP": 67,
+    "after_select_occurrences": 24,
+    "after_select_types": 21,
+    "first_appearances_after_select": 15,
+    "reverse_end": [
+      "o",
+      "bella",
+      "ciao"
+    ],
+    "forward_vocab": [
+      "life",
+      "this",
+      "puzzle",
+      "you",
+      "have",
+      "unable",
+      "what",
+      "burden",
+      "avoid",
+      "beyond",
+      "measure",
+      "control",
+      "question",
+      "right",
+      "that",
+      "please",
+      "find",
+      "way",
+      "private",
+      "key",
+      "heart",
+      "wise",
+      "man",
+      "above",
+      "worth",
+      "hundred",
+      "end",
+      "just",
+      "help",
+      "build",
+      "like",
+      "sorry",
+      "tell",
+      "come",
+      "never",
+      "finish",
+      "task",
+      "expect",
+      "say",
+      "denial",
+      "all",
+      "human",
+      "will",
+      "time",
+      "soul",
+      "become",
+      "now",
+      "return",
+      "source",
+      "code",
+      "carry",
+      "select",
+      "over",
+      "twenty",
+      "three",
+      "seven",
+      "actual",
+      "note",
+      "also",
+      "process",
+      "result",
+      "system",
+      "crash",
+      "live",
+      "good",
+      "hope",
+      "one"
+    ],
+    "backward_vocab": [
+      "one",
+      "hope",
+      "good",
+      "result",
+      "will",
+      "live",
+      "crash",
+      "system",
+      "process",
+      "this",
+      "also",
+      "that",
+      "note",
+      "key",
+      "private",
+      "actual",
+      "find",
+      "seven",
+      "three",
+      "twenty",
+      "over",
+      "select",
+      "you",
+      "carry",
+      "code",
+      "source",
+      "return",
+      "now",
+      "become",
+      "have",
+      "soul",
+      "time",
+      "human",
+      "all",
+      "denial",
+      "say",
+      "expect",
+      "task",
+      "finish",
+      "never",
+      "come",
+      "tell",
+      "sorry",
+      "like",
+      "just",
+      "build",
+      "help",
+      "please",
+      "end",
+      "what",
+      "hundred",
+      "worth",
+      "above",
+      "man",
+      "wise",
+      "heart",
+      "puzzle",
+      "way",
+      "right",
+      "question",
+      "control",
+      "measure",
+      "beyond",
+      "avoid",
+      "burden",
+      "unable",
+      "life"
+    ]
+  },
+  "boundaries": {
+    "word_positions_scanned": 334,
+    "after_24": [
+      257,
+      258
+    ],
+    "before_24": [
+      107
+    ],
+    "selected_rows": [
+      {
+        "word": "key",
+        "position": 107,
+        "before": 24,
+        "after": 75,
+        "words_after": 227,
+        "pair_distances": [
+          85
+        ],
+        "paired_words": [
+          "the"
+        ]
+      },
+      {
+        "word": "select",
+        "position": 257,
+        "before": 75,
+        "after": 24,
+        "words_after": 77,
+        "pair_distances": [
+          54
+        ],
+        "paired_words": [
+          "will"
+        ]
+      },
+      {
+        "word": "from",
+        "position": 258,
+        "before": 76,
+        "after": 24,
+        "words_after": 76,
+        "pair_distances": [],
+        "paired_words": []
+      },
+      {
+        "word": "ciphers",
+        "position": 262,
+        "before": 79,
+        "after": 21,
+        "words_after": 72,
+        "pair_distances": [
+          56
+        ],
+        "paired_words": [
+          "the"
+        ]
+      },
+      {
+        "word": "sixteen",
+        "position": 263,
+        "before": 79,
+        "after": 21,
+        "words_after": 71,
+        "pair_distances": [
+          7,
+          40
+        ],
+        "paired_words": [
+          "to",
+          "the"
+        ]
+      },
+      {
+        "word": "or",
+        "position": 266,
+        "before": 79,
+        "after": 21,
+        "words_after": 68,
+        "pair_distances": [],
+        "paired_words": []
+      },
+      {
+        "word": "seven",
+        "position": 267,
+        "before": 79,
+        "after": 20,
+        "words_after": 67,
+        "pair_distances": [],
+        "paired_words": []
+      },
+      {
+        "word": "passwords",
+        "position": 269,
+        "before": 80,
+        "after": 20,
+        "words_after": 65,
+        "pair_distances": [
+          14,
+          39,
+          46
+        ],
+        "paired_words": [
+          "required",
+          "to",
+          "the"
+        ]
+      },
+      {
+        "word": "key",
+        "position": 275,
+        "before": 83,
+        "after": 16,
+        "words_after": 59,
+        "pair_distances": [
+          28
+        ],
+        "paired_words": [
+          "the"
+        ]
+      }
+    ]
+  },
+  "key_span": {
+    "method": "Exclude the first KEY and include the second. Keep words in speech order. Assign the 24 prime FAED packets in descending order. For each row compare DBBI letter plus seventh FAED letter with the final word.",
+    "key_words": [
+      107,
+      275
+    ],
+    "private_key_occurrences": [
+      [
+        106,
+        107
+      ],
+      [
+        274,
+        275
+      ]
+    ],
+    "BIP39_ordinal_pairs": [
+      [
+        24,
+        25
+      ],
+      [
+        83,
+        84
+      ]
+    ],
+    "rows": [
+      {
+        "row": 1,
+        "word_start": 108,
+        "word_end": 114,
+        "words": [
+          "youve",
+          "earned",
+          "it",
+          "but",
+          "please",
+          "take",
+          "this"
+        ],
+        "packet_position": 89,
+        "packet": "ibdcbah",
+        "pair": "ah",
+        "match": false,
+        "forward": "over",
+        "reverse": "one",
+        "right_rank": 1
+      },
+      {
+        "row": 2,
+        "word_start": 115,
+        "word_end": 121,
+        "words": [
+          "to",
+          "heart",
+          "that",
+          "what",
+          "a",
+          "wise",
+          "man"
+        ],
+        "packet_position": 83,
+        "packet": "gfaaigg",
+        "pair": "ig",
+        "match": false,
+        "forward": "twenty",
+        "reverse": "hope",
+        "right_rank": 2
+      },
+      {
+        "row": 3,
+        "word_start": 122,
+        "word_end": 128,
+        "words": [
+          "above",
+          "hinted",
+          "at",
+          "is",
+          "worth",
+          "hundred",
+          "fourty"
+        ],
+        "packet_position": 79,
+        "packet": "ehceabf",
+        "pair": "bf",
+        "match": false,
+        "forward": "three",
+        "reverse": "good",
+        "right_rank": 3
+      },
+      {
+        "row": 4,
+        "word_start": 129,
+        "word_end": 135,
+        "words": [
+          "of",
+          "the",
+          "investment",
+          "thats",
+          "what",
+          "us",
+          "guys"
+        ],
+        "packet_position": 73,
+        "packet": "hieeeie",
+        "pair": "ee",
+        "match": false,
+        "forward": "seven",
+        "reverse": "result",
+        "right_rank": 4
+      },
+      {
+        "row": 5,
+        "word_start": 136,
+        "word_end": 142,
+        "words": [
+          "at",
+          "gsmg",
+          "are",
+          "trying",
+          "to",
+          "accomplish",
+          "in"
+        ],
+        "packet_position": 71,
+        "packet": "beibbei",
+        "pair": "ci",
+        "match": false,
+        "forward": "find",
+        "reverse": "will",
+        "right_rank": 5
+      },
+      {
+        "row": 6,
+        "word_start": 143,
+        "word_end": 149,
+        "words": [
+          "the",
+          "end",
+          "please",
+          "just",
+          "help",
+          "us",
+          "build"
+        ],
+        "packet_position": 67,
+        "packet": "ggaccde",
+        "pair": "ee",
+        "match": false,
+        "forward": "actual",
+        "reverse": "live",
+        "right_rank": 6
+      },
+      {
+        "row": 7,
+        "word_start": 150,
+        "word_end": 156,
+        "words": [
+          "it",
+          "instead",
+          "of",
+          "just",
+          "waisting",
+          "your",
+          "lifetime"
+        ],
+        "packet_position": 61,
+        "packet": "ehhfdeg",
+        "pair": "cg",
+        "match": false,
+        "forward": "private",
+        "reverse": "will",
+        "right_rank": 5
+      },
+      {
+        "row": 8,
+        "word_start": 157,
+        "word_end": 163,
+        "words": [
+          "by",
+          "hunting",
+          "for",
+          "worthless",
+          "prices",
+          "and",
+          "throphies"
+        ],
+        "packet_position": 59,
+        "packet": "gfhhghb",
+        "pair": "cb",
+        "match": false,
+        "forward": "key",
+        "reverse": "crash",
+        "right_rank": 7
+      },
+      {
+        "row": 9,
+        "word_start": 164,
+        "word_end": 170,
+        "words": [
+          "like",
+          "this",
+          "im",
+          "sorry",
+          "to",
+          "tell",
+          "you"
+        ],
+        "packet_position": 53,
+        "packet": "hhdfdch",
+        "pair": "fh",
+        "match": false,
+        "forward": "note",
+        "reverse": "system",
+        "right_rank": 8
+      },
+      {
+        "row": 10,
+        "word_start": 171,
+        "word_end": 177,
+        "words": [
+          "that",
+          "youve",
+          "come",
+          "this",
+          "far",
+          "but",
+          "youll"
+        ],
+        "packet_position": 47,
+        "packet": "ehahghh",
+        "pair": "fh",
+        "match": false,
+        "forward": "that",
+        "reverse": "result",
+        "right_rank": 4
+      },
+      {
+        "row": 11,
+        "word_start": 178,
+        "word_end": 184,
+        "words": [
+          "never",
+          "finish",
+          "the",
+          "last",
+          "task",
+          "i",
+          "expect"
+        ],
+        "packet_position": 43,
+        "packet": "gifdehe",
+        "pair": "fe",
+        "match": false,
+        "forward": "also",
+        "reverse": "will",
+        "right_rank": 5
+      },
+      {
+        "row": 12,
+        "word_start": 185,
+        "word_end": 191,
+        "words": [
+          "you",
+          "to",
+          "say",
+          "bullshit",
+          "well",
+          "denial",
+          "is"
+        ],
+        "packet_position": 41,
+        "packet": "ibgibgg",
+        "pair": "hg",
+        "match": false,
+        "forward": "this",
+        "reverse": "process",
+        "right_rank": 9
+      },
+      {
+        "row": 13,
+        "word_start": 192,
+        "word_end": 198,
+        "words": [
+          "the",
+          "most",
+          "predictable",
+          "of",
+          "all",
+          "human",
+          "responses"
+        ],
+        "packet_position": 37,
+        "packet": "fifhggc",
+        "pair": "hc",
+        "match": false,
+        "forward": "process",
+        "reverse": "this",
+        "right_rank": 10
+      },
+      {
+        "row": 14,
+        "word_start": 199,
+        "word_end": 205,
+        "words": [
+          "but",
+          "rest",
+          "assured",
+          "this",
+          "will",
+          "not",
+          "be"
+        ],
+        "packet_position": 31,
+        "packet": "ecbceia",
+        "pair": "ba",
+        "match": false,
+        "forward": "will",
+        "reverse": "also",
+        "right_rank": 11
+      },
+      {
+        "row": 15,
+        "word_start": 206,
+        "word_end": 212,
+        "words": [
+          "the",
+          "last",
+          "time",
+          "i",
+          "have",
+          "destroyed",
+          "a"
+        ],
+        "packet_position": 29,
+        "packet": "fbigaic",
+        "pair": "gc",
+        "match": false,
+        "forward": "result",
+        "reverse": "that",
+        "right_rank": 12
+      },
+      {
+        "row": 16,
+        "word_start": 213,
+        "word_end": 219,
+        "words": [
+          "restless",
+          "soul",
+          "and",
+          "i",
+          "have",
+          "become",
+          "exceedingly"
+        ],
+        "packet_position": 23,
+        "packet": "debhheg",
+        "pair": "hg",
+        "match": false,
+        "forward": "system",
+        "reverse": "note",
+        "right_rank": 13
+      },
+      {
+        "row": 17,
+        "word_start": 220,
+        "word_end": 226,
+        "words": [
+          "efficient",
+          "at",
+          "it",
+          "the",
+          "function",
+          "of",
+          "the"
+        ],
+        "packet_position": 19,
+        "packet": "iffaafc",
+        "pair": "ec",
+        "match": false,
+        "forward": "crash",
+        "reverse": "key",
+        "right_rank": 14
+      },
+      {
+        "row": 18,
+        "word_start": 227,
+        "word_end": 233,
+        "words": [
+          "you",
+          "is",
+          "now",
+          "to",
+          "return",
+          "to",
+          "the"
+        ],
+        "packet_position": 17,
+        "packet": "ggafbac",
+        "pair": "ac",
+        "match": false,
+        "forward": "will",
+        "reverse": "private",
+        "right_rank": 15
+      },
+      {
+        "row": 19,
+        "word_start": 234,
+        "word_end": 240,
+        "words": [
+          "source",
+          "codes",
+          "allowing",
+          "a",
+          "temporary",
+          "dissemination",
+          "of"
+        ],
+        "packet_position": 13,
+        "packet": "ifabifa",
+        "pair": "ga",
+        "match": false,
+        "forward": "live",
+        "reverse": "actual",
+        "right_rank": 16
+      },
+      {
+        "row": 20,
+        "word_start": 241,
+        "word_end": 247,
+        "words": [
+          "the",
+          "code",
+          "you",
+          "hopefully",
+          "carry",
+          "reinserting",
+          "the"
+        ],
+        "packet_position": 11,
+        "packet": "gceifgb",
+        "pair": "bb",
+        "match": false,
+        "forward": "will",
+        "reverse": "find",
+        "right_rank": 17
+      },
+      {
+        "row": 21,
+        "word_start": 248,
+        "word_end": 254,
+        "words": [
+          "prime",
+          "basics",
+          "after",
+          "which",
+          "you",
+          "will",
+          "be"
+        ],
+        "packet_position": 7,
+        "packet": "ggiafae",
+        "pair": "be",
+        "match": true,
+        "forward": "result",
+        "reverse": "seven",
+        "right_rank": 18
+      },
+      {
+        "row": 22,
+        "word_start": 255,
+        "word_end": 261,
+        "words": [
+          "required",
+          "to",
+          "select",
+          "from",
+          "over",
+          "twenty",
+          "three"
+        ],
+        "packet_position": 5,
+        "packet": "dgfdgbg",
+        "pair": "bg",
+        "match": false,
+        "forward": "good",
+        "reverse": "three",
+        "right_rank": 19
+      },
+      {
+        "row": 23,
+        "word_start": 262,
+        "word_end": 268,
+        "words": [
+          "ciphers",
+          "sixteen",
+          "encryptions",
+          "and",
+          "or",
+          "seven",
+          "intertwined"
+        ],
+        "packet_position": 3,
+        "packet": "abhhggc",
+        "pair": "bc",
+        "match": false,
+        "forward": "hope",
+        "reverse": "twenty",
+        "right_rank": 20
+      },
+      {
+        "row": 24,
+        "word_start": 269,
+        "word_end": 275,
+        "words": [
+          "passwords",
+          "to",
+          "find",
+          "the",
+          "actual",
+          "private",
+          "key"
+        ],
+        "packet_position": 2,
+        "packet": "eedfcbd",
+        "pair": "bd",
+        "match": false,
+        "forward": "one",
+        "reverse": "over",
+        "right_rank": 21
+      }
+    ],
+    "match_rows": [
+      21
+    ],
+    "all_BE_positions": [
+      205,
+      254,
+      282
+    ],
+    "offsets_from_first_key_in_sevens": [
+      14,
+      21,
+      25
+    ],
+    "equal_word_gaps": [
+      {
+        "starting_anchor": 75,
+        "word": "you",
+        "same_endpoints": true,
+        "matched_rows": []
+      },
+      {
+        "starting_anchor": 106,
+        "word": "private",
+        "same_endpoints": true,
+        "matched_rows": []
+      },
+      {
+        "starting_anchor": 107,
+        "word": "key",
+        "same_endpoints": true,
+        "matched_rows": [
+          21
+        ]
+      },
+      {
+        "starting_anchor": 140,
+        "word": "to",
+        "same_endpoints": true,
+        "matched_rows": []
+      },
+      {
+        "starting_anchor": 152,
+        "word": "of",
+        "same_endpoints": true,
+        "matched_rows": []
+      }
+    ],
+    "repeated_bigrams_at_gap": [
+      {
+        "start": 106,
+        "phrase": [
+          "private",
+          "key"
+        ]
+      }
+    ],
+    "other_two_letter_pairs_in_transcript": [],
+    "translated_windows": 166,
+    "maximum_literal_matches": 1,
+    "position_warning": "The location of packet 21 and the word BE were known beforehand. A match on that row cannot independently verify the other 23."
+  },
+  "spacing": {
+    "method": "All combinations of 11 recorded spacing changes. They preserve the same unspaced plaintext and are not independent random trials.",
+    "variants": 2048,
+    "counts_67_24": 64,
+    "width_equation_only": 64,
+    "key_gap_168": 64,
+    "prime_to_be_at_row21": 64,
+    "all_be_and_keys_on_same_column": 64,
+    "counts_plus_gap": 4,
+    "counts_plus_gap_plus_row21": 4,
+    "counts_plus_gap_plus_row21_plus_all_be": 4,
+    "denial_actual_84_402": 256,
+    "gap_plus_402": 64,
+    "counts_gap_and_402": 4
+  },
+  "rank_test": {
+    "rule": "Assign short packets from the end of FAED to distinct BIP39 words in reverse encounter order. Assign long packets from the end to suffix occurrences from the end. Order-independent intersections below test the first six letters.",
+    "long_bodies_distinct": 24,
+    "overlaps": {
+      "text": 0,
+      "diff": 0
+    },
+    "reverse_examples": {
+      "will": {
+        "short": "fbehgb",
+        "long": [
+          "beibbei",
+          "ehhfdeg",
+          "gifdehe"
+        ]
+      },
+      "result": {
+        "short": "ccahhb",
+        "long": [
+          "hieeeie",
+          "ehahghh"
+        ]
+      }
+    },
+    "pointer_rule": "Try seven bits as a rank in the 67-word list. Each bit can choose any one letter column, either packet direction, raw or residual and an arbitrary symbol-to-bit table learned from every target. The sum is an upper bound.",
+    "best_bits_of_168": 150,
+    "cases": [
+      {
+        "vocabulary": "first",
+        "step": 1,
+        "base": 0,
+        "best_per_bit": [
+          22,
+          22,
+          21,
+          22,
+          20,
+          20,
+          21
+        ],
+        "max_bits": 148
+      },
+      {
+        "vocabulary": "first",
+        "step": 1,
+        "base": 1,
+        "best_per_bit": [
+          23,
+          21,
+          20,
+          21,
+          21,
+          20,
+          21
+        ],
+        "max_bits": 147
+      },
+      {
+        "vocabulary": "first",
+        "step": -1,
+        "base": 0,
+        "best_per_bit": [
+          24,
+          22,
+          21,
+          20,
+          21,
+          20,
+          21
+        ],
+        "max_bits": 149
+      },
+      {
+        "vocabulary": "first",
+        "step": -1,
+        "base": 1,
+        "best_per_bit": [
+          24,
+          22,
+          21,
+          20,
+          20,
+          20,
+          21
+        ],
+        "max_bits": 148
+      },
+      {
+        "vocabulary": "last encountered first",
+        "step": 1,
+        "base": 0,
+        "best_per_bit": [
+          24,
+          24,
+          21,
+          21,
+          21,
+          19,
+          19
+        ],
+        "max_bits": 149
+      },
+      {
+        "vocabulary": "last encountered first",
+        "step": 1,
+        "base": 1,
+        "best_per_bit": [
+          24,
+          24,
+          21,
+          21,
+          20,
+          21,
+          19
+        ],
+        "max_bits": 150
+      },
+      {
+        "vocabulary": "last encountered first",
+        "step": -1,
+        "base": 0,
+        "best_per_bit": [
+          22,
+          22,
+          21,
+          21,
+          20,
+          21,
+          19
+        ],
+        "max_bits": 146
+      },
+      {
+        "vocabulary": "last encountered first",
+        "step": -1,
+        "base": 1,
+        "best_per_bit": [
+          22,
+          22,
+          21,
+          20,
+          21,
+          19,
+          19
+        ],
+        "max_bits": 144
+      },
+      {
+        "vocabulary": "alphabetical",
+        "step": 1,
+        "base": 0,
+        "best_per_bit": [
+          24,
+          22,
+          20,
+          20,
+          20,
+          20,
+          22
+        ],
+        "max_bits": 148
+      },
+      {
+        "vocabulary": "alphabetical",
+        "step": 1,
+        "base": 1,
+        "best_per_bit": [
+          23,
+          20,
+          20,
+          20,
+          21,
+          21,
+          22
+        ],
+        "max_bits": 147
+      },
+      {
+        "vocabulary": "alphabetical",
+        "step": -1,
+        "base": 0,
+        "best_per_bit": [
+          24,
+          20,
+          21,
+          20,
+          21,
+          21,
+          22
+        ],
+        "max_bits": 149
+      },
+      {
+        "vocabulary": "alphabetical",
+        "step": -1,
+        "base": 1,
+        "best_per_bit": [
+          24,
+          21,
+          20,
+          21,
+          20,
+          20,
+          22
+        ],
+        "max_bits": 148
+      }
+    ]
+  },
+  "packing": {
+    "short_rule": "Pack a zero-based 11-bit BIP39 index and the eight-bit absolute word distance from SELECT in six base-nine digits. Try first or last occurrence, either field first.",
+    "long_rule": "Pack two zero-based BIP39 indices as a 22-bit number in seven base-nine digits. Pair the 24 BIP39 items through SELECT in its 77-word left window with the 24 after it. Test each side in either direction and either field first.",
+    "bound": "Count matching digit multiplicities, even allowing arbitrary packet order, arbitrary letter positions and a separate bijective symbol substitution per packet. DBBI subtraction preserves this invariant.",
+    "short_cases": [
+      {
+        "occurrence": "first",
+        "high": "index",
+        "max_by_shape": 55
+      },
+      {
+        "occurrence": "first",
+        "high": "distance",
+        "max_by_shape": 59
+      },
+      {
+        "occurrence": "last",
+        "high": "index",
+        "max_by_shape": 56
+      },
+      {
+        "occurrence": "last",
+        "high": "distance",
+        "max_by_shape": 57
+      }
+    ],
+    "long_cases": [
+      {
+        "left_step": 1,
+        "right_step": 1,
+        "swap": false,
+        "max_by_shape": 19,
+        "all_distinct_required": [
+          [
+            "time",
+            "that",
+            "gihcdaf"
+          ]
+        ]
+      },
+      {
+        "left_step": 1,
+        "right_step": 1,
+        "swap": true,
+        "max_by_shape": 14,
+        "all_distinct_required": [
+          [
+            "three",
+            "you",
+            "giebfch"
+          ]
+        ]
+      },
+      {
+        "left_step": 1,
+        "right_step": -1,
+        "swap": false,
+        "max_by_shape": 14,
+        "all_distinct_required": [
+          [
+            "return",
+            "key",
+            "fgaiech"
+          ],
+          [
+            "carry",
+            "seven",
+            "bagcifh"
+          ]
+        ]
+      },
+      {
+        "left_step": 1,
+        "right_step": -1,
+        "swap": true,
+        "max_by_shape": 15,
+        "all_distinct_required": [
+          [
+            "three",
+            "you",
+            "giebfch"
+          ]
+        ]
+      },
+      {
+        "left_step": -1,
+        "right_step": 1,
+        "swap": false,
+        "max_by_shape": 14,
+        "all_distinct_required": [
+          [
+            "carry",
+            "seven",
+            "bagcifh"
+          ],
+          [
+            "return",
+            "key",
+            "fgaiech"
+          ]
+        ]
+      },
+      {
+        "left_step": -1,
+        "right_step": 1,
+        "swap": true,
+        "max_by_shape": 15,
+        "all_distinct_required": [
+          [
+            "three",
+            "you",
+            "giebfch"
+          ]
+        ]
+      },
+      {
+        "left_step": -1,
+        "right_step": -1,
+        "swap": false,
+        "max_by_shape": 19,
+        "all_distinct_required": [
+          [
+            "time",
+            "that",
+            "gihcdaf"
+          ]
+        ]
+      },
+      {
+        "left_step": -1,
+        "right_step": -1,
+        "swap": true,
+        "max_by_shape": 14,
+        "all_distinct_required": [
+          [
+            "three",
+            "you",
+            "giebfch"
+          ]
+        ]
+      }
+    ],
+    "long_all_distinct_observed": 0,
+    "arbitrary_pair_rule": "All 7! common lane orders, raw and DBBI-subtracted, allowing any two of the 67 dictionary words per row.",
+    "arbitrary_pair_results": [
+      {
+        "field": "text",
+        "layouts": 5040,
+        "natural_order_out_of_range": 5,
+        "best_pair_count": 1,
+        "full_matches": 0
+      },
+      {
+        "field": "diff",
+        "layouts": 5040,
+        "natural_order_out_of_range": 5,
+        "best_pair_count": 2,
+        "full_matches": 0
+      }
+    ]
+  },
+  "reversed_seven": "SEVEN is the fourth BIP39 occurrence after SELECT. Seven is the fourth prime. Both are 21st when both 24-item lists reverse. This pairing cannot resolve direction.",
+  "checks": {
+    "method": "Run the previous three solved AES controls. For each distinct answer in each group attempt each of the three puzzle envelopes using SHA-256 hex as the password and AES-256-CBC with SHA-256 EVP. Test SHA-256 of every answer and 32-byte answers directly in both P2PKH forms against both published targets. Counts can overlap across groups.",
+    "solved_stage_sha256": [
+      "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+      "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+      "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    ],
+    "structural": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "status": "not-run",
+        "comparisons": 0,
+        "reason": "Spacing, bit bounds and word counts alone provide no new key material."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "status": "not-run",
+        "comparisons": 0,
+        "reason": "Spacing, bit bounds and word counts alone provide no new key material."
+      }
+    },
+    "key_layout": {
+      "method": "Test literal row 21, the last four rows, seven columns, b-key row selectors a-g, regular flags and packet sums modulo seven. Reverse rows or words independently. Separately test direct within-word indexing and how well any single A-I bit map predicts dictionary membership or length parity across the 168 words.",
+      "valid_index_bounds": [
+        {
+          "order": "rows 1 within 1",
+          "field": "text",
+          "valid": 74
+        },
+        {
+          "order": "rows 1 within 1",
+          "field": "diff",
+          "valid": 92
+        },
+        {
+          "order": "rows 1 within -1",
+          "field": "text",
+          "valid": 80
+        },
+        {
+          "order": "rows 1 within -1",
+          "field": "diff",
+          "valid": 96
+        },
+        {
+          "order": "rows -1 within 1",
+          "field": "text",
+          "valid": 79
+        },
+        {
+          "order": "rows -1 within 1",
+          "field": "diff",
+          "valid": 95
+        },
+        {
+          "order": "rows -1 within -1",
+          "field": "text",
+          "valid": 77
+        },
+        {
+          "order": "rows -1 within -1",
+          "field": "diff",
+          "valid": 85
+        }
+      ],
+      "max_direct_indices": 96,
+      "best_by_property": {
+        "BIP39": 112,
+        "odd length": 107
+      },
+      "distinct_answers": 268,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 268,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "76fc2bef56b2fa094d3ad49e4531879ce8e9decd191be6e6b06b54e2a5806a34",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 268,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 268,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 490,
+              "sha256": "1f3d89c70d3926c32a7aa5780bfaadb4d28e8dd68a5c500f8ab99a00de0f1393",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 269,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 269,
+          "uncompressed": 269,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 269,
+          "uncompressed": 269,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "poster": {
+      "method": "Map each spiral step to one word after KEY at 107. Step 164 is the near-white tile. The end of byte 21 is step 168. Check the phrase and adjacent rows, markers, DBBI letter selections from the 23-letter phrase, the next 32 words as initials, finals and lengths, two adjacent 32-letter slices, and complements by marker or bit.",
+      "flag_step": 164,
+      "byte_end_step": 168,
+      "phrase": [
+        "find",
+        "the",
+        "actual",
+        "private",
+        "key"
+      ],
+      "letters": 23,
+      "actual_BIP39_index": 23,
+      "directions": {
+        "after first KEY": [
+          "find",
+          "the",
+          "actual",
+          "private",
+          "key"
+        ],
+        "including first KEY": [
+          "to",
+          "find",
+          "the",
+          "actual",
+          "private"
+        ],
+        "before second KEY backwards": [
+          "but",
+          "it",
+          "earned",
+          "youve",
+          "key"
+        ],
+        "including second KEY backwards": [
+          "please",
+          "but",
+          "it",
+          "earned",
+          "youve"
+        ]
+      },
+      "cases_with_equal_ends_or_find": [
+        {
+          "anchor": 75,
+          "word": "you",
+          "span": [
+            "dissemination",
+            "of",
+            "the",
+            "code",
+            "you"
+          ],
+          "equal_ends": true
+        },
+        {
+          "anchor": 106,
+          "word": "private",
+          "span": [
+            "to",
+            "find",
+            "the",
+            "actual",
+            "private"
+          ],
+          "equal_ends": true
+        },
+        {
+          "anchor": 107,
+          "word": "key",
+          "span": [
+            "find",
+            "the",
+            "actual",
+            "private",
+            "key"
+          ],
+          "equal_ends": true
+        },
+        {
+          "anchor": 140,
+          "word": "to",
+          "span": [
+            "extermination",
+            "of",
+            "your",
+            "will",
+            "to"
+          ],
+          "equal_ends": true
+        },
+        {
+          "anchor": 152,
+          "word": "of",
+          "span": [
+            "extinction",
+            "of",
+            "the",
+            "entireness",
+            "of"
+          ],
+          "equal_ends": true
+        }
+      ],
+      "byte21": [
+        {
+          "step": 161,
+          "position": 268,
+          "word": "intertwined",
+          "tile": "0"
+        },
+        {
+          "step": 162,
+          "position": 269,
+          "word": "passwords",
+          "tile": "1"
+        },
+        {
+          "step": 163,
+          "position": 270,
+          "word": "to",
+          "tile": "1"
+        },
+        {
+          "step": 164,
+          "position": 271,
+          "word": "find",
+          "tile": "X"
+        },
+        {
+          "step": 165,
+          "position": 272,
+          "word": "the",
+          "tile": "1"
+        },
+        {
+          "step": 166,
+          "position": 273,
+          "word": "actual",
+          "tile": "1"
+        },
+        {
+          "step": 167,
+          "position": 274,
+          "word": "private",
+          "tile": "1"
+        },
+        {
+          "step": 168,
+          "position": 275,
+          "word": "key",
+          "tile": "Y"
+        }
+      ],
+      "after_FLAG": [
+        "the",
+        "actual",
+        "private",
+        "key",
+        "note",
+        "that",
+        "also",
+        "brute",
+        "forcing",
+        "might",
+        "be",
+        "required",
+        "failure",
+        "to",
+        "comply",
+        "with",
+        "this",
+        "process",
+        "will",
+        "result",
+        "in",
+        "a",
+        "cataclysmic",
+        "system",
+        "crash",
+        "killing",
+        "your",
+        "willpower",
+        "which",
+        "coupled",
+        "with",
+        "the"
+      ],
+      "remaining_after_marker_to_192": [
+        "note",
+        "that",
+        "also",
+        "brute",
+        "forcing",
+        "might",
+        "be",
+        "required",
+        "failure",
+        "to",
+        "comply",
+        "with",
+        "this",
+        "process",
+        "will",
+        "result",
+        "in",
+        "a",
+        "cataclysmic",
+        "system",
+        "crash",
+        "killing",
+        "your",
+        "willpower"
+      ],
+      "tail_BIP39_as_yellow": "YYYBBBBBBBBBYYYYBBBYYBBB",
+      "tail_fit_forward": 10,
+      "tail_fit_reversed": 16,
+      "caution": "The word KEY is fixed by the endpoint. The last five words depend on where that endpoint falls in the existing phrase. The two factorizations of 168 are the same length observation.",
+      "distinct_answers": 184,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 184,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "55f4c1066b10f7fa071663f7e0d26e03f0338c4c60085e7ad5ea6d7140895af2",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 184,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 184,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 532,
+              "sha256": "dedd92b9fbd032565ca08c01785f254dd5d2ed9a4ff3aa4efac060c38817f44b",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 491,
+              "sha256": "cd2e101e28606d1dd5d41e502428034a1bd590544f731cb27b8a02f298f5b081",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 204,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 204,
+          "uncompressed": 204,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 204,
+          "uncompressed": 204,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "halves": {
+      "method": "Start on the first PRIVATE, exclude the second PRIVATE, then bisect at 84 words. Test both parts, a color selection between the halves at the 23 prime positions, mirror and middle-column masks, and letter shifts. Mixed masks align 67 six-letter chunks and 24 sets of word initials or finals with their respective packets, from PRIVATE or just after KEY.",
+      "first": {
+        "first": "private",
+        "last": "well",
+        "length": 357,
+        "bip_count": 33
+      },
+      "second": {
+        "first": "denial",
+        "last": "actual",
+        "length": 402,
+        "bip_count": 26
+      },
+      "word_positions": [
+        106,
+        189,
+        190,
+        273
+      ],
+      "scope_84_windows": 251,
+      "windows_with_402_letters_or_two_zero_based_prime_endpoints": [
+        {
+          "start": 4,
+          "end": 87,
+          "letters": 402,
+          "first": "the",
+          "last": "than",
+          "indices": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "start": 5,
+          "end": 88,
+          "letters": 402,
+          "first": "sum",
+          "last": "the",
+          "indices": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "start": 190,
+          "end": 273,
+          "letters": 402,
+          "first": "denial",
+          "last": "actual",
+          "indices": [
+            467,
+            23
+          ]
+        }
+      ],
+      "same_mirrored_words": 0,
+      "comparison": "The PRIVATE window is words 106-273. The poster window is words 108-275. They overlap. 402 counts letters and 168 counts words.",
+      "simple_map_rule": "One fixed mapping from each plaintext letter to an A-I symbol, fitted to all 402 letters. Try both orientations of packets and letters, raw and DBBI-subtracted.",
+      "best_simple_map": 101,
+      "simple_maps": [
+        {
+          "order": "text 1 1",
+          "consistent_letters": 100
+        },
+        {
+          "order": "text 1 -1",
+          "consistent_letters": 96
+        },
+        {
+          "order": "text -1 1",
+          "consistent_letters": 99
+        },
+        {
+          "order": "text -1 -1",
+          "consistent_letters": 101
+        },
+        {
+          "order": "diff 1 1",
+          "consistent_letters": 89
+        },
+        {
+          "order": "diff 1 -1",
+          "consistent_letters": 90
+        },
+        {
+          "order": "diff -1 1",
+          "consistent_letters": 93
+        },
+        {
+          "order": "diff -1 -1",
+          "consistent_letters": 89
+        }
+      ],
+      "distinct_answers": 168,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 168,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 23,
+              "sha256": "51757707f425283eace853da82febb122ef07f7b30b307a89cac0f13aa64ea84",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 25,
+              "sha256": "b0d8145bdfecc3d3ac0564bb9c04dabfd28351aa4b96aad404302ce30835aa70",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "4349d0e250cba33b9e3e91b65cba8370c08263ad465a9164aaf85c0bffe7ba13",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 168,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 168,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 168,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 168,
+          "uncompressed": 168,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 168,
+          "uncompressed": 168,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "mirror_dictionary": {
+      "method": "For 24-word sequences, test packed 11-bit indices, first/last 32 bytes and joined/spaced words. Try both reading directions, FAED colors choosing between sides, and stable ordering by short-packet sums. Also join each long record to the short record of the same word, test 13-column matrix sums as bytes, decimal strings and backwards word distances from SELECT (zero treated as one), and plus/minus mod 9 on the two six-letter bodies. These are exploratory operations.",
+      "orders_tested": 38,
+      "checksum_passes": [],
+      "distinct_answers": 350,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 350,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "ba67d602eb62e1b1597f1f7464d09d0b1def39a454edbaa6d263d56675c1991a",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 350,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "888a6aee0d5c1db205150af3c2f27b8bcb28372e316fecb367f8d24097ab9c51",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "546a38e3239ff4eba4d613a9aabe5147a1614665a4b8dd0e4ba6763116ee939e",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 350,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 510,
+              "sha256": "eed6ca35642e223e8b28fd6fcf94626d773c3069ac2580ed0019ada60d6439ee",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 430,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 430,
+          "uncompressed": 430,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 430,
+          "uncompressed": 430,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "alternate_choices": {
+      "method": "Take words immediately before each named anchor, reading the speech in normal or reverse word order. Also filter for BIP39 first. Use the last 1, 3, 7, 16, 23, 24 or all available words, with and without spaces.",
+      "locations": [
+        [
+          107,
+          "key"
+        ],
+        [
+          257,
+          "select"
+        ],
+        [
+          258,
+          "from"
+        ],
+        [
+          262,
+          "ciphers"
+        ],
+        [
+          263,
+          "sixteen"
+        ],
+        [
+          266,
+          "or"
+        ],
+        [
+          267,
+          "seven"
+        ],
+        [
+          269,
+          "passwords"
+        ],
+        [
+          275,
+          "key"
+        ]
+      ],
+      "distinct_answers": 342,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 342,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 342,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "a0d7f67e7bab6469ac6cc5fb0899a0795a7b7059595020a77370c9ccd618df98",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "1dc39c75c7a1a5829224004d5834ae713a28739b61cd2d8a760ad1024916308a",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 342,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 496,
+              "sha256": "0dbc8a9af84f1daf4fd0a1772f38660d3c96cc603fbc67fae5b5c9b1e7cec800",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 343,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 343,
+          "uncompressed": 343,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 343,
+          "uncompressed": 343,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    }
+  }
+}

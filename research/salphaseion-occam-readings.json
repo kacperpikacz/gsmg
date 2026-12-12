@@ -1,0 +1,888 @@
+{
+  "date": "2026-12-12",
+  "status": "Unsolved",
+  "scope": "Only the embedded SalPhaseIon puzzle message. Test the simplest literal clue readings first. No permutations, external word lists, arbitrary edits or unrelated ciphers. Counts are distinct within this run, not across the whole repository.",
+  "target": {
+    "name": "salphaseion-inner",
+    "matches_user_input": true,
+    "base64": "U2FsdGVkX186tYU0hVJBXXUnBUO7C0+X4KUWnWkCvoZSxbRD3wNsGWVHefvdrd9zQvX0t8v3jPB4okpspxebRi6sE1BMl5HI8Rku+KejUqTvdWOX6nQjSpepXwGuN/jJ",
+    "decoded_sha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+    "header": "Salted__",
+    "salt_hex": "3ab585348552415d",
+    "encrypted_bytes": 80
+  },
+  "summary": {
+    "distinct_answer_texts": 4115,
+    "valid_padding": 19,
+    "invalid_padding": 4096,
+    "padding_bytes_histogram": {
+      "1": 19
+    },
+    "readable_outputs": 0,
+    "hexadecimal_64_character_tokens": 0,
+    "plausible_key_payloads": 0,
+    "expected_valid_padding_if_random": 16.137,
+    "interpretation": "All valid outputs were 79 bytes. Each failed UTF-8 readability and contained only 23 to 36 printable ASCII bytes including tabs and line breaks. One-byte padding is consistent with chance. No conclusion about the true plaintext follows."
+  },
+  "method": "UTF-8 answer text, lowercase SHA-256 hexadecimal as the OpenSSL password. AES-256-CBC with legacy EVP_BytesToKey and SHA-256, eight-byte salt, PKCS#7 padding. OpenSSL CLI independently reproduced each padding success, all six length-fitting word suffix failures and all three solved examples.",
+  "controls": {
+    "phase2": {
+      "bytes": 648,
+      "sha256": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+      "confirmed_by_openssl": true
+    },
+    "phase3": {
+      "bytes": 4090,
+      "sha256": "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+      "confirmed_by_openssl": true
+    },
+    "phase3.2": {
+      "bytes": 2422,
+      "sha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34",
+      "confirmed_by_openssl": true
+    },
+    "poster": {
+      "decoded": "gsmg.io/theseedisplanted",
+      "binary_sum": 101,
+      "yellow_prime_sum": 479,
+      "blue_prime_sum": 484
+    }
+  },
+  "inputs": {
+    "source_sha256": {
+      "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+      "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+      "src/primary-path/phase0/README.md": "3cd91c3d5b1c55cfbb664ee81c2657c87f547ce964f1b127287f5610021d5d23",
+      "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+      "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c",
+      "research/author-telegram/sowut_messages.json": "1340a2123f45d6b3f38c3f11a526856b394777671209c3a4a308032019e598fd",
+      "output/original-grid.js": "18210cc1b341fb9a4885cbbb9f5f7d3fad2e3715e620fdfd7f0fb3dbaa0a5f54",
+      "research/original-audio-command.json": "76e48b3dbb0f0241b92fc5937e632b85081d4d5853ef72cec3049d3f6d10426d"
+    },
+    "decoded_clues": [
+      "matrixsumlist",
+      "lastwordsbeforearchichoice",
+      "thispassword",
+      "ourfirsthintisyourlastcommand",
+      "enter",
+      "anstoo"
+    ],
+    "author_message_id": 8446,
+    "author_order": "yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyang",
+    "select_word_1_based": 257,
+    "words_before": 256,
+    "letters_before": 1143,
+    "poster_counts": {
+      "binary rows": [
+        6,
+        10,
+        8,
+        7,
+        6,
+        6,
+        5,
+        4,
+        9,
+        9,
+        7,
+        8,
+        7,
+        9
+      ],
+      "binary columns": [
+        8,
+        10,
+        8,
+        10,
+        8,
+        7,
+        3,
+        6,
+        7,
+        5,
+        9,
+        6,
+        6,
+        8
+      ],
+      "yellow rows": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "yellow columns": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "blue rows": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "blue columns": [
+        1,
+        2,
+        3,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "markers rows": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "markers columns": [
+        1,
+        2,
+        3,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        3,
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  "length_check": {
+    "assumption": "With the same cipher and padding as the controls, the plaintext is 64 to 79 bytes. This condition does not constrain the length of the answer used to decrypt it. Fitting the length alone does not verify a plaintext.",
+    "whole_word_endings_that_fit": {
+      "11 spaced": {
+        "text": "reinserting the prime basics after which you will be required to",
+        "bytes": 64,
+        "tested_as_answer": "Invalid padding, independently reproduced with OpenSSL."
+      },
+      "12 spaced": {
+        "text": "carry reinserting the prime basics after which you will be required to",
+        "bytes": 70,
+        "tested_as_answer": "Invalid padding, independently reproduced with OpenSSL."
+      },
+      "13 compact": {
+        "text": "hopefullycarryreinsertingtheprimebasicsafterwhichyouwillberequiredto",
+        "bytes": 68,
+        "tested_as_answer": "Invalid padding, independently reproduced with OpenSSL."
+      },
+      "14 compact": {
+        "text": "youhopefullycarryreinsertingtheprimebasicsafterwhichyouwillberequiredto",
+        "bytes": 71,
+        "tested_as_answer": "Invalid padding, independently reproduced with OpenSSL."
+      },
+      "15 compact": {
+        "text": "codeyouhopefullycarryreinsertingtheprimebasicsafterwhichyouwillberequiredto",
+        "bytes": 75,
+        "tested_as_answer": "Invalid padding, independently reproduced with OpenSSL."
+      },
+      "16 compact": {
+        "text": "thecodeyouhopefullycarryreinsertingtheprimebasicsafterwhichyouwillberequiredto",
+        "bytes": 78,
+        "tested_as_answer": "Invalid padding, independently reproduced with OpenSSL."
+      }
+    }
+  },
+  "accounting": "Families appear in test order. Their padding records include overlaps. Summary counts distinct answer texts. Each family digest covers the readings in generation order after keeping first occurrences, each prefixed by its four-byte big-endian byte length. Whole words use increasing lengths, compact then spaced. The enter variants are literal, LF, CRLF in that order.",
+  "hypotheses": {
+    "direct": {
+      "rule": "Exact decoded phrases, human-readable word boundaries and direct references to the first hint and second answer. Phrases are recorded below.",
+      "generated": 85,
+      "unique": 85,
+      "new_decryptions": 85,
+      "reused_from_earlier_family": 0,
+      "ordered_readings_sha256": "27e9dd068c8ca93d22b903a9ef7cef90c1baed9be6227e15100e133fb23174de",
+      "valid_padding": [],
+      "readings": [
+        "matrix sum list",
+        "matrixsumlist",
+        "last words before archi choice",
+        "lastwordsbeforearchichoice",
+        "this password",
+        "thispassword",
+        "our first hint is your last command",
+        "ourfirsthintisyourlastcommand",
+        "enter",
+        "ans too",
+        "anstoo",
+        "answer two",
+        "answertwo",
+        "answer 2",
+        "answer2",
+        "answer too",
+        "answertoo",
+        "anstwo",
+        "ans2",
+        "sha256",
+        "sha256anstoo",
+        "shabefanstoo",
+        "shabef",
+        "SalPhaseIon",
+        "Cosmic Duality",
+        "CosmicDuality",
+        "salphaseion",
+        "cosmic duality",
+        "cosmicduality",
+        "follow the white rabbit",
+        "followthewhiterabbit",
+        "the white rabbit",
+        "thewhiterabbit",
+        "theseedisplanted",
+        "gsmg.io/theseedisplanted",
+        "HASHTHETEXT",
+        "hashthetext",
+        "hash the text",
+        "giveit",
+        "givetit",
+        "choice",
+        "select",
+        "causality",
+        "Safenet",
+        "safenet",
+        "giveitjustonesecond",
+        "justonesecond",
+        "yellow blue primes",
+        "yellowblueprimes",
+        "yin yang",
+        "yinyang",
+        "the problem is choice",
+        "theproblemischoice",
+        "the problem is",
+        "theproblemis",
+        "return to the source codes",
+        "returntothesourcecodes",
+        "reinserting the prime basics",
+        "reinsertingtheprimebasics",
+        "in front of your eyes",
+        "infrontofyoureyes",
+        "hush hush",
+        "hushhush",
+        "theflowerblossomsthroughwhatseemstobeaconcretesurface",
+        "Roses are White but often Red.\nYellow has a number and so does Blue.\nGo back to the first puzzle piece without further ado.\n\nIt might have shown you only one door, beware that the rabbits nest may contain a whole lot more.\n\nHush hush.",
+        "roses are white but often red yellow has a number and so does blue go back to the first puzzle piece without further ado it might have shown you only one door beware that the rabbits nest may contain a whole lot more hush hush",
+        "rosesarewhitebutoftenredyellowhasanumberandsodoesbluegobacktothefirstpuzzlepiecewithoutfurtheradoitmighthaveshownyouonlyonedoorbewarethattherabbitsnestmaycontainawholelotmorehushhush",
+        "Roses are White but often Red.",
+        "roses are white but often red",
+        "rosesarewhitebutoftenred",
+        "Yellow has a number and so does Blue.",
+        "yellow has a number and so does blue",
+        "yellowhasanumberandsodoesblue",
+        "Go back to the first puzzle piece without further ado.",
+        "go back to the first puzzle piece without further ado",
+        "gobacktothefirstpuzzlepiecewithoutfurtherado",
+        "It might have shown you only one door, beware that the rabbits nest may contain a whole lot more.",
+        "it might have shown you only one door beware that the rabbits nest may contain a whole lot more",
+        "itmighthaveshownyouonlyonedoorbewarethattherabbitsnestmaycontainawholelotmore",
+        "Hush hush.",
+        "matrixsumlistlastwordsbeforearchichoicethispassword",
+        "matrixsumlistlastwordsbeforearchichoicethispasswordourfirsthintisyourlastcommand",
+        "matrixsumlistlastwordsbeforearchichoicethispasswordourfirsthintisyourlastcommandenter",
+        "matrixsumlistlastwordsbeforearchichoicethispasswordourfirsthintisyourlastcommandenteranstoo",
+        "yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyang"
+      ],
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "last words": {
+      "rule": "Each possible nonempty suffix of the 256 words immediately before select, in reading order. Both compact and single-spaced.",
+      "generated": 512,
+      "unique": 511,
+      "new_decryptions": 511,
+      "reused_from_earlier_family": 0,
+      "ordered_readings_sha256": "7860a440faa24a41b505b70d0d914b648d236e458c233b39307e711fd1d8af72",
+      "valid_padding": [
+        {
+          "reading": "40 spaced",
+          "answer_sha256": "c31e1b3dcb2ad191b6c814708c0b8b3e0af7db61aa120f39bf554737c5fbeeb0",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "c814569a3ee73cae30c3f93c27e6609e284337596201f7a6bc1af1533234f6bf",
+          "printable_ASCII_bytes": 35,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "193 compact",
+          "answer_sha256": "a69f70a6172580e750733e6f058a0ed8886654780b2c13be9565ec45e473e01b",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "ccde3be13cd7e89ddb5663356d1d718ef594335a5bc25aa23ac1140fbdade12f",
+          "printable_ASCII_bytes": 35,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "215 spaced",
+          "answer_sha256": "7347abb98ac40939355c023dd164941f1f441d2e4414b3edc2451a32a9c5f9b0",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "bcaea65480e90265bc55f4f75565e50fe95a90d201ac6b4894a57e06306740f9",
+          "printable_ASCII_bytes": 36,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        }
+      ],
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "unspaced Architect": {
+      "rule": "All endings before select in the 1,143-letter stream, allowing for uncertain manual word boundaries. Whole-word overlaps are counted only once across families.",
+      "generated": 1143,
+      "unique": 1143,
+      "new_decryptions": 887,
+      "reused_from_earlier_family": 256,
+      "ordered_readings_sha256": "8c28883273af62724d17d00c37454fa57bbfb41a47792c4608e4fad92d416e88",
+      "valid_padding": [
+        {
+          "reading": "631 letters",
+          "answer_sha256": "25cae08a85e15c48d47cfde8af738f3595850b3ad72b28c0893c4d1fa20ada81",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "6c618f81bd786fdd55ebdbfedbc40ed2d7e69e151dc2acbf6042b23230cc3fa3",
+          "printable_ASCII_bytes": 31,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "804 letters",
+          "answer_sha256": "aadd4382a303da193ab2d2d07706d660d4540397bf38a93d4f7bc434f93c44c7",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "14d8de97463edadeee583d1c44d151d98c424048890683c7949a78ef1817fd82",
+          "printable_ASCII_bytes": 31,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "847 letters",
+          "answer_sha256": "a69f70a6172580e750733e6f058a0ed8886654780b2c13be9565ec45e473e01b",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "ccde3be13cd7e89ddb5663356d1d718ef594335a5bc25aa23ac1140fbdade12f",
+          "printable_ASCII_bytes": 35,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "1046 letters",
+          "answer_sha256": "1f3829a533cc79f58a1d0c0ef542910815563190239222b1fbd53733ae424595",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "ee5ea189a1612dd9a9ef5a6fdd5bc7252939d5c2a965ba91025c257eeca4f1a8",
+          "printable_ASCII_bytes": 29,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "1117 letters",
+          "answer_sha256": "b371b6d5975f5aacfbcd227a21109389b023f100ea274dc91ae1f4f4396144b3",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "bb5216dfc640dac34040d7c590865dfe6f1ed64db8e756dd1d4f45da7929b108",
+          "printable_ASCII_bytes": 34,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        }
+      ],
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "first hint last": {
+      "rule": "Append the original poster command to every whole-word suffix. Keep both parts compact or both parts single-spaced.",
+      "generated": 512,
+      "unique": 512,
+      "new_decryptions": 512,
+      "reused_from_earlier_family": 0,
+      "ordered_readings_sha256": "5ad4dc67bf88e0e2122ab1db8f17b9c83fddb6a7f3e8875075cb6996e83d3e99",
+      "valid_padding": [
+        {
+          "reading": "86 spaced",
+          "answer_sha256": "ce079fb36f6263189e45f36a512331c08060d61a74996ca7a120ec1496de5414",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "650038b3b1e446c5e6846ebd18c0b1f5b78194c3812d9f543f71d1b62bdb02c5",
+          "printable_ASCII_bytes": 33,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        }
+      ],
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "square of words": {
+      "rule": "Place the 256 words before select in a 16 by 16 square in reading order. For each axis take final words, or sum word lengths and read the sums directly or as distances before select.",
+      "generated": 12,
+      "unique": 12,
+      "new_decryptions": 10,
+      "reused_from_earlier_family": 2,
+      "ordered_readings_sha256": "dc185e2e3910b8d9f92b0039917232ddc24904892bc0458d63b8f275a67aa4b1",
+      "valid_padding": [],
+      "readings": {
+        "rows last compact": "programmingiitametopleasefourtyendworthlessbutthetimefunctionofto",
+        "rows last spaced": "programming i it a me to please fourty end worthless but the time function of to",
+        "rows length sum compact": "74748267766969646577656572767078",
+        "rows length sum spaced": "74 74 82 67 76 69 69 64 65 77 65 65 72 76 70 78",
+        "rows distance compact": "iifardeniallastbullshitbullshitmostthethethetheyoulastsayfinish",
+        "rows distance spaced": "i i far denial last bullshit bullshit most the the the the you last say finish",
+        "columns last compact": "thecodeyouhopefullycarryreinsertingtheprimebasicsafterwhichyouwillberequiredto",
+        "columns last spaced": "the code you hopefully carry reinserting the prime basics after which you will be required to",
+        "columns length sum compact": "70649057756764606671888275688165",
+        "columns length sum spaced": "70 64 90 57 75 67 64 60 66 71 88 82 75 68 81 65",
+        "columns distance compact": "saymostsorryresttaskdenialmosthumanistotellfartaskwellbutthe",
+        "columns distance spaced": "say most sorry rest task denial most human is to tell far task well but the"
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "poster groups": {
+      "rule": "Read original grid row or column sums as group sizes. Take the last words of consecutive groups just before select, in reading order. Include original binary, yellow counts, blue counts and counts of all markers. Ignore empty groups.",
+      "generated": 16,
+      "unique": 16,
+      "new_decryptions": 16,
+      "reused_from_earlier_family": 0,
+      "ordered_readings_sha256": "20cf663002e74e61022e1cf416c74675e401a5fad92e004f76c05325dad3d11c",
+      "valid_padding": [],
+      "readings": {
+        "binary rows compact": "pricesthatfinishtotheresponseswilllastioftooftheto",
+        "binary rows spaced": "prices that finish to the responses will last i of to of the to",
+        "binary columns compact": "throphiescomelastisbuttheiandityouallowingcodeprimeto",
+        "binary columns spaced": "throphies come last is but the i and it you allowing code prime to",
+        "yellow rows compact": "primebasicswhichyouwillberequiredto",
+        "yellow rows spaced": "prime basics which you will be required to",
+        "yellow columns compact": "basicsafteryouwillberequiredto",
+        "yellow columns spaced": "basics after you will be required to",
+        "blue rows compact": "codehopefullycarryreinsertingtheprimebasicswhichyouwillbeto",
+        "blue rows spaced": "code hopefully carry reinserting the prime basics which you will be to",
+        "blue columns compact": "codehopefullytheprimebasicswhichyouwillrequiredto",
+        "blue columns spaced": "code hopefully the prime basics which you will required to",
+        "markers rows compact": "sourceallowingatemporaryofcodehopefullyreinsertingprimeafterwhichyoubeto",
+        "markers rows spaced": "source allowing a temporary of code hopefully reinserting prime after which you be to",
+        "markers columns compact": "thecodestemporarydisseminationofcodehopefullyreinsertingthebasicsyouwillbeto",
+        "markers columns spaced": "the codes temporary dissemination of code hopefully reinserting the basics you will be to"
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "author order": {
+      "rule": "Follow message 8446 literally. Join yellow then blue prime sums, the printed grid sums, the last words of those groups and yin yang. Omit the final phrase as a control. Also test the words with the final phrase alone.",
+      "generated": 48,
+      "unique": 48,
+      "new_decryptions": 48,
+      "reused_from_earlier_family": 0,
+      "ordered_readings_sha256": "658ef4e97894bda7c9427a98d6329c6825193da9bcd6585f1cf93a908d5bf26d",
+      "valid_padding": [],
+      "readings": {
+        "binary rows compact full": "479484610876654997879pricesthatfinishtotheresponseswilllastioftoofthetoyinyang",
+        "binary rows compact without yin yang": "479484610876654997879pricesthatfinishtotheresponseswilllastioftooftheto",
+        "binary rows compact words plus yin yang": "pricesthatfinishtotheresponseswilllastioftoofthetoyinyang",
+        "binary rows spaced full": "479 484 6 10 8 7 6 6 5 4 9 9 7 8 7 9 prices that finish to the responses will last i of to of the to yin yang",
+        "binary rows spaced without yin yang": "479 484 6 10 8 7 6 6 5 4 9 9 7 8 7 9 prices that finish to the responses will last i of to of the to",
+        "binary rows spaced words plus yin yang": "prices that finish to the responses will last i of to of the to yin yang",
+        "binary columns compact full": "4794848108108736759668throphiescomelastisbuttheiandityouallowingcodeprimetoyinyang",
+        "binary columns compact without yin yang": "4794848108108736759668throphiescomelastisbuttheiandityouallowingcodeprimeto",
+        "binary columns compact words plus yin yang": "throphiescomelastisbuttheiandityouallowingcodeprimetoyinyang",
+        "binary columns spaced full": "479 484 8 10 8 10 8 7 3 6 7 5 9 6 6 8 throphies come last is but the i and it you allowing code prime to yin yang",
+        "binary columns spaced without yin yang": "479 484 8 10 8 10 8 7 3 6 7 5 9 6 6 8 throphies come last is but the i and it you allowing code prime to",
+        "binary columns spaced words plus yin yang": "throphies come last is but the i and it you allowing code prime to yin yang",
+        "yellow rows compact full": "47948410001211011010primebasicswhichyouwillberequiredtoyinyang",
+        "yellow rows compact without yin yang": "47948410001211011010primebasicswhichyouwillberequiredto",
+        "yellow rows compact words plus yin yang": "primebasicswhichyouwillberequiredtoyinyang",
+        "yellow rows spaced full": "479 484 1 0 0 0 1 2 1 1 0 1 1 0 1 0 prime basics which you will be required to yin yang",
+        "yellow rows spaced without yin yang": "479 484 1 0 0 0 1 2 1 1 0 1 1 0 1 0 prime basics which you will be required to",
+        "yellow rows spaced words plus yin yang": "prime basics which you will be required to yin yang",
+        "yellow columns compact full": "47948400000021021111basicsafteryouwillberequiredtoyinyang",
+        "yellow columns compact without yin yang": "47948400000021021111basicsafteryouwillberequiredto",
+        "yellow columns compact words plus yin yang": "basicsafteryouwillberequiredtoyinyang",
+        "yellow columns spaced full": "479 484 0 0 0 0 0 0 2 1 0 2 1 1 1 1 basics after you will be required to yin yang",
+        "yellow columns spaced without yin yang": "479 484 0 0 0 0 0 0 2 1 0 2 1 1 1 1 basics after you will be required to",
+        "yellow columns spaced words plus yin yang": "basics after you will be required to yin yang",
+        "blue rows compact full": "47948412111011210112codehopefullycarryreinsertingtheprimebasicswhichyouwillbetoyinyang",
+        "blue rows compact without yin yang": "47948412111011210112codehopefullycarryreinsertingtheprimebasicswhichyouwillbeto",
+        "blue rows compact words plus yin yang": "codehopefullycarryreinsertingtheprimebasicswhichyouwillbetoyinyang",
+        "blue rows spaced full": "479 484 1 2 1 1 1 0 1 1 2 1 0 1 1 2 code hopefully carry reinserting the prime basics which you will be to yin yang",
+        "blue rows spaced without yin yang": "479 484 1 2 1 1 1 0 1 1 2 1 0 1 1 2 code hopefully carry reinserting the prime basics which you will be to",
+        "blue rows spaced words plus yin yang": "code hopefully carry reinserting the prime basics which you will be to yin yang",
+        "blue columns compact full": "47948412311201102001codehopefullytheprimebasicswhichyouwillrequiredtoyinyang",
+        "blue columns compact without yin yang": "47948412311201102001codehopefullytheprimebasicswhichyouwillrequiredto",
+        "blue columns compact words plus yin yang": "codehopefullytheprimebasicswhichyouwillrequiredtoyinyang",
+        "blue columns spaced full": "479 484 1 2 3 1 1 2 0 1 1 0 2 0 0 1 code hopefully the prime basics which you will required to yin yang",
+        "blue columns spaced without yin yang": "479 484 1 2 3 1 1 2 0 1 1 0 2 0 0 1 code hopefully the prime basics which you will required to",
+        "blue columns spaced words plus yin yang": "code hopefully the prime basics which you will required to yin yang",
+        "markers rows compact full": "47948422112222221122sourceallowingatemporaryofcodehopefullyreinsertingprimeafterwhichyoubetoyinyang",
+        "markers rows compact without yin yang": "47948422112222221122sourceallowingatemporaryofcodehopefullyreinsertingprimeafterwhichyoubeto",
+        "markers rows compact words plus yin yang": "sourceallowingatemporaryofcodehopefullyreinsertingprimeafterwhichyoubetoyinyang",
+        "markers rows spaced full": "479 484 2 2 1 1 2 2 2 2 2 2 1 1 2 2 source allowing a temporary of code hopefully reinserting prime after which you be to yin yang",
+        "markers rows spaced without yin yang": "479 484 2 2 1 1 2 2 2 2 2 2 1 1 2 2 source allowing a temporary of code hopefully reinserting prime after which you be to",
+        "markers rows spaced words plus yin yang": "source allowing a temporary of code hopefully reinserting prime after which you be to yin yang",
+        "markers columns compact full": "47948412311222123112thecodestemporarydisseminationofcodehopefullyreinsertingthebasicsyouwillbetoyinyang",
+        "markers columns compact without yin yang": "47948412311222123112thecodestemporarydisseminationofcodehopefullyreinsertingthebasicsyouwillbeto",
+        "markers columns compact words plus yin yang": "thecodestemporarydisseminationofcodehopefullyreinsertingthebasicsyouwillbetoyinyang",
+        "markers columns spaced full": "479 484 1 2 3 1 1 2 2 2 1 2 3 1 1 2 the codes temporary dissemination of code hopefully reinserting the basics you will be to yin yang",
+        "markers columns spaced without yin yang": "479 484 1 2 3 1 1 2 2 2 1 2 3 1 1 2 the codes temporary dissemination of code hopefully reinserting the basics you will be to",
+        "markers columns spaced words plus yin yang": "the codes temporary dissemination of code hopefully reinserting the basics you will be to yin yang"
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "yin yang": {
+      "rule": "Message 8446 puts yinyang immediately after lastwordsbeforearchichoice. Append it to each whole-word ending, with consistent spacing.",
+      "generated": 512,
+      "unique": 512,
+      "new_decryptions": 512,
+      "reused_from_earlier_family": 0,
+      "ordered_readings_sha256": "923388fe7440f6bd454cd15442e15ae1594efa883178eab906d2b7b0e664463f",
+      "valid_padding": [
+        {
+          "reading": "113 spaced",
+          "answer_sha256": "972d7829ce373ba499a49ee5e5edbd38e150322d4df0b75dd67c954665153193",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "a0127c8360b128b5537acc1e570d6bfeb090d75a7d019fe75eed1755731b9aee",
+          "printable_ASCII_bytes": 23,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        }
+      ],
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    },
+    "enter": {
+      "rule": "Test enter after every whole-word ending as the literal word in matching spacing, a line feed or a carriage return followed by a line feed. None of the three solved controls required a trailing newline.",
+      "generated": 1536,
+      "unique": 1534,
+      "new_decryptions": 1534,
+      "reused_from_earlier_family": 0,
+      "ordered_readings_sha256": "d9eedcc59a22b5ef690402a47ceee63d2d16ca458825d0afd3b3e53e6cc17eeb",
+      "valid_padding": [
+        {
+          "reading": "92 spaced LF",
+          "answer_sha256": "94e89cc10ab0fbaebbcde491d27ca105ce77a13b3ac3be0d096bafe674cf072c",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "6876095bb7e733ee574e4a08f0e25111e95a2e3699fcbe263bd95ff047b778ba",
+          "printable_ASCII_bytes": 29,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "107 compact CRLF",
+          "answer_sha256": "63b4d023262074e6dc6f62f65a5ec62d6d6d3126ff66887aff974932dd8313be",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "114aeea3f5059baff0bf8efb1a84063a601256aaad9cdbbf6eda6065521669ac",
+          "printable_ASCII_bytes": 34,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "131 compact CRLF",
+          "answer_sha256": "d8e6107e9a048451542da110c6a34cfb82c32e7e08796b1898d55c61e938d0c7",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "4edc331dc94538f9d324ccef82885ca607bcca87d7911075b9a1eeb7c20011c5",
+          "printable_ASCII_bytes": 32,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "142 spaced literal",
+          "answer_sha256": "7edad38492532a6045fdc093e028a0e0cd588b7a11812c06455a12640f84f6ae",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "c9bc372918cb04f9c09f912105c66fb3679736bb11b05d47033b002042784555",
+          "printable_ASCII_bytes": 29,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "194 compact LF",
+          "answer_sha256": "a9c904b10377bf9a2f74050d8baf1c8942e0c0489da0ff929ab3691b4e675180",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "30b588d93d8eaa2fc05a913976616dabc328ea7e97557890b5c63620ec58e3f1",
+          "printable_ASCII_bytes": 23,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "212 spaced CRLF",
+          "answer_sha256": "bdcce8aaa03d450e040d45374d2cd07e8adb9bd6369f95fa0e0bcf7bbc38ee7f",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "a40a05eee4fa06030cb07d76a00c0d44f5d4a90be44e11bbd4855c40dcff9803",
+          "printable_ASCII_bytes": 28,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "226 spaced CRLF",
+          "answer_sha256": "1ff9c1baa7aaa1629bcbb0b6f81115091d6a7cf5ee029d89bec95dca2da1eefa",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "52c0fecae63d6404829845e70e09b8a7f3b0c18fc1125b0c4e48326a4e985b57",
+          "printable_ASCII_bytes": 29,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "228 spaced LF",
+          "answer_sha256": "dd87255044f105b7222f486e5988f393dbd595d4c9b9209ac299a74695340908",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "2d9ba2d8afde797013da5765dcd40c36ab0b52fa05bbd1a46edbcee045badaa7",
+          "printable_ASCII_bytes": 29,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "238 spaced literal",
+          "answer_sha256": "f3eacc1b04f34f68e3f4ead9f815aa6ddc16540ee1753a1aee6b9d6cdc32fb2a",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "9c19f086ccdb8964408bd6c4a8155d3b101bb655f531ce7c5f3788edc1e5dcbd",
+          "printable_ASCII_bytes": 31,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        },
+        {
+          "reading": "245 spaced CRLF",
+          "answer_sha256": "73d524a96dcb9cb2f9603999cdc48a5a3309358d02a7becfc26b1ac5ac46e3b1",
+          "padding_bytes": 1,
+          "bytes": 79,
+          "plaintext_sha256": "e18341f40ae0b761702c90a9225ae8bd1649cf1f01ab52fa7deb541f2151c690",
+          "printable_ASCII_bytes": 32,
+          "readable_utf8": false,
+          "hex_64_token": false,
+          "possible_wif": false,
+          "two_32_byte_values": false,
+          "confirmed_by_openssl": true
+        }
+      ],
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "ran": false,
+          "comparisons": 0,
+          "reason": "No candidate private key recovered from this puzzle reading."
+        }
+      },
+      "readable_outputs": 0
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "No candidate private key recovered from this puzzle reading."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "ran": false,
+      "comparisons": 0,
+      "reason": "No candidate private key recovered from this puzzle reading."
+    }
+  }
+}

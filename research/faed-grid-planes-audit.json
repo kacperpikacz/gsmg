@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-11",
+  "scope": "Use only raw A–I letters in DBBI and FAED. Express the established binary color rules as two simple lines in a row-major 3×3 alphabet. Extend those fixed flags to unused regular glyphs and test fixed direct bit encodings and literal column sums. The poster and previous DBBI parse are read only as reference outputs.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "research/dbbi-faed-poster-holdout-audit.json",
+    "src/primary-path/phase2/phase.html",
+    "puzzle_architecture.json"
+  ],
+  "alphabet_rows": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "derived_rule": {
+    "B_code": 2,
+    "Y_code": 25,
+    "anchor_coordinates": "Convert A1Z26 codes to zero-based indices modulo 9: B gives b; Y gives g. B fixes the middle column. Of the two diagonals, only the main diagonal keeps g yellow.",
+    "categorization": {
+      "middle": "beh",
+      "diagonal": "aei",
+      "union": "abehi"
+    },
+    "notes": "The 3×3 representation and modulo-9 anchors are retrospective choices. The two line tests are equivalent to the previously successful glyph maps."
+  },
+  "geometry_cases": [
+    {
+      "column1": 1,
+      "diagonal": "main",
+      "matchesAnchors": false,
+      "posterMatches": 17,
+      "DBBI83Matches": 8
+    },
+    {
+      "column1": 1,
+      "diagonal": "anti",
+      "matchesAnchors": false,
+      "posterMatches": 8,
+      "DBBI83Matches": 8
+    },
+    {
+      "column1": 2,
+      "diagonal": "main",
+      "matchesAnchors": true,
+      "posterMatches": 24,
+      "DBBI83Matches": 23
+    },
+    {
+      "column1": 2,
+      "diagonal": "anti",
+      "matchesAnchors": false,
+      "posterMatches": 11,
+      "DBBI83Matches": 23
+    },
+    {
+      "column1": 3,
+      "diagonal": "main",
+      "matchesAnchors": false,
+      "posterMatches": 14,
+      "DBBI83Matches": 11
+    },
+    {
+      "column1": 3,
+      "diagonal": "anti",
+      "matchesAnchors": false,
+      "posterMatches": 10,
+      "DBBI83Matches": 11
+    }
+  ],
+  "raw_outputs": {
+    "poster": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "dbbi83": "BBBBYBBBYYBBBBYBBYYBBYY"
+  },
+  "followup": {
+    "models": [
+      "unchanged DBBI",
+      "raw fixed records",
+      "91 regular records",
+      "91 regular records minus DBBI",
+      "91 key plus regular residues",
+      "24 prime extras minus DBBI"
+    ],
+    "distinct_byte_candidates": 472,
+    "exact_recovered_fragments": [],
+    "column_sum_vectors": {
+      "91 regular records/row": {
+        "middle": [
+          13,
+          12,
+          17,
+          14,
+          10,
+          13,
+          9,
+          19,
+          16,
+          15,
+          12,
+          6,
+          11
+        ],
+        "diagonal": [
+          15,
+          13,
+          13,
+          14,
+          13,
+          18,
+          16,
+          15,
+          14,
+          18,
+          11,
+          17,
+          14
+        ],
+        "union": [
+          19,
+          21,
+          26,
+          21,
+          18,
+          26,
+          21,
+          26,
+          23,
+          31,
+          18,
+          22,
+          21
+        ],
+        "middle minus diagonal": [
+          -2,
+          -1,
+          4,
+          0,
+          -3,
+          -5,
+          -7,
+          4,
+          2,
+          -3,
+          1,
+          -11,
+          -3
+        ]
+      },
+      "91 regular records/column": {
+        "middle": [
+          10,
+          12,
+          13,
+          11,
+          14,
+          11,
+          13,
+          14,
+          12,
+          9,
+          14,
+          17,
+          17
+        ],
+        "diagonal": [
+          14,
+          17,
+          14,
+          14,
+          16,
+          13,
+          14,
+          16,
+          9,
+          13,
+          18,
+          17,
+          16
+        ],
+        "union": [
+          19,
+          24,
+          21,
+          19,
+          22,
+          20,
+          24,
+          25,
+          18,
+          19,
+          24,
+          27,
+          31
+        ],
+        "middle minus diagonal": [
+          -4,
+          -5,
+          -1,
+          -3,
+          -2,
+          -2,
+          -1,
+          -2,
+          3,
+          -4,
+          -4,
+          0,
+          1
+        ]
+      },
+      "91 regular records minus DBBI/row": {
+        "middle": [
+          8,
+          12,
+          10,
+          14,
+          16,
+          19,
+          14,
+          11,
+          14,
+          20,
+          16,
+          21,
+          16
+        ],
+        "diagonal": [
+          13,
+          9,
+          18,
+          14,
+          13,
+          13,
+          10,
+          17,
+          9,
+          16,
+          8,
+          20,
+          11
+        ],
+        "union": [
+          20,
+          19,
+          24,
+          25,
+          23,
+          26,
+          19,
+          22,
+          21,
+          26,
+          23,
+          29,
+          23
+        ],
+        "middle minus diagonal": [
+          -5,
+          3,
+          -8,
+          0,
+          3,
+          6,
+          4,
+          -6,
+          5,
+          4,
+          8,
+          1,
+          5
+        ]
+      },
+      "91 regular records minus DBBI/column": {
+        "middle": [
+          13,
+          12,
+          12,
+          9,
+          12,
+          19,
+          15,
+          21,
+          14,
+          14,
+          19,
+          14,
+          17
+        ],
+        "diagonal": [
+          15,
+          14,
+          11,
+          10,
+          11,
+          19,
+          15,
+          13,
+          7,
+          16,
+          18,
+          10,
+          12
+        ],
+        "union": [
+          21,
+          22,
+          21,
+          18,
+          20,
+          30,
+          25,
+          27,
+          16,
+          26,
+          29,
+          23,
+          22
+        ],
+        "middle minus diagonal": [
+          -2,
+          -2,
+          1,
+          -1,
+          1,
+          0,
+          0,
+          8,
+          7,
+          -2,
+          1,
+          4,
+          5
+        ]
+      },
+      "91 key plus regular residues/row": {
+        "middle": [
+          12,
+          16,
+          13,
+          16,
+          22,
+          21,
+          20,
+          16,
+          15,
+          24,
+          21,
+          27,
+          19
+        ],
+        "diagonal": [
+          14,
+          12,
+          18,
+          17,
+          15,
+          16,
+          10,
+          20,
+          11,
+          18,
+          10,
+          23,
+          13
+        ],
+        "union": [
+          24,
+          24,
+          27,
+          29,
+          30,
+          29,
+          25,
+          27,
+          23,
+          30,
+          30,
+          35,
+          26
+        ],
+        "middle minus diagonal": [
+          -2,
+          4,
+          -5,
+          -1,
+          7,
+          5,
+          10,
+          -4,
+          4,
+          6,
+          11,
+          4,
+          6
+        ]
+      },
+      "91 key plus regular residues/column": {
+        "middle": [
+          17,
+          16,
+          17,
+          13,
+          17,
+          26,
+          18,
+          24,
+          16,
+          18,
+          22,
+          15,
+          23
+        ],
+        "diagonal": [
+          16,
+          15,
+          15,
+          13,
+          13,
+          21,
+          16,
+          14,
+          7,
+          19,
+          20,
+          11,
+          17
+        ],
+        "union": [
+          26,
+          26,
+          28,
+          23,
+          25,
+          37,
+          29,
+          30,
+          18,
+          30,
+          33,
+          25,
+          29
+        ],
+        "middle minus diagonal": [
+          1,
+          1,
+          2,
+          0,
+          4,
+          5,
+          2,
+          10,
+          9,
+          -1,
+          2,
+          4,
+          6
+        ]
+      }
+    },
+    "AES": {
+      "SalPhaseIon": {
+        "attempts": 472,
+        "padding_success": 0,
+        "fully_printable": 0,
+        "known_exact_content": 0
+      },
+      "Cosmic Duality": {
+        "attempts": 472,
+        "padding_success": 3,
+        "fully_printable": 0,
+        "known_exact_content": 0
+      },
+      "Phase 3.2 terminal": {
+        "attempts": 472,
+        "padding_success": 2,
+        "fully_printable": 0,
+        "known_exact_content": 0
+      }
+    },
+    "distinct_scalar_candidates": 472,
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 944,
+        "matches": 0,
+        "status": "no-match"
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 944,
+        "matches": 0,
+        "status": "no-match"
+      }
+    }
+  },
+  "positive_controls": [
+    "All 24 poster and 23 83-slot DBBI colors independently reproduce",
+    "All three solved AES plaintext controls open with SHA-256 profile",
+    "Both P2PKH serializations of scalar one match Base58Check controls"
+  ],
+  "limits": "The geometric rule simplifies the existing color output. The bounded tests do not establish another FAED data layer or a password."
+}

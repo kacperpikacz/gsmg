@@ -32,6 +32,16 @@ main { padding-bottom: 13rem; }
 .segment-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 .8rem; font-weight: 650; }
 .detail-label, .inspector p { color: #c3d1dc; }
 .detail-label { font-size: .875rem; }
+#yinyang summary { cursor: pointer; color: #a4d5ff; margin: .65rem 0; }
+#yinyang table { width: 100%; border-collapse: collapse; text-align: left; }
+#yinyang :is(th, td) { padding: .45rem .25rem; border-bottom: 1px solid #263a4a; }
+#yinyang th { font-size: .875rem; color: #adbfcc; }
+#yinyang mark { color: #ffd47b; background: #463922; }
+#yinyang td code { white-space: nowrap; }
+@media (max-width: 32rem) {
+  #yinyang table { font-size: .85rem; }
+  #yinyang th { font-size: .8rem; }
+}
 footer { margin-top: 1.5rem; color: #adbfcc; font-size: .875rem; }
 a { color: #a4d5ff; }
 </style>
@@ -60,29 +70,14 @@ a { color: #a4d5ff; }
 <section id="detail-1" hidden><div class="segment-header"><span>Binary instruction <small>· 92–195</small></span><span class="status">Decoded</span></div>
     <div class="detail-label">Decoded output</div>
     <code>matrixsumlist</code>
+    <p><a href="architect-running-sums.html">Test DBBI as a list of word counts</a>. Two FAED packets with matching triples point to both occurrences of <em>from</em> in the Architect speech.</p>
     <p>a = 0, b = 1. Read each group of 8 bits as ASCII.</p>
     <p>The original text area puts a single space between every pair of glyphs in the first block. The maximal lowercase <code>a</code>/<code>b</code> run independently identifies this instruction and splits the block into 91 DBBI glyphs, 104 instruction bits and 570 FAED glyphs before the first <code>z</code>. <a href="../research/dbbi-salphaseion-literal-boundaries-audit.json">Original HTML boundary check</a></p>
     <p>A literal test used the original poster’s row and column sums and the two color-prime sum lists. The sums were tried as decimal text and as distances back from the Architect’s choice. All 14 candidates failed the inner SalPhaseIon envelope under the password convention verified on the earlier stages. Both prize-address checks gave zero matches. <a href="../research/salphaseion-literal-grid-recipe.json">Literal grid recipe tests</a></p>
   </section>
 <section id="detail-2" hidden><div class="segment-header"><span>FAED <small>· 196–765</small></span><span class="status">Unresolved</span></div>
-    <div class="detail-label">Plaintext</div>
-    <code>Unknown</code>
-    <p>The 570 raw symbols have 104 prime-numbered positions, matching the 104 bits in the neighboring <code>matrixsumlist</code> instruction. A letter-to-bit mapping fitted on the first half predicted 25 of 52 bits in the held-out half. Predicting the training half’s majority bit scored 29 of 52. <a href="../research/faed-literal-prime-mask-audit.json">Raw FAED alignment and verification</a></p>
-    <p>These 104 positions cannot be transferred to a DBBI-style A1Z26 decoding of FAED. The 104th prime is 569, so reading 570 raw glyphs leaves room for at most one two-glyph token. Encoding the 104-bit instruction with <code>b</code> and <code>be</code> would require at least 617 glyphs. The 91-bit version obtained by dropping thirteen ASCII leading zeros would instead require at least 92 two-glyph tokens. Only 71 fit in the original FAED order, and at most 73 in the other tested orders. The exact length match refers to prime positions in the raw glyph stream. <a href="../research/faed-dbbi-grammar-size-audit.json">Prime bounds and full grammar checks</a></p>
-    <p>Dropping those leading zeros together with the corresponding FAED positions leaves the 56 symbols selected by bit 1 unchanged. This distinction matters when comparing the 104-bit and 91-bit versions. Using the 56 selected values as starting offsets for the 56 Cosmic Duality records failed to reproduce the author message or either prize key. <a href="../research/dbbi-faed-cosmic-start-audit.json">Preserved selections and address checks</a></p>
-    <p>The thirteen prime glyphs paired with ASCII leading zeros are <code>efhfaifeihdce</code> in forward FAED order. They do not form additive check digits modulo nine for the other glyphs in the thirteen byte groups or for DBBI’s thirteen columns. An exact search over all digit relabelings, including separate alphabets for data and check digits, gave no fit. <a href="../research/faed-leading-check-digit-audit.json">Check-digit fixtures and exact residue search</a></p>
-    <p>The same thirteen glyphs could instead index one of seven values in each DBBI column or FAED group. With both the selectors and the digit map fitted to the desired answer, three layouts can reproduce <code>enter</code>. Equally flexible fits reproduce unrelated controls such as <code>prime</code>, <code>words</code>, and <code>three</code>. The source digit assignments give no exact <code>enter</code> readout, and the directly derived candidates do not open a verified lock. <a href="../research/faed-leading-selector-audit.json">Exact fit versus control word comparisons</a></p>
-    <p>A fixed rule on two neighboring FAED symbols also fails to reproduce the instruction bits. Even an arbitrary lookup fitted to all the data can match at most 89 of 104 bits, or 82 of 91 after the leading zeros are removed. A separate test gave the lookup both nearby letters and the instruction bit as a switch. It still could not reproduce all the two-bit groups of <code>lastwordsbeforearchichoice</code>. <a href="../research/faed-raw-prime-pair-audit.json">Repeated-pair conflicts and held-out comparisons</a></p>
-    <p>The 104 prime FAED glyphs also fit 13 blocks of eight base-nine digits. Each block can hold three bytes, enough for one byte of <code>matrixsumlist</code> and two of <code>lastwordsbeforearchichoice</code>. The values do not fit. Even allowing any order of the 13 blocks and a different digit relabeling for every block, at most two of the thirteen can match the literal instructions in the tested layouts. <a href="../research/faed-prime-triple-crib-audit.json">Exact three-byte comparisons</a></p>
-    <p>Replacing or zeroing the corresponding prime slots, separating the 56 one-bit and 48 zero-bit slots, and folding the 466 ordinary symbols into two halves yielded no readable decode or prize match. <a href="../research/faed-prime-bit-reinsertion-audit.json">Prime-slot edit tests</a></p>
-    <p>Each of the 13 ASCII bytes begins with zero. Omitting those leading bits leaves 91 paired FAED positions, exactly the length of DBBI. The best fixed DBBI digit-to-bit mapping agrees at 60 of 91 positions. Combining the 91 FAED and DBBI values by addition or subtraction modulo nine, then testing them alone and reinserted into FAED, yielded no readable plaintext or prize match. <a href="../research/faed-seven-bit-bridge-audit.json">Seven-bit bridge tests</a></p>
-    <p>A combined test used each of the 104 instruction bits to select a value from one of the two 30-letter DBBI halves at the corresponding FAED prime slot. The resulting streams, row and column sums, and DBBI and Architect lookups yielded no readable plaintext or prize match. <a href="../research/salphaseion-combined-clues-audit.json">Combined clue tests</a></p>
-    <p>Two tests used only the original fields. Switching the prime-numbering rule with the instruction bit produced at most eight printable bytes out of 13. Allowing a separate binary map for each switch value gave 691 printable strings, with no decoded instruction or authenticated hit. <a href="../research/faed-instruction-switch-audit.json">Prime-numbering switch tests</a></p>
-    <p>Using both prime rules gives two bits per FAED prime slot, or 26 bytes, the length of <code>lastwordsbeforearchichoice</code>. No tested reading matched that phrase. Even fitting arbitrary fixed two-bit codes to the letters reached only 154 of the required 208 bits. <a href="../research/faed-dual-prime-crib-audit.json">Two-bit alignment tests</a></p>
-    <p>The adjacent fields’ decimal codec turns FAED into 237 bytes. A direct base-nine reading gives 226 bytes. An exact decimal interval test ruled out an OpenSSL header after arbitrary zero reinsertion for block-aligned lengths up to 2,048 bytes. <a href="../research/faed-original-codec-envelope-audit.json">Original-codec and envelope tests</a></p>
-    <p>A separate exact check tested bases 9 through 64 with any fixed one-to-one relabeling of the nine symbols, across six read orders. None of the 778 intervals, including 48 with AES-aligned lengths, could begin with <code>Salted__</code>. Reading the literal letters as Base32 or Base64 also gave no match. <a href="../research/faed-alternate-openssl-format-audit.json">Alternate encoding checks</a></p>
-    <p>Splitting on <code>g</code>, FAED’s most frequent symbol, gives exactly 80 nonempty groups. Both short envelopes have 80 ciphertext bytes. Group sums matched at most one byte in either envelope, and the sums and word lookups produced no verified key or plaintext. <a href="../research/faed-dominant-separator-audit.json">Separator tests</a></p>
-    <p>An earlier reversible Bifid experiment produced the short prefix <code>BTCSEED</code>. Its continuation remains unverified. <a href="architect-16x16-dbbi-overlay.html#faed-grid-title">Earlier FAED experiments</a></p>
+    <p>FAED contains 570 letters, all from <code>a</code> to <code>i</code>. Its meaning is unknown.</p>
+    <p>The <a href="faed-marker-predictions.html">FAED and DBBI rule</a> reproduces all 24 poster colors. The later 9/9 check reused that known result.</p>
   </section>
 <section id="detail-3" hidden><div class="segment-header"><span>Separator <small>· 766</small></span><span class="status">Visible clue</span></div>
     <div class="detail-label">Role</div>
@@ -155,12 +150,33 @@ a { color: #a4d5ff; }
   </section>
 </aside>
 <section id="faed-held-out" aria-labelledby="faed-held-out-title">
-  <h2 id="faed-held-out-title">FAED predicts the remaining colors</h2>
-  <p>Two earlier FAED record layouts were rechecked using the same first 15 marker colors. The later colors were withheld when choosing the rules.</p>
+  <h2 id="faed-held-out-title">FAED and the poster colors</h2>
+  <p><a href="faed-grid-architect.html">Compare FAED with the full poster and the Architect’s BIP39 words</a>. Extending the same rule to the six other letters in each prime packet recovers only 2 of 24 complete bytes.</p>
+  <p>The full poster match was recorded before the 15/9 split. Replaying the rule shows how much the first 15 colors determine. <a href="faed-marker-predictions.html#intent">See the evidence for author intent and the broader shuffle tests</a>.</p>
   <p><strong>Records of six or seven symbols.</strong> Subtract the corresponding DBBI digit from the seventh symbol modulo 9. Read the residuals in reverse record order and give mirror pairs the same color. The first 15 markers fix all five pairs. They predict all nine remaining poster colors, including yellow at markers 19 and 21 and blue at marker 23, where the residual letters had yet to appear.</p>
   <p><strong>Records of six symbols.</strong> Of 288 layouts using the fixed <code>b/e/h</code> predicate and OR, one matches the first 15 colors. Its eight later colors match the 83-slot DBBI reading, including its final yellow marker. The 84-slot reading ends in blue.</p>
   <p>Neither of two 10,000-sample record-shuffle controls reproduced a full match. These counts apply to the tested layouts and retrospective split. The same residue rule on the regular symbols yielded neither the exact binary instruction nor a readable packet.</p>
   <p><a href="faed-marker-predictions.html">Explore the marker predictions</a> · <a href="../research/dbbi-faed-poster-holdout-audit.json">Prediction, shuffle controls, and original PNG check</a></p>
+</section>
+<section id="yinyang" aria-labelledby="yinyang-title">
+  <h2 id="yinyang-title">Do the leftover letters spell <code>yinyang</code>?</h2>
+  <p>No tested reading produced a message containing either spelling. The <a href="creator-telegram.html#message-8446">reversed binary hint</a> says <code>yinyang</code>. The creator also wrote <a href="creator-telegram.html#message-39224"><code>yingyang</code></a> and called it <a href="creator-telegram.html#message-39237">the next phase</a>.</p>
+  <p>Removing the 23 markers from the 84-slot DBBI reading leaves 61 letters. Removing both sets of color inputs from FAED leaves 502. Even the best assignment of one bit per letter misses at least 14 of the 56 bits in lowercase <code>yinyang</code> for DBBI and 12 for FAED, checking every starting point in both directions.</p>
+  <details>
+    <summary>Why the repeated letters look promising</summary>
+    <p>These short runs repeat letters in the right places. Choosing a substitution to fit each word gives the highlighted <code>d</code> two conflicting meanings.</p>
+    <table aria-label="Letter patterns fitted to the two spellings">
+      <thead><tr><th scope="col">Letters left</th><th scope="col">Source run</th><th scope="col">Fitted word</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">DBBI · 45</th><td><code><mark>d</mark>hfc<mark>d</mark>bfc</code></td><td><code><mark>y</mark>ing<mark>y</mark>ang</code></td></tr>
+        <tr><th scope="row">FAED · 546</th><td><code>gaeg<mark>d</mark>eb</code></td><td><code>yiny<mark>a</mark>ng</code></td></tr>
+        <tr><th scope="row">FAED · 502 reversed</th><td><code>ahea<mark>d</mark>ei</code></td><td><code>yiny<mark>a</mark>ng</code></td></tr>
+      </tbody>
+    </table>
+    <p><strong>DBBI.</strong> Excluding raw prime positions as well as the markers leaves 45 letters. Letters 22–29 fit <code>yingyang</code>, but the same substitution turns a later <code>fff</code> into <code>nnn</code>. Across all nine DBBI readings, 36,150 of 50,000 shuffles of the 45 letters gave a fit for either spelling in at least one direction.</p>
+    <p><strong>FAED.</strong> Removing only the 24 seventh letters retains <code>gaegdeb</code> at raw positions 137–143. Shuffling the 502 unused letters while preserving both color rules produced the same repetition pattern somewhere in 7,785 of 10,000 trials. Removing both sets of inputs breaks that run. Reading backward still gives <code>aheadei</code> at raw positions 293–287.</p>
+  </details>
+  <p>The numerical and repeating-key tests found neither word. None of 3,602 distinct inputs opened any of the three remaining AES messages with readable text. Each prize address had 7,204 comparisons and zero matches. <a href="../research/dbbi-faed-yinyang-crib-audit.json">Read the extraction rules, controls and results</a>.</p>
 </section>
 <footer>Source <a href="../src/secondary-path/phase.html">captured SalPhaseIon HTML</a></footer>
 </main>

@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-11",
+  "scope": "Use the literal neighboring field codec on raw FAED and on zeroed or deleted color inputs. Preserve source order and use the explicit zero symbol o rather than the base-nine digit a. No transposition, parameter search or new character mapping.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "src/primary-path/phase2/phase.html",
+    "research/faed-instruction-mask-77-audit.json",
+    "puzzle_architecture.json"
+  ],
+  "codec_controls": {
+    "lastwordsbeforearchichoice": true,
+    "thispassword": true
+  },
+  "positive_controls": [
+    "Three earlier solved AES envelopes using their exact published answers.",
+    "Both standard Bitcoin address serializations for scalar one."
+  ],
+  "variants": {
+    "unchanged": {
+      "input_letters": 570,
+      "zeros_replaced": 0,
+      "decoded": {
+        "bytes": 237,
+        "sha256": "7f14db2d90301b8e1d16ff014ad3e84ba75350ef828ad9b8a8a26b1e69302de9",
+        "printable_bytes": 81,
+        "fully_printable": false,
+        "exact_command_substrings": [],
+        "file_signatures_at_start": []
+      },
+      "AES": {
+        "SalPhaseIon": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Cosmic Duality": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Phase 3.2 terminal": {
+          "attempts": 1,
+          "valid_padding": false
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "poster_inputs_zeroed": {
+      "input_letters": 570,
+      "zeros_replaced": 24,
+      "decoded": {
+        "bytes": 237,
+        "sha256": "0c5714e562f4082ce4af852d38f25512a9ee972bd2e7b42048886636e7d3647b",
+        "printable_bytes": 93,
+        "fully_printable": false,
+        "exact_command_substrings": [],
+        "file_signatures_at_start": []
+      },
+      "AES": {
+        "SalPhaseIon": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Cosmic Duality": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Phase 3.2 terminal": {
+          "attempts": 1,
+          "valid_padding": false
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "poster_inputs_removed": {
+      "input_letters": 546,
+      "zeros_replaced": 0,
+      "decoded": {
+        "bytes": 227,
+        "sha256": "b7a403c4651de6ad236a0713c88f06882bc09f327b5d9b933f809ff8cb72a77f",
+        "printable_bytes": 87,
+        "fully_printable": false,
+        "exact_command_substrings": [],
+        "file_signatures_at_start": []
+      },
+      "AES": {
+        "SalPhaseIon": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Cosmic Duality": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Phase 3.2 terminal": {
+          "attempts": 1,
+          "valid_padding": false
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "both_predictor_inputs_zeroed": {
+      "input_letters": 570,
+      "zeros_replaced": 68,
+      "decoded": {
+        "bytes": 237,
+        "sha256": "79263636395ea3e8d6f680377ad549de35da312bf9516069e04bdd6475cb9dbb",
+        "printable_bytes": 92,
+        "fully_printable": false,
+        "exact_command_substrings": [],
+        "file_signatures_at_start": []
+      },
+      "AES": {
+        "SalPhaseIon": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Cosmic Duality": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Phase 3.2 terminal": {
+          "attempts": 1,
+          "valid_padding": false
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    },
+    "both_predictor_inputs_removed": {
+      "input_letters": 502,
+      "zeros_replaced": 0,
+      "decoded": {
+        "bytes": 209,
+        "sha256": "3ae420f935140d9c685f819de2f209b8854d34eb96c6205b8fc7b2b615ca556a",
+        "printable_bytes": 72,
+        "fully_printable": false,
+        "exact_command_substrings": [],
+        "file_signatures_at_start": []
+      },
+      "AES": {
+        "SalPhaseIon": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Cosmic Duality": {
+          "attempts": 1,
+          "valid_padding": false
+        },
+        "Phase 3.2 terminal": {
+          "attempts": 1,
+          "valid_padding": false
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "comparisons": 2,
+          "matches": 0,
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "verification": {
+    "AES": "SHA-256 hexadecimal of the decoded bytes as passphrase, EVP SHA-256, AES-256-CBC. No alternative KDF.",
+    "addresses": "Treat SHA-256(decoded bytes) as the candidate scalar and compare both its standard P2PKH serializations."
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 10,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 10,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "limits": "This checks the direct decimal representation only. The color rules establish which positions their own outputs read, while treating those positions as the characters to zero is a hypothesis."
+}

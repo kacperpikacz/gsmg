@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "sha256": {
+      "src/primary-path/phase0/puzzle.png": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+      "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+      "research/author-telegram/sowut_messages.json": "1340a2123f45d6b3f38c3f11a526856b394777671209c3a4a308032019e598fd"
+    },
+    "field_lengths": [
+      91,
+      104,
+      570
+    ],
+    "url": "gsmg.io/theseedisplanted",
+    "poster": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "creator_8446_reversed_prefix": "yellowblueprimesmatrixsumlist",
+    "creator_1710": [
+      "Yellow has a number and so does Blue.",
+      "Go back to the first puzzle piece without further ado."
+    ]
+  },
+  "reconstruction": {
+    "dbbi_readings": {
+      "84": "BBBBYBBBYYBBBBYBBYYBBYB",
+      "83": "BBBBYBBBYYBBBBYBBYYBBYY"
+    },
+    "first_complete_prefix": 15,
+    "extra_sites_1based": [
+      558,
+      521,
+      496,
+      459,
+      446,
+      421,
+      384,
+      371,
+      334,
+      297,
+      272,
+      259,
+      234,
+      197,
+      184,
+      147,
+      122,
+      109,
+      84,
+      71,
+      46,
+      33,
+      20,
+      13
+    ],
+    "extras": "hgfeiegbhhegcacgccabegcd",
+    "raw_dbbi_at_descending_primes": "aibececcfffhhbgheagbbbbb",
+    "differences": "hheagaeicciieifihcdadfbc",
+    "lookup_a_to_i": "BBYYBYYBB",
+    "prediction": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "suffix": "BBYYBYYBY",
+    "dbbi84_disagreements_1based": [
+      21
+    ],
+    "allowed_extras_by_marker": [
+      "abehi",
+      "adghi",
+      "abcfi",
+      "cdefi",
+      "efhi",
+      "cdefi",
+      "abcdg",
+      "abcdg",
+      "bchi",
+      "bchi",
+      "adefg",
+      "cfghi",
+      "cfghi",
+      "abcfi",
+      "acdi",
+      "cfghi",
+      "cdefi",
+      "cdfg",
+      "acdi",
+      "abcfi",
+      "degh",
+      "degh",
+      "abcfi",
+      "degh"
+    ],
+    "unrestricted_encodings_with_regular_letters_fixed": 8000000000000000,
+    "sites_shared_with_sextet_rule_1based": [
+      259,
+      20
+    ],
+    "fixed_rule_exact_permutations": {
+      "suffix_only": {
+        "movable": 9,
+        "full_matches": 90,
+        "orders": 30240,
+        "fraction": 0.002976190476190476
+      },
+      "all_extras": {
+        "movable": 24,
+        "full_matches": 3071908120,
+        "orders": 74803289175014400,
+        "fraction": 4.1066484560762745e-08
+      },
+      "preserve_sextet_inputs": {
+        "movable": 22,
+        "full_matches": 502999624,
+        "orders": 3387830125680000,
+        "fraction": 1.484725046238966e-07
+      }
+    }
+  },
+  "history": {
+    "0944223": "2026-12-03. output/faed-record-checkpoint.html already gives the full poster and abehi.",
+    "df6561e": "2026-12-08. First commit of the 15/9 audit and prediction page."
+  },
+  "method": [
+    "Keep DBBI and the PNG fixed. Prefix counts require a fit at 1 to 15. Other control counts require all 24. Count each successful draw once per search.",
+    "Mirror searches require all five classes to be learned consistently at markers 1 to 15 and the learned labels to match 16 to 24.",
+    "Original 8: one-based primes, seventh or trailing extras, two directions and both subtraction orders.",
+    "Expanded 648: two prime index bases, seven lanes or head/tail pool, two directions, add or subtract the DBBI digit, nine reflection shifts.",
+    "Expanded any start: also rotate the 24 pairs. Free lookup permits any consistent residue palette after seeing all 24, without a prefix requirement.",
+    "Check all 569 nontrivial FAED rotations. Separately shuffle 95 intact six-letter blocks or independently permute each column of that layout except all 46 positions read by the OR rule.",
+    "These retrospective families do not recover all past searches. No frequency estimates the probability of author intent."
+  ],
+  "trials_per_random_control": 100000,
+  "numpy": "2.3.5",
+  "PCG64_seed": 8446,
+  "search": {
+    "exact_rules": [
+      [
+        1,
+        7,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "prefix_candidates": [
+      {
+        "rule": [
+          1,
+          7,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "suffix": "BBYYBYYBY",
+        "score": 9
+      },
+      {
+        "rule": [
+          1,
+          7,
+          -1,
+          -1,
+          5,
+          0
+        ],
+        "suffix": "BBYBBBYYY",
+        "score": 6
+      },
+      {
+        "rule": [
+          0,
+          5,
+          1,
+          -1,
+          8,
+          0
+        ],
+        "suffix": "BBBBBBBBB",
+        "score": 4
+      }
+    ],
+    "prefix_fits_8": 1,
+    "prefix_fits_648": 3,
+    "exact_rule_fields": [
+      "base",
+      "lane_or_pool",
+      "direction",
+      "DBBI_sign",
+      "shift",
+      "start0"
+    ],
+    "rotation_matches_648": [
+      {
+        "right_shift": 564,
+        "lane": 1,
+        "uses_same_original_sites": true
+      },
+      {
+        "right_shift": 565,
+        "lane": 2,
+        "uses_same_original_sites": true
+      },
+      {
+        "right_shift": 566,
+        "lane": 3,
+        "uses_same_original_sites": true
+      },
+      {
+        "right_shift": 567,
+        "lane": 4,
+        "uses_same_original_sites": true
+      },
+      {
+        "right_shift": 568,
+        "lane": 5,
+        "uses_same_original_sites": true
+      },
+      {
+        "right_shift": 569,
+        "lane": 6,
+        "uses_same_original_sites": true
+      }
+    ],
+    "nonzero_circular_shifts_of_faed": {
+      "prefix_fit_8": 4,
+      "prefix_fit_648": 210,
+      "original_8": 0,
+      "expanded_648": 6,
+      "expanded_any_start": 19,
+      "free_lookup_any_start": 19
+    },
+    "shuffle_95_sextets": {
+      "prefix_fit_8": 903,
+      "prefix_fit_648": 44622,
+      "original_8": 1,
+      "expanded_648": 68,
+      "expanded_any_start": 1352,
+      "free_lookup_any_start": 3483
+    },
+    "shuffle_within_six_columns_fixing_OR_inputs": {
+      "prefix_fit_8": 750,
+      "prefix_fit_648": 45378,
+      "original_8": 0,
+      "expanded_648": 50,
+      "expanded_any_start": 1374,
+      "free_lookup_any_start": 3462
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Color reconstruction and controls only. No private-key candidates derived."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Color reconstruction and controls only. No private-key candidates derived."
+    }
+  }
+}

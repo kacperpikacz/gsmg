@@ -1,0 +1,810 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "src/assets/bip39-english.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "research/architect-historical-spacing.json": "f2f64ffaf137fed9823e226e7d0334c3b3531884f1b0e2034ab475e56f1ae4d1",
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c",
+    "research/architect-last-occurrences.py": "d7aae57df69adbaa5cf7183add0697fb1d102eb03147213b216a6692196cf7c9",
+    "research/faed-grid-architect.py": "82773457d7299b26a7fe5ead788c3a8d7267009b46670209ffc6663139549112",
+    "src/primary-path/phase0/puzzle.png": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "output/original-grid.js": "18210cc1b341fb9a4885cbbb9f5f7d3fad2e3715e620fdfd7f0fb3dbaa0a5f54"
+  },
+  "checks": "Three earlier AES stages reopened. Each distinct answer in each group was tested using the SHA-256 lowercase hex password convention on all three original envelopes. For each answer test the SHA-256 scalar and also any direct 32-byte value, in both P2PKH forms against both published targets. Scalar-one controls run per group. Totals count group overlaps.",
+  "controls": [
+    "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+    "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+    "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+  ],
+  "structure": {
+    "source_check": "The byte alphabet and Beaufort key reproduce every decrypted letter before applying the existing word breaks.",
+    "transcript_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+    "word_count": 334,
+    "offsets0": [
+      1021,
+      1149,
+      1277
+    ],
+    "word_intervals1": [
+      [
+        234,
+        257
+      ],
+      [
+        258,
+        281
+      ]
+    ],
+    "center": [
+      "select",
+      "from"
+    ],
+    "windows_checked": 287,
+    "counts": {
+      "word_counts": [
+        24,
+        24
+      ],
+      "left": 128,
+      "right": 128,
+      "edges": [
+        "source",
+        "might"
+      ],
+      "colors": [
+        [
+          80,
+          42
+        ],
+        [
+          80,
+          44
+        ]
+      ],
+      "full_hits": [
+        257
+      ],
+      "width_hits": [
+        234
+      ]
+    },
+    "rows": [
+      {
+        "position": 1,
+        "paint": "B",
+        "left": "to",
+        "right": "over"
+      },
+      {
+        "position": 2,
+        "paint": "B",
+        "left": "required",
+        "right": "twenty"
+      },
+      {
+        "position": 3,
+        "paint": "B",
+        "left": "be",
+        "right": "three"
+      },
+      {
+        "position": 4,
+        "paint": "B",
+        "left": "will",
+        "right": "ciphers"
+      },
+      {
+        "position": 5,
+        "paint": "Y",
+        "left": "you",
+        "right": "sixteen"
+      },
+      {
+        "position": 6,
+        "paint": "B",
+        "left": "which",
+        "right": "encryptions"
+      },
+      {
+        "position": 7,
+        "paint": "B",
+        "left": "after",
+        "right": "and"
+      },
+      {
+        "position": 8,
+        "paint": "B",
+        "left": "basics",
+        "right": "or"
+      },
+      {
+        "position": 9,
+        "paint": "Y",
+        "left": "prime",
+        "right": "seven"
+      },
+      {
+        "position": 10,
+        "paint": "Y",
+        "left": "the",
+        "right": "intertwined"
+      },
+      {
+        "position": 11,
+        "paint": "B",
+        "left": "reinserting",
+        "right": "passwords"
+      },
+      {
+        "position": 12,
+        "paint": "B",
+        "left": "carry",
+        "right": "to"
+      },
+      {
+        "position": 13,
+        "paint": "B",
+        "left": "hopefully",
+        "right": "find"
+      },
+      {
+        "position": 14,
+        "paint": "B",
+        "left": "you",
+        "right": "the"
+      },
+      {
+        "position": 15,
+        "paint": "Y",
+        "left": "code",
+        "right": "actual"
+      },
+      {
+        "position": 16,
+        "paint": "B",
+        "left": "the",
+        "right": "private"
+      },
+      {
+        "position": 17,
+        "paint": "B",
+        "left": "of",
+        "right": "key"
+      },
+      {
+        "position": 18,
+        "paint": "Y",
+        "left": "dissemination",
+        "right": "note"
+      },
+      {
+        "position": 19,
+        "paint": "Y",
+        "left": "temporary",
+        "right": "that"
+      },
+      {
+        "position": 20,
+        "paint": "B",
+        "left": "a",
+        "right": "also"
+      },
+      {
+        "position": 21,
+        "paint": "B",
+        "left": "allowing",
+        "right": "brute"
+      },
+      {
+        "position": 22,
+        "paint": "Y",
+        "left": "codes",
+        "right": "forcing"
+      },
+      {
+        "position": 23,
+        "paint": "B",
+        "left": "source",
+        "right": "might"
+      }
+    ],
+    "readings": {
+      "left": {
+        "Y": "you prime the code dissemination temporary codes",
+        "B": "to required be will which after basics reinserting carry hopefully you the of a allowing source"
+      },
+      "right": {
+        "Y": "sixteen seven intertwined actual note that forcing",
+        "B": "over twenty three ciphers encryptions and or passwords to find the private key also brute might"
+      }
+    },
+    "mask_rule": "Keep SELECT FROM as the hinge. Number the other 23 words on each side outwards, with the 84-slot DBBI colors. The two blue sets contain 80 letters each. Include each hinge word with yellow to get 48 letters on each side.",
+    "controls": {
+      "masks": 245157,
+      "both_outward": 350,
+      "either_direction_per_side": 1599,
+      "description": "All choices of seven yellow slots with the remaining sixteen blue. Counts are conditional on this split and these two target lengths, selected during exploration. They are not odds of author intent."
+    },
+    "spacing_test": {
+      "description": "Revert any subset of the eleven recorded word-break differences. These share the same underlying letters.",
+      "variants": 2048,
+      "split_128_128": 512,
+      "blue_80_both": 512,
+      "both_properties": 512
+    },
+    "right_split": [
+      "overtwentythreecipherssixteenencryptionsandorsevenintertwinedpasswordstofindtheactualprivate",
+      "keynotethatalsobruteforcingmight"
+    ],
+    "first_private": 479,
+    "second_private": 1238,
+    "select_aligned_key": "matrix"
+  },
+  "structure_only": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Word counts and matching lengths yield no key on their own."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Word counts and matching lengths yield no key on their own."
+    }
+  },
+  "experiments": {
+    "words": {
+      "method": "Test literal spans, initials, finals, the 16/7 phrase in both directions, DBBI readings as selectors, weaving the 16 and 7 words in DBBI order, and mirrored word choices by both DBBI parses and the poster colors.",
+      "distinct_answers": 512,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 512,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "28a32a06a263cc673c26d91dcb617d9816ec8b504708aeb3ae15d605007b70de",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 512,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "0ebd4270350b9bf22fc6b619f8c91807faa7ba8f3be50c6fb53f494650d0e235",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "a03fa700b46978f2183244987afc2305925c7fa8b3892a0b822689c02085ef69",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 512,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 514,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 514,
+          "uncompressed": 514,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 514,
+          "uncompressed": 514,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "byte_layouts": {
+      "method": "Plaintext, capitals, Beaufort and original bytes. Test each side in both word orders, 32-byte quarters, Base64 thirds of the lowercase sides, XOR halves, and 80/48 DBBI selections including 32-byte ends. Compare direct 32-byte keys using the final block first, then both 16-byte ends of the 48-byte fields, zero IV and repeated salt for any padding successes.",
+      "direct": {
+        "Phase 3.2 terminal": {
+          "distinct_keys": 144,
+          "padding_success": 0,
+          "ivs": 34,
+          "full_attempts": 0,
+          "readable": []
+        },
+        "SalPhaseIon": {
+          "distinct_keys": 144,
+          "padding_success": 0,
+          "ivs": 34,
+          "full_attempts": 0,
+          "readable": []
+        },
+        "Cosmic Duality": {
+          "distinct_keys": 144,
+          "padding_success": 0,
+          "ivs": 34,
+          "full_attempts": 0,
+          "readable": []
+        }
+      },
+      "internal_80_48": {
+        "attempts": 512,
+        "valid_padding": 2,
+        "readable": []
+      },
+      "distinct_answers": 266,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 266,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 266,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "e83f75322d9627c8edb98c90f6de3a6cf0389dd2557a041d0b806d9f57f08654",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "c848a2c1457db245f30fa6a14497ef28f3d7f6bef8edb5601f09a11e1b25ad3e",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "8061e10c0dddae2cd00185186f0209a866beb2fbd3c28318c264e2adf9d1d065",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 266,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 410,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 410,
+          "uncompressed": 410,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 410,
+          "uncompressed": 410,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "paired_sources": {
+      "method": "Hold the two 96-byte envelopes fixed. Compare each passage side in either word order with each envelope using XOR on the 80 raw ciphertext bytes, the 96 decoded bytes and the 128 Base64 characters, plus addition and subtraction of Base64 indices. Also take the prime positions and their complements, with or without the leading character. Use all resulting values as inputs to the same three gates.",
+      "direct_outputs": 120,
+      "direct_salted": 0,
+      "direct_fully_printable": 0,
+      "distinct_answers": 168,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 168,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "f05291c898ff5b0e9536e0850528d605bbf7ff0a282dc3569ab29de51b47e083",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 168,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "012961bc25e16cae4cc0ed681744e4b28ecd10488e47560300a1fc669ce7166d",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 23,
+              "sha256": "3e8e11a2bae9e0c2d9b2a49f6958a2b1d4b292cbf5a5c86349ca10e565c13841",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 168,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 180,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 180,
+          "uncompressed": 180,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 180,
+          "uncompressed": 180,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "paired_words": {
+      "method": "For each color try the two columns joined, interleaved or XORed at equal length, in both directions. Test pair lengths and A0/A1 letter sums as literal numbers and backwards distances before SELECT. Include all joined yellow prefixes.",
+      "distinct_answers": 130,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 130,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 130,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 130,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 488,
+              "sha256": "0c8692c7737af7d2b0191ecae39816511a9a5dc3eec1c072190ad96f18256478",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 130,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 130,
+          "uncompressed": 130,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 130,
+          "uncompressed": 130,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "masks_and_sums": {
+      "method": "Pack the 256 positions directly as bits using DBBI/FAED colors by word and by the 24-letter alphabet, prime positions or values, literal clue letters, word edges, BIP39 flags and individual bit planes. Reverse and complement. Also remove or replace masked letters, take row and column sums and compare prime flags with the centered original poster. No padding of short output into a key.",
+      "alphabet": "abcdefghiklmnopqrstuvwxy",
+      "distinct_answers": 964,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 964,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "6a3cc7eb1da1e482690d1fe09fbda409c41925814a6b569469f6f1a5037b018d",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "144be971c7ac4a44997d004223e69640b457e2b2266e14cfbc38fc3dbb7c09ab",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "19e1a6ee206e63095c3e552fa1245e10f824a51dd8dfd855c4e8b52eb653aa74",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "82627f7eb79b5a7941f1cf43c24159c2a33a8d40cc2b55e65cdcc75c57fbf05b",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 964,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "06524f180b5d2aea4e9105d3acfe47f2ee800163128c075fe4757f33c4e4707f",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "83585cc1024a02361317cb66a72dbb36febfd737f5a33da42693240e6870f713",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "026279c9e9c96ba29b90877c93f9bf71001909069d8dda605ba301b0406d86f4",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "521b903f9cbb798f0927027d45e305af92bcb4026cc83fa277cf001e34e1ce4d",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "d3f784994d8469ec680533a892df62a73d5a9703c97aa54736fd385b73eaeaaf",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "a28c5fa54a00a1cb9e65e2e733a61ecdd80850ff5728e3dd483016a473ba613d",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "0d5609fc33b85be93886e3de65dc153362d58fc7e0c1350bc0d47557fb73965a",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 964,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 496,
+              "sha256": "19303c14697c1143dfec681f0766e882feb3e8dbe353f9dfea6bb7034b795354",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 486,
+              "sha256": "6c691d8b19b3060e4c0b0a96cec7f142a6c3f0fc2c3268c77968d0b416298c57",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 513,
+              "sha256": "63fa366deed56d4285be424214151d5ee08cd662aab3a211e6be506b722059fe",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 1672,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 1672,
+          "uncompressed": 1672,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 1672,
+          "uncompressed": 1672,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "equal_length_controls": {
+      "method": "For all 350 colorings giving two 80-letter blue groups read each 80- and 48-letter sequence outwards. Encode the colors of the words in the original passage as one bit per letter, assigning the two center words to yellow. Test both bit polarities.",
+      "distinct_answers": 2100,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 2100,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "01353f75dd1871bb8c0f830efee36529390813c9ea62d9cb0c5889fdbc2bbcb1",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "ba368fba1839e38bfb0fb1e14b33e42de7a73e536fdfe418cd6bc4129533e22a",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 37,
+              "sha256": "0ae915d04b57fd0c1ca9c3bb4a34ee9569514752690210d81d9ed8bc66828e17",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 38,
+              "sha256": "acb0571cb37bb3e9dd6186d055e74a6e856f15aff8834a9a3ee82e04d4f6d3a3",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "9918d2a99339a131ac76fe005db81125ed3427f0a29795080db8672b000817fb",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 22,
+              "sha256": "191fe77317dad49ad73fa20cd2a26fb1b783b35cc10d39241ccbb5e384281820",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "c971a658e837740b98339d5f9ab421b73f9ac6511b76e0f454f28ed52be9182d",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "38c119da86a389642b00a1244566195f02abd9c0ed3971838548ce2b6e22040c",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 2100,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "7c3a909dcae4883b2b0bc095220ff732da596e17023c1ebd1817cedc150d213a",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "9cbb84f189bbd6fdcd0eecd9cc4f289bd29272b0b24f61ab72d50844a9701728",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 35,
+              "sha256": "1d2173ee75a05d0552b669626624bb28652bf049ec57a759469cad47c5f494f8",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "febc4da8afd536e7908116e0aab3cdc4d42b40413fd59be23b8f7fa475178367",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "f75f6b0d483fc8b9fd15c4309f72bbb54ee43c306c32aa3d1c2e8039bbaf0c26",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "abba502768744631c6a19424956822cd5cc12b432c21ceefe0d0fc493992304b",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 36,
+              "sha256": "6582f1cb9c06ccdb0515dbc0bb8a579bdeebecd2c9020500ca12e8f304098eb6",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 25,
+              "sha256": "671aa9e5b65da71b660e4cec29fa1313aecdd1debac6948c3fefbee0c4e71c70",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 21,
+              "sha256": "165fa004a8f4a9044539c06a2fd49b7daedb1ed0a628759dceb029a7f945b32a",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "f59a1e73c5c2a050a5be8e2d2c91a1e6a360b9264e02f7d8f0d2e70c16a39931",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "cf83cafd8c6ca1b8be4805bb4bbfdcbb24603992d973ad3ddc8118d1b211d224",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "6b7649d6ec7181c047c5be6cc61fb8943957a9b621cdb5d53833d8a49ef155f7",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 2100,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 521,
+              "sha256": "1538a986a4a71b038930f81ecfb5e39f29b116a279d666f87e6b6f1ec926542d",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 507,
+              "sha256": "9070aca38b993dce3a48c0a192926b333a1e44abd4cd8be821375f0cbe9c26b5",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 504,
+              "sha256": "05da316354e18f162f06932562ad498ab917d3a24d1963894f071496d610ef49",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 516,
+              "sha256": "6db9fb7ab47b80c5024704c697d9e90840b7644202731ce31fe05344d6168ce0",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 507,
+              "sha256": "766becbcaa0c15e6cc3646a6fc8dfd3a0507adbdbb843b3f7197a28fb71faba1",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 2800,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 2800,
+          "uncompressed": 2800,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 2800,
+          "uncompressed": 2800,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "totals": {
+    "password_attempts": 12420,
+    "fully_readable": 0,
+    "direct_key_padding_tests": 432,
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 11412,
+        "matches": 0
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 11412,
+        "matches": 0
+      }
+    }
+  }
+}

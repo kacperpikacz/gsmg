@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-12",
+  "hypothesis": "The answer appears literally somewhere in the Architect speech. Test every nonempty consecutive run of letters in its original lowercase order, plus every consecutive whole-word span using single spaces in the project transcription. No choice or color rule is required.",
+  "method": "One application of the solved password rule, lowercase SHA-256 hex as the password and AES-256-CBC with SHA-256 EVP. Every answer is also tested by its SHA-256 scalar. Exactly 32-byte answers are tested literally. Both public-key forms compared against each published address. The AES counts include duplicate spans. Key values are deduplicated within each of 32 batches per family. No seed derivation.",
+  "limits": "No changes of case, punctuation, spacing other than the two declared conventions, reordering, extra clues or alternate ciphers. A binary plaintext without a recognizable signature may evade the readability tests.",
+  "inputs": {
+    "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c",
+    "research/architect-select-from.py": "a0e03dde89b001f8536c63174e7e4bd3e0c4ac013af148e6fabc3fbff4905683",
+    "research/architect-last-occurrences.py": "d7aae57df69adbaa5cf7183add0697fb1d102eb03147213b216a6692196cf7c9",
+    "research/faed-grid-architect.py": "82773457d7299b26a7fe5ead788c3a8d7267009b46670209ffc6663139549112"
+  },
+  "decrypted_letters_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "controls": {
+    "solved_phases_sha256": [
+      "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+      "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+      "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    ],
+    "address_control": "Repeated known scalar-one P2PKH checks in both encodings in every batch.",
+    "positive_review_control": {
+      "padding": {
+        "8": 1
+      },
+      "best_ratio": 1.0,
+      "max_printable_run": 369,
+      "reviews": [
+        {
+          "span": "control",
+          "input_hash": "eb3efb5151e6255994711fe8f2264427ceeebf88109e1d7fad5b0a8b6d07e5bf",
+          "output_hash": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+          "length": 648,
+          "printable": 1.0,
+          "run": 369
+        }
+      ]
+    }
+  },
+  "target_digests": {
+    "Phase 3.2 terminal": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9",
+    "SalPhaseIon": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+    "Cosmic Duality": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+  },
+  "reading_check": "Review if at least 80% printable including CR, LF and tab, any 32-byte printable run, common packet or compressed file signature, 64-digit hex or WIF-like value. Span endpoints are inclusive and numbered from 1.",
+  "audit": "Batch i includes starts congruent to i modulo 32 counted from zero, starts and then ends ascending. Each batch digest hashes the sequence of binary SHA-256 answer digests.",
+  "hypotheses": {
+    "spaced": {
+      "spans": 55945,
+      "literal_32_spans": 59,
+      "aes": {
+        "Phase 3.2 terminal": {
+          "attempts": 55945,
+          "padding": {
+            "1": 219,
+            "2": 1
+          },
+          "best_ratio": 0.5063291139240507,
+          "max_printable_run": 7,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "attempts": 55945,
+          "padding": {
+            "1": 222
+          },
+          "best_ratio": 0.5316455696202531,
+          "max_printable_run": 9,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "attempts": 55945,
+          "padding": {
+            "1": 199,
+            "2": 1
+          },
+          "best_ratio": 0.4250188394875659,
+          "max_printable_run": 11,
+          "reviews": []
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 55985,
+          "uncompressed": 55985,
+          "matches": [],
+          "comparisons": 111970,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 55985,
+          "uncompressed": 55985,
+          "matches": [],
+          "comparisons": 111970,
+          "status": "no-match"
+        }
+      },
+      "partition_hashes": [
+        "f75fcf1dd4ee5f40a0aba0d3f70ffee7d863efb6b4b74c842a7272ddf3e2f129",
+        "4b6066425871f72e825a8628c83dafef5518d2e12d14bd4a056976b0c0af5cb8",
+        "7ed19493e59ae0c3862fda5aafdb123f5a53d6acbe22d34946f89fee158f05b4",
+        "372a1447d4a70cf62aedb2daa9e307da5669e1fb1117f51c2a539cc6a9b30f70",
+        "830562809b866a8d2dcf2d7685ee2af81e1e648c640e74ed79b09e7f691320c6",
+        "4594b98762dcd9fd8807a01b7b1b3f05cf62d78843d6fcc8a16cd819d8ac084f",
+        "9de02015966707a9bc0e3b4784242fcf4dcfd076439a2af851e65bc8fcbb00cc",
+        "31b8e5225aff3fbe46c02f9d394a94422322135d5679624251ee9570371a17dc",
+        "50f4b1a1d7efc514002d03e77562b0e73671f61bb5ed4d8c4dd507a84e06c4b1",
+        "e02e25b6c4eaeadebcf9754d978f60066eb7e4c016a1737e81f56154a15d134d",
+        "aece6e1f4d55df68ca0d3943fe18a3390e731a9b571fa3c0c8e33919a11b84a8",
+        "0e7b889eac643e2b4d2a2f2b9da841517426842bb611f2b11bdf947589e9c55e",
+        "11a9787ebba58d6aea07dd3fc4b5f6ecfa601ad0e717cbd8814b2f5db8975fb9",
+        "2320763a485a2c6a2985c1fd1f5b263413830c89eddb94407abb99fac0c0b489",
+        "9bb5537263c0bbc2e2fe56ff18b4d0fe5f3f29fd4b4920a234c2805655a0117d",
+        "2712cadc3579496a684a16eb365ba19bf4eb5fa161ecaad45bbdd1d63191e21f",
+        "ea7223613993a291bc698c7291451804fb677c3330ce31c075b22fd1e83022cf",
+        "03c319cc3aeaf5a3e866947ff0eb44ad96e9521c94700cd9586b4441993b6615",
+        "ada017a7a1675469035fb573c7b633a1fbb5e944bf678a1a50a015608dd924a3",
+        "5eb2cb6cea1a2e5dd845ffd445649aeddab3c387f231a11945ce373b23593bac",
+        "40188c2ad3d62c0a32113e137238d4d7f8eae4d09d641d2e556eb11544d6e478",
+        "27db101622a6127af9afac978cb859425a90a962f458abc751fe4811f334967a",
+        "4810ee3ebbac3931e5157f8c51dfbc29fef55316c88a292c98f71ee68c7126c6",
+        "620b064faec8b543572b482440b714eab3b59674c307f8a69935bdd9c915296d",
+        "1eba41e815bab1dcaebd3cfd5fe32d9bfc4242fc7f6de89975dc32dcdad01713",
+        "3b660022e71c62eb21f204aeea68f388ca20c40181c7d6abe5b2dc106440ae77",
+        "b542138e844ddfd4a7bbde126881d1f1dd9a7ca9575de7ac2e3e81c1a7e1be9f",
+        "e2918dd6ab33fc0b6954fbb989d77c47d6f891ada59ccbca187b07a26c15f4ef",
+        "8a63dab41c7eaff711a328623fcaa19e1b0cf5ee465904430926be8c372749f8",
+        "0fade58d4a591f1c7d87a684f886d22401af55ff1fc84b11b2e4d16b42b4e5ce",
+        "5bf57105dff6d833cb57047cf378142e4ff437c1951bd49b894f06eee0f195a1",
+        "594fcb3ce23b715d9626024a65963eba693a52c958fa27c35c9e6d2554b08a29"
+      ]
+    },
+    "unspaced": {
+      "spans": 1185030,
+      "literal_32_spans": 1508,
+      "aes": {
+        "Phase 3.2 terminal": {
+          "attempts": 1185030,
+          "padding": {
+            "1": 4740,
+            "2": 21
+          },
+          "best_ratio": 0.569620253164557,
+          "max_printable_run": 12,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "attempts": 1185030,
+          "padding": {
+            "1": 4682,
+            "2": 17
+          },
+          "best_ratio": 0.5569620253164557,
+          "max_printable_run": 14,
+          "reviews": [
+            {
+              "span": "87-1213",
+              "input_hash": "3571c85266f3f100d7c3a02f2846ef2159c05ddfc96021f800d6a2756ea7243f",
+              "output_hash": "91ffe48fd4d935f79b5272f97d7ef5da93e9cccef94ad09b78f91ac69e899606",
+              "length": 79,
+              "printable": 0.4050632911392405,
+              "run": 4
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 1185030,
+          "padding": {
+            "1": 4571,
+            "2": 21
+          },
+          "best_ratio": 0.4295403165033911,
+          "max_printable_run": 15,
+          "reviews": []
+        }
+      },
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 1185279,
+          "uncompressed": 1185279,
+          "matches": [],
+          "comparisons": 2370558,
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 1185279,
+          "uncompressed": 1185279,
+          "matches": [],
+          "comparisons": 2370558,
+          "status": "no-match"
+        }
+      },
+      "partition_hashes": [
+        "ee5bd2e631a1eccd289c642ae03e49fd0e84fb2bd1d6df33d1dc043946bd3bbe",
+        "b82d214de83c8a08b3c6b03e993ffd6c8c0ec711b0312b290c6ec2d525752883",
+        "fadc5e6d645bd2172f1a27bc949ce62772e646c689187cf31eea3094b2ed7238",
+        "120cb908bf46e1164e2d064ad9d8ac1c851d7fbfd1f27176b4d43837c8eee9d0",
+        "a40976c3362b8522acb65b7fe52325017123667e14be464ffda6d07ab0509792",
+        "2c9603da5ef5e5d094437f45b41a60bd8a36c936dabb2f6cb723631e4593abd8",
+        "45a60499aeb1ee61159c31f9980271b64cd9550a6e3efedf9a2fee2da9086f3e",
+        "b87829a625bcde875926beea74758643c4bd2b1721f7d3ec60eda8be44c04e1e",
+        "bee95f125d3ae5167263fbd3d75f1ee436339de334c8e622b09d6b47e1b38832",
+        "987dd6049b1251877527586c9b3223e5f1b895569f9be9feebede97a5d941ba0",
+        "66eeb13f64af326475481b1b430c09a30321ab9d185d8d0a44212c31d477e2ca",
+        "995ad7c2a843337e3f1a78f1c0a7c9b92e204145590565ad24a5ffa22e9733a8",
+        "c40bcc4abc9a68199e71f1665fbf2859ee56a626c69afbaf9c16b59ec02f183e",
+        "760e2141b3303833ad8c40ed0bd8640c607518aaff3791fa20e569fddc816da9",
+        "7c5a79cab63d88fd8fa4c55c2b86e185f40b825d97bffb01f7b55d4c43ee9152",
+        "33648f4a151bbdc1b77cefe0c83d6547627035866b936e8b2c3e66db135e565c",
+        "758743084550ecc9876360e7bb0a7080ca5ebb50228632431695e80be218ef3d",
+        "af2e8ab21409c173f0dbd67a15c8b470d1c039add93d22612e5fb7dca33096a5",
+        "4b5da4e98a99fa0cc1757fbdee2b94e90c0939c530b63a5e13f6bd1e7d46da87",
+        "9da459eb78268b629d745f8908db11cc48783bfb0f1bdf29b0da0aea0fd5a4ba",
+        "7fa62170b6ecff4747ae87a21a55141bb169aaf684c176662a630889cd5e591d",
+        "d46dd4923edd4b953b9c68287cebed9a8d2e708f22d5f83175fd6908e20ca24f",
+        "c23cdd473b4730eb0c71f1b663958ca9b722aaebe925b7964e3eccfe27ae5a1b",
+        "a0af907aa3b7ccfaf309e4081f7452fb0f0d4d68a52cac7b00f8d6ad47a641c1",
+        "ef10aa6337eeca166d26a9d5afbecd6095649950e700a83274db59575bd799bc",
+        "0cf931f2304a7a24e45b3429cf7b91dc35d8238a4904203310c33ef1dc3ca88f",
+        "312c68ed760788a047335c0e92949473d87873d8c179d40589c0b2f4cd639709",
+        "d8b9324585d9b979a1687d5159526f7d49b17583d16d6e99465882377a427e31",
+        "9d9d1ba52a29f8932e6975c0e4b907e6d580a0e0dc79ba59309c7bffa75fe96f",
+        "958e3f70fe8a7d4238f839755b1f2ad50c873aede5502a3aa03888b69c13c39a",
+        "5d138f4ddab74855e3ed5e0d4861f11cc4c0983d9618807c6b92804d7abe801d",
+        "3c771ced0632d81a043e74f99493205c707066933f987b3ba17f07f3e6ec3382"
+      ]
+    }
+  }
+}

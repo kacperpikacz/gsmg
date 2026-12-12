@@ -1,0 +1,1435 @@
+{
+  "date": "2026-12-12",
+  "question": "Does a longer message containing yinyang or yingyang emerge from unused DBBI or FAED letters?",
+  "finding": "No verified plaintext. Short windows have the expected repeated letters only after choosing the substitution to fit. No single one-to-one substitution works for any pair of DBBI and FAED fits. The word might describe a later stage without appearing literally.",
+  "scope": "28 remainder selections plus the two raw fields. Count overlapping selections as separate tests, not independent evidence. The target words are search terms only. No fitted substitution or target word contributed to the AES or address inputs.",
+  "summary": {
+    "decoded_word_hits": 0,
+    "raw_and_remainder_streams": 30,
+    "one_bit_assignments_per_direction": 512,
+    "integer_windows": 5569935,
+    "cyclic_key_trials": 279864,
+    "distinct_AES_and_SHA256_inputs": 3602,
+    "AES_attempts": 10806,
+    "AES_readable": 0,
+    "address_checks_distinct_rerun": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 7204, "compressed": 3602, "uncompressed": 3602, "matches": 0},
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 7204, "compressed": 3602, "uncompressed": 3602, "matches": 0}
+    }
+  },
+  "source_sha256": {
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "research/author-telegram/sowut_messages.json": "1340a2123f45d6b3f38c3f11a526856b394777671209c3a4a308032019e598fd",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c",
+    "research/cross-path-vic-youwon.json": "c3f7fcd93193405becb972af5f1c61128814eb37e15c62be20139f63c9570353"
+  },
+  "author_evidence": {
+    "8446_reversed_bits_prefix": "yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyang",
+    "9599": "Probably the last hint:\n\nOnce you hit a \"ying yang\", you'll be able to solve it the same day.",
+    "39224": "Did anyone found yingyang? I don't think so, you guys are so smart, when yingyang is reached, 2 hours max.",
+    "39233_question_from_another_participant": "is yinyang found after decoding an AES ciphertext?",
+    "39237_creator_reply": "It’s the next phase, but I await the day someone finally gets there.",
+    "limit": "The author calls it the next phase. The reply does not specify an AES envelope or a plaintext spelling."
+  },
+  "extraction": {
+    "original": "Join non-whitespace symbols in the first textarea of src/secondary-path/phase.html. DBBI occupies 1–91, FAED 196–765. Positions below count from 1 inside each field unless indicated. All selections preserve source order before any reversals.",
+    "checks": [
+      "Verified both source hashes against the earlier packet study.",
+      "Decoded matrixsumlist, enter, lastwordsbeforearchichoice and thispassword from the adjacent fields.",
+      "Reproduced both DBBI marker parses, the fixed-packet 83-slot colors and the 24 poster colors before taking complements."
+    ],
+    "DBBI_rule": "Consume one glyph at ordinary one-based slots and b or be at primes. The two parses differ at the final be. Raw prime positions below use the original 91 glyphs, independent of the slot index.",
+    "DBBI_84_colors": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "DBBI_83_colors": "BBBBYBBBYYBBBBYBBYYBBYY",
+    "DBBI_84_removed_positions1": [2, 3, 5, 7, 11, 12, 14, 18, 20, 24, 25, 31, 32, 34, 40, 44, 46, 50, 51, 57, 63, 65, 66, 72, 73, 77, 79, 85, 86, 90],
+    "DBBI_83_removed_positions1": [2, 3, 5, 7, 11, 12, 14, 18, 20, 24, 25, 31, 32, 34, 40, 44, 46, 50, 51, 57, 63, 65, 66, 72, 73, 77, 79, 85, 86, 90, 91],
+    "DBBI_raw_primes1": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89],
+    "FAED_rule": "Assign six glyphs per raw DBBI position and one extra at each prime. The other layout uses 95 fixed sextets. Take the prime-indexed sextets in reverse, counting from zero, and read the first glyph of each left packet and second glyph of the following packet.",
+    "FAED_seventh_positions1": [13, 20, 33, 46, 71, 84, 109, 122, 147, 184, 197, 234, 259, 272, 297, 334, 371, 384, 421, 446, 459, 496, 521, 558],
+    "FAED_fixed_OR_positions1": [
+      14,
+      19,
+      20,
+      31,
+      32,
+      43,
+      44,
+      67,
+      68,
+      79,
+      80,
+      103,
+      104,
+      115,
+      116,
+      139,
+      140,
+      175,
+      176,
+      187,
+      188,
+      223,
+      224,
+      247,
+      248,
+      259,
+      260,
+      283,
+      284,
+      319,
+      320,
+      355,
+      356,
+      367,
+      368,
+      403,
+      404,
+      427,
+      428,
+      439,
+      440,
+      475,
+      476,
+      499,
+      500,
+      535
+    ],
+    "FAED_overlap1": [20, 259],
+    "browser_reference": "output/faed-marker-predictions.html"
+  },
+  "streams": {
+    "D61": {
+      "letters": 61,
+      "rule": "84 slots, remove the 23 b/be markers",
+      "sha256": "56e78fb61ca4ec0f23fcc7d374050b3e32821a540b87ecda9364267b76c32161",
+      "text": "difhccgihaeeihggegebgehhehhfafdhffcdbfcccgfeggecdcifffgigeeae"
+    },
+    "D60": {"letters": 60, "rule": "83 slots, remove the 23 b/be markers", "sha256": "21cbfa185f92492652ec5c40ba29b2f29f65804f8bd285c0de7685a2aad53109"},
+    "D59": {
+      "letters": 59,
+      "rule": "Only the gaps between consecutive markers",
+      "sha256": "3ce0464957c6da9fde3e3a6c177885d56eee54bc4b172ed6f7a3705bc145069e"
+    },
+    "D67": {
+      "letters": 67,
+      "rule": "Remove the 24 prime positions from raw DBBI, counting from 1",
+      "sha256": "dc01d0cd9b9f667855fb3b86d10681cb1271f262abecc28f9a9f6172f0839ad8"
+    },
+    "D45": {
+      "letters": 45,
+      "rule": "Remove both raw prime positions and markers of the 84-slot reading",
+      "sha256": "23d65f44b3ceda6541f0e8046215837cec60bd2ddec0e381becf876dc2019369",
+      "text": "difhcciheiggeebgehehadhfcdbfcgfggedcifffggeee"
+    },
+    "D44": {
+      "letters": 44,
+      "rule": "Remove both raw prime positions and markers of the 83-slot reading",
+      "sha256": "b47a0d4ff8155c72b7ea867af08e83b302a93d3d65aa57c252d89cb35ebe6fc2"
+    },
+    "D56": {
+      "letters": 56,
+      "rule": "Remove every b and be even outside prime slots",
+      "sha256": "d34f79cc7c136229c5155ad6370ad495b01793c9b5f50ae4877d9e712cde3cb9"
+    },
+    "D48": {"letters": 48, "rule": "Remove every b and every e", "sha256": "f8f7d63b2bebc8b18cfdabbe304ae89a37d4abd8de58a984fee5be0757adf554"},
+    "F546": {
+      "letters": 546,
+      "rule": "Remove the 24 seventh letters from variable packets",
+      "sha256": "f89ac91d979ef153ebc1fd2cdb06f7b1a588bf7a83af170956427de79e1edc0a",
+      "text": "faedggeedfcbabhhggadcfeddgfdgbigaaedggiafacghggcdaihehahbahigceifgfgefgaifabifgaegeacgbbeagfggeeggafbagfcdbeiffaafidahgdeefghhcggaegdebhheeghcegadfbdiagefcicggifdcgaaggfbigaifbhecaecbceiicebgbgiecdeggfgegaedggfiiciiififhgggfgdcdggefcbeeigefibgibgghhfbcgifdehdfdagicdbhicgaiedaehahghcihdghfhbiicecbiichihiiigiddgehhdfdccbafgfbhaheagegecafehgcfggggcagfhhghaihidiehhfdegdgcihggggghadahigigbgecgedfcdggaccdhiicigfbffhggaeidbbeibbeifdgfdhieeeieecifdgdahdiggfhegfiaffiggbcbcehceabbedbiibfbfdedeehgigfaaigagbeiichiedifbehgbccahhbiibibbibdcbaaidhfahiihic"
+    },
+    "F524": {
+      "letters": 524,
+      "rule": "Remove the 46 inputs to the fixed packet OR rule",
+      "sha256": "92f7f5c9a165c85c4694590f84701a40a6862a6cae962a86b4d43793ef58cf75"
+    },
+    "F502": {
+      "letters": 502,
+      "rule": "Remove both sets of color inputs, with two overlaps",
+      "sha256": "3e3b2ca6b332070ca827549cf0d73ef4083ed90324d9c1e2c6cedcc67ef294c0",
+      "text": "faedggeedfcbbhhgadcfeddgfdigaaedggiacghggcdaihehahbahigcfgfgefgaibifgaegeacgbbeagfggeeafbagfcdbffaafidahgdeefghhcggadebhheeghcegadfbdiagefcicggifdcgagfbigaifbcaecbceiicebgbgiecdeggfgegaedggfiiiififhgggfgdcdggefcbigefibgibghhfbcgifdehdfdagicdbhgaiedaehahghcihdghfhbiicecbiichihigiddgehhdfdccbafgfbhaheagegecafecfggggcagfghaihidiehhfdegdgcihggggghadahigbgecgedfcdggaccdhiicibffhggaeideibbeifdgfdhieeeieecifdgdahdiggfgfiaffiggbcbcehceabbeiibfbfdedeehgigfaaigagbeiichiedifehgbccahhbiibibbibdcbaaidhfahiihic"
+    },
+    "F426": {
+      "letters": 426,
+      "rule": "Remove 24 whole prime sextets, indices counted from 0",
+      "sha256": "670cc46fbb3bb9fd255fa44fa8f8bd99150bfea60c612f891e5ef752e8750d1d"
+    },
+    "F98": {"letters": 98, "rule": "Unused letters within those 24 sextets", "sha256": "642073674a9c3a34ae2b7f3d1edcd868a0dd32625789b92a6caadd753436ecc9"},
+    "F96": {"letters": 96, "rule": "Last four columns of those 24 sextets", "sha256": "bcea8179a2e023f45ac0720583cd22e130b47d733aea3bd15f6334901c8504b8"},
+    "F402": {
+      "letters": 402,
+      "rule": "Six regular letters at each raw position retained in D67",
+      "sha256": "5d3ed9698eb0a43284373fef76999093c02cb596fb8280068a3e8a3497427bec"
+    },
+    "F366": {
+      "letters": 366,
+      "rule": "Six regular letters at each raw position retained in D61",
+      "sha256": "e541b12f3d9eb2f2197a534159eff8425d1e48ec7b4f412e8dc7a65f51d04063"
+    },
+    "F360": {
+      "letters": 360,
+      "rule": "Six regular letters at each raw position retained in D60",
+      "sha256": "004eaaa255729140564ac0f3832ec5f4eafb4ce15c4bc59735b8e711c0498b78"
+    },
+    "F354": {
+      "letters": 354,
+      "rule": "Six regular letters at each raw position retained in D59",
+      "sha256": "77f228e2e0e538ec2fefb80e06b3e9544e15c5eb9aa92ab61351a6ae2a437977"
+    },
+    "F270": {
+      "letters": 270,
+      "rule": "Six regular letters at each raw position retained in D45",
+      "sha256": "2e68164b874ee6eb269ec4bfbe00fb377eeac5805acb5ebf9582213dd5465d9c"
+    },
+    "F264": {
+      "letters": 264,
+      "rule": "Six regular letters at each raw position retained in D44",
+      "sha256": "dec50d6ff7862e533dc6094f661d990719fcd8fd609c57d10cd56b29ae4c62a6"
+    },
+    "F466_1": {
+      "letters": 466,
+      "rule": "Remove individual prime positions from raw FAED, counting from 1",
+      "sha256": "b835e07f468847f55837d2ec8c89e0966b2e50e447b6e42f9c44aa7ace6dfbc3"
+    },
+    "F48_1": {
+      "letters": 48,
+      "rule": "Prime FAED positions counting from 1 at 0 bits of matrixsumlist",
+      "sha256": "1b5e6f5cd4837340be0a73ffafe363852629c62f0686b6c553c2c0c371c5ff2a"
+    },
+    "F56_1": {
+      "letters": 56,
+      "rule": "Prime FAED positions counting from 1 at 1 bits of matrixsumlist",
+      "sha256": "4dfd3bdaa57b50553676cab9cc414370a13146f9832457cffc58944dadda8b6b"
+    },
+    "F466_0": {
+      "letters": 466,
+      "rule": "Remove individual prime positions from raw FAED, counting from 0",
+      "sha256": "ffbcf7e4050f8d6a7d17b37f75cdbad96b735cf76919d679e6323ac448a31b1e"
+    },
+    "F48_0": {
+      "letters": 48,
+      "rule": "Prime FAED positions counting from 0 at 0 bits of matrixsumlist",
+      "sha256": "3e3be83b1abd67c5cace59ad583852ec4ff3aa70398681599096329338e4ef32"
+    },
+    "F56_0": {
+      "letters": 56,
+      "rule": "Prime FAED positions counting from 0 at 1 bits of matrixsumlist",
+      "sha256": "2d3fdc6a84d7269581d331493ac1b440d5884e1d9a2c7744e0d4e0f458ed63a8"
+    },
+    "F513": {"letters": 513, "rule": "Remove every b and be", "sha256": "dc5e1e811d388f8375be1c8ddda0b2bbe8160d9343cf84be208260169857c416"},
+    "F452": {"letters": 452, "rule": "Remove every b and every e", "sha256": "f5fd6bfa0707cc426427402fd2bf9014ab3fa08ad36f109d98dd270868cd0782"},
+    "D91": {
+      "letters": 91,
+      "rule": "Uncut DBBI control",
+      "sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "text": "dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe"
+    },
+    "F570": {
+      "letters": 570,
+      "rule": "Uncut FAED control",
+      "sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "text": "faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahigceifgbfgefgaifabifagaegeacgbbeagfggeeggafbacgfcdbeiffaafcidahgdeefghhcggaegdebhhegeghcegadfbdiagefcicggifdcgaaggfbigaicfbhecaecbceiaicebgbgiecdeggfgegaedggfiiciiififhggcgfgdcdggefcbeeigefibgibggghhfbcgifdehedfdagicdbhicgaiedaehahghhcihdghfhbiicecbiichihiiigiddgehhdfdchcbafgfbhaheagegecafehgcfggggcagfhhghbaihidiehhfdeggdgcihggggghadahigigbgecgedfcdggaccdehiicigfbffhggaeidbbeibbeiifdgfdhieeeieeecifdgdahdiggfhegfiaffiggbcbcehceabfbedbiibfbfdedeehgigfaaiggagbeiichiedifbehgbccahhbiibibbibdcbahaidhfahiihic"
+    }
+  },
+  "substitution": {
+    "method": "Fit a one-to-one substitution to each contiguous window. The same glyph must always carry the same letter, distinct glyphs different letters. Search both directions. The fit itself is not a decryption. Dots mark unknown letters in the 12 glyphs of context on each side.",
+    "forward_yinyang_controls": {
+      "description": "Shuffle in Python with random.Random(seed).shuffle on a persistent list of the designated symbols in source order. Count ABCADCE with five distinct glyphs, anywhere forward. Keep both predictor outputs fixed by shuffling only the 502 unread glyphs in the second control.",
+      "F546_all": {"observed": 1, "seed": 8446, "shuffles": 10000, "with_at_least_one": 7888, "mean_hits": 1.6349},
+      "F546_hold_color_inputs": {"observed": 1, "seed": 39237, "shuffles": 10000, "with_at_least_one": 7785, "mean_hits": 1.6081},
+      "F502_all": {"observed": 0, "seed": 9599, "shuffles": 10000, "with_at_least_one": 7667, "mean_hits": 1.5205}
+    },
+    "fields": {
+      "D61": [],
+      "D60": [],
+      "D59": [],
+      "D67": [],
+      "D45": [
+        {
+          "target": "yingyang",
+          "direction": "forward",
+          "offset1": 22,
+          "source_positions1": [48, 49, 52, 54, 55, 56, 58, 60],
+          "glyphs": "dhfcdbfc",
+          "fit": {"d": "y", "h": "i", "f": "n", "c": "g", "b": "a"},
+          "context": "iggeebgehehadhfcdbfcgfggedcifffg",
+          "forced_context": ".....a..i.i.yingyang.n...yg.nnn."
+        }
+      ],
+      "D44": [
+        {
+          "target": "yingyang",
+          "direction": "forward",
+          "offset1": 22,
+          "source_positions1": [48, 49, 52, 54, 55, 56, 58, 60],
+          "glyphs": "dhfcdbfc",
+          "fit": {"d": "y", "h": "i", "f": "n", "c": "g", "b": "a"},
+          "context": "iggeebgehehadhfcdbfcgfggedcifffg",
+          "forced_context": ".....a..i.i.yingyang.n...yg.nnn."
+        }
+      ],
+      "D56": [],
+      "D48": [],
+      "F546": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 129,
+          "source_positions1": [137, 138, 139, 140, 141, 142, 143],
+          "glyphs": "gaegdeb",
+          "fit": {"g": "y", "a": "i", "e": "n", "d": "a", "b": "g"},
+          "context": "ahgdeefghhcggaegdebhheeghcegadf",
+          "forced_context": "i.yann.y...yyinyang..nny..nyia."
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 268,
+          "source_positions1": [293, 292, 291, 290, 289, 288, 287],
+          "glyphs": "aheadei",
+          "fit": {"a": "y", "h": "i", "e": "n", "d": "a", "i": "g"},
+          "context": "bhfhgdhichghaheadeiagcihbdcigad",
+          "forced_context": ".i.i.aig.i.iyinyangy..gi.a.g.ya"
+        }
+      ],
+      "F524": [
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 261,
+          "source_positions1": [293, 292, 291, 290, 289, 288, 287],
+          "glyphs": "aheadei",
+          "fit": {"a": "y", "h": "i", "e": "n", "d": "a", "i": "g"},
+          "context": "hfhgdhichhghaheadeiaghbdcigadfd",
+          "forced_context": "i.i.aig.ii.iyinyangy.i.a.g.ya.a"
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 462,
+          "source_positions1": [72, 71, 70, 69, 66, 65, 64],
+          "glyphs": "fbgfcgi",
+          "fit": {"f": "y", "b": "i", "g": "n", "c": "a", "i": "g"},
+          "context": "agafibiagfegfbgfcgihabhahehiadc",
+          "forced_context": ".n.ygig.ny.nyinyang..i.....g..a"
+        }
+      ],
+      "F502": [
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 251,
+          "source_positions1": [293, 292, 291, 290, 289, 288, 287],
+          "glyphs": "aheadei",
+          "fit": {"a": "y", "h": "i", "e": "n", "d": "a", "i": "g"},
+          "context": "bhfhgdhichghaheadeiaghbdcigadfd",
+          "forced_context": ".i.i.aig.i.iyinyangy.i.a.g.ya.a"
+        }
+      ],
+      "F426": [],
+      "F98": [],
+      "F96": [],
+      "F402": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 164,
+          "source_positions1": [248, 249, 250, 251, 252, 260, 261],
+          "glyphs": "eigefgh",
+          "fit": {"e": "y", "i": "i", "g": "n", "f": "a", "h": "g"},
+          "context": "fgdcdggefcbeeigefghhfbcdfdagicd",
+          "forced_context": "an...nnya..yyinyangga...a..ni.."
+        }
+      ],
+      "F366": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 75,
+          "source_positions1": [137, 138, 139, 140, 141, 142, 143],
+          "glyphs": "gaegdeb",
+          "fit": {"g": "y", "a": "i", "e": "n", "d": "a", "b": "g"},
+          "context": "faafeefghhcggaegdebhheagefcicgg",
+          "forced_context": ".ii.nn.y...yyinyang..niyn....yy"
+        }
+      ],
+      "F360": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 75,
+          "source_positions1": [137, 138, 139, 140, 141, 142, 143],
+          "glyphs": "gaegdeb",
+          "fit": {"g": "y", "a": "i", "e": "n", "d": "a", "b": "g"},
+          "context": "faafeefghhcggaegdebhheagefcicgg",
+          "forced_context": ".ii.nn.y...yyinyang..niyn....yy"
+        }
+      ],
+      "F354": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 69,
+          "source_positions1": [137, 138, 139, 140, 141, 142, 143],
+          "glyphs": "gaegdeb",
+          "fit": {"g": "y", "a": "i", "e": "n", "d": "a", "b": "g"},
+          "context": "faafeefghhcggaegdebhheagefcicgg",
+          "forced_context": ".ii.nn.y...yyinyang..niyn....yy"
+        }
+      ],
+      "F270": [],
+      "F264": [],
+      "F466_1": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 63,
+          "source_positions1": [86, 87, 88, 90, 91, 92, 93],
+          "glyphs": "aegacgb",
+          "fit": {"a": "y", "e": "i", "g": "n", "c": "a", "b": "g"},
+          "context": "gfefgaiabiagaegacgbbeafggegafag",
+          "forced_context": "n.i.ny.yg.ynyinyanggiy.nniny.yn"
+        }
+      ],
+      "F48_1": [],
+      "F56_1": [],
+      "F466_0": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 227,
+          "source_positions1": [288, 289, 290, 291, 292, 293, 295],
+          "glyphs": "edaehag",
+          "fit": {"e": "y", "d": "i", "a": "n", "h": "a", "g": "g"},
+          "context": "dfdagcdbigaiedaehaghhcihdghfhbi",
+          "forced_context": "i.ing.i..gn.yinyangaa..aiga.a.."
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 233,
+          "source_positions1": [296, 295, 293, 292, 291, 290, 289],
+          "glyphs": "hgahead",
+          "fit": {"h": "y", "g": "i", "a": "n", "e": "a", "d": "g"},
+          "context": "cibhfhgdhichhgaheadeiagibdcgadf",
+          "forced_context": "...y.yigy..yyinyanga.ni..g.ing."
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 235,
+          "source_positions1": [293, 292, 291, 290, 289, 288, 287],
+          "glyphs": "aheadei",
+          "fit": {"a": "y", "h": "i", "e": "n", "d": "a", "i": "g"},
+          "context": "bhfhgdhichhgaheadeiagibdcgadfdh",
+          "forced_context": ".i.i.aig.ii.yinyangy.g.a..ya.ai"
+        }
+      ],
+      "F48_0": [],
+      "F56_0": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 12,
+          "source_positions1": [80, 102, 104, 108, 128, 140, 150],
+          "glyphs": "aegadgh",
+          "fit": {"a": "y", "e": "i", "g": "n", "d": "a", "h": "g"},
+          "context": "dgbacdbaaifaegadghdaaccifcdgbe",
+          "forced_context": "an.y.a.yy..yinyangayy.....an.i"
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 38,
+          "source_positions1": [158, 150, 140, 128, 108, 104, 102],
+          "glyphs": "dhgdage",
+          "fit": {"d": "y", "h": "i", "g": "n", "a": "a", "e": "g"},
+          "context": "iebgdcficcaadhgdageafiaabdcabgd",
+          "forced_context": ".g.ny.....aayinyanga..aa.y.a.ny"
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 40,
+          "source_positions1": [140, 128, 108, 104, 102, 80, 72],
+          "glyphs": "gdageaf",
+          "fit": {"g": "y", "d": "i", "a": "n", "e": "a", "f": "g"},
+          "context": "bgdcficcaadhgdageafiaabdcabgd",
+          "forced_context": ".yi.g...nni.yinyang.nn.i.n.yi"
+        }
+      ],
+      "F513": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 125,
+          "source_positions1": [137, 138, 139, 140, 141, 142, 144],
+          "glyphs": "gaegdeh",
+          "fit": {"g": "y", "a": "i", "e": "n", "d": "a", "h": "g"},
+          "context": "ahgdeefghhcggaegdehhegeghcegadf",
+          "forced_context": "igyann.ygg.yyinyanggnynyg.nyia."
+        },
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 163,
+          "source_positions1": [177, 178, 180, 181, 182, 183, 184],
+          "glyphs": "gfigaic",
+          "fit": {"g": "y", "f": "i", "i": "n", "a": "a", "c": "g"},
+          "context": "icggifdcgaaggfigaicfhecaecceiai",
+          "forced_context": "ngyyni.gyaayyinyangi..ga.gg.nan"
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 246,
+          "source_positions1": [293, 292, 291, 290, 289, 288, 287],
+          "glyphs": "aheadei",
+          "fit": {"a": "y", "h": "i", "e": "n", "d": "a", "i": "g"},
+          "context": "hfhgdhichhghaheadeiagcihdcigadf",
+          "forced_context": "i.i.aig.ii.iyinyangy..gia.g.ya."
+        }
+      ],
+      "F452": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 142,
+          "source_positions1": [177, 178, 180, 181, 182, 183, 184],
+          "glyphs": "gfigaic",
+          "fit": {"g": "y", "f": "i", "i": "n", "a": "a", "c": "g"},
+          "context": "icggifdcgaaggfigaicfhcacciaicgg",
+          "forced_context": "ngyyni.gyaayyinyangi.gaggnangyy"
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 433,
+          "source_positions1": [26, 24, 23, 22, 21, 20, 19],
+          "glyphs": "dfcdacg",
+          "fit": {"d": "y", "f": "i", "c": "n", "a": "a", "g": "g"},
+          "context": "gdaagiggdfgddfcdacgghhadcfdggda",
+          "forced_context": "gyaag.ggyigyyinyangg..ayniyggya"
+        }
+      ],
+      "D91": [],
+      "F570": [
+        {
+          "target": "yinyang",
+          "direction": "forward",
+          "offset1": 137,
+          "source_positions1": [137, 138, 139, 140, 141, 142, 143],
+          "glyphs": "gaegdeb",
+          "fit": {"g": "y", "a": "i", "e": "n", "d": "a", "b": "g"},
+          "context": "ahgdeefghhcggaegdebhhegeghcegad",
+          "forced_context": "i.yann.y...yyinyang..nyny..nyia"
+        },
+        {
+          "target": "yinyang",
+          "direction": "reverse",
+          "offset1": 278,
+          "source_positions1": [293, 292, 291, 290, 289, 288, 287],
+          "glyphs": "aheadei",
+          "fit": {"a": "y", "h": "i", "e": "n", "d": "a", "i": "g"},
+          "context": "hfhgdhichhghaheadeiagcihbdcigad",
+          "forced_context": "i.i.aig.ii.iyinyangy..gi.a.g.ya"
+        }
+      ]
+    },
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."},
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."}
+    },
+    "DBBI_controls": {
+      "description": "Shuffle just the 45 letters left after both removals with random.Random(seed).shuffle on a persistent source-order list, keeping the raw prime inputs and the b/be inputs to both readings fixed. For the broader comparison re-extract each tested DBBI stream from this same shuffled source with the original masks, recalculating the literal b/be deletions. Compare across all 8 DBBI remainder rules plus raw DBBI. These are exploratory frequencies conditional on those frozen letters.",
+      "results": {
+        "seed": 39224,
+        "trials": 50000,
+        "D45_forward_yingyang": 715,
+        "any_D_variant_either_direction_yingyang": 12684,
+        "any_D_variant_either_direction_either_spelling": 36150
+      }
+    },
+    "shared_substitution": {"test": "Do any DBBI and FAED fits allow one shared injective substitution for the two words?", "pairs_compared": 46, "compatible": []},
+    "interpretation": "D45 and D44 share the same eight source positions. A fitted d→y, h→i, f→n, c→g, b→a also maps the later fff to nnn. The forward F546 and reverse F502 examples both require d→a. Different spellings and extractions were tried, so the narrow D45 frequency is a post-selection result."
+  },
+  "binary": {
+    "method": "All 512 assignments of one bit per a–i letter in both directions. Search at every bit offset. Try both bit orders per output character, 8- and 7-bit case-insensitive ASCII with no separator, space, hyphen or underscore, and 5-bit A=0 or A=1 without separators. Report the first hit per assignment and direction.",
+    "bound": "For literal lowercase yinyang as 56 ASCII bits, most significant bit first, compute the fewest conflicts over every window in either direction by assigning each glyph its majority target bit. Null means fewer than 56 glyphs.",
+    "controls": [
+      "matrixsumlist and enter binary fields detected",
+      "embedded mixed-case ying yang with a 4-bit offset",
+      "unseparated yinyang has zero conflicts in a synthetic example"
+    ],
+    "fields": {
+      "D61": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 14},
+      "D60": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 14},
+      "D59": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 17},
+      "D67": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 15},
+      "D45": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": null},
+      "D44": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": null},
+      "D56": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 21},
+      "D48": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": null},
+      "F546": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "F524": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 11},
+      "F502": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 12},
+      "F426": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 11},
+      "F98": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 16},
+      "F96": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 16},
+      "F402": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 10},
+      "F366": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "F360": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "F354": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "F270": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "F264": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "F466_1": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 11},
+      "F48_1": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": null},
+      "F56_1": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 16},
+      "F466_0": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 11},
+      "F48_0": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": null},
+      "F56_0": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 18},
+      "F513": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "F452": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13},
+      "D91": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 15},
+      "F570": {"map_direction_pairs": 1024, "hit_count": 0, "min_conflicting_bits_56": 13}
+    },
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."},
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."}
+    }
+  },
+  "integer_windows": {
+    "method": "Every contiguous run decoded as a single number, in both glyph directions, decimal (a=1 to i=9) and base 9 (a=0 to i=8). Search inside minimal big- and little-endian bytes for the case-insensitive word variants. Skip values under seven bytes. Counts are individual qualifying integer windows, searched in both byte orders.",
+    "controls": [
+      "Both neighboring decimal instructions",
+      "Embedded mixed-case yinyang inside a longer word and reversed YING YANG inside a longer message with unrelated digits at both ends in both bases."
+    ],
+    "fields": {
+      "D61": {"base10-forward": 1124, "base10-reverse": 1124, "base9-forward": 1079, "base9-reverse": 1078, "word_hits": 0},
+      "D60": {"base10-forward": 1077, "base10-reverse": 1077, "base9-forward": 1033, "base9-reverse": 1032, "word_hits": 0},
+      "D59": {"base10-forward": 1031, "base10-reverse": 1031, "base9-forward": 988, "base9-reverse": 987, "word_hits": 0},
+      "D67": {"base10-forward": 1417, "base10-reverse": 1419, "base9-forward": 1373, "base9-reverse": 1373, "word_hits": 0},
+      "D45": {"base10-forward": 493, "base10-reverse": 493, "base9-forward": 464, "base9-reverse": 463, "word_hits": 0},
+      "D44": {"base10-forward": 462, "base10-reverse": 462, "base9-forward": 434, "base9-reverse": 433, "word_hits": 0},
+      "D56": {"base10-forward": 901, "base10-reverse": 901, "base9-forward": 859, "base9-reverse": 859, "word_hits": 0},
+      "D48": {"base10-forward": 593, "base10-reverse": 593, "base9-forward": 559, "base9-reverse": 559, "word_hits": 0},
+      "F546": {"base10-forward": 141697, "base10-reverse": 141693, "base9-forward": 141177, "base9-reverse": 141174, "word_hits": 0},
+      "F524": {"base10-forward": 130226, "base10-reverse": 130227, "base9-forward": 129730, "base9-reverse": 129730, "word_hits": 0},
+      "F502": {"base10-forward": 119242, "base10-reverse": 119241, "base9-forward": 118764, "base9-reverse": 118762, "word_hits": 0},
+      "F426": {"base10-forward": 85021, "base10-reverse": 85020, "base9-forward": 84621, "base9-reverse": 84616, "word_hits": 0},
+      "F98": {"base10-forward": 3552, "base10-reverse": 3551, "base9-forward": 3470, "base9-reverse": 3472, "word_hits": 0},
+      "F96": {"base10-forward": 3386, "base10-reverse": 3384, "base9-forward": 3305, "base9-reverse": 3307, "word_hits": 0},
+      "F402": {"base10-forward": 75411, "base10-reverse": 75406, "base9-forward": 75033, "base9-reverse": 75032, "word_hits": 0},
+      "F366": {"base10-forward": 62073, "base10-reverse": 62069, "base9-forward": 61727, "base9-reverse": 61727, "word_hits": 0},
+      "F360": {"base10-forward": 59976, "base10-reverse": 59972, "base9-forward": 59636, "base9-reverse": 59636, "word_hits": 0},
+      "F354": {"base10-forward": 57916, "base10-reverse": 57913, "base9-forward": 57582, "base9-reverse": 57582, "word_hits": 0},
+      "F270": {"base10-forward": 32856, "base10-reverse": 32855, "base9-forward": 32605, "base9-reverse": 32607, "word_hits": 0},
+      "F264": {"base10-forward": 31336, "base10-reverse": 31334, "base9-forward": 31091, "base9-reverse": 31092, "word_hits": 0},
+      "F466_1": {"base10-forward": 102309, "base10-reverse": 102308, "base9-forward": 101872, "base9-reverse": 101870, "word_hits": 0},
+      "F48_1": {"base10-forward": 589, "base10-reverse": 592, "base9-forward": 555, "base9-reverse": 560, "word_hits": 0},
+      "F56_1": {"base10-forward": 894, "base10-reverse": 892, "base9-forward": 857, "base9-reverse": 856, "word_hits": 0},
+      "F466_0": {"base10-forward": 102315, "base10-reverse": 102313, "base9-forward": 101876, "base9-reverse": 101870, "word_hits": 0},
+      "F48_0": {"base10-forward": 591, "base10-reverse": 589, "base9-forward": 557, "base9-reverse": 558, "word_hits": 0},
+      "F56_0": {"base10-forward": 893, "base10-reverse": 893, "base9-forward": 850, "base9-reverse": 850, "word_hits": 0},
+      "F513": {"base10-forward": 124699, "base10-reverse": 124698, "base9-forward": 124196, "base9-reverse": 124195, "word_hits": 0},
+      "F452": {"base10-forward": 96090, "base10-reverse": 96089, "base9-forward": 95648, "base9-reverse": 95647, "word_hits": 0},
+      "D91": {"base10-forward": 2983, "base10-reverse": 2984, "base9-forward": 2920, "base9-reverse": 2916, "word_hits": 0},
+      "F570": {"base10-forward": 154759, "base10-reverse": 154757, "base9-forward": 154220, "base9-reverse": 154219, "word_hits": 0}
+    },
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."},
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."}
+    },
+    "total_windows": 5569935
+  },
+  "classical": {
+    "sources": ["src/primary-path/phase2/phase.html", "research/cross-path-vic-youwon.json", "output/architect.html"],
+    "methods": {
+      "fixed_encodings": "Look for the unseparated target anywhere in both directions. Test A1Z26 as unpadded concatenated decimal, and the 21 known checkerboard symbols derived from the 149 digits in Phase 3.2 and their verified 91-letter reading. The 1 and 4 escapes use one more digit. A hit would still need valid alignment. Also test base 27 (a=0 or 1) as three trits per letter, two trits per source glyph, both offsets, allowing every possible outside trit at the ends.",
+      "arbitrary_map": "Check the equality pattern of each window against each encoded target. Equality of signatures is necessary and sufficient for some one-to-one relabelling of the used glyphs, extendible to a permutation of all nine letters. Direct hits have identical glyphs before relabelling.",
+      "repeating": "For each listed key try both reading directions of text and key, every cyclic key offset, then text minus key, key minus text (Beaufort), or sum, with a=0. Modulo 26 check for either word inside output. Modulo 9 check fixed encoded targets as above without fitting any relabelling, and search inside the full integer as decimal or base 9 in either byte order. Extra DBBI keys only for FAED.",
+      "controls": [
+        "Recovered all 149 checkerboard digits by re-encoding the earlier reading.",
+        "The Beaufort calculation for uwinge and matrix gives select.",
+        "Recovered an embedded synthetic target under Beaufort and detected every encoded word inserted between unrelated glyphs."
+      ]
+    },
+    "common_keys": {
+      "Architect-Beaufort": "thematrixhasyou",
+      "Architect-checkerboard": "incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive",
+      "color-hint": "yellowblueprimes",
+      "instruction1": "matrixsumlist",
+      "instruction2": "lastwordsbeforearchichoice",
+      "password-hint": "thispassword",
+      "binary-command": "enter"
+    },
+    "extra_keys_for_F": ["D91", "D61", "D60", "D45", "D44"],
+    "spelling_digits": {"yinyang": {"A1Z26": "25914251147", "Architect": "1915161991617"}, "yingyang": {"A1Z26": "259147251147", "Architect": "191516171991617"}},
+    "fields": {
+      "D61": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "D60": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "D59": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "D67": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "D45": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "D44": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "D56": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "D48": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "F546": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F524": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F502": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F426": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F98": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F96": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F402": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F366": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F360": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F354": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F270": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F264": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F466_1": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F48_1": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F56_1": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F466_0": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F48_0": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F56_0": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F513": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "F452": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0},
+      "D91": {"encoded_pattern_fits": 0, "mod26": 2136, "mod9": 2136, "repeating_hits": 0},
+      "F570": {"encoded_pattern_fits": 0, "mod26": 5748, "mod9": 5748, "repeating_hits": 0}
+    },
+    "address_checks": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."},
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": false, "comparisons": 0, "result": "No private key candidates in this text-only test."}
+    }
+  },
+  "envelopes_and_keys": {
+    "methods": {
+      "field": "Use each named sequence forward and reversed. For each, use lowercase, uppercase, digit text with origin 0 or 1, big-endian bytes of the base-9 (a=0) or decimal (a=1) integer.",
+      "packet_key_F": "Apply FAED minus DBBI, DBBI minus FAED or sum, mod 9 with a=0, repeating each raw DBBI glyph across its own 6/7 packet before restricting to retained FAED positions. Use the same six formats in both directions.",
+      "D_F": "Test the paired DBBI and FAED sequences with independent reversals. Join in both orders or use the three mod 9 operations with the DBBI remainder as a cyclic key from index zero. Use the six formats.",
+      "matrixsumlist_F": "For lengths divisible by six, take consecutive rows of six on the field as given and with its packet key subtracted. Read rows or columns, forward and reversed, in the six formats. Also use row and column sums (a=0 and a=1), forward or reversed, as joined decimal, a=0 mod 26 and one byte per sum where possible.",
+      "AES": "Lowercase SHA-256 hex of each material as the password. OpenSSL EVP_BytesToKey with SHA-256, eight-byte salt, AES-256-CBC, strict PKCS#7. Check unpadded plaintext for the word forms anywhere, UTF-8 ☯, and fully printable UTF-8 allowing CR, LF and tab.",
+      "addresses": "For each material use SHA-256 as a big-endian private scalar. Compare both compressed and uncompressed P2PKH addresses with both published targets locally. Each group ran independently. A separate deduplicated rerun gives totals.",
+      "controls": [
+        "Decrypted the earlier Phase 2, Phase 3 and Phase 3.2 envelopes with the solved answers, verifying each plaintext prefix.",
+        "Scalar one reproduced both standard mainnet P2PKH addresses."
+      ],
+      "group_format": "For each group, AES arrays contain [attempts, valid padding, readable messages, word hits, symbol hits]. The comparisons for each address include one compressed and one uncompressed check per material. The distinct rerun alone supplies the summary totals."
+    },
+    "envelopes": {
+      "SalPhaseIon": {"bytes": 96, "sha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"},
+      "Cosmic Duality": {"bytes": 1344, "sha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"},
+      "Phase 3.2 terminal": {"bytes": 96, "sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"}
+    },
+    "groups": {
+      "D61": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D60": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D59": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D67": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D45": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D44": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D56": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 1, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D48": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F546": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 2, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F524": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F502": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F426": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F98": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F96": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F402": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F366": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F360": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F354": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F270": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F264": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F466_1": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F48_1": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F56_1": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F466_0": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F48_0": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F56_0": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F513": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F452": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "D91": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "F570": {
+        "materials": 12,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [12, 0, 0, 0, 0], "Cosmic Duality": [12, 0, 0, 0, 0], "Phase 3.2 terminal": [12, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 24, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 24, "matches": 0}
+        }
+      },
+      "packet_key_F546": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F524": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F502": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F426": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 3, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F98": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F96": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F402": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F366": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F360": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F354": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F270": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 1, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F264": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F466_1": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F48_1": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F56_1": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F466_0": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F48_0": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F56_0": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F513": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F452": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "packet_key_F570": {
+        "materials": 36,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [36, 0, 0, 0, 0], "Cosmic Duality": [36, 0, 0, 0, 0], "Phase 3.2 terminal": [36, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 72, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 72, "matches": 0}
+        }
+      },
+      "D61_F546": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 2, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D60_F546": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 0, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D67_F546": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 1, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D61_F502": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 2, 0, 0, 0], "Cosmic Duality": [120, 2, 0, 0, 0], "Phase 3.2 terminal": [120, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D60_F502": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 0, 0, 0, 0], "Phase 3.2 terminal": [120, 2, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D45_F502": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 1, 0, 0, 0], "Cosmic Duality": [120, 0, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D44_F502": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 0, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D67_F502": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 1, 0, 0, 0], "Cosmic Duality": [120, 1, 0, 0, 0], "Phase 3.2 terminal": [120, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D61_F366": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 1, 0, 0, 0], "Cosmic Duality": [120, 0, 0, 0, 0], "Phase 3.2 terminal": [120, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D60_F360": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 0, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D59_F354": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 1, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D45_F270": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 0, 0, 0, 0], "Cosmic Duality": [120, 0, 0, 0, 0], "Phase 3.2 terminal": [120, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D44_F264": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 2, 0, 0, 0], "Cosmic Duality": [120, 1, 0, 0, 0], "Phase 3.2 terminal": [120, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "D67_F402": {
+        "materials": 120,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [120, 1, 0, 0, 0], "Cosmic Duality": [120, 1, 0, 0, 0], "Phase 3.2 terminal": [120, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 240, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 240, "matches": 0}
+        }
+      },
+      "matrixsumlist_F546": {
+        "materials": 88,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [88, 2, 0, 0, 0], "Cosmic Duality": [88, 1, 0, 0, 0], "Phase 3.2 terminal": [88, 2, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 176, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 176, "matches": 0}
+        }
+      },
+      "matrixsumlist_F426": {
+        "materials": 88,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [88, 2, 0, 0, 0], "Cosmic Duality": [88, 1, 0, 0, 0], "Phase 3.2 terminal": [88, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 176, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 176, "matches": 0}
+        }
+      },
+      "matrixsumlist_F96": {
+        "materials": 96,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [96, 2, 0, 0, 0], "Cosmic Duality": [96, 0, 0, 0, 0], "Phase 3.2 terminal": [96, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 192, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 192, "matches": 0}
+        }
+      },
+      "matrixsumlist_F402": {
+        "materials": 88,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [88, 0, 0, 0, 0], "Cosmic Duality": [88, 0, 0, 0, 0], "Phase 3.2 terminal": [88, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 176, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 176, "matches": 0}
+        }
+      },
+      "matrixsumlist_F366": {
+        "materials": 88,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [88, 0, 0, 0, 0], "Cosmic Duality": [88, 0, 0, 0, 0], "Phase 3.2 terminal": [88, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 176, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 176, "matches": 0}
+        }
+      },
+      "matrixsumlist_F360": {
+        "materials": 88,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [88, 0, 0, 0, 0], "Cosmic Duality": [88, 0, 0, 0, 0], "Phase 3.2 terminal": [88, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 176, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 176, "matches": 0}
+        }
+      },
+      "matrixsumlist_F354": {
+        "materials": 90,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [90, 0, 0, 0, 0], "Cosmic Duality": [90, 1, 0, 0, 0], "Phase 3.2 terminal": [90, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 180, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 180, "matches": 0}
+        }
+      },
+      "matrixsumlist_F270": {
+        "materials": 94,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [94, 1, 0, 0, 0], "Cosmic Duality": [94, 0, 0, 0, 0], "Phase 3.2 terminal": [94, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 188, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 188, "matches": 0}
+        }
+      },
+      "matrixsumlist_F264": {
+        "materials": 94,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [94, 0, 0, 0, 0], "Cosmic Duality": [94, 1, 0, 0, 0], "Phase 3.2 terminal": [94, 1, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 188, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 188, "matches": 0}
+        }
+      },
+      "matrixsumlist_F48_1": {
+        "materials": 96,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [96, 0, 0, 0, 0], "Cosmic Duality": [96, 0, 0, 0, 0], "Phase 3.2 terminal": [96, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 192, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 192, "matches": 0}
+        }
+      },
+      "matrixsumlist_F48_0": {
+        "materials": 96,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [96, 1, 0, 0, 0], "Cosmic Duality": [96, 1, 0, 0, 0], "Phase 3.2 terminal": [96, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 192, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 192, "matches": 0}
+        }
+      },
+      "matrixsumlist_F570": {
+        "materials": 88,
+        "plain_hits": 0,
+        "AES": {"SalPhaseIon": [88, 0, 0, 0, 0], "Cosmic Duality": [88, 0, 0, 0, 0], "Phase 3.2 terminal": [88, 0, 0, 0, 0]},
+        "address_checks": {
+          "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 176, "matches": 0},
+          "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 176, "matches": 0}
+        }
+      }
+    },
+    "distinct_rerun": {
+      "distinct_materials": 3602,
+      "plain_target_hits": 0,
+      "AES": {
+        "SalPhaseIon": {"attempts": 3602, "valid_padding": 18, "readable": 0, "word_hits": 0, "symbol_hits": 0},
+        "Cosmic Duality": {"attempts": 3602, "valid_padding": 15, "readable": 0, "word_hits": 0, "symbol_hits": 0},
+        "Phase 3.2 terminal": {"attempts": 3602, "valid_padding": 15, "readable": 0, "word_hits": 0, "symbol_hits": 0}
+      },
+      "address_checks": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {"ran": true, "comparisons": 7204, "compressed": 3602, "uncompressed": 3602, "matches": 0},
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {"ran": true, "comparisons": 7204, "compressed": 3602, "uncompressed": 3602, "matches": 0}
+      }
+    }
+  },
+  "limits": "The binary test covers one fixed bit per glyph. The numerical window test uses the stated digit orders and no invented zeros. The cipher tests cover the specified representations and key schedules only. A negative result does not exclude other encodings or a nonverbal checkpoint."
+}

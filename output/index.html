@@ -64,8 +64,38 @@ dd {margin:0;font-variant-numeric:tabular-nums}
 </aside>
 </div>
 </section>
+<section class="links" id="prime-gap-bit" aria-labelledby="prime-gap-bit-title">
+<h2 id="prime-gap-bit-title">Why the fifth bit?</h2>
+<ol>
+  <li><strong>The colors give 5.</strong> Assign the first 24 primes to the poster markers in spiral order. The blue primes sum to 484 and the yellow primes to 479. Their difference is <strong>5</strong>.</li>
+  <li><strong>The poster and <code>enter</code> point to the same bit.</strong> The near-white <code>#FEFEFE</code> tile is the fifth bit from the right in byte 21. Read that bit from each letter of <code>enter</code> and you get <code>00101</code>, which is 5 in binary.</li>
+  <li><strong>Combine the two bytes at each boundary.</strong> Take the last bit of the left byte and the fifth bit from the right of the next byte. If either is 1, the result is blue. If both are 0, it is yellow. This is the OR rule.</li>
+</ol>
+<p>At boundary 21 (<code>n → t</code>), those bits are 0 and 1, so yellow becomes blue. The rule reproduces all 23 DBBI colors. The author’s intended use of the rule remains open.</p>
+<p><a href="dbbi.html#prime-gap-bit">See the DBBI comparison and tests</a></p>
+</section>
 <section class="links" aria-labelledby="research-title">
 <h2 id="research-title">Research pages</h2>
+<article>
+<h3><a href="architect-cell-grid.html">Full Architect word grid</a></h3>
+<p>Explore the DBBI counts, FAED letters and assigned words in each of the 91 cells.</p>
+</article>
+<article>
+<h3><a href="architect-running-sums.html">DBBI running sums and the two FROMs</a></h3>
+<p>Follow the word counts through the Architect speech and inspect the two FAED packets with matching triples.</p>
+</article>
+<article>
+<h3><a href="faed-grid-architect.html">How much of the poster does FAED recover?</a></h3>
+<p>Compare the 24 markers and near-white tile with the full grid, then check the corresponding Architect words and BIP39 indices.</p>
+</article>
+<article>
+<h3><a href="architect-key-span.html">Two ways to read 168 words</a></h3>
+<p>Follow the Architect from one KEY to the next and compare FAED packet 21 with poster byte 21.</p>
+</article>
+<article>
+<h3><a href="architect.html#select-from">The two 128-letter passages at SELECT FROM</a></h3>
+<p>Compare the 23 word pairs and see which letters each DBBI reading selects.</p>
+</article>
 <article>
 <h3><a href="homepage-2026-12-06.html">The QR code in the new GSMG homepage</a></h3>
 <p>Decode the 6 December animation and inspect the signature and the wallet it identifies.</p>
@@ -77,10 +107,6 @@ dd {margin:0;font-variant-numeric:tabular-nums}
 <article>
 <h3><a href="architect.html">The Architect’s Message</a></h3>
 <p>Inspect the transcript, the choice boundary, and the proposed 23-word interleave.</p>
-</article>
-<article>
-<h3><a href="architect-poem-grid.html">The Architect’s Other Door</a></h3>
-<p>Follow the original grid’s colored markers through a new poem and compare the same reading with the original transcript.</p>
 </article>
 <article>
 <h3><a href="salphaseion.html">SalPhaseIon source stream</a></h3>

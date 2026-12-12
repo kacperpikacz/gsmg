@@ -1,0 +1,954 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c",
+    "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "src/assets/bip39-english.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "research/architect-historical-spacing.json": "f2f64ffaf137fed9823e226e7d0334c3b3531884f1b0e2034ab475e56f1ae4d1",
+    "research/faed-grid-architect.py": "82773457d7299b26a7fe5ead788c3a8d7267009b46670209ffc6663139549112"
+  },
+  "scope": "Test literal LAST and last occurrences before SELECT, using the existing transcript spacing and English BIP39 list. Exploratory after marker positions 21 and 24 were known.",
+  "counts": {
+    "pre_choice": 256,
+    "distinct_BIP": 51,
+    "repeated_BIP_entries": 24,
+    "repeated_BIP_types": 9,
+    "distinct_other": 104,
+    "other_repeats": 77,
+    "post_choice": 77,
+    "post_BIP": 24,
+    "post_BIP_new": 15,
+    "post_repeated_types": 9,
+    "post_extra_occurrences": 15
+  },
+  "repeated_before": [
+    "have",
+    "just",
+    "please",
+    "puzzle",
+    "that",
+    "this",
+    "what",
+    "will",
+    "you"
+  ],
+  "repeated_after": [
+    "result",
+    "will"
+  ],
+  "before_nonfinal": [
+    "this",
+    "puzzle",
+    "you",
+    "have",
+    "what",
+    "you",
+    "you",
+    "you",
+    "that",
+    "please",
+    "you",
+    "please",
+    "this",
+    "that",
+    "what",
+    "just",
+    "this",
+    "you",
+    "this",
+    "you",
+    "will",
+    "have",
+    "you",
+    "you"
+  ],
+  "before_nonfirst": [
+    "you",
+    "you",
+    "you",
+    "you",
+    "puzzle",
+    "please",
+    "this",
+    "that",
+    "what",
+    "what",
+    "please",
+    "just",
+    "this",
+    "you",
+    "that",
+    "this",
+    "you",
+    "this",
+    "have",
+    "have",
+    "you",
+    "you",
+    "you",
+    "will"
+  ],
+  "after": [
+    "over",
+    "twenty",
+    "three",
+    "seven",
+    "find",
+    "actual",
+    "private",
+    "key",
+    "note",
+    "that",
+    "also",
+    "this",
+    "process",
+    "will",
+    "result",
+    "system",
+    "crash",
+    "will",
+    "live",
+    "will",
+    "result",
+    "good",
+    "hope",
+    "one"
+  ],
+  "marker_positions": [
+    21,
+    24
+  ],
+  "will_positions": [
+    203,
+    253,
+    290,
+    307,
+    311
+  ],
+  "result_positions": [
+    291,
+    313
+  ],
+  "comparisons": {
+    "method": "Use the prime positions of the 24 long FAED packets in marker order. For every equal pair of suffix BIP39 words, multiply its two packet positions. Look up that one-based position before SELECT without wrapping. Also factor every pre-choice occurrence of a repeated BIP39 word into two different packet primes.",
+    "repeated_pairs": [
+      {
+        "word": "will",
+        "slots": [
+          14,
+          18
+        ],
+        "descending_packet_positions": [
+          31,
+          17
+        ],
+        "product": 527,
+        "prefix_word": null
+      },
+      {
+        "word": "will",
+        "slots": [
+          14,
+          20
+        ],
+        "descending_packet_positions": [
+          31,
+          11
+        ],
+        "product": 341,
+        "prefix_word": null
+      },
+      {
+        "word": "result",
+        "slots": [
+          15,
+          21
+        ],
+        "descending_packet_positions": [
+          29,
+          7
+        ],
+        "product": 203,
+        "prefix_word": "will"
+      },
+      {
+        "word": "will",
+        "slots": [
+          18,
+          20
+        ],
+        "descending_packet_positions": [
+          17,
+          11
+        ],
+        "product": 187,
+        "prefix_word": "say"
+      }
+    ],
+    "reverse_lookup": [
+      {
+        "position": 33,
+        "word": "have",
+        "factors": [
+          11,
+          3
+        ],
+        "post_words": [
+          "will",
+          "hope"
+        ]
+      },
+      {
+        "position": 39,
+        "word": "what",
+        "factors": [
+          13,
+          3
+        ],
+        "post_words": [
+          "live",
+          "hope"
+        ]
+      },
+      {
+        "position": 74,
+        "word": "you",
+        "factors": [
+          37,
+          2
+        ],
+        "post_words": [
+          "process",
+          "one"
+        ]
+      },
+      {
+        "position": 118,
+        "word": "what",
+        "factors": [
+          59,
+          2
+        ],
+        "post_words": [
+          "key",
+          "one"
+        ]
+      },
+      {
+        "position": 133,
+        "word": "what",
+        "factors": [
+          19,
+          7
+        ],
+        "post_words": [
+          "crash",
+          "result"
+        ]
+      },
+      {
+        "position": 145,
+        "word": "please",
+        "factors": [
+          29,
+          5
+        ],
+        "post_words": [
+          "result",
+          "good"
+        ]
+      },
+      {
+        "position": 146,
+        "word": "just",
+        "factors": [
+          73,
+          2
+        ],
+        "post_words": [
+          "seven",
+          "one"
+        ]
+      },
+      {
+        "position": 185,
+        "word": "you",
+        "factors": [
+          37,
+          5
+        ],
+        "post_words": [
+          "process",
+          "good"
+        ]
+      },
+      {
+        "position": 203,
+        "word": "will",
+        "factors": [
+          29,
+          7
+        ],
+        "post_words": [
+          "result",
+          "result"
+        ]
+      },
+      {
+        "position": 217,
+        "word": "have",
+        "factors": [
+          31,
+          7
+        ],
+        "post_words": [
+          "will",
+          "result"
+        ]
+      },
+      {
+        "position": 253,
+        "word": "will",
+        "factors": [
+          23,
+          11
+        ],
+        "post_words": [
+          "system",
+          "will"
+        ]
+      }
+    ],
+    "paint": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "repeat_color_rules": {
+      "omit last, 1, yellow on first": {
+        "colors": "YYYYYBBBYYBBBBBYBBBBYBBB",
+        "matches": 14
+      },
+      "omit last, 1, yellow on last": {
+        "colors": "BYBBBBBBBBBYBYYYBBYBYYBY",
+        "matches": 16
+      },
+      "omit last, -1, yellow on first": {
+        "colors": "YBYYBYBBYYYBYBBBBBBBBBYB",
+        "matches": 10
+      },
+      "omit last, -1, yellow on last": {
+        "colors": "BBBYBBBBYBBBBBYYBBBYYYYY",
+        "matches": 16
+      },
+      "omit first, 1, yellow on first": {
+        "colors": "YBBBYYYYYBBYBBBBBBYBBBBY",
+        "matches": 14
+      },
+      "omit first, 1, yellow on last": {
+        "colors": "BBBBYBBBBYYYBBYBBYBYBBYY",
+        "matches": 16
+      },
+      "omit first, -1, yellow on first": {
+        "colors": "YYBBYBYBBYBBYYYBBBBYBBBB",
+        "matches": 12
+      },
+      "omit first, -1, yellow on last": {
+        "colors": "YBBBBYBBBBBBYBBYYYYYBBBY",
+        "matches": 12
+      },
+      "post repeated words including firsts, 1, yellow on first": {
+        "colors": "YYYBYYYYYBBYBBBBBBBBBBBB",
+        "matches": 10
+      },
+      "post repeated words including firsts, 1, yellow on last": {
+        "colors": "BBBBBBBBBYBBYBYYYYYBBBYY",
+        "matches": 16
+      },
+      "post repeated words including firsts, -1, yellow on first": {
+        "colors": "YYBBBYYYYYBYBBYBBBBBBBBB",
+        "matches": 12
+      },
+      "post repeated words including firsts, -1, yellow on last": {
+        "colors": "BBBBBBBBBBBBYBBYYYYYBYYY",
+        "matches": 14
+      }
+    },
+    "max_color_agreement": 16
+  },
+  "spacing": {
+    "method": "All combinations of 11 documented word-break changes. The letters never change. The variants are dependent, not a random sample.",
+    "variants": 2048,
+    "lengths_256_77": 8,
+    "both_lists_24": 32,
+    "will_21_24": 32,
+    "plus_result_15_21": 32,
+    "also_word_203_is_will": 12,
+    "only_echo_is_will_at_54": 128,
+    "echo_and_length_fit": 64,
+    "echo_and_length_fit_256_77": 6
+  },
+  "mirror": {
+    "method": "The suffix has 77 words. Compare all 77 opposite pairs about SELECT. Count letters between matching endpoints inclusive and 11 bits per BIP39 occurrence across all 155 words, including SELECT. Repeat at every center with 77 words on both sides.",
+    "actual": {
+      "center": 257,
+      "distance": 54,
+      "word": "will",
+      "letters": 528,
+      "bits": 528
+    },
+    "endpoints": [
+      203,
+      311
+    ],
+    "outer_word_range": [
+      180,
+      334
+    ],
+    "outer_word_counts": [
+      23,
+      23
+    ],
+    "BIP39": [
+      "task",
+      "expect",
+      "you",
+      "say",
+      "denial",
+      "all",
+      "human",
+      "this",
+      "will",
+      "time",
+      "have",
+      "soul",
+      "have",
+      "become",
+      "you",
+      "now",
+      "return",
+      "source",
+      "code",
+      "you",
+      "carry",
+      "you",
+      "will",
+      "select",
+      "over",
+      "twenty",
+      "three",
+      "seven",
+      "find",
+      "actual",
+      "private",
+      "key",
+      "note",
+      "that",
+      "also",
+      "this",
+      "process",
+      "will",
+      "result",
+      "system",
+      "crash",
+      "will",
+      "live",
+      "will",
+      "result",
+      "good",
+      "hope",
+      "one"
+    ],
+    "source_offsets_zero_based_half_open": [
+      899,
+      1427
+    ],
+    "centers": 180,
+    "equal_pairs": 151,
+    "equal_length_hits": [
+      {
+        "center": 257,
+        "distance": 54,
+        "word": "will",
+        "letters": 528,
+        "bits": 528
+      }
+    ],
+    "limit": "The center, window width, endpoints and bit comparison are exploratory. Nearby centers overlap and this is not a probability of intention.",
+    "mapping": "Allow any shared letter-to-bit map fitted on all 528 positions against each index ordering. Test text, outer wings, 0/1-selected letters, parity XOR, packed halves and their XOR. No candidate seed derivation.",
+    "lookup_errors": [
+      {
+        "order": "given, bit direction 1",
+        "errors": 215
+      },
+      {
+        "order": "given, bit direction -1",
+        "errors": 211
+      },
+      {
+        "order": "reverse left half, bit direction 1",
+        "errors": 211
+      },
+      {
+        "order": "reverse left half, bit direction -1",
+        "errors": 217
+      },
+      {
+        "order": "reverse right half, bit direction 1",
+        "errors": 209
+      },
+      {
+        "order": "reverse right half, bit direction -1",
+        "errors": 214
+      },
+      {
+        "order": "reverse whole, bit direction 1",
+        "errors": 211
+      },
+      {
+        "order": "reverse whole, bit direction -1",
+        "errors": 214
+      }
+    ],
+    "checksum_tests": [
+      {
+        "order": "given, bit direction 1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "given, bit direction 1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "given, bit direction 1",
+        "side": "both xor",
+        "valid_checksum": false
+      },
+      {
+        "order": "given, bit direction -1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "given, bit direction -1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "given, bit direction -1",
+        "side": "both xor",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse left half, bit direction 1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse left half, bit direction 1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse left half, bit direction 1",
+        "side": "both xor",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse left half, bit direction -1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse left half, bit direction -1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse left half, bit direction -1",
+        "side": "both xor",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse right half, bit direction 1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse right half, bit direction 1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse right half, bit direction 1",
+        "side": "both xor",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse right half, bit direction -1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse right half, bit direction -1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse right half, bit direction -1",
+        "side": "both xor",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse whole, bit direction 1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse whole, bit direction 1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse whole, bit direction 1",
+        "side": "both xor",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse whole, bit direction -1",
+        "side": "left",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse whole, bit direction -1",
+        "side": "right",
+        "valid_checksum": false
+      },
+      {
+        "order": "reverse whole, bit direction -1",
+        "side": "both xor",
+        "valid_checksum": false
+      }
+    ],
+    "distinct_answers": 98,
+    "AES": {
+      "Phase 3.2 terminal": {
+        "attempts": 98,
+        "valid_padding": []
+      },
+      "SalPhaseIon": {
+        "attempts": 98,
+        "valid_padding": []
+      },
+      "Cosmic Duality": {
+        "attempts": 98,
+        "valid_padding": [
+          {
+            "length": 1327,
+            "printable": 511,
+            "sha256": "a95033ad293c3d796f896f266b8249f937bbfb09a04cae9e00db7cd1630648ea",
+            "readable": false
+          }
+        ]
+      }
+    },
+    "distinct_candidates": 130,
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "compressed": 130,
+        "uncompressed": 130,
+        "matches": [],
+        "status": "no-match"
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "compressed": 130,
+        "uncompressed": 130,
+        "matches": [],
+        "status": "no-match"
+      }
+    }
+  },
+  "pre_order_control": {
+    "method": "Reinsert just the two pre-choice WILL tokens in the 75 fixed BIP39 slots, retaining every other word in relative order. Count 21 and 24 in the two deletion lists. The rule and targets were selected after observation.",
+    "placements": 2775,
+    "hits": 7,
+    "pairs": [
+      [
+        187,
+        253
+      ],
+      [
+        190,
+        253
+      ],
+      [
+        196,
+        253
+      ],
+      [
+        197,
+        253
+      ],
+      [
+        202,
+        253
+      ],
+      [
+        203,
+        253
+      ],
+      [
+        208,
+        253
+      ]
+    ]
+  },
+  "positive_controls": {
+    "solved_stage_sha256": [
+      "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+      "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+      "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    ],
+    "addresses": "Compressed and uncompressed scalar-one P2PKH controls rerun in each group."
+  },
+  "checks": {
+    "method": "Each distinct answer is tested locally with SHA-256 lowercase hex as the password and AES-256-CBC with SHA-256 EVP. SHA-256 of every answer and each direct 32-byte value were checked as puzzle scalars in both P2PKH forms against both published targets. Counts are per group. No mnemonic seed derivation.",
+    "last_neighbor_words": [
+      "part",
+      "task",
+      "time"
+    ],
+    "literal": {
+      "distinct_answers": 61,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 61,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 61,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 61,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 61,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 61,
+          "uncompressed": 61,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 61,
+          "uncompressed": 61,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "mask_rule": "Read 256 words before SELECT in each direction and apply every nonconstant binary truth table of BIP39 membership and prior occurrence. Also reverse each bit stream.",
+    "masks": {
+      "distinct_answers": 52,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 52,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 52,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 35,
+              "sha256": "8222860098ea3f9ab82acd360798c7da54bef2990e0f11664a7b3f79fc0a3955",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 52,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 104,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 104,
+          "uncompressed": 104,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 104,
+          "uncompressed": 104,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "pairing": "Align either 24-word pre-choice list in either direction with the 24 BIP39 words after SELECT. Use dictionary indices on their own, XOR, sum or difference modulo 2048, or choose sides by the FAED color. Test packed bytes and either 32-byte end.",
+    "checksums": [
+      {
+        "rule": "pre nonfinal 1 before",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal 1 xor",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal 1 sum",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal 1 difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal 1 opposite difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal 1 pick before on B",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal 1 pick before on Y",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal -1 before",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal -1 xor",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal -1 sum",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal -1 difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal -1 opposite difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal -1 pick before on B",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfinal -1 pick before on Y",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst 1 before",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst 1 xor",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst 1 sum",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst 1 difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst 1 opposite difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst 1 pick before on B",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst 1 pick before on Y",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst -1 before",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst -1 xor",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst -1 sum",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst -1 difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst -1 opposite difference",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst -1 pick before on B",
+        "valid": false
+      },
+      {
+        "rule": "pre nonfirst -1 pick before on Y",
+        "valid": false
+      }
+    ],
+    "paired": {
+      "distinct_answers": 84,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 84,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 84,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 84,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 140,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 140,
+          "uncompressed": 140,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 140,
+          "uncompressed": 140,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "structure_only": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Spacing, position and color counts alone supply no private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Spacing, position and color counts alone supply no private key."
+    }
+  },
+  "limits": "The product rule was noticed after inspection. Its second WILL gives different words. Counts and rank coincidences depend on spacing, and cannot be multiplied into a probability of design."
+}

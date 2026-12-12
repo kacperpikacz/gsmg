@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAED, the poster and the Architect · GSMG Puzzle Research</title>
+<style>
+:root {color-scheme:dark; background:#0b1117; color:#eff5fa; font:16px/1.5 system-ui,sans-serif; --muted:#aec1cf; --line:#314554; --ice:#a4d5ff; --mint:#86e5c4; --miss:#ffac9f; --gold:#ffe18a}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:70rem; margin:auto; padding:1rem clamp(1rem,4vw,2.4rem) 3rem}
+a {color:var(--ice); text-underline-offset:.2em}
+nav, .tools, .legend, .modes {display:flex; align-items:center; flex-wrap:wrap; gap:.4rem .8rem}
+nav {border-bottom:1px solid var(--line); padding-bottom:.8rem; font-size:.94rem}
+nav a:first-child {margin-right:auto; font-weight:650; color:inherit}
+h1,h2,h3,p {margin:0}
+h1 {font-size:clamp(1.9rem,4.6vw,3rem); letter-spacing:-.04em; line-height:1.1; margin:1.25rem 0 .6rem}
+h2 {font-size:1.38rem; line-height:1.25; margin-bottom:.55rem; letter-spacing:-.02em}
+h3 {font-size:1rem; margin-bottom:.3rem}
+p {max-width:82ch}
+p+p, .scroll+p {margin-top:.65rem}
+small, .muted, .legend, #explain {color:var(--muted)}
+small, .legend {font-size:.875rem}
+code, .mono {font-family:ui-monospace,Menlo,monospace}
+section, footer {margin-top:1.5rem; border-top:1px solid var(--line); padding-top:1rem}
+.layout {display:grid; grid-template-columns:minmax(0,1.04fr) minmax(0,1fr); gap:clamp(1.2rem,4vw,3.2rem); margin-top:1rem}
+button,select {background:#162431; color:inherit; border:1px solid #495f70; font:inherit; cursor:pointer; padding:.45rem .7rem; border-radius:.35rem}
+button:hover,select:hover {border-color:var(--ice)}
+button:focus-visible,select:focus-visible,summary:focus-visible {outline:3px solid var(--gold); outline-offset:2px}
+.modes {gap:.4rem; margin-top:1.1rem; font-size:.9rem}
+.modes [aria-pressed=true] {background:var(--ice); border-color:var(--ice); color:#0b1117; font-weight:650}
+#board {display:grid; grid-template-columns:repeat(14,1fr); gap:2px; padding:2px; background:#394e5d}
+.tile {aspect-ratio:1; display:grid; place-items:center; font:bold .85rem/1 ui-monospace,monospace; min-width:0; border:0; padding:0; border-radius:0; background:#12202b; color:#627889}
+.tile[data-value="1"] {background:#030405; color:#fff}
+.tile[data-value="0"],.tile[data-value="X"] {background:#fefefe;color:#111924}
+.tile[data-value="B"] {background:#3f48cc; color:white}
+.tile[data-value="Y"] {background:#fff200;color:#13212c}
+.tile[data-error] {background:#873a38; color:#fff}
+.tile[data-active] {outline:2px solid #ff944d; outline-offset:-2px}
+.tile:focus-visible {outline-offset:0; z-index:1}
+.legend {margin-top:.5rem; gap:.2rem 1rem}
+#caption {font-size:1.05rem; font-weight:650; color:var(--mint); margin-bottom:.3rem}
+.tools {gap:.4rem; margin:.9rem 0 .5rem}
+.tools select {flex:1; min-width:0; max-width:17rem}
+#packet {color:var(--ice); font-size:.93rem; margin-bottom:.75rem}
+.bits {display:grid; grid-template-columns:5.25rem repeat(8,1fr); gap:3px; align-items:center; font-variant-numeric:tabular-nums; margin:.7rem 0}
+.bits span {font-size:.9rem; color:var(--muted)}
+.bits b {text-align:center; font:600 1rem/2.1 ui-monospace,monospace; background:#192835; border-radius:.18rem}
+.bits .ok {background:#153930; color:var(--mint)}
+.bits .miss {background:#4b2829; color:var(--miss)}
+.bits .fixed {color:var(--gold)}
+#details {border-top:1px solid var(--line); margin-top:.85rem; padding-top:.8rem}
+#details strong {color:var(--gold)}
+.scroll {overflow:auto; max-height:28rem; margin:.8rem 0; border:1px solid var(--line)}
+table {width:100%; border-collapse:collapse; text-align:left; font-size:.93rem; font-variant-numeric:tabular-nums}
+th,td {padding:.45rem .65rem; border-bottom:1px solid var(--line); vertical-align:top}
+th {background:#172531; position:sticky; top:0; white-space:nowrap}
+tr[data-selected] {background:#233648}
+td button {font-size:.86rem; padding:.18rem .48rem}
+.yes {color:var(--mint)}
+.no {color:var(--miss)}
+details {margin-top:1rem}
+summary {color:var(--ice); cursor:pointer; font-weight:600}
+details p {margin-top:.6rem}
+li {margin:.35rem 0}
+footer {font-size:.93rem}
+@media(max-width:760px){.layout{grid-template-columns:1fr}#board{max-width:29rem}.tile{font-size:.72rem}.modes button{padding:.4rem .55rem}nav a:first-child{width:100%}th,td{font-size:.85rem}.tools{margin-top:.65rem}.bits{grid-template-columns:4.7rem repeat(8,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">GSMG Puzzle Research</a><a href="faed-marker-predictions.html">Marker rule</a><a href="salphaseion.html">SalPhaseIon</a><a href="architect.html">Architect</a></nav>
+<h1>How much of the poster does FAED recover?</h1>
+<p>With the original spiral and byte boundaries supplied, FAED and DBBI reproduce all 24 marker colors. A separate rule locates the near-white tile. The other <strong>171 cells</strong> still need an explanation.</p>
+<div class="modes" role="group" aria-label="Grid comparison">
+<button type="button" data-mode="partial" aria-pressed="true">Markers + flag</button>
+<button type="button" data-mode="direct" aria-pressed="false">Try all 7 letters</button>
+<button type="button" data-mode="full" aria-pressed="false">Add URL + padding</button>
+<button type="button" data-mode="poster" aria-pressed="false">Original poster</button>
+</div>
+<div class="layout">
+<div>
+<div id="board" role="group" aria-label="14 by 14 grid. Select a numbered marker to inspect its byte."></div>
+<div class="legend"><span>Blue 1 · Yellow 0</span><span id="legend"></span><span>Orange outline · selected byte</span></div>
+</div>
+<div>
+<div aria-live="polite"><p id="caption"></p><p id="explain"></p></div>
+<div class="tools">
+<button id="prev" aria-label="Previous byte">←</button><select id="choose" aria-label="Select a byte"></select><button id="next" aria-label="Next byte">→</button>
+</div>
+<div aria-live="polite">
+<p id="packet" class="mono"></p>
+<h3>What if all seven letters encode bits?</h3>
+<div id="bits" class="bits"></div>
+<p id="comparison"></p>
+<small>Gold marks the assumed leading zero. Green bits match the poster. Red bits differ. The near-white tile counts as zero here.</small>
+<div id="details"><h3>Same position after SELECT</h3><p id="word"></p></div>
+</div>
+</div>
+</div>
+<section>
+<h2>Where the extra information comes from</h2>
+<p>Give each of the 91 DBBI letters six FAED letters and take a seventh at each prime position. Read the longer packets from prime 89 down to 2, keeping the letters within each packet in order. Subtract the DBBI digit from each letter modulo nine, with <code>a = 0</code>.</p>
+<p>The first 15 colors shared by both DBBI readings determine the five mirror groups before the script opens the image. The <a href="faed-marker-predictions.html#intent">previously fitted rule</a> reads <code>abehi</code> as 1 and <code>cdfg</code> as 0. Only the seventh letter consistently gives the right bit.</p>
+<p>The only packet with DBBI <code>b</code> and seventh letter <code>e</code> is byte 21. Weight the recovered colors by the first 24 primes in ascending order. Blue totals 484 and yellow 479. Their difference gives the fifth bit from the right, spiral step 164 at row 8, column 5. This <a href="../research/dbbi-faed-seven-b-pairs.json">rule for the near-white tile</a> was proposed after seeing the image.</p>
+<p>For a full replay, take <code>gsmg.io/</code> and the song line in the <a href="../src/primary-path/phase1/README.md">Phase 1 notes</a>. Only one of its 21 consecutive 16-letter windows matches the colors, giving <code>theseedisplanted</code>. Encode the URL, paint every eighth bit, mark step 164 and add four white cells. All 196 tile colors match. The notes already give the solved URL, so this is a consistency check. None of the 1,524 windows in the Architect speech fits the same test.</p>
+<details><summary>Three ways to test the missing bits</summary>
+<ul>
+<li><strong>One packet per byte.</strong> The six new bits match 71 times out of 144. Only byte 1 (<code>g</code>) and byte 17 (<code>s</code>) match completely. Shuffling the six-bit groups while keeping all colors fixed did as well or better in 3,517 of 10,000 trials.</li>
+<li><strong>Any single letter per bit.</strong> Even fitting a separate lookup for every bit, choosing any packet column, either direction and raw or subtracted letters, recovers at most 130 of 144. At least 14 errors remain.</li>
+<li><strong>Use all 91 packets.</strong> Pair the two triangles across a diagonal and read two sums of three letters per packet. The best of 640 layouts misses 41 of 162 tested cells. Alternatively, let sums encode the runs of ones following each zero in the URL. The best of 256 rules matches 56 of 91 runs. Both tests allowed the lookup to learn from the entire poster.</li>
+</ul>
+</details>
+</section>
+<section id="architect">
+<h2>Does the Architect give the same order?</h2>
+<p><a href="architect-key-span.html">See where the near-white tile falls after the first KEY</a>. At one word per spiral step, positions 164–168 read “find the actual private key”.</p>
+<p><a href="architect.html#will">Compare the 77 word pairs around SELECT</a>. Only <em>will</em> sits at equal distances on both sides. The two FAED prime positions for <em>result</em> multiply to the first of those word positions.</p>
+<p>The <a href="architect.html">334-word transcript</a> has 67 distinct BIP39 words and 24 BIP39 occurrences after <code>SELECT</code>. Those counts fit the two packet sizes. Among the 24, 15 are first appearances and 9 are repeats. Assigning blue to first appearances and yellow to repeats matches <strong>14 of 24</strong> markers. Random order with the same totals scores at least that well 45.3% of the time.</p>
+<p>At position 21, <strong>result</strong> returns at word 313 after first appearing at word 291. It is the only repeat here that changes from yellow to blue if we check for earlier appearances only before <code>SELECT</code>. The 84-slot DBBI reading also changes yellow to blue at 21. Comparing the first 23 positions under this alternative with DBBI still leaves nine disagreements.</p>
+<details open><summary>Compare the 24 long packets with BIP39 words after SELECT</summary>
+<p class="muted">Choose a byte to see it on the grid. Word positions start at 1. BIP39 indices start at 0.</p>
+<div class="scroll"><table><thead><tr><th>Byte</th><th>FAED</th><th>Paint</th><th>Word</th><th>Position</th><th>BIP39</th><th>First seen</th><th>Color fit</th></tr></thead><tbody id="suffix"></tbody></table></div>
+</details>
+<details><summary>Compare the 67 short packets with first appearances</summary>
+<p class="muted">Ascending DBBI order, with <code>a = 1</code> for the displayed sums. Switching to zero-based digits shifts each sum by six and preserves the ranks.</p>
+<div class="scroll"><table><thead><tr><th>DBBI position</th><th>FAED</th><th>Sum</th><th>Word</th><th>Position</th><th>BIP39</th></tr></thead><tbody id="distinct"></tbody></table></div>
+</details>
+</section>
+<section>
+<h2>How unusual are the correlations?</h2>
+<p>Each trial shuffled whole packets and repeated the same search for the strongest rank correlation in that group. The search compared letters, sums and packed numbers with positions, gaps and BIP39 indices in both directions. All three groups often matched or exceeded the observed result by chance.</p>
+<div class="scroll"><table>
+<thead><tr><th>Comparison</th><th>Best absolute ρ</th><th>As strong in 10,000 shuffles</th></tr></thead>
+<tbody>
+<tr><td>67 short packets · distinct words</td><td>0.362</td><td>2,944</td></tr>
+<tr><td>24 long packets · after SELECT or repeats before it</td><td>0.573</td><td>7,455</td></tr>
+<tr><td>23 prime-index words · speech or DBBI order</td><td>0.760</td><td>1,345</td></tr>
+</tbody></table></div>
+<p>The short packets’ raw letter sums had the strongest association in their group, with BIP39 indices. The count match depends on word breaks. The <a href="../research/architect-historical-spacing.json">older spacing</a> gives 71 distinct words and 28 BIP39 occurrences after <code>SELECT</code>.</p>
+<details><summary>Direct position tests and prize checks</summary>
+<p>Reading odd numbers as blue and even numbers as yellow matched 9 of 24 markers for one-based transcript positions and 11 of 24 for zero-based BIP39 indices. Changing the starting numbers gave 15 and 13 matches respectively. Applying the <a href="index.html#prime-gap-bit">neighboring-byte OR rule</a> to those same four sequences gave at most 17 of 23 DBBI colors.</p>
+<p>Splitting seven letters into three position digits and four dictionary digits matched at most one pair per rule across 241,920 rules. Six base-nine digits can hold an 8-bit word position before <code>SELECT</code> and an 11-bit BIP39 index. That packing also matched at most one pair per rule across 5,760 rules. No tested weighted sum matched all positions or all indices even modulo three.</p>
+<p>None of five orders of the 24 words passed the BIP39 checksum. We checked the first 256 bits and hashes of the joined and spaced words in each order, plus the hash of the direct grid attempt. The 16 distinct candidates gave 32 comparisons per published address, compressed and uncompressed, with zero matches for each. The structural tests yielded no separate key candidate.</p>
+</details>
+</section>
+<footer><a href="../research/faed-grid-architect.json">Results and checks for each address</a> · <a href="../research/faed-grid-architect.py">Reproduction script</a> · <a href="../src/primary-path/phase0/puzzle.png">Original PNG</a></footer>
+</main>
+<script src="original-grid.js"></script>
+<script type="application/json" id="data">{"packets":[[89,"a","ibdcbah"],[83,"i","gfaaigg"],[79,"b","ehceabf"],[73,"e","hieeeie"],[71,"c","beibbei"],[67,"e","ggaccde"],[61,"c","ehhfdeg"],[59,"c","gfhhghb"],[53,"f","hhdfdch"],[47,"f","ehahghh"],[43,"f","gifdehe"],[41,"h","ibgibgg"],[37,"h","fifhggc"],[31,"b","ecbceia"],[29,"g","fbigaic"],[23,"h","debhheg"],[19,"e","iffaafc"],[17,"a","ggafbac"],[13,"g","ifabifa"],[11,"b","gceifgb"],[7,"b","ggiafae"],[5,"b","dgfdgbg"],[3,"b","abhhggc"],[2,"b","eedfcbd"]],"suffix":[["over",259,1263,259],["twenty",260,1881,260],["three",261,1800,261],["seven",267,1573,267],["find",271,693,93],["actual",273,23,273],["private",274,1369,106],["key",275,976,107],["note",276,1205,276],["that",277,1791,84],["also",278,58,278],["this",288,1798,18],["process",289,1372,289],["will",290,2009,203],["result",291,1470,291],["system",295,1766,295],["crash",296,403,296],["will",307,2009,203],["live",309,1045,309],["will",311,2009,203],["result",313,1470,291],["good",323,803,323],["hope",328,875,328],["one",331,1237,331]],"distinct":[[1,"faedgg",30,"life",2,1034],[4,"adcfed",23,"this",18,1798],[6,"igaaed",27,"puzzle",19,1399],[8,"cghggc",35,"you",20,2041],[9,"daiheh",35,"have",33,845],[10,"ahbahi",29,"unable",35,1890],[12,"fgefga",32,"what",39,1998],[14,"gaegea",26,"burden",51,244],[15,"cgbbea",20,"avoid",54,128],[16,"gfggee",37,"beyond",63,174],[18,"gfcdbe",27,"measure",65,1103],[20,"idahgd",33,"control",67,379],[21,"eefghh",39,"question",79,1404],[22,"cggaeg",30,"right",82,1486],[24,"eghceg",35,"that",84,1791],[25,"adfbdi",26,"please",90,1331],[26,"agefci",31,"find",93,693],[27,"cggifd",36,"way",95,1984],[28,"cgaagg",26,"private",106,1369],[30,"fbheca",25,"key",107,976],[32,"icebgb",28,"heart",116,850],[33,"giecde",33,"wise",120,2019],[34,"ggfgeg",39,"man",121,1078],[35,"aedggf",30,"above",122,4],[36,"iiciii",48,"worth",126,2031],[38,"gfgdcd",31,"hundred",127,889],[39,"ggefcb",30,"end",144,588],[40,"eeigef",37,"just",146,971],[42,"ghhfbc",34,"help",147,856],[44,"dfdagi",31,"build",149,238],[45,"cdbhic",29,"like",164,1037],[46,"gaieda",27,"sorry",167,1659],[48,"cihdgh",39,"tell",169,1782],[49,"fhbiic",37,"come",173,368],[50,"ecbiic",31,"never",178,1192],[51,"hihiii",52,"finish",179,696],[52,"giddge",36,"task",182,1776],[54,"cbafgf",25,"expect",184,642],[55,"bhahea",25,"say",187,1535],[56,"gegeca",28,"denial",190,467],[57,"fehgcf",35,"all",196,51],[58,"ggggca",32,"human",197,886],[60,"aihidi",40,"will",203,2009],[62,"gdgcih",38,"time",208,1810],[63,"gggggh",43,"soul",214,1661],[64,"adahig",30,"become",218,159],[65,"igbgec",33,"now",229,1209],[66,"gedfcd",29,"return",231,1473],[68,"hiicig",45,"source",234,1664],[69,"fbffhg",35,"code",242,360],[70,"gaeidb",28,"carry",245,279],[72,"ifdgfd",36,"select",257,1562],[74,"eecifd",32,"over",259,1263],[75,"gdahdi",33,"twenty",260,1881],[76,"ggfheg",40,"three",261,1800],[77,"fiaffi",37,"seven",267,1573],[78,"ggbcbc",24,"actual",273,23],[80,"bedbii",31,"note",276,1205],[81,"bfbfde",25,"also",278,58],[82,"deehgi",38,"process",289,1372],[84,"agbeii",33,"result",291,1470],[85,"chiedi",38,"system",295,1766],[86,"fbehgb",30,"crash",296,403],[87,"ccahhb",25,"live",309,1045],[88,"iibibb",33,"good",323,803],[90,"aidhfa",29,"hope",328,875],[91,"hiihic",46,"one",331,1237]],"url":"gsmg.io/theseedisplanted"}</script>
+<script>
+const $ = id => document.getElementById(id);
+const {packets, suffix, distinct, url} = JSON.parse($('data').textContent);
+const {rows,spiral} = gsmgGrid;
+const alphabet = 'abcdefghi';
+const source = rows.join('');
+const original = spiral.map(cell => '01BYX'[source[cell]]);
+const bits = c => 'abehi'.includes(c) ? '1' : '0';
+const partial = Array(196).fill('?');
+const direct = Array(196).fill('?');
+const full = Array(196).fill('0');
+const bytes = packets.map(([prime,key,text],i) => {
+  const residual = Array.from(text,c => alphabet[(alphabet.indexOf(c)-alphabet.indexOf(key)+9)%9]);
+  const guess = '0'+residual.map(bits).join('');
+  const paint = guess.endsWith('1') ? 'B' : 'Y';
+  const measured = original.slice(i*8,i*8+8).map(c => '1B'.includes(c)?'1':'0').join('');
+  const supplied = url.charCodeAt(i).toString(2).padStart(8,'0');
+  for(let j=0;j<7;j++){
+    direct[i*8+j] = guess[j];
+    full[i*8+j] = supplied[j];
+  }
+  partial[i*8+7] = direct[i*8+7] = full[i*8+7] = paint;
+  return {prime,key,text,residual,guess,paint,measured};
+});
+const special = bytes.findIndex(b => b.key==='b' && b.text.endsWith('e'));
+const difference = bytes.reduce((v,b,i) => v+(b.paint==='B'?1:-1)*bytes[23-i].prime,0);
+const flag = (special+1)*8 - difference;
+partial[flag] = full[flag] = 'X';
+if(full.join('')!==original.join('') || flag!==163) throw Error('Poster sources disagree');
+const views = {
+  partial:[partial,'25 cells accounted for · 171 open','Each numbered cell ends a byte. The star comes from a second calculation using the unique b/e pair. The dots are unresolved.','★ Near-white · Dots unknown'],
+  direct:[direct,'71 of 144 new bits match','This view tries the marker rule on all seven letters of each prime packet. It supplies a leading zero per byte and leaves four cells open.','× Wrong bit · Dots unknown'],
+  full:[full,'196 of 196 tile colors match','The Phase 1 URL supplies the ordinary bits. Four white cells complete the center. This uses the known spiral, the marker rule and the near-white calculation.','★ Near-white'],
+  poster:[original,'Original 14 × 14 grid','The grid uses the dominant color of each tile. The rabbit crosses the center of tile 194, where the underlying tile is white.','★ Near-white']
+};
+let mode = 'partial';
+let active = special;
+const tiles = Array(196);
+const byCell = new Map(spiral.map((v,i)=>[v,i]));
+for(let cell=0;cell<196;cell++){
+  const i = byCell.get(cell);
+  const marker = i<192 && i%8===7;
+  const tile = document.createElement(marker?'button':'span');
+  tile.className='tile';
+  if(marker){
+    tile.setAttribute('aria-label','Inspect byte '+(i+1)/8);
+    tile.onclick=()=>select(Math.floor(i/8));
+  } else tile.setAttribute('aria-hidden','true');
+  $('board').append(tile);
+  tiles[i]=tile;
+}
+function row(parent,values){
+  const tr = $(parent).insertRow();
+  for(const item of values){
+    const td = tr.insertCell();
+    td.append(item);
+  }
+  return tr;
+}
+const suffixRows = suffix.map(([word,pos,index,first],i)=>{
+  const {paint,text} = bytes[i];
+  const ok = (pos===first)===(paint==='B');
+  $('choose').add(new Option('Byte '+(i+1)+' · '+word,i));
+  const btn = document.createElement('button');
+  btn.textContent=i+1;
+  btn.setAttribute('aria-label','Show byte '+(i+1)+' on the grid');
+  btn.onclick=()=>{select(i); $('choose').focus({preventScroll:true}); $('board').scrollIntoView({block:'center'})};
+  const tr = row('suffix',[btn,text,paint==='B'?'Blue':'Yellow',word,pos,index,first,ok?'Match':'Miss']);
+  tr.lastElementChild.className=ok?'yes':'no';
+  return tr;
+});
+distinct.forEach(entry => row('distinct',entry));
+function draw(){
+  const [values,title,info,key]=views[mode];
+  $('caption').textContent=title;
+  $('explain').textContent=info;
+  $('legend').textContent=key;
+  for(const btn of document.querySelectorAll('[data-mode]')) btn.setAttribute('aria-pressed',String(btn.dataset.mode===mode));
+  tiles.forEach((tile,i)=>{
+    const val=values[i];
+    const error=mode==='direct' && val!=='?' && val!==(original[i]==='X'?'0':original[i]);
+    const mark='BY'.includes(val);
+    const selected=Math.floor(i/8)===active;
+    tile.toggleAttribute('data-error',error);
+    tile.toggleAttribute('data-active',selected);
+    tile.dataset.value=val;
+    tile.textContent=mark?(i+1)/8:error?'×':val==='?'?'·':val==='X'?'★':'';
+    tile.title='Step '+(i+1)+' · '+({'?':'unknown',X:'near-white',B:'blue',Y:'yellow',0:'white',1:'black'})[val]+(error?' · mismatch':'');
+    if(mark) tile.setAttribute('aria-pressed',String(selected));
+  });
+}
+function bitRow(label, data, classify){
+  const name=document.createElement('span');
+  name.textContent=label;
+  $('bits').append(name);
+  Array.from(data).forEach((value,i)=>{
+    const b=document.createElement('b');
+    b.className=classify ? classify(i) : '';
+    b.textContent=value;
+    $('bits').append(b);
+  });
+}
+function select(n){
+  active=(n+24)%24;
+  $('choose').value=active;
+  const {prime,key,text,residual,guess,measured,paint}=bytes[active];
+  $('packet').textContent='DBBI '+prime+' · '+key+'   /   FAED '+text;
+  $('bits').replaceChildren();
+  bitRow('FAED','·'+text);
+  bitRow('Minus '+key,'·'+residual.join(''));
+  bitRow('Predicted',guess,i=>i===0?'fixed':guess[i]===measured[i]?'ok':'miss');
+  bitRow('Original',measured);
+  const matches=Array.from(guess.slice(1,7)).filter((v,i)=>v===measured[i+1]).length;
+  const code=parseInt(guess,2);
+  const symbol=code>=32 && code<127?'“'+String.fromCharCode(code)+'”':'0x'+code.toString(16).padStart(2,'0');
+  $('comparison').textContent=matches+'/6 new bits match. The packet gives '+symbol+' and the poster gives “'+String.fromCharCode(parseInt(measured,2))+'”.';
+  const [word,pos,index,first]=suffix[active];
+  const highlight=document.createElement('strong');
+  highlight.textContent=word;
+  const same=(first===pos)===(paint==='B');
+  $('word').replaceChildren(highlight,' · word '+pos+' · BIP39 index '+index+'. '+(first===pos?'First appearance.':'Previously seen at word '+first+'.')+' The '+(paint==='B'?'blue':'yellow')+' marker '+(same?'matches':'disagrees with')+' the first appearance / repeat rule.');
+  suffixRows.forEach((r,i)=>r.toggleAttribute('data-selected',i===active));
+  draw();
+}
+$('prev').onclick=()=>select(active-1);
+$('next').onclick=()=>select(active+1);
+$('choose').onchange=e=>select(Number(e.target.value));
+document.querySelectorAll('[data-mode]').forEach(btn=>btn.onclick=()=>{mode=btn.dataset.mode;draw()});
+select(active);
+</script>
+</body>
+</html>

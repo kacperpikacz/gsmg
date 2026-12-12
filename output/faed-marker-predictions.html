@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAED marker predictions · GSMG Puzzle Research</title>
-<meta name="description" content="Inspect how two FAED readings predict the colors withheld from the first 15 poster markers.">
+<meta name="description" content="Trace the 24 poster colors back to FAED and DBBI, reverse the calculation, and compare the fit with shuffled letters.">
 <style>
 :root {
   color-scheme: dark;
@@ -119,6 +119,16 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
 .details-copy { max-width: 84ch }
 .stats-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .75rem; margin: .6rem 0 }
 .stats-grid p { margin-top: .2rem; font-size: .87rem; color: var(--muted) }
+.audit { max-width: 84ch; scroll-margin-top: 1rem }
+.audit p { color: var(--muted); margin-top: .5rem }
+.audit strong, .audit th { color: #eff5fa }
+.audit table { width: 100%; margin-top: .6rem; border-collapse: collapse; font-variant-numeric: tabular-nums }
+.audit :is(th, td) { padding: .4rem .3rem; text-align: right; border-bottom: 1px solid var(--line) }
+.audit tr > :first-child { text-align: left; padding-left: 0 }
+.audit thead { font-size: .87rem }
+.audit tbody th { font-weight: 450 }
+.audit td { color: var(--blue) }
+.audit caption { text-align: left; font-weight: 650; padding-top: .4rem }
 .summary { margin-top: .7rem; max-width: 85ch }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0 }
 [hidden] { display: none !important }
@@ -151,8 +161,9 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
   <a href="dbbi.html">DBBI</a>
 </nav>
 <header>
-  <h1>How FAED predicts the poster</h1>
-  <p class="lead">Each DBBI position gets six FAED letters. Prime positions get a seventh. Use those extra letters from last to first.</p>
+  <h1>How FAED matches the poster</h1>
+  <p class="lead">Give each of the 91 DBBI positions six FAED letters. Add a seventh at each of the 24 primes. Read those extra letters from last to first.</p>
+  <p class="lead">All 24 colors match. The full answer was known before the 9/9 check. <a href="#intent">How unusual is that fit?</a></p>
 </header>
 
 <div class="source-grids">
@@ -162,6 +173,13 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
   <p class="sr-only" id="raw-dbbi-text"></p>
   <div class="raw-grid dbbi-grid" id="raw-dbbi-grid" role="group" aria-labelledby="raw-dbbi-title"></div>
   <p class="raw-selection" id="raw-dbbi-selection"></p>
+  <details class="summary disclosure" id="prime-b-pairs">
+    <summary>Seven prime positions contain <code>b</code></summary>
+    <p class="muted">Each button shows a raw DBBI position and its seventh FAED letter. Select one to inspect the packet.</p>
+    <div class="rail" id="prime-b-links" role="group" aria-label="Prime DBBI positions with a b key"></div>
+    <p class="muted summary">The seven letters use <code>a</code> through <code>g</code> exactly once. Only DBBI 7 pairs <code>b</code> with <code>e</code> at FAED 46. That is marker 21, the single difference between the poster and the 84-slot DBBI reading.</p>
+    <p class="muted summary">The same five mirror colors can be learned from the first 15 DBBI markers alone. This reproduces the poster’s 24 colors. Tests of the seven-letter order yielded no verified password or prize key. <a href="../research/dbbi-faed-seven-b-pairs.json">Source positions and checks</a></p>
+  </details>
 </section>
 
 <section class="section" aria-labelledby="raw-faed-title">
@@ -183,11 +201,11 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
   </div>
   <div class="phase-layout">
     <section class="phase" aria-labelledby="training-title">
-      <div class="phase-label"><h3 id="training-title">15 colors used to learn the rule</h3></div>
+      <div class="phase-label"><h3 id="training-title">15 colors set the palette</h3></div>
       <div class="rail" id="training-rail" role="group" aria-labelledby="training-title"></div>
     </section>
     <section class="phase" aria-labelledby="test-title">
-      <div class="phase-label"><h3 id="test-title">9 colors predicted</h3><span class="score"><output id="poster-score"></output> match</span></div>
+      <div class="phase-label"><h3 id="test-title">9 colors checked</h3><span class="score"><output id="poster-score"></output> match</span></div>
       <div class="rail" id="test-rail" role="group" aria-labelledby="test-title"></div>
     </section>
   </div>
@@ -226,11 +244,46 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
       <div class="results" id="poster-results"></div>
     </li>
   </ol>
+  <details class="summary disclosure" id="writer">
+    <summary>How an author could write <span id="writer-marker"></span></summary>
+    <p class="muted">Work backward from the desired color. Pick any remainder of that color and add the DBBI digit modulo 9. Put the resulting letter at the end of the packet.</p>
+    <p class="calculation"><code id="writer-equation"></code></p>
+    <p class="muted" id="writer-options"></p>
+    <p class="muted summary">Each blue marker allows five letters and each yellow marker allows four. With the other 546 letters fixed and no further constraints, <code>5¹⁵ × 4⁹</code> gives eight quadrillion ways to write the same colors. This calculation alone cannot recover the author’s choice of letters.</p>
+  </details>
   <details class="summary disclosure">
     <summary>How the colors were learned</summary>
     <p class="muted details-copy">The first 15 poster colors set the colors for five mirror pairs. Each pair reads the same color from either end of <code>a</code>–<code>i</code>.</p>
     <ul class="orbit-list" id="mirror-pairs" aria-label="Mirror pairs with the same color"></ul>
+    <p class="muted details-copy">Lay out <code>abc / def / ghi</code> as a 3 × 3 alphabet. The six-glyph DBBI rule uses the middle column <code>b/e/h</code>. The poster rule also includes the main diagonal <code>a/e/i</code> when it reads the FAED remainder. Both color sequences reproduce directly from the raw blocks. Reading the regular letters with the same two lines yielded no verified text or key. <a href="../research/faed-grid-planes-audit.json">Alphabet grid and tests</a></p>
   </details>
+</section>
+
+<section class="section audit" id="intent" aria-labelledby="intent-title">
+  <h2 id="intent-title">Did the author plan this match?</h2>
+  <p><strong>The colors and primes look deliberate. The FAED formula is plausible.</strong> The creator’s <a href="creator-telegram.html#message-1710">color clue</a> points back to the first puzzle. The <a href="creator-telegram.html#message-8446">reversed binary hint</a> puts yellow, blue and primes beside <code>matrixsumlist</code>, the text between DBBI and FAED. Neither clue specifies the packet widths, subtraction or mirror pairs.</p>
+  <p><strong>The 9/9 is a replay.</strong> The <a href="faed-record-checkpoint.html">full 24-color rule</a> was in the December 3 commit. The 15/9 check was recorded on December 8. Marker 15 is the first point where all five mirror groups have appeared. The same palette follows from the first 15 DBBI colors alone. It gives yellow at marker 21, where the 84-slot DBBI reading gives blue, and supplies marker 24, where DBBI has ended.</p>
+  <p><strong>With the rule fixed,</strong> only 90 of the 30,240 distinct orders of the last nine extra letters give all nine correct colors. That is 1 in 336 under this specific shuffle.</p>
+  <p><strong>With the rule open to selection,</strong> three of 648 variants fit the first 15 colors. They scored 9/9, 6/9 and 4/9 on the rest. The table counts how often at least one rule matched all 24 after repeating the search on shuffled FAED text. DBBI and the poster stayed fixed.</p>
+  <table>
+    <caption>Full matches per 100,000 shuffles</caption>
+    <thead><tr><th scope="col">Search</th><th scope="col">Shuffle blocks</th><th scope="col">Shuffle columns</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Original 8 variants</th><td>1</td><td>0</td></tr>
+      <tr><th scope="row">648 variants</th><td>68</td><td>50</td></tr>
+      <tr><th scope="row">Also allow any starting marker</th><td>1,352</td><td>1,374</td></tr>
+      <tr><th scope="row">Also fit any palette to all 24</th><td>3,483</td><td>3,462</td></tr>
+    </tbody>
+  </table>
+  <p>The match is unusual under the tested searches. The full history of trial and error is unknown, so these frequencies cannot tell us the odds that the author intended this formula.</p>
+  <details class="summary disclosure">
+    <summary>What changed in each test</summary>
+    <p>The first column shuffles 95 intact six-letter blocks. The second shuffles letters within each of the six columns, keeping all 46 letters used by the separate DBBI rule in place.</p>
+    <p>The original eight choices vary where the extras sit, which way to read and which digit to subtract. The 648 choices vary the prime numbering (0 or 1), letter position (seven packet positions or a separate group at either end), direction, addition or subtraction, and nine shifts before reflection.</p>
+    <p>The third row also tries all 24 circular starts. The first three rows require the first 15 colors to teach all five groups without a conflict. The last row allows any color for each of the nine remainders after seeing the entire poster.</p>
+    <p>As a separate check, shifting the whole FAED string by 1 through 569 places gave six full matches among the 648 variants. All six moved the read position to compensate for the shift and used exactly the same 24 source letters.</p>
+  </details>
+  <p><a href="../research/faed-marker-intent.json">Counts and source checks</a> · <a href="../research/faed-marker-intent.py">Reproduction script</a> · <a href="../src/primary-path/phase0/puzzle.png">Original poster</a></p>
 </section>
 
 <details class="section disclosure">
@@ -260,6 +313,14 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
   <p class="muted">The six letters fit neither a shared additive check digit modulo 9 nor direct packing as two three-letter base-9 bytes. A repeating pattern across the two triples did not improve prediction on either held-out half. <a href="../research/faed-six-letter-roles-audit.json">Regular-letter tests</a></p>
   <h3 class="summary">Selected and remaining six-letter packets</h3>
   <p class="muted">With equal six-letter packets, zero-based prime positions select 24 packets (144 letters) and leave 71 (426 letters). Both pools were tested separately. The direct readouts yielded no verified text or prize-address match. <a href="../research/faed-packet-split-audit.json">Split tests</a></p>
+  <h3 class="summary">What the color checks leave open</h3>
+  <p class="muted">Together the two color rules read 68 of the 570 letters. In 1,000 shuffles of the other 502 letters, both color sequences stayed the same.</p>
+  <p class="muted">Replacing the 24 poster inputs or all 68 color inputs with <code>o</code> (zero) and applying SalPhaseIon’s original decimal codec yielded no recognizable text. Deleting those inputs also gave no match. <a href="../research/faed-literal-zero-audit.json">Literal zeroing test</a></p>
+  <p class="muted">The binary instructions <code>matrixsumlist</code> and <code>enter</code> contain 144 bits, enough for one bit per letter in the 24 prime sextets. The 67 zeros line up in count with the 67 nonprime DBBI positions. In the direct alignment test, even the best fixed alphabet substitution matched only 23 of those 67 letters. <a href="../research/faed-instruction-mask-77-audit.json">Instruction mask, unused positions, and recorded address checks</a></p>
+  <h3 class="summary" id="faed-502-sums">Do the 502 letters select words before SELECT?</h3>
+  <p class="muted">Using sums as backward word counts gave no verified answer. One pattern appeared after subtracting each packet’s DBBI letter from each remaining FAED letter modulo 9. Closing the gaps gives odd and even sums of <strong>990 and 990</strong>. Keeping zeroes in the 68 gaps gives <strong>958 and 1022</strong>.</p>
+  <p class="muted" id="faed-990-balance"><strong>How unusual is the tie?</strong> Shuffling the unused letters inside their packets keeps both color readings and the total of 1,980 fixed. Every tie must therefore be 990 each. The exact chance of a tie under this rule is 1.44%. Across the ten readings we tried, 21,123 of 200,000 shuffles (10.56%) produced at least one tie. Allowing letters to move between packets raised that figure to 18.43%. These tests leave the author’s intent open. <a href="../research/faed-990-balance.json">Results and assumptions</a> · <a href="../research/faed-990-balance.py">Reproduce the calculation</a></p>
+  <p class="muted">Halving the latter sums gives offsets 479 and 511. Counting from zero in the unspaced <a href="../src/primary-path/phase3/assets/architect_word_message.txt">Architect speech</a> and stopping before 511 gives <code>private key youve earned it but please</code>. We tried halving after seeing the sums. None of the 5,040 joined word orders produced a readable decryption or matched either prize address. <a href="../research/faed-502-architect-sums.json">Sums, shuffle controls and verification results</a></p>
 </details>
 <noscript><p>This comparison needs JavaScript to calculate and inspect the markers.</p></noscript>
 </main>
@@ -404,6 +465,13 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
     byId('selected-pair').textContent = remainder === 4 ? resultLetter : `${resultLetter} ↔ ${opposite}`;
     const predicted = byId('predicted-color');
     const color = posterPrediction[index];
+    const options = Array.from('abcdefghi').filter(extra =>
+      learned.get(orbit((digit(extra) - digit(key) + 9) % 9)).color === color);
+    byId('writer-marker').textContent = 'marker ' + (index + 1);
+    byId('writer-equation').textContent =
+      `DBBI ${key} (${digit(key)}) + ${colorName[color].toLowerCase()} remainder ${resultLetter} (${remainder}) ≡ ${extra} (${digit(extra)}) mod 9`;
+    byId('writer-options').textContent =
+      `For ${colorName[color].toLowerCase()} here, any of ${options.join(', ')} works. FAED position ${start + 7} contains ${extra}.`;
     predicted.dataset.color = color;
     const bead = chip(color);
     bead.setAttribute('aria-hidden', 'true');
@@ -497,6 +565,26 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
   });
   dbbiGrid.append(...dbbiCells);
 
+  const primeBLinks = byId('prime-b-links');
+  const primeBButtons = new Map();
+  for (const {position, key, glyphs, start} of packets) {
+    if (key !== 'b' || glyphs.length !== 7) continue;
+    const marker = markerByExtra.get(start + 6);
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'marker';
+    button.setAttribute('aria-label', `DBBI ${position}, FAED ${start + 7}, ${glyphs[6]}, marker ${marker + 1}`);
+    button.setAttribute('aria-pressed', 'false');
+    const ordinal = document.createElement('small');
+    ordinal.textContent = position;
+    const extra = document.createElement('code');
+    extra.textContent = glyphs[6];
+    button.append(ordinal, extra);
+    button.addEventListener('click', () => select(marker));
+    primeBButtons.set(marker, button);
+    primeBLinks.append(button);
+  }
+
   const rawGrid = byId('raw-faed-grid');
   byId('raw-faed-text').textContent = 'Raw FAED in order. ' + [...faed].join(' ');
   const rawCells = [...faed].map((glyph, offset) => {
@@ -521,6 +609,7 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
 
   function markPacket(index, current) {
     const {position, start, glyphs} = variable[index];
+    primeBButtons.get(index)?.setAttribute('aria-pressed', String(current));
     for (const cell of rawCells.slice(start, start + glyphs.length)) cell.toggleAttribute('data-packet', current);
     for (const cell of [dbbiCells[position - 1], rawCells[start + 6]]) {
       cell.setAttribute('aria-pressed', String(current));
@@ -543,7 +632,7 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-
       button.tabIndex = i === index ? 0 : -1;
     });
     byId('selected-title').textContent = `Marker ${index + 1}`;
-    const phase = index < fitCount ? 'Used to learn the rule' : 'Held-out prediction';
+    const phase = index < fitCount ? 'Used to set the palette' : 'Retrospective check';
     byId('selected-phase').textContent = phase;
     const visible = referenceVisible(index);
     renderVariable(index, visible);

@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-11",
+  "scope": "Test the 77 common to the original instruction bit population, the near-white zero ordinal, and the SELECT boundary. Apply the full two-command mask to the prime sextets and test the 77th zero as an FAED boundary. A separate bounded group checks the 502 unread glyphs in source order and zeroing the union of both predictors.",
+  "sources": [
+    "src/secondary-path/phase.html",
+    "output/original-grid.js",
+    "src/primary-path/phase3/assets/architect_word_message.txt",
+    "src/primary-path/phase2/phase.html",
+    "research/dbbi-faed-poster-holdout-audit.json",
+    "research/prime-gap-bit-audit.json"
+  ],
+  "visible": {
+    "instruction_bytes": [
+      13,
+      5
+    ],
+    "total_bits": 144,
+    "populations": [
+      56,
+      21
+    ],
+    "total_ones": 77,
+    "total_zeros": 67,
+    "nearwhite_zero_ordinal1": 77,
+    "nearwhite_spiral_ordinal1": 164,
+    "select_letter_offset0": 1143,
+    "select_beaufort_row1": 77,
+    "natural_words_after_select": 77,
+    "older_words_after_select": 81,
+    "fefefe_fixed_sextet": "eieeec",
+    "fefefe_variable_packet": "fiaffi",
+    "fixed_record_counts": [
+      77,
+      18
+    ],
+    "selector_lengths": [
+      "77/67"
+    ]
+  },
+  "mapping_names": [
+    "odd",
+    "middle trit",
+    "mirror classes",
+    "lowest trit zero",
+    "lowest trit two"
+  ],
+  "cases": {
+    "instruction_masks": 4,
+    "values_by_group": {
+      "fixed prime sextets": 2368,
+      "variable prime sextets": 2368,
+      "fefefe fixed sextet": 8,
+      "fefefe paired area": 8,
+      "fefefe variable packet": 8,
+      "fefefe record boundary": 608,
+      "unused glyphs in source order": 48,
+      "both color inputs zeroed": 48
+    },
+    "plaintext_candidates": 5464,
+    "passphrases": 10928,
+    "scalar_candidates": 5551
+  },
+  "checks": {
+    "AES": {
+      "SalPhaseIon": {
+        "attempts": 21856,
+        "padding": {
+          "1": 81
+        },
+        "printable": 0,
+        "magic": 0
+      },
+      "Cosmic Duality": {
+        "attempts": 21856,
+        "padding": {
+          "1": 79
+        },
+        "printable": 0,
+        "magic": 0
+      },
+      "Phase 3.2 terminal": {
+        "attempts": 21856,
+        "padding": {
+          "1": 67,
+          "2": 2
+        },
+        "printable": 0,
+        "magic": 0
+      }
+    },
+    "known_asset_marker_matches": 0
+  },
+  "controls": [
+    "Each literal command was decoded from the original A/B field.",
+    "The fixed sextet selection reproduced the existing 83-slot DBBI marker mask.",
+    "Phase 2, Phase 3 and Phase 3.2 all open under their published SHA-256 profile.",
+    "Base58Check and both standard addresses for scalar one were verified."
+  ],
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 11102,
+      "matches": 0,
+      "status": "no-match"
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 11102,
+      "matches": 0,
+      "status": "no-match"
+    }
+  },
+  "limits": "The linkage of 77 was investigated retrospectively. The alternate word spacing changes the word count, but not the row index. The test only covers the declared mask placements, glyph mappings, relative boundary, and conversions. Binary padding is not a successful decryption.",
+  "zero_mask_DBBl_alignment": {
+    "scope": "Extract the 67 zero-indexed glyphs of the 144-bit instruction mask and ask if they recover the 67 actual nonprime DBBI glyphs. No password inputs are used. Compare the exact upper bound over any common bijection on a–i to a small, train-only predictive lookup.",
+    "sources": [
+      "src/secondary-path/phase.html",
+      "research/dbbi-faed-poster-holdout-audit.json"
+    ],
+    "marker_match_reference": "Use the same prime records as the existing FAED predictors.",
+    "total_raw_projected_sequences": 64,
+    "directions_compared": 128,
+    "best_exact_bijection_matches": 23,
+    "needed_for_solution": 67,
+    "training_length": 35,
+    "held_out_length": 32,
+    "selected_using_training_only": {
+      "layout": "variable",
+      "reversedRecords": false,
+      "reversedGlyphs": false,
+      "fill": "column",
+      "enterFirst": true,
+      "maskReversed": true,
+      "reversedDBBI": false,
+      "trained": 19,
+      "heldOut": 7,
+      "allBijectionBound": 20
+    },
+    "constant_majority_baseline_native_DBBl_tail": 8,
+    "notes": "Ties in the predictive fit are resolved by the iteration order of predefined views. Searching all bijections is an exact ceiling for a fixed alphabet recoding; a more involved positional operation remains untested.",
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "This only tests known source glyph alignment and derives no private-key candidates."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "This only tests known source glyph alignment and derives no private-key candidates."
+      }
+    }
+  },
+  "instruction_mask_color_gates": {
+    "scope": "Test whether the 144 literal command bits act as a direct within-sextet gate for the current posterior or DBBI color predictions. Hold glyph coding fixed, compare OR, parity and all-present reducers, and measure the final colors separately from the first 15.",
+    "sources": [
+      "src/secondary-path/phase.html",
+      "research/dbbi-faed-poster-holdout-audit.json"
+    ],
+    "material_count": 1022,
+    "scores": {
+      "poster": {
+        "bestTraining": 14,
+        "trainFirstModels": 1,
+        "held_out_scores": [
+          5
+        ],
+        "full_exact": false,
+        "best_after_reading_all": 19
+      },
+      "dbbi83": {
+        "bestTraining": 14,
+        "trainFirstModels": 1,
+        "held_out_scores": [
+          3
+        ],
+        "full_exact": false,
+        "best_after_reading_all": 18
+      }
+    },
+    "limits": "This only tests the declared gate family. The original 6/7-glyph and neighboring record OR rules are separate controls and are not retested as masked rules here.",
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "The experiment predicts known marker colors only."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "The experiment predicts known marker colors only."
+      }
+    }
+  },
+  "color_predictor_input_control": {
+    "scope": "Calculate which original FAED positions constrain either exact color readout when both published predictors and all DBBI inputs are frozen. Confirm constructive non-uniqueness by shuffling only the positions read by neither predictor.",
+    "sources": [
+      "src/secondary-path/phase.html",
+      "research/dbbi-faed-poster-holdout-audit.json"
+    ],
+    "read_counts": {
+      "poster": 24,
+      "dbbi83": 46,
+      "overlap": [
+        20,
+        259
+      ],
+      "union": 68,
+      "neither": 502
+    },
+    "positions_read_by_either1": [
+      13,
+      14,
+      19,
+      20,
+      31,
+      32,
+      33,
+      43,
+      44,
+      46,
+      67,
+      68,
+      71,
+      79,
+      80,
+      84,
+      103,
+      104,
+      109,
+      115,
+      116,
+      122,
+      139,
+      140,
+      147,
+      175,
+      176,
+      184,
+      187,
+      188,
+      197,
+      223,
+      224,
+      234,
+      247,
+      248,
+      259,
+      260,
+      272,
+      283,
+      284,
+      297,
+      319,
+      320,
+      334,
+      355,
+      356,
+      367,
+      368,
+      371,
+      384,
+      403,
+      404,
+      421,
+      427,
+      428,
+      439,
+      440,
+      446,
+      459,
+      475,
+      476,
+      496,
+      499,
+      500,
+      521,
+      535,
+      558
+    ],
+    "single_symbol_substitution": {
+      "cases": 4560,
+      "positions_capable_of_affecting_either": 52,
+      "positions_capable_of_affecting_poster": 24,
+      "positions_capable_of_affecting_DBBI_83": 29,
+      "limits": "Positions with redundant inputs can still matter if several symbols change together."
+    },
+    "shuffles": {
+      "preserved_both": 1000,
+      "changed_the_raw_source": 1000,
+      "seed": "0x5c67ce13"
+    },
+    "limits": "This construction proves that the two color readouts alone do not constrain the unused symbols. It does not show whether those symbols carry another payload.",
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "The experiment verifies the scope of the color rules and derives no private-key candidates."
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 0,
+        "status": "not-run",
+        "reason": "The experiment verifies the scope of the color rules and derives no private-key candidates."
+      }
+    }
+  },
+  "lowercase_letter_population_control": {
+    "model": "18 independent uniform lowercase ASCII letters. This is a descriptive benchmark for the bit count, not a model of author intent.",
+    "probability_of_exactly_77_ones": 0.1069011066053397,
+    "expected_number_of_ones": 77.53846153846155
+  }
+}

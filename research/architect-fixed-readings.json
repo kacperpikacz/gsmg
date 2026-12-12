@@ -1,0 +1,1192 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c",
+    "src/primary-path/phase0/puzzle.png": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "research/architect-select-from.py": "a0e03dde89b001f8536c63174e7e4bd3e0c4ac013af148e6fabc3fbff4905683",
+    "research/architect-last-occurrences.py": "d7aae57df69adbaa5cf7183add0697fb1d102eb03147213b216a6692196cf7c9",
+    "research/faed-grid-architect.py": "82773457d7299b26a7fe5ead788c3a8d7267009b46670209ffc6663139549112",
+    "research/architect-literal-spans.json": "0e410bc574cdd81c35a035c1985bc47505551055b9d49b5313bda8ac5423a257",
+    "research/architect-length-rule.json": "b505948d430c33d3eacc6e0c2bbdc26813e7cdab97bcde02b1462378750d0044"
+  },
+  "scope": "Compare fixed color sequences with successive word windows. Keep the 24 original poster colors and both 23-color DBBI readings. For DBBI also use the actual one-based prime positions within windows of 83 and 84 words. Read either from the beginning or from the end without reordering individual words. Test compact and single-spaced monochrome sequences. Also check every contiguous phrase of each of the four outward DBBI84 sequences around SELECT FROM.",
+  "verification": "SHA-256 hexadecimal as the password and SHA-256 EVP for the three original envelopes. For each distinct material per group, compare its SHA-256 scalar and any raw 32-byte value to both prize addresses in both P2PKH forms. The group totals can overlap.",
+  "known_controls": [
+    "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+    "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+    "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+  ],
+  "colors": {
+    "poster": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "84": "BBBBYBBBYYBBBBYBBYYBBYB",
+    "83": "BBBBYBBBYYBBBBYBBYYBBYY"
+  },
+  "literal_scan_recheck": {
+    "order_ledger": {
+      "spaced": {
+        "intervals": 55945,
+        "literal32": 59,
+        "verified_batches": 32
+      },
+      "unspaced": {
+        "intervals": 1185030,
+        "literal32": 1508,
+        "verified_batches": 32
+      }
+    },
+    "signature_review": [
+      {
+        "family": "unspaced",
+        "span": "87-1213",
+        "message": "SalPhaseIon",
+        "head": "1f8b2f",
+        "gzip_valid": false,
+        "error": "Unknown compression method"
+      }
+    ],
+    "address_status": "Rechecked enumeration and replayed the flagged decryption only. The per-address results come from the original scan."
+  },
+  "groups": {
+    "poster consecutive": {
+      "windows": 311,
+      "distinct_answers": 2488,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 2488,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 40,
+              "sha256": "dc52511aba8f7f13789861febda5f3b7f4626d4568d21954940140da15df3c6c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "60faa255b558cbc7838b3fc346dacbdb7cdfb4360fc0a254ceb5d9f349be89d2",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 23,
+              "sha256": "4d27efcafd528c0803fcd5a379e913ac7a9f8d4694b8620decbd28d6520b751b",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "7fb609a09d9ced84574ad7ae1247431cae74eec10a952776ab502422d0e0f582",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "866f4c9a463a88cb070d3f73a5cc6a90fb53345187feb8bb7941ebe0e9141ac4",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "598ba099e14d4f7026692096c88446fffa458899ccee03313100a0374b7fdd66",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "e64ce49e9e354675647cb7ba6c4193ec51f9efe97101ec1a095022756b227caf",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "409995b329c7571136dfc9a264ef3217c7cce8e9686fb0bc37a63692d242feb9",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "78806e0ec16317157f3144eb92530ea720b483cf139cbba1ca8f7e00c36039de",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "9bc7d4f5b692deb3cef1798627e39e2c2abb516c91b3c9a5daf16839ccde415c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "22685a0c8eff263b2d551b44cbf399814059312859f8d6e395420e7f82df345e",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "d26dffe8156ec12ac7b41ccbddc104cfb33c24e3847bb90ee44b8ff2d0f308b4",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 2488,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "b6f87c73b24b9d5ea51173ded64ae8287943da3554d1d2781b86720f09310eeb",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "b86011ac4f54e372b2440441d5e5531b6bb18af96484d843629b6e745e934dbd",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "3b54c1c1bfb9116679263a16ac92686a46f4f4db2889b100a44ff83657a678b9",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "6ff3415e5dd54bde60bbd959b405af4f17e5dde195f30ae59c1c2f22174919d8",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "fc0a17dd76f5738514e94980cf2e1d1f799d734448c52d4f8f39a7f935f3180a",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 38,
+              "sha256": "cfec0d75a24a7f33b583180d067e4e5aaa5a39676dcabd0635381f2ac2cf3261",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "ab98f61b813350ada4f88238ad5c4ad0cd1714b7f23986ea48247c539adae176",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "d7fdb626705602958da2f5287f9429ee6e4f92ad27e06d32b41844d84da4935c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "3aecca1abc13b468d179122b33991ab37e8f3bf996cd8806b79db896bfe9aeaa",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "a289ee5cb158ef184035fcd42fbe70dd9071fdb36f8005582b6fac8ddc6777ce",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "b487c3d9c607eee4e8de95cd0845f9e312e5111a2e79b9a71e3aa5d95905dda2",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 2488,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 536,
+              "sha256": "dac1c0ee89afcb471273a9bfdbaa419d921a5955cd22c55bd04ffd53b8912d08",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 516,
+              "sha256": "355282608d53320b1380958f186194f54365a95d6dc76dd97941646ca7908f6e",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 494,
+              "sha256": "f6ab4d45810e96a71fc753f7f0c2073ae873f7991e89f2d95aaeff0e63105e39",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 519,
+              "sha256": "c17ce218e3b3efda0ffd0beec898d63b53de955b67755722054f7137a5a79267",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 514,
+              "sha256": "8942635d18ce6365ec3656eaf48cd7010385c3e5a0107971285787d9b87e9aa8",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 511,
+              "sha256": "63f495c935675af3306ba63ee393055a151635a418b266f39674eef8ff24141e",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 518,
+              "sha256": "08197e29433b2ae78d245a915ca695ccf73f5ee610d34d4516a4f6af6516050d",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 542,
+              "sha256": "232651ace3839dcc8d52e18fc2ccdf1175fae6c830d2065cadaa8f032faf0197",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 509,
+              "sha256": "e8f399645cb917ed0836b0c75a69739333a0240b167a56c70f1a332f1af1b230",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 544,
+              "sha256": "53aeb3f4820fd31e76e7001dcfce9db67cef40a27e335df8e89ccf0983a1c466",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 512,
+              "sha256": "40b189da295a9a81dcdaca59ebea970a03165f71d3a1971adb879df78e1681b0",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 519,
+              "sha256": "3fe6e36761926ec2f8a92b5aaad51d55d3f3da60a29b852824affff321dcff23",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 2496,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 2496,
+          "uncompressed": 2496,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 2496,
+          "uncompressed": 2496,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "84 consecutive": {
+      "windows": 312,
+      "distinct_answers": 2496,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 2496,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "bb644f42ca7157b2b9e8e5a7a1e6b791f2cbdf0d679f37f9196363ba9593da60",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "bda6208235629bfa35b86c058574aad016dd11b02986cd31c2f34c470e058f80",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "08ddef3a33b9838518ea2f178b9942cee86e370189b41f71d2a87e9d07372d03",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "e60c160a271116af1df97719fc6552719d21100a72f310ceba0374a4e6b10991",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 35,
+              "sha256": "dcdcffd7756a4d906f9c11c028a677d1617c8c04bbc4aa0fe24d4e8b4c7574a0",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "3c997bffcdd3b0b2c0fc79c4a088f8f0cef06e64366f8fb99c22106805820470",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 35,
+              "sha256": "242d6dd74b4944d5e16e1cca320e7ea45af0eca536eec874108929bcd8930f84",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "169fc8806caadf238cd778014036a6db2ea7a58ed8fbfad48ab6c8f2841d03ba",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 2496,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 25,
+              "sha256": "3ac82d3f7bec0e2dd376beb6dd3202a67bcc4aa6a6623095bb941c0f2beaee52",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "e7ec7f038ef672bddb22375c743eff8125c4c386eab3b56a239a5997b8d8dd75",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "05951281df73d27772db364d25ce3b72e92590976c3e57d28899d72b7a8e5ea3",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "4e25a1de8f8ec857548a41804632aba87ee0f1b47fe053f26ba8b8acfd287468",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "9733a2067cb41d77853cb91522f9271926638c1095a8dd12ad1fa5a2d600eed0",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "744f34821a6a790f039a530db9d70d965272f027d680429c889b2b275c93ee63",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "09b6591b0a3779722bbe7c8f30e9404990adc5b06d0ffad0b63773791255b36d",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "739d6ecbb13f4a4dd62f00baef7b80ae5a5a04f89ba39bee744c7e375fe0f98f",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 2496,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 497,
+              "sha256": "2b63e7744fa997c92b830b33d7c6e9db9c28aa679b2374ca9f0c9de220511456",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 533,
+              "sha256": "af39833b3e71cfd435781b97f0b36273957ffad139b1354458f898652702e381",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 510,
+              "sha256": "a1d6d08625f268ee5d8d1458b0aff72e1053913605f6cbbe88cd479c50741bcf",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 508,
+              "sha256": "6a89abcf68cc2cba6cc73e38ccae543e70b1255a119ee90dad47775b8d8f2802",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 487,
+              "sha256": "adae1788e1d7129dbb360460763f64ef86c75aaa5066b94c20ae2da0608f424d",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 472,
+              "sha256": "4b4a0b6f91606c6e14bc2080f04c03ddc6e9cec865ba6d7c4cd046ccafe56dfd",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 509,
+              "sha256": "57089c6bd8a655ea206c4fc09ea9692ec3459c3306cef1c8f0eca28e2637ef0f",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 2551,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 2551,
+          "uncompressed": 2551,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 2551,
+          "uncompressed": 2551,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "84 prime": {
+      "windows": 251,
+      "distinct_answers": 2008,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 2008,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "b07ee0c8c66a39e5dde9af7aaf3de36dc6af46467ce6c75451e6a9a19b2b37e7",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "14f83ba6652ec9b88ce6a3f78a48a4e958e6ee720ee498b0185b1b2418e5a317",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "b537a226997a3e92de5195b332c55b9086fc7e097e65b28a4a17851351fea480",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 36,
+              "sha256": "dc94b367aa01a7feca30a2e220d0ce05c8a4256101c15b4772779b6e5b04bfd0",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "09d9519d8bfe025e0ad8e38d7cb2b4da2e1650a339b3a55d5d57a933cbeb18bb",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "33d2c2f0b4a8b3b7cfd009cc311edba859aa3fca0892ef2e8f6d5b3bb1f371e1",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 36,
+              "sha256": "d1e257a4daa353f8fae2223c2773cd52d3fa27bf0221de1d44e97d67d5415916",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 36,
+              "sha256": "ccf2c17200dca9def6b941e70571f8412e1261eda9c0f3ee66e57678b5a0f1a0",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "cc5ea5e864847774d6c130c6c519b1d6290f2560dd00fd1950e0a623e4c7c0c7",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 42,
+              "sha256": "90165fd731952b3562b9fa5bf2300ae1f6f852fe2a03079edc293ce4d872504c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "2fad4c89b857c9e424d00efa3afa6ee7430360a0fae55ac729fbcabf20ca3116",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "7850314f6a588f97b88d5bb5ef13cd1596324fe75a5189f5771c7208a1627f00",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 2008,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "b489dfea9df6cdd217ecf289f4bd029f3b9c4d94b863acc3023d03356423a8be",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "806dc1afc8c9135147aad8212b27b65743b0e1ecc93d419c0f039a145a7a947a",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 24,
+              "sha256": "bb4a882f489314be65eb73e51424fdd34b1fcd121b2b24f5ed2762086012f857",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "712f6504b3ce65b9d59d1382667dff3feb4f46f3c66264c23aa8f2ff3dfdd5c7",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "c7b6486ad41fcdf627bd1cefb2a651f9945782697ca6708f11c5122c5a548d77",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "f912b3dada60bbca758d30682c2ad0f6f2615e5cc298a7b910925cba7e11e870",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "820dd6347e990f2977780128fdf148c66e385e02c39516201d84f73ecb39294c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "02b0c6eebc00e1f92de093eb843932aae5c103e89d443cbc387e398ce6839dfc",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "b3e4758ab457fceba67a0a6af7905d2dbca474f5f2789ebd8c3509d3f73a5774",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "6dd29eeb4bb5d96f14e6eba986ce1b4d12c686e8639e6f1443d1c466d2629071",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 2008,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 513,
+              "sha256": "8437b61dc2d6040befc1a051500bdc6f729b7824647d911f8ebd0592599fe277",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 518,
+              "sha256": "a1ff71e40f14b896bb04aca116cff6dcbe51059dca88e5779862fc46b85011e3",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 504,
+              "sha256": "6d24c1ef74ef2d51b7569143993d081df7947c993ec19461c09a1935ef5fe9e7",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 539,
+              "sha256": "fced5fff79127a22711e9b6144a441b6fa13a29ccde74b1944b12f0dfad5b02a",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 503,
+              "sha256": "17524dfe7e9bf04560cffc394be8689a387ba80e6d66edbd2d5ea171dea04491",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 499,
+              "sha256": "6c867f2f39b1908f0f4fdad5069868dd6e81a838779e166c6e2032c11bc81c3c",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 519,
+              "sha256": "af4200ee5f0f698ccba2ca9600843ae2d45a160e309c579c6a02fa65649f1b8c",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 2063,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 2063,
+          "uncompressed": 2063,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 2063,
+          "uncompressed": 2063,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "83 consecutive": {
+      "windows": 312,
+      "distinct_answers": 2496,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 2496,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "06fe1d4309fb23208123744e22e3543fe0f48ae0fd797c5ee833987517657a29",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "221816a508db54cc4e313cbbbb29643cfdffd10d40e9a87128c7c2b781a041a2",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "f24b7a7f24044127aef7b72bb507979232d52f32e18f1ff842c7a444552e01cd",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "a770635ec394f76eaeb6ba17972e0450e8317c0bf1b174e3178d63fafca0ec51",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "0ad7ea4077ecb8367ef7488760ca195de4812ba197f087faecad0088e7bf42ba",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "b425a9603ff717f799d9b705469226661a6eed40d8d22d02279fd42bb4b6acd3",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "5bafa8c11d9a0e2b74e1ae5f7be2971a6a4a6d5d8f9048b814aed460ca4fb223",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "b4caf02c8eefdfc36bfafa9d68c146dfcb77cbca6c9471cad25ef3c6dde3f691",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "d6c45203d78b998c13a05c930870241145f116e64718f61f79c7b927b56dd0ea",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "f4e600e81ab2dfe9bcecd07bd5d76d6f3f60486e69b9bc93a6d87fa083380eae",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "660b8c022de74db7ea80030560f86ec4e24e3b799126656e775195588026614b",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 35,
+              "sha256": "ac0c5690feb3c0c41bea122ab5dfbf5774504cd1d0a15393ff996f856415d0a6",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 36,
+              "sha256": "83e160fb9aca4399f3586eefc4a03fda3bbe2fc4d8691d64145dc22e46eeaa01",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 2496,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "4f192b26a4154ccad7fb47f08701cb5cc3bb3bc1b4b9060bddb57834a1c81bd7",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "1ac1dad2bbce7f74064515e4a41fa618e1b8b47e9ba5a541f94e9e21ff9cfb42",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 35,
+              "sha256": "3e98502a52856c1a1106bfff03a5b55f74fef10d17cd40a3d945489d51107fe1",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "bb34c305da92f4a23306375d9cecb0fc37d154442d1702e59279f8bb20c817ef",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 24,
+              "sha256": "9848d0a3227854cfcc7e7254ac83aabdc88c96beaed18f3e83757ebd2fdbf42f",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "bd67604e00a11c93bbf0aa562697e05daf059d6646c561f3535d60923bbbc04c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 24,
+              "sha256": "e3ea79d8c116b4ea23894ff164d2a16fcac522ca040a127be4cd4b8dc91afa6b",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 29,
+              "sha256": "13225135af88392ef9a16d535004c466cce655689e50b1a57fe28a3f2f397393",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 22,
+              "sha256": "bd4135e4cb3d9c5f668464a989c3548bce766d64f1cdef011ef6cba39d3d8f16",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 22,
+              "sha256": "3a00be4f1ab362fc30fba0e035e78abc4375ae5a274cb19f966f9d902129a55b",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "46e57555ff4e4c0cee2b6806dbc7c08df5cd3b9f3f73b68da911e62f53d91ea8",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "9cc62b67454a683df9ec557cf27e89e1e098c5ac40b1cf56c1a90b78fbdc8cd1",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 34,
+              "sha256": "6d563247248d9cafe80152fd325fa713f1c9179763ba810c7359a00276a1fb33",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "b7a5bd9ca5996085d7d097041c101fb06cacac8e162f79525ce25e3661f5b5fc",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 26,
+              "sha256": "749781c84e8370b13229e4bf633a36ae6a0efe323927724ffd88050824274258",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 22,
+              "sha256": "374093c741987922ae1aead06fbc569f79eddd51d6699c5e5e472169b32f8b6c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "f41cab70778f142f6314e149492af27f1135c08a894e0f9b281ab67f8ba82aee",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 35,
+              "sha256": "f27dd2994fde565646165a5f111e419edb75073ae2512f475e5eea2787f94767",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 2496,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 510,
+              "sha256": "f4857596d7e7c04eac72b13d2ca67ff046dd967794027df587ff423871d05cc1",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 526,
+              "sha256": "cfc541ca3ced35049a60fa2978787aa906696727a64e69916a719fd5e277b7ac",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 498,
+              "sha256": "f7a7768607c1481e227f849f77f06d0691f97cae6f676921be31482b946867f3",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 469,
+              "sha256": "6317ecf5ddc8e905d148ab2f066b56592503788fd89e53f4e46def89380d854b",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 510,
+              "sha256": "a7345c7f877b6144e4a8ff1177a90a22e6887957a0e912c315a8da9254f20a54",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 514,
+              "sha256": "d545114b9b6f4d9e6cbe62ea8d353c60773e358dca1a5d7c1c15ee1662baaedc",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 498,
+              "sha256": "7ff1603f4b29ee12ed03c8e42592101772d742a54dc991797fa82591fb69d07e",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 516,
+              "sha256": "fa1e9923bde9ee0246d612d18c72c260998816053cef3c4fc47974b1fa18fc56",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 509,
+              "sha256": "d4cb32259463b551af5780fdc3d3b23a9e2e6e046f2f86f12bed231ee360b981",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 488,
+              "sha256": "1c1aa2f9076d074c3b9176e6c813df8e5e3e1ba14e77cbbf44b2f933e7210f1a",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 527,
+              "sha256": "8c3d68bcafec24faf5ef2234aaa1aae0d6da41fec0006946296a65548889fe29",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 2531,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 2531,
+          "uncompressed": 2531,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 2531,
+          "uncompressed": 2531,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "83 prime": {
+      "windows": 252,
+      "distinct_answers": 2016,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 2016,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "25d85a9723932b26f490298a592dda67d2719d5ad23b27e4caf895c35c2b6089",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 28,
+              "sha256": "3859521973afa7d33dec88962ca801a1da6e2d8719121047714710c2a9bb2ea2",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 23,
+              "sha256": "ba73ad47b4066a2665483dab88fdfe2d098855779cb328711d585cac6e26417b",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 37,
+              "sha256": "ca9ddd93b68aaeaa414b5b2290a7480dd871436283d6f4397ab2f73f00737797",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "6ee46fc94025044be900991516acf5d8b7a72a5857db709ef0b9557d930ac56d",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 2016,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 33,
+              "sha256": "2a6934b886cef0bbc1722ef537472b54c733315130ccc8d57b60cf712f733398",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "87fa17241ec8fc2bb12d4d2a277ae0d241ca9b9e4ff870c2887db8d0baad92b5",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "d4c851b1f04dc66a81c53353171384f14577cd95be80c960cd00842f4bcafdb9",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "7425c2d492a949f84e12ab32a7bc0afbb8dbb36a378f3533912c1ae10b57061c",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "b4ffea9c7b2cf8127ee373fa2d015894aac104da0b561c0f7232e68e35c9e1c1",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "0eb54c3fc61d49c81c7ba044a40280aca74ba475da8bd850942e69eb5dff5b40",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 23,
+              "sha256": "50921dcb9604e433682fb98e3a56306d85057b7f3a2a2bcab5b97c3548387458",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 2016,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 498,
+              "sha256": "33f7d9750acfd988fb48db50aa19cb6e92e08e315f791778600ab9e69b5a1733",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 495,
+              "sha256": "f60e2df3510c5d7135fa861c4d1d1811ca5d1c3fd6399e1ea6bd3e6ff415cb28",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 535,
+              "sha256": "e52a8e80554ed9a0f13312bb525606f1b6c5e75d463dc6c8014d221793844b8d",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 507,
+              "sha256": "04a7d8c0993b8e39bb63f43d49da688a9d8c91e7c51732833ce9ec062c41a2f7",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 500,
+              "sha256": "d72c3cc62bd331078ff274a5f61f8cab943f2ece7e2269f5434fb6f20624776d",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 2048,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 2048,
+          "uncompressed": 2048,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 2048,
+          "uncompressed": 2048,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    },
+    "outward substrings": {
+      "distinct_answers": 606,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 606,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 36,
+              "sha256": "a6707795bbec2209290292153b4e0317e5ed8bc52b243482d977cefc64d29280",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 606,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "c13f206a2427627b977ebc3ec23c89ec6efe1f714fdbf2fa04883c358ed12a69",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 31,
+              "sha256": "f41f59602e8535d46cfe0c50beb1d720484926f6a3eb6fcc621db1576f13d640",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 606,
+          "valid_padding": [
+            {
+              "length": 1327,
+              "printable": 493,
+              "sha256": "df320d646fbd76a0ff24ab7c43e89d56c2587dbdfc64c239c5f8e8317460f804",
+              "readable": false
+            },
+            {
+              "length": 1327,
+              "printable": 516,
+              "sha256": "13cfaacecf6178ed25203a97cfab72460e9677a16192eaa01e503d6750bc081d",
+              "readable": false
+            }
+          ]
+        }
+      },
+      "distinct_candidates": 620,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 620,
+          "uncompressed": 620,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 620,
+          "uncompressed": 620,
+          "matches": [],
+          "status": "no-match"
+        }
+      }
+    }
+  },
+  "aggregate_including_spans_and_lengths": {
+    "attempts_by_envelope": {
+      "Phase 3.2 terminal": 1269469,
+      "SalPhaseIon": 1269469,
+      "Cosmic Duality": 1269469
+    },
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 2556300,
+        "matches": 0
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 2556300,
+        "matches": 0
+      }
+    }
+  }
+}

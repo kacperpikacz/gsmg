@@ -1,0 +1,2673 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "src/primary-path/phase2/phase.html": "a1cff8b3f54c9d40000e2a51e4aee791925642ac64974b35a77e72d3bf2490e3",
+    "puzzle_architecture.json": "ff37ea409981f5db1129973a79618788e257a2139395e5fb3bbf6fde9ab1f31c",
+    "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "src/assets/bip39-english.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "research/architect-historical-spacing.json": "f2f64ffaf137fed9823e226e7d0334c3b3531884f1b0e2034ab475e56f1ae4d1",
+    "research/architect-select-from.py": "a0e03dde89b001f8536c63174e7e4bd3e0c4ac013af148e6fabc3fbff4905683",
+    "research/architect-last-occurrences.py": "d7aae57df69adbaa5cf7183add0697fb1d102eb03147213b216a6692196cf7c9",
+    "research/faed-grid-architect.py": "82773457d7299b26a7fe5ead788c3a8d7267009b46670209ffc6663139549112"
+  },
+  "decoded_letter_sha256": "90829b510c3697569da47d2817f545f1e2a1cddd78e45f821dafcdab3dc0c281",
+  "structure": {
+    "method": "Read DBBI in source order using a=0 through i=8. Each value consumes that many whole words from the start of the Architect speech. Zero consumes none. In the established variable FAED layout, keep the prime packets whose left and right triples match. Treat the middle letter as a one-based selector inside its own word group, a=1 through i=9.",
+    "row_note": "The 13 rows of seven are a display of the same running sums. Their headings come from the 13 letters of matrixsumlist. The grouping itself requires no guessed width.",
+    "dbbi": "dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe",
+    "total_words": 331,
+    "unconsumed": [
+      "ciao",
+      "bella",
+      "o"
+    ],
+    "row_sums": [
+      {
+        "row": 1,
+        "heading": "m",
+        "letters": "dbbibfb",
+        "total": 20,
+        "through": 20,
+        "last_word": "you"
+      },
+      {
+        "row": 2,
+        "heading": "a",
+        "letters": "hccbegb",
+        "total": 23,
+        "through": 43,
+        "last_word": "harmony"
+      },
+      {
+        "row": 3,
+        "heading": "t",
+        "letters": "ihabebe",
+        "total": 25,
+        "through": 68,
+        "last_word": "which"
+      },
+      {
+        "row": 4,
+        "heading": "r",
+        "letters": "ihbegge",
+        "total": 36,
+        "through": 104,
+        "last_word": "take"
+      },
+      {
+        "row": 5,
+        "heading": "i",
+        "letters": "gebebbg",
+        "total": 23,
+        "through": 127,
+        "last_word": "hundred"
+      },
+      {
+        "row": 6,
+        "heading": "x",
+        "letters": "ehhebhh",
+        "total": 37,
+        "through": 164,
+        "last_word": "like"
+      },
+      {
+        "row": 7,
+        "heading": "s",
+        "letters": "fbabfdh",
+        "total": 22,
+        "through": 186,
+        "last_word": "to"
+      },
+      {
+        "row": 8,
+        "heading": "u",
+        "letters": "beffcdb",
+        "total": 21,
+        "through": 207,
+        "last_word": "last"
+      },
+      {
+        "row": 9,
+        "heading": "m",
+        "letters": "bfcccgb",
+        "total": 19,
+        "through": 226,
+        "last_word": "the"
+      },
+      {
+        "row": 10,
+        "heading": "l",
+        "letters": "fbeegge",
+        "total": 30,
+        "through": 256,
+        "last_word": "to"
+      },
+      {
+        "row": 11,
+        "heading": "i",
+        "letters": "cbedcib",
+        "total": 21,
+        "through": 277,
+        "last_word": "that"
+      },
+      {
+        "row": 12,
+        "heading": "s",
+        "letters": "fbffgig",
+        "total": 36,
+        "through": 313,
+        "last_word": "result"
+      },
+      {
+        "row": 13,
+        "heading": "t",
+        "letters": "beeeabe",
+        "total": 18,
+        "through": 331,
+        "last_word": "one"
+      }
+    ],
+    "highlights": [
+      {
+        "record": 13,
+        "packet": "ifabifa",
+        "raw_start": 78,
+        "previous_words": [
+          "have",
+          "been",
+          "unable",
+          "to"
+        ],
+        "previous_letters": 16,
+        "first_letter_offset0": 164,
+        "word_position1": 38,
+        "word": "from",
+        "letter_offset0": 173,
+        "neighboring_word": "eliminate",
+        "sums": [
+          16,
+          16
+        ]
+      },
+      {
+        "record": 71,
+        "packet": "beibbei",
+        "raw_start": 440,
+        "previous_words": [
+          "will",
+          "be",
+          "required",
+          "to"
+        ],
+        "previous_letters": 16,
+        "first_letter_offset0": 1143,
+        "word_position1": 258,
+        "word": "from",
+        "letter_offset0": 1149,
+        "neighboring_word": "select",
+        "sums": [
+          16,
+          16
+        ]
+      }
+    ],
+    "from_distance": 976,
+    "zero_based_BIP39": "key",
+    "one_based_BIP39": "ketchup",
+    "valid_middle_selectors": 7,
+    "valid_readings": [
+      [
+        7,
+        "you"
+      ],
+      [
+        13,
+        "from"
+      ],
+      [
+        19,
+        "and"
+      ],
+      [
+        43,
+        "to"
+      ],
+      [
+        67,
+        "dissemination"
+      ],
+      [
+        71,
+        "from"
+      ],
+      [
+        83,
+        "which"
+      ]
+    ],
+    "prime_packets": 24,
+    "equal_sums_only": [
+      11,
+      13,
+      71
+    ],
+    "all_groups": [
+      {
+        "packet": 1,
+        "key": "d",
+        "count": 3,
+        "prior_sum": 0,
+        "cumulative": 3,
+        "words": [
+          "your",
+          "life",
+          "is"
+        ],
+        "faed": "faedgg",
+        "faed_start": 1
+      },
+      {
+        "packet": 2,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 3,
+        "cumulative": 4,
+        "words": [
+          "the"
+        ],
+        "faed": "eedfcbd",
+        "faed_start": 7,
+        "halves": [
+          "eed",
+          "f",
+          "cbd"
+        ],
+        "triple_sums": [
+          14,
+          9
+        ],
+        "equal_triples": false,
+        "selector": 6,
+        "selected": null
+      },
+      {
+        "packet": 3,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 4,
+        "cumulative": 5,
+        "words": [
+          "sum"
+        ],
+        "faed": "abhhggc",
+        "faed_start": 14,
+        "halves": [
+          "abh",
+          "h",
+          "ggc"
+        ],
+        "triple_sums": [
+          11,
+          17
+        ],
+        "equal_triples": false,
+        "selector": 8,
+        "selected": null
+      },
+      {
+        "packet": 4,
+        "key": "i",
+        "count": 8,
+        "prior_sum": 5,
+        "cumulative": 13,
+        "words": [
+          "of",
+          "a",
+          "remainder",
+          "of",
+          "an",
+          "unbalanced",
+          "equation",
+          "inherent"
+        ],
+        "faed": "adcfed",
+        "faed_start": 21
+      },
+      {
+        "packet": 5,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 13,
+        "cumulative": 14,
+        "words": [
+          "to"
+        ],
+        "faed": "dgfdgbg",
+        "faed_start": 27,
+        "halves": [
+          "dgf",
+          "d",
+          "gbg"
+        ],
+        "triple_sums": [
+          17,
+          16
+        ],
+        "equal_triples": false,
+        "selector": 4,
+        "selected": null
+      },
+      {
+        "packet": 6,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 14,
+        "cumulative": 19,
+        "words": [
+          "the",
+          "programming",
+          "of",
+          "this",
+          "puzzle"
+        ],
+        "faed": "igaaed",
+        "faed_start": 34
+      },
+      {
+        "packet": 7,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 19,
+        "cumulative": 20,
+        "words": [
+          "you"
+        ],
+        "faed": "ggiafae",
+        "faed_start": 40,
+        "halves": [
+          "ggi",
+          "a",
+          "fae"
+        ],
+        "triple_sums": [
+          23,
+          12
+        ],
+        "equal_triples": false,
+        "selector": 1,
+        "selected": "you"
+      },
+      {
+        "packet": 8,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 20,
+        "cumulative": 27,
+        "words": [
+          "are",
+          "the",
+          "eventuality",
+          "of",
+          "an",
+          "anomaly",
+          "which"
+        ],
+        "faed": "cghggc",
+        "faed_start": 47
+      },
+      {
+        "packet": 9,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 27,
+        "cumulative": 29,
+        "words": [
+          "despite",
+          "my"
+        ],
+        "faed": "daiheh",
+        "faed_start": 53
+      },
+      {
+        "packet": 10,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 29,
+        "cumulative": 31,
+        "words": [
+          "sincerest",
+          "efforts"
+        ],
+        "faed": "ahbahi",
+        "faed_start": 59
+      },
+      {
+        "packet": 11,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 31,
+        "cumulative": 32,
+        "words": [
+          "i"
+        ],
+        "faed": "gceifgb",
+        "faed_start": 65,
+        "halves": [
+          "gce",
+          "i",
+          "fgb"
+        ],
+        "triple_sums": [
+          15,
+          15
+        ],
+        "equal_triples": false,
+        "selector": 9,
+        "selected": null
+      },
+      {
+        "packet": 12,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 32,
+        "cumulative": 36,
+        "words": [
+          "have",
+          "been",
+          "unable",
+          "to"
+        ],
+        "faed": "fgefga",
+        "faed_start": 72
+      },
+      {
+        "packet": 13,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 36,
+        "cumulative": 42,
+        "words": [
+          "eliminate",
+          "from",
+          "what",
+          "is",
+          "otherwise",
+          "a"
+        ],
+        "faed": "ifabifa",
+        "faed_start": 78,
+        "halves": [
+          "ifa",
+          "b",
+          "ifa"
+        ],
+        "triple_sums": [
+          16,
+          16
+        ],
+        "equal_triples": true,
+        "selector": 2,
+        "selected": "from"
+      },
+      {
+        "packet": 14,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 42,
+        "cumulative": 43,
+        "words": [
+          "harmony"
+        ],
+        "faed": "gaegea",
+        "faed_start": 85
+      },
+      {
+        "packet": 15,
+        "key": "i",
+        "count": 8,
+        "prior_sum": 43,
+        "cumulative": 51,
+        "words": [
+          "of",
+          "mathematical",
+          "precision",
+          "while",
+          "it",
+          "remains",
+          "a",
+          "burden"
+        ],
+        "faed": "cgbbea",
+        "faed_start": 91
+      },
+      {
+        "packet": 16,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 51,
+        "cumulative": 58,
+        "words": [
+          "to",
+          "sedulously",
+          "avoid",
+          "it",
+          "it",
+          "is",
+          "not"
+        ],
+        "faed": "gfggee",
+        "faed_start": 97
+      },
+      {
+        "packet": 17,
+        "key": "a",
+        "count": 0,
+        "prior_sum": 58,
+        "cumulative": 58,
+        "words": [],
+        "faed": "ggafbac",
+        "faed_start": 103,
+        "halves": [
+          "gga",
+          "f",
+          "bac"
+        ],
+        "triple_sums": [
+          15,
+          6
+        ],
+        "equal_triples": false,
+        "selector": 6,
+        "selected": null
+      },
+      {
+        "packet": 18,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 58,
+        "cumulative": 59,
+        "words": [
+          "unexpected"
+        ],
+        "faed": "gfcdbe",
+        "faed_start": 110
+      },
+      {
+        "packet": 19,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 59,
+        "cumulative": 63,
+        "words": [
+          "and",
+          "thus",
+          "not",
+          "beyond"
+        ],
+        "faed": "iffaafc",
+        "faed_start": 116,
+        "halves": [
+          "iff",
+          "a",
+          "afc"
+        ],
+        "triple_sums": [
+          21,
+          10
+        ],
+        "equal_triples": false,
+        "selector": 1,
+        "selected": "and"
+      },
+      {
+        "packet": 20,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 63,
+        "cumulative": 64,
+        "words": [
+          "a"
+        ],
+        "faed": "idahgd",
+        "faed_start": 123
+      },
+      {
+        "packet": 21,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 64,
+        "cumulative": 68,
+        "words": [
+          "measure",
+          "of",
+          "control",
+          "which"
+        ],
+        "faed": "eefghh",
+        "faed_start": 129
+      },
+      {
+        "packet": 22,
+        "key": "i",
+        "count": 8,
+        "prior_sum": 68,
+        "cumulative": 76,
+        "words": [
+          "has",
+          "led",
+          "you",
+          "inexorably",
+          "here",
+          "you",
+          "you",
+          "havent"
+        ],
+        "faed": "cggaeg",
+        "faed_start": 135
+      },
+      {
+        "packet": 23,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 76,
+        "cumulative": 83,
+        "words": [
+          "answered",
+          "my",
+          "question",
+          "me",
+          "quite",
+          "right",
+          "interesting"
+        ],
+        "faed": "debhheg",
+        "faed_start": 141,
+        "halves": [
+          "deb",
+          "h",
+          "heg"
+        ],
+        "triple_sums": [
+          11,
+          20
+        ],
+        "equal_triples": false,
+        "selector": 8,
+        "selected": null
+      },
+      {
+        "packet": 24,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 83,
+        "cumulative": 84,
+        "words": [
+          "that"
+        ],
+        "faed": "eghceg",
+        "faed_start": 148
+      },
+      {
+        "packet": 25,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 84,
+        "cumulative": 88,
+        "words": [
+          "was",
+          "quicker",
+          "than",
+          "the"
+        ],
+        "faed": "adfbdi",
+        "faed_start": 154
+      },
+      {
+        "packet": 26,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 88,
+        "cumulative": 94,
+        "words": [
+          "others",
+          "please",
+          "if",
+          "you",
+          "find",
+          "a"
+        ],
+        "faed": "agefci",
+        "faed_start": 160
+      },
+      {
+        "packet": 27,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 94,
+        "cumulative": 100,
+        "words": [
+          "way",
+          "to",
+          "complete",
+          "the",
+          "last",
+          "part"
+        ],
+        "faed": "cggifd",
+        "faed_start": 166
+      },
+      {
+        "packet": 28,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 100,
+        "cumulative": 104,
+        "words": [
+          "of",
+          "the",
+          "puzzle",
+          "take"
+        ],
+        "faed": "cgaagg",
+        "faed_start": 172
+      },
+      {
+        "packet": 29,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 104,
+        "cumulative": 110,
+        "words": [
+          "the",
+          "private",
+          "key",
+          "youve",
+          "earned",
+          "it"
+        ],
+        "faed": "fbigaic",
+        "faed_start": 178,
+        "halves": [
+          "fbi",
+          "g",
+          "aic"
+        ],
+        "triple_sums": [
+          17,
+          13
+        ],
+        "equal_triples": false,
+        "selector": 7,
+        "selected": null
+      },
+      {
+        "packet": 30,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 110,
+        "cumulative": 114,
+        "words": [
+          "but",
+          "please",
+          "take",
+          "this"
+        ],
+        "faed": "fbheca",
+        "faed_start": 185
+      },
+      {
+        "packet": 31,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 114,
+        "cumulative": 115,
+        "words": [
+          "to"
+        ],
+        "faed": "ecbceia",
+        "faed_start": 191,
+        "halves": [
+          "ecb",
+          "c",
+          "eia"
+        ],
+        "triple_sums": [
+          10,
+          15
+        ],
+        "equal_triples": false,
+        "selector": 3,
+        "selected": null
+      },
+      {
+        "packet": 32,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 115,
+        "cumulative": 119,
+        "words": [
+          "heart",
+          "that",
+          "what",
+          "a"
+        ],
+        "faed": "icebgb",
+        "faed_start": 198
+      },
+      {
+        "packet": 33,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 119,
+        "cumulative": 120,
+        "words": [
+          "wise"
+        ],
+        "faed": "giecde",
+        "faed_start": 204
+      },
+      {
+        "packet": 34,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 120,
+        "cumulative": 121,
+        "words": [
+          "man"
+        ],
+        "faed": "ggfgeg",
+        "faed_start": 210
+      },
+      {
+        "packet": 35,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 121,
+        "cumulative": 127,
+        "words": [
+          "above",
+          "hinted",
+          "at",
+          "is",
+          "worth",
+          "hundred"
+        ],
+        "faed": "aedggf",
+        "faed_start": 216
+      },
+      {
+        "packet": 36,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 127,
+        "cumulative": 131,
+        "words": [
+          "fourty",
+          "of",
+          "the",
+          "investment"
+        ],
+        "faed": "iiciii",
+        "faed_start": 222
+      },
+      {
+        "packet": 37,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 131,
+        "cumulative": 138,
+        "words": [
+          "thats",
+          "what",
+          "us",
+          "guys",
+          "at",
+          "gsmg",
+          "are"
+        ],
+        "faed": "fifhggc",
+        "faed_start": 228,
+        "halves": [
+          "fif",
+          "h",
+          "ggc"
+        ],
+        "triple_sums": [
+          21,
+          17
+        ],
+        "equal_triples": false,
+        "selector": 8,
+        "selected": null
+      },
+      {
+        "packet": 38,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 138,
+        "cumulative": 145,
+        "words": [
+          "trying",
+          "to",
+          "accomplish",
+          "in",
+          "the",
+          "end",
+          "please"
+        ],
+        "faed": "gfgdcd",
+        "faed_start": 235
+      },
+      {
+        "packet": 39,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 145,
+        "cumulative": 149,
+        "words": [
+          "just",
+          "help",
+          "us",
+          "build"
+        ],
+        "faed": "ggefcb",
+        "faed_start": 241
+      },
+      {
+        "packet": 40,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 149,
+        "cumulative": 150,
+        "words": [
+          "it"
+        ],
+        "faed": "eeigef",
+        "faed_start": 247
+      },
+      {
+        "packet": 41,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 150,
+        "cumulative": 157,
+        "words": [
+          "instead",
+          "of",
+          "just",
+          "waisting",
+          "your",
+          "lifetime",
+          "by"
+        ],
+        "faed": "ibgibgg",
+        "faed_start": 253,
+        "halves": [
+          "ibg",
+          "i",
+          "bgg"
+        ],
+        "triple_sums": [
+          18,
+          16
+        ],
+        "equal_triples": false,
+        "selector": 9,
+        "selected": null
+      },
+      {
+        "packet": 42,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 157,
+        "cumulative": 164,
+        "words": [
+          "hunting",
+          "for",
+          "worthless",
+          "prices",
+          "and",
+          "throphies",
+          "like"
+        ],
+        "faed": "ghhfbc",
+        "faed_start": 260
+      },
+      {
+        "packet": 43,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 164,
+        "cumulative": 169,
+        "words": [
+          "this",
+          "im",
+          "sorry",
+          "to",
+          "tell"
+        ],
+        "faed": "gifdehe",
+        "faed_start": 266,
+        "halves": [
+          "gif",
+          "d",
+          "ehe"
+        ],
+        "triple_sums": [
+          22,
+          18
+        ],
+        "equal_triples": false,
+        "selector": 4,
+        "selected": "to"
+      },
+      {
+        "packet": 44,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 169,
+        "cumulative": 170,
+        "words": [
+          "you"
+        ],
+        "faed": "dfdagi",
+        "faed_start": 273
+      },
+      {
+        "packet": 45,
+        "key": "a",
+        "count": 0,
+        "prior_sum": 170,
+        "cumulative": 170,
+        "words": [],
+        "faed": "cdbhic",
+        "faed_start": 279
+      },
+      {
+        "packet": 46,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 170,
+        "cumulative": 171,
+        "words": [
+          "that"
+        ],
+        "faed": "gaieda",
+        "faed_start": 285
+      },
+      {
+        "packet": 47,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 171,
+        "cumulative": 176,
+        "words": [
+          "youve",
+          "come",
+          "this",
+          "far",
+          "but"
+        ],
+        "faed": "ehahghh",
+        "faed_start": 291,
+        "halves": [
+          "eha",
+          "h",
+          "ghh"
+        ],
+        "triple_sums": [
+          14,
+          23
+        ],
+        "equal_triples": false,
+        "selector": 8,
+        "selected": null
+      },
+      {
+        "packet": 48,
+        "key": "d",
+        "count": 3,
+        "prior_sum": 176,
+        "cumulative": 179,
+        "words": [
+          "youll",
+          "never",
+          "finish"
+        ],
+        "faed": "cihdgh",
+        "faed_start": 298
+      },
+      {
+        "packet": 49,
+        "key": "h",
+        "count": 7,
+        "prior_sum": 179,
+        "cumulative": 186,
+        "words": [
+          "the",
+          "last",
+          "task",
+          "i",
+          "expect",
+          "you",
+          "to"
+        ],
+        "faed": "fhbiic",
+        "faed_start": 304
+      },
+      {
+        "packet": 50,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 186,
+        "cumulative": 187,
+        "words": [
+          "say"
+        ],
+        "faed": "ecbiic",
+        "faed_start": 310
+      },
+      {
+        "packet": 51,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 187,
+        "cumulative": 191,
+        "words": [
+          "bullshit",
+          "well",
+          "denial",
+          "is"
+        ],
+        "faed": "hihiii",
+        "faed_start": 316
+      },
+      {
+        "packet": 52,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 191,
+        "cumulative": 196,
+        "words": [
+          "the",
+          "most",
+          "predictable",
+          "of",
+          "all"
+        ],
+        "faed": "giddge",
+        "faed_start": 322
+      },
+      {
+        "packet": 53,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 196,
+        "cumulative": 201,
+        "words": [
+          "human",
+          "responses",
+          "but",
+          "rest",
+          "assured"
+        ],
+        "faed": "hhdfdch",
+        "faed_start": 328,
+        "halves": [
+          "hhd",
+          "f",
+          "dch"
+        ],
+        "triple_sums": [
+          20,
+          15
+        ],
+        "equal_triples": false,
+        "selector": 6,
+        "selected": null
+      },
+      {
+        "packet": 54,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 201,
+        "cumulative": 203,
+        "words": [
+          "this",
+          "will"
+        ],
+        "faed": "cbafgf",
+        "faed_start": 335
+      },
+      {
+        "packet": 55,
+        "key": "d",
+        "count": 3,
+        "prior_sum": 203,
+        "cumulative": 206,
+        "words": [
+          "not",
+          "be",
+          "the"
+        ],
+        "faed": "bhahea",
+        "faed_start": 341
+      },
+      {
+        "packet": 56,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 206,
+        "cumulative": 207,
+        "words": [
+          "last"
+        ],
+        "faed": "gegeca",
+        "faed_start": 347
+      },
+      {
+        "packet": 57,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 207,
+        "cumulative": 208,
+        "words": [
+          "time"
+        ],
+        "faed": "fehgcf",
+        "faed_start": 353
+      },
+      {
+        "packet": 58,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 208,
+        "cumulative": 213,
+        "words": [
+          "i",
+          "have",
+          "destroyed",
+          "a",
+          "restless"
+        ],
+        "faed": "ggggca",
+        "faed_start": 359
+      },
+      {
+        "packet": 59,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 213,
+        "cumulative": 215,
+        "words": [
+          "soul",
+          "and"
+        ],
+        "faed": "gfhhghb",
+        "faed_start": 365,
+        "halves": [
+          "gfh",
+          "h",
+          "ghb"
+        ],
+        "triple_sums": [
+          21,
+          17
+        ],
+        "equal_triples": false,
+        "selector": 8,
+        "selected": null
+      },
+      {
+        "packet": 60,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 215,
+        "cumulative": 217,
+        "words": [
+          "i",
+          "have"
+        ],
+        "faed": "aihidi",
+        "faed_start": 372
+      },
+      {
+        "packet": 61,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 217,
+        "cumulative": 219,
+        "words": [
+          "become",
+          "exceedingly"
+        ],
+        "faed": "ehhfdeg",
+        "faed_start": 378,
+        "halves": [
+          "ehh",
+          "f",
+          "deg"
+        ],
+        "triple_sums": [
+          21,
+          16
+        ],
+        "equal_triples": false,
+        "selector": 6,
+        "selected": null
+      },
+      {
+        "packet": 62,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 219,
+        "cumulative": 225,
+        "words": [
+          "efficient",
+          "at",
+          "it",
+          "the",
+          "function",
+          "of"
+        ],
+        "faed": "gdgcih",
+        "faed_start": 385
+      },
+      {
+        "packet": 63,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 225,
+        "cumulative": 226,
+        "words": [
+          "the"
+        ],
+        "faed": "gggggh",
+        "faed_start": 391
+      },
+      {
+        "packet": 64,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 226,
+        "cumulative": 231,
+        "words": [
+          "you",
+          "is",
+          "now",
+          "to",
+          "return"
+        ],
+        "faed": "adahig",
+        "faed_start": 397
+      },
+      {
+        "packet": 65,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 231,
+        "cumulative": 232,
+        "words": [
+          "to"
+        ],
+        "faed": "igbgec",
+        "faed_start": 403
+      },
+      {
+        "packet": 66,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 232,
+        "cumulative": 236,
+        "words": [
+          "the",
+          "source",
+          "codes",
+          "allowing"
+        ],
+        "faed": "gedfcd",
+        "faed_start": 409
+      },
+      {
+        "packet": 67,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 236,
+        "cumulative": 240,
+        "words": [
+          "a",
+          "temporary",
+          "dissemination",
+          "of"
+        ],
+        "faed": "ggaccde",
+        "faed_start": 415,
+        "halves": [
+          "gga",
+          "c",
+          "cde"
+        ],
+        "triple_sums": [
+          15,
+          12
+        ],
+        "equal_triples": false,
+        "selector": 3,
+        "selected": "dissemination"
+      },
+      {
+        "packet": 68,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 240,
+        "cumulative": 246,
+        "words": [
+          "the",
+          "code",
+          "you",
+          "hopefully",
+          "carry",
+          "reinserting"
+        ],
+        "faed": "hiicig",
+        "faed_start": 422
+      },
+      {
+        "packet": 69,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 246,
+        "cumulative": 252,
+        "words": [
+          "the",
+          "prime",
+          "basics",
+          "after",
+          "which",
+          "you"
+        ],
+        "faed": "fbffhg",
+        "faed_start": 428
+      },
+      {
+        "packet": 70,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 252,
+        "cumulative": 256,
+        "words": [
+          "will",
+          "be",
+          "required",
+          "to"
+        ],
+        "faed": "gaeidb",
+        "faed_start": 434
+      },
+      {
+        "packet": 71,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 256,
+        "cumulative": 258,
+        "words": [
+          "select",
+          "from"
+        ],
+        "faed": "beibbei",
+        "faed_start": 440,
+        "halves": [
+          "bei",
+          "b",
+          "bei"
+        ],
+        "triple_sums": [
+          16,
+          16
+        ],
+        "equal_triples": true,
+        "selector": 2,
+        "selected": "from"
+      },
+      {
+        "packet": 72,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 258,
+        "cumulative": 259,
+        "words": [
+          "over"
+        ],
+        "faed": "ifdgfd",
+        "faed_start": 447
+      },
+      {
+        "packet": 73,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 259,
+        "cumulative": 263,
+        "words": [
+          "twenty",
+          "three",
+          "ciphers",
+          "sixteen"
+        ],
+        "faed": "hieeeie",
+        "faed_start": 453,
+        "halves": [
+          "hie",
+          "e",
+          "eie"
+        ],
+        "triple_sums": [
+          22,
+          19
+        ],
+        "equal_triples": false,
+        "selector": 5,
+        "selected": null
+      },
+      {
+        "packet": 74,
+        "key": "d",
+        "count": 3,
+        "prior_sum": 263,
+        "cumulative": 266,
+        "words": [
+          "encryptions",
+          "and",
+          "or"
+        ],
+        "faed": "eecifd",
+        "faed_start": 460
+      },
+      {
+        "packet": 75,
+        "key": "c",
+        "count": 2,
+        "prior_sum": 266,
+        "cumulative": 268,
+        "words": [
+          "seven",
+          "intertwined"
+        ],
+        "faed": "gdahdi",
+        "faed_start": 466
+      },
+      {
+        "packet": 76,
+        "key": "i",
+        "count": 8,
+        "prior_sum": 268,
+        "cumulative": 276,
+        "words": [
+          "passwords",
+          "to",
+          "find",
+          "the",
+          "actual",
+          "private",
+          "key",
+          "note"
+        ],
+        "faed": "ggfheg",
+        "faed_start": 472
+      },
+      {
+        "packet": 77,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 276,
+        "cumulative": 277,
+        "words": [
+          "that"
+        ],
+        "faed": "fiaffi",
+        "faed_start": 478
+      },
+      {
+        "packet": 78,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 277,
+        "cumulative": 282,
+        "words": [
+          "also",
+          "brute",
+          "forcing",
+          "might",
+          "be"
+        ],
+        "faed": "ggbcbc",
+        "faed_start": 484
+      },
+      {
+        "packet": 79,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 282,
+        "cumulative": 283,
+        "words": [
+          "required"
+        ],
+        "faed": "ehceabf",
+        "faed_start": 490,
+        "halves": [
+          "ehc",
+          "e",
+          "abf"
+        ],
+        "triple_sums": [
+          16,
+          9
+        ],
+        "equal_triples": false,
+        "selector": 5,
+        "selected": null
+      },
+      {
+        "packet": 80,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 283,
+        "cumulative": 288,
+        "words": [
+          "failure",
+          "to",
+          "comply",
+          "with",
+          "this"
+        ],
+        "faed": "bedbii",
+        "faed_start": 497
+      },
+      {
+        "packet": 81,
+        "key": "f",
+        "count": 5,
+        "prior_sum": 288,
+        "cumulative": 293,
+        "words": [
+          "process",
+          "will",
+          "result",
+          "in",
+          "a"
+        ],
+        "faed": "bfbfde",
+        "faed_start": 503
+      },
+      {
+        "packet": 82,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 293,
+        "cumulative": 299,
+        "words": [
+          "cataclysmic",
+          "system",
+          "crash",
+          "killing",
+          "your",
+          "willpower"
+        ],
+        "faed": "deehgi",
+        "faed_start": 509
+      },
+      {
+        "packet": 83,
+        "key": "i",
+        "count": 8,
+        "prior_sum": 299,
+        "cumulative": 307,
+        "words": [
+          "which",
+          "coupled",
+          "with",
+          "the",
+          "extermination",
+          "of",
+          "your",
+          "will"
+        ],
+        "faed": "gfaaigg",
+        "faed_start": 515,
+        "halves": [
+          "gfa",
+          "a",
+          "igg"
+        ],
+        "triple_sums": [
+          14,
+          23
+        ],
+        "equal_triples": false,
+        "selector": 1,
+        "selected": "which"
+      },
+      {
+        "packet": 84,
+        "key": "g",
+        "count": 6,
+        "prior_sum": 307,
+        "cumulative": 313,
+        "words": [
+          "to",
+          "live",
+          "and",
+          "will",
+          "ultimately",
+          "result"
+        ],
+        "faed": "agbeii",
+        "faed_start": 522
+      },
+      {
+        "packet": 85,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 313,
+        "cumulative": 314,
+        "words": [
+          "in"
+        ],
+        "faed": "chiedi",
+        "faed_start": 528
+      },
+      {
+        "packet": 86,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 314,
+        "cumulative": 318,
+        "words": [
+          "the",
+          "extinction",
+          "of",
+          "the"
+        ],
+        "faed": "fbehgb",
+        "faed_start": 534
+      },
+      {
+        "packet": 87,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 318,
+        "cumulative": 322,
+        "words": [
+          "entireness",
+          "of",
+          "yourself",
+          "self"
+        ],
+        "faed": "ccahhb",
+        "faed_start": 540
+      },
+      {
+        "packet": 88,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 322,
+        "cumulative": 326,
+        "words": [
+          "good",
+          "luck",
+          "nevertheless",
+          "i"
+        ],
+        "faed": "iibibb",
+        "faed_start": 546
+      },
+      {
+        "packet": 89,
+        "key": "a",
+        "count": 0,
+        "prior_sum": 326,
+        "cumulative": 326,
+        "words": [],
+        "faed": "ibdcbah",
+        "faed_start": 552,
+        "halves": [
+          "ibd",
+          "c",
+          "bah"
+        ],
+        "triple_sums": [
+          15,
+          11
+        ],
+        "equal_triples": false,
+        "selector": 3,
+        "selected": null
+      },
+      {
+        "packet": 90,
+        "key": "b",
+        "count": 1,
+        "prior_sum": 326,
+        "cumulative": 327,
+        "words": [
+          "really"
+        ],
+        "faed": "aidhfa",
+        "faed_start": 559
+      },
+      {
+        "packet": 91,
+        "key": "e",
+        "count": 4,
+        "prior_sum": 327,
+        "cumulative": 331,
+        "words": [
+          "hope",
+          "youre",
+          "the",
+          "one"
+        ],
+        "faed": "hiihic",
+        "faed_start": 565
+      }
+    ]
+  },
+  "controls": {
+    "rotations": 570,
+    "at_least_two_equal_triples": [
+      {
+        "left_shift": 0,
+        "packets": [
+          [
+            13,
+            "ifabifa"
+          ],
+          [
+            71,
+            "beibbei"
+          ]
+        ],
+        "same_middle": true
+      },
+      {
+        "left_shift": 457,
+        "packets": [
+          [
+            31,
+            "ifabifa"
+          ],
+          [
+            89,
+            "bbeibbe"
+          ]
+        ],
+        "same_middle": false
+      }
+    ],
+    "comparison": "Keep the DBBI groups fixed. Check every pair of prime groups for identical words in the same position. Then consider which pairs could receive the two b-centered repeats.",
+    "prime_pairs": 276,
+    "same_relative_word": [
+      {
+        "packets": [
+          2,
+          29
+        ],
+        "index1": 1,
+        "shared": "the",
+        "letters": 466,
+        "entry": "demise"
+      },
+      {
+        "packets": [
+          5,
+          31
+        ],
+        "index1": 1,
+        "shared": "to",
+        "letters": 461,
+        "entry": "defy"
+      },
+      {
+        "packets": [
+          13,
+          71
+        ],
+        "index1": 2,
+        "shared": "from",
+        "letters": 976,
+        "entry": "key"
+      }
+    ],
+    "matching_b_selector_pairs": 1,
+    "total_identical_word_pairs": 643,
+    "all_pairs_with_key_distance": [
+      [
+        38,
+        258,
+        "from"
+      ],
+      [
+        88,
+        303,
+        "the"
+      ]
+    ],
+    "historical_spacing": {
+      "variants": 2048,
+      "both_from": 56,
+      "verbs_and_from": 56,
+      "signoff_only": 10,
+      "all_three": 7
+    },
+    "caution": "Retrospective checks. Moving FAED preserves the stream but changes the packet contents. Trying all pairs conditions on the marker pattern. The spacing variants are dependent. These counts are not probabilities of author intention."
+  },
+  "positive_controls": {
+    "solved_plaintexts_sha256": [
+      "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+      "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+      "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    ],
+    "byte_check": "The recovered byte alphabet and Beaufort key reproduced the entire speech before spacing.",
+    "address_check": "Known compressed and uncompressed P2PKH examples of scalar 1 checked in each test group."
+  },
+  "method": "Try the literal phrases, their two orders and initials/finals. Test 16-byte sides of each anchor and the intervening text. Read the first and last words at cumulative DBBI cuts by glyph and row or column, with and without restricting to prime positions. Separately test a 61 by 16 matrix using the 61 ordinary slots of the 84-slot DBBI reading, the sums on each axis and direct backwards word distances. This last reshape is exploratory.",
+  "verification": "Each unique answer per group gets the solved lowercase SHA256 hex password convention for each of the three puzzle envelopes. Check the SHA256 scalar and direct 32-byte values in both P2PKH serializations. Also test raw 32-byte AES keys on the final block first, then test both 16-byte ends from the group and the zero IV only when padding permits. Counts across groups include overlaps.",
+  "counts_only": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Order, layout, and segmentation controls alone produce no private key."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "comparisons": 0,
+      "status": "not-run",
+      "reason": "Order, layout, and segmentation controls alone produce no private key."
+    }
+  },
+  "additional_test": "On the two preceding groups test plain, upper case, Beaufort and original bytes. Also test both assignments of the 16-byte values to AES-128 key and IV.",
+  "AES128": {
+    "Phase 3.2 terminal": {
+      "attempts": 8,
+      "padding_success": 0,
+      "reviews": []
+    },
+    "SalPhaseIon": {
+      "attempts": 8,
+      "padding_success": 0,
+      "reviews": []
+    },
+    "Cosmic Duality": {
+      "attempts": 8,
+      "padding_success": 0,
+      "reviews": []
+    }
+  },
+  "checks": {
+    "two_groups": {
+      "distinct_answers": 74,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 74,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 74,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 74,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 78,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 78,
+          "uncompressed": 78,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 78,
+          "uncompressed": 78,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "direct_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 4,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 4,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 4,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      },
+      "recipe_hashes": {
+        "13previous''": "8e7575d59aa07d9a7840a8004e03f1aa5be3fc781b20295a6fce36cbefa57718",
+        "13previous' '": "6eeb4951149c0c6a9b34641330f0e202f5a5e9f58acc991521760e5d26932de8",
+        "13previous initial": "b53711ed13dc164f3e44b0339b05c3e851e81ce43a4bc14645000ec52a08b840",
+        "13previous final": "a6546db8609a1be4e1b031e47dc436a0e6c4804a385a8133b537754694707eb5",
+        "13zip''": "f8bd8d13baa84466c76296da7b0c6a774d9f55e16ff57e4b813bd6038fe36a15",
+        "13zip' '": "739253601c6cee536839313f265ae81498bde68ed257c88b397e05810515d547",
+        "13zip initial": "1a3b8a88c608379875284fa8decd588b8ecd84e701528987a266da5de46ff464",
+        "13zip final": "7e3cffe3f425230bc4321fa877894b4c545997400730e23a8a20ece5cd5e92a0",
+        "13verbs''": "14ed6a4cf409271e0b9350b5e342e7b1258d5977f5e0f4636ae0ed49b057dc9b",
+        "13verbs' '": "4d5ffb645971e12fe6cad5d7e42b13700322950e5348ffac0e56a837de5d5178",
+        "13verbs initial": "c0bc1e08f9743b2d50d5f1607503bf4e849af0e729fca896515bea955d70a33e",
+        "13verbs final": "f056b8cae37dc3ed60ee52da9a2951f8a6c531fe3222a3ad6835dbdd905c7d2a",
+        "13commands''": "5b6b6b982b002b70c5e31eac4b1928ee121d235695a50efb033ecf7171acd2dd",
+        "13commands' '": "98c38cccf3ddb60abc99d5615e27ca5448ae08f0c8fc411217c6dbd78ce011f0",
+        "13commands initial": "d0aec33b60239c073bcd9f20ad941d67a78cf9cea3dfa252ae8045dc34c4e87a",
+        "13commands final": "0546bf40f2027a164324592fbe585e3d04e24744ffbe145b4a5c9dfee295ca17",
+        "13both''": "79de4d7601815bd29bc77c0e57661d357cc25c26638000a415a7fa19dce562b5",
+        "13both' '": "6e65c03a6673b876b8c31d19afae2adcde72e84277202f46d15591b3cd4f1e11",
+        "13both initial": "2204977accdaec614fc83aeeafd577297e66590137b4801a7d15ad6ac95b8aca",
+        "13both final": "fe5c99d9b238e80024f80c3634b67b8a21d4e5f89d2a102c4cc9efe5f2c757ef",
+        "13both with previous''": "f3aca9434f4f2dd488da2b68a4887b0c7666d769683c3f7e64195b72d42a85b8",
+        "13both with previous' '": "7f95a95591ea2f5924b72e2f929814ef4541e08273403006918cbb80a4e3ccbf",
+        "13both with previous initial": "249418d2181e4261a9beec26a48f2e1b91601f3c09479208eeab8f85f2a48f0c",
+        "13both with previous final": "5b724022b554cefaf3f0d8333d27dad3d612c2bc875100f18d850dbf8f997c08",
+        "13previous verbs''": "c22c27b4feac85ee1c1febdbab5a5f37af8c5ca6a87f98a93f22124a912a02df",
+        "13previous verbs' '": "082be50ac90c097e395fcfde02d307157188ec2566d793cd1e499ed7aeb0ce9b",
+        "13previous verbs initial": "5b0519cc122c1a8072ec5d11435448dc13d4da1024261672738680f0c3da4522",
+        "13previous verbs final": "0a672c726b12e5a86577a9ff79434e68d392211fafb5390752e6b6c9bbb57f1d",
+        "13previous commands''": "0d17c71099226f831b12dcb578d81fc4b6917a6a5035762ef20a32784c3e0507",
+        "13previous commands' '": "5853a40d44402bc69ba4cf49bbdad97d9bfd58c628a024fefb15df86fa6a1e8b",
+        "13previous commands initial": "85bf2b016c29442106b4dd15a8355e6cc8bca12525998708576fb9072fc8ea25",
+        "13previous commands final": "7c7a5f010b15613cf92d9e7aa1397bdccc31c778951e0c2bf7167d4bc85504d2",
+        "13 packet pair": "8563661c47ca578f0f84586cb7bef7402a778f359a77bff65dba967f4829ed6c",
+        "13 triples": "58521cd4e37250aad7cb1fe93b01c0cc2d2b0a49d5c4870e3570311172f0a191",
+        "71previous''": "ea485afb8cafd20247355160a376dcddb46667bb60750bee94f27bbb51ea9016",
+        "71previous' '": "a545245e55693ab98a7f291c1410b726943da53432dee7b8c0389993f2eee675",
+        "71previous initial": "0e9328af3da5eb9845d5608847e57c815330738a9bbe37308129ade1ac58e61b",
+        "71previous final": "0f41b7831d938c65f277b2470255568a9ec250b102e74aa5601b17e650eb0bb2",
+        "71zip''": "b2c7a353b0655aab464edd4e6d602bdf14813d479cb20ba0ea002d63ab43f9c3",
+        "71zip' '": "1eca280164c8de20bebf6fca7e3f1b89ceb3bac2906c11f88cd76ff71a562316",
+        "71zip initial": "7ecda3187459052f4ad370556a45e4de2966d4db5cdfd72d64a9a6b862123352",
+        "71zip final": "88564dd14d516a8a409cd8347dcebbcc3656a48f6d1f6b1ac9c1fb32c45d0888",
+        "71verbs''": "52b85777c40999497a09a4745c39c8cfba87fcaf93aa4ef5516cd3f354de7332",
+        "71verbs' '": "ac35b8c757ec26ec24305b274cebc9fc452fbd395e0b6252cf6cef48adc9ee81",
+        "71verbs initial": "ad9a67fefa847de87753df6794a0ae466431e76ad1fb4db58fbbe836d1dde0e7",
+        "71verbs final": "2d6c9a90dd38f6852515274cde41a8cd8e7e1a7a053835334ec7e29f61b918dd",
+        "71commands''": "f24dbcea44ca4f4be6b806dbafbf67bc6b6c7054b71c2db50115a3a0ad245ffa",
+        "71commands' '": "6e85699d0935d2f7c93fab489b4f63b364b48900789cd554e7ed2d90c071fc9f",
+        "71commands initial": "f177fefeeffc627f59b4d2ef5924fab144e73e6927f10ff9908dffc79277e563",
+        "71commands final": "f8f9b73ba07bc5975d02bb647aaab157c4556320e94f32626668274a781a3592",
+        "71both''": "74b0d9bedcebfe37c7ceaf7ff15d32da73b7ed89d1e9c1893d98d0ab56812903",
+        "71both' '": "647cf1ecbc3074ecfae5ae89c226377610d17b21e7dcc4304da193ac53120961",
+        "71both initial": "da5fd46f31ab8ac5b813bef896a18f2890e37ac9abe64cb86c74430aa8c77e3a",
+        "71both final": "e25c19139f39103a0f17cd0a0318b42ac518000cdbfc463ec2929ca6e6f6e89d",
+        "71both with previous''": "d452cff4bcb0bc6fd94c93f7ee3cf17944775656dc1b9e68ea1bfa04611caa9c",
+        "71both with previous' '": "a8aad6a3b848135a3d08394b22eeabf1ebb69c4993c3cf905b89ffaf19594d58",
+        "71both with previous initial": "f3952471f1e700ea06f11a4ea9761eb1caee8cf5175628d78f7d13d93eaad0cd",
+        "71both with previous final": "e1b264e366370177e04c07fdb9881118a86a94d1d2510e1b46de124c33e70c88",
+        "71previous verbs''": "5a3b4145329550378aa883edb1fa79d4194dc0dc9dab4b1292e0ebf87d6e13c0",
+        "71previous verbs' '": "2aacfaa573871c47a4ef0f5d520ac5f9128b2bf4020c2e2a9afc2fb3e1f1a824",
+        "71previous verbs initial": "323eab3d69fe70493181179336f0fd78b9a7e5476aff9ff9f05d40c6029a8e4c",
+        "71previous verbs final": "8ccbeef206f2705f93fa80d57a7540f5b63a5a0e1835b03b018cd013d37ab449",
+        "71previous commands''": "fc3b453682a8d529e0312e2053437c1b2acfdecb271c6d5a4d2e6c4734b6f255",
+        "71previous commands' '": "704fcecb006ec7157d52b772e90291bbd290079726c38fe7cfddc9cd2652f48a",
+        "71previous commands initial": "8e7ca0bbad07bca0107dcbab6eaad799e870c205938dc47f7be6fc43a55c6699",
+        "71previous commands final": "6709be12b9fe5d5aa49de437a0bb3684ba4ebf9e884c3c9a5598a04daff09ab4",
+        "71 packet pair": "396170f730660fac81b052e74068cc6482301d125ebfdcdac7f32b05936faeed",
+        "71 triples": "292408333e90719922ee1e0801fd9931388c57c069c0ced7c3bb01e6c56da82f",
+        "from": "75857a45899985be4c4d941e90b6b396d6c92a4c7437aaf0bf102089fe21379d",
+        "eliminate": "0a60353a3fd8b779765b6a5c9b01e03d331fcefe3fdca90abcd3e533c72cc717",
+        "select": "b1a36d25d9633ed2ac04939fcb614ccb2b513243c148f18694592ae037f9d35f",
+        "key": "2c70e12b7a0646f92279f427c7b38e7334d8e5389cff167a1dc30e73f826b683",
+        "fromfrom": "0f3ec5fb1da68c7c66153d1ea15c27c3d4f7c9b0e40df0bfc398f7aec12aa2ef",
+        "privatekey": "b7e2f6e4e95b2967adb1c8175899e03e5db554abfc5e49c13e250f6597ca926e",
+        "eliminateselect": "14ed6a4cf409271e0b9350b5e342e7b1258d5977f5e0f4636ae0ed49b057dc9b",
+        "selecteliminate": "52b85777c40999497a09a4745c39c8cfba87fcaf93aa4ef5516cd3f354de7332"
+      }
+    },
+    "neighboring_16s": {
+      "distinct_answers": 51,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 51,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 51,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 51,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 87,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 87,
+          "uncompressed": 87,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 87,
+          "uncompressed": 87,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "direct_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 36,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 36,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 36,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      },
+      "recipe_hashes": {
+        "0 start interval": "51b927b42dcbf76af75ee7ed18f6be0895dff43c1be35725ab4128eee0a5c0a8",
+        "0 start -16 -16 forward": "8e7575d59aa07d9a7840a8004e03f1aa5be3fc781b20295a6fce36cbefa57718",
+        "0 start -16 -16 backward": "ea485afb8cafd20247355160a376dcddb46667bb60750bee94f27bbb51ea9016",
+        "0 start -16 -16 xor": "d79ea53198b840124aa5166a5b46024c520cc6a1b108c89917c30d2ec0742bf1",
+        "0 start -16 -16 alternating": "554acb527e6f50d6120d1881437de2ef8d4312bdb4939291eff1892b74f0861a",
+        "0 start -16 0 forward": "be24310be2a02653e354a913534e3a3d07a3a9c1a69686dad137602ee0d3f7c6",
+        "0 start -16 0 backward": "32321c679b1a605d955706455571035c204ce585bb0ad8b9c5d846d0c63fc0b0",
+        "0 start -16 0 xor": "b22414a0f6bba185160c5c2dcd58e1213e5daacd9214874e08bdf873893b8622",
+        "0 start -16 0 alternating": "4bead2ce4fe9c5ee481ff85e07072074a7a222242d23639f93e697685020d577",
+        "0 start 0 -16 forward": "a37a7fa3c3fa139c421087d4d81fee763ea00fb154fd31c828cf878a3e86e92c",
+        "0 start 0 -16 backward": "46ddaa80d58acbcae183636895043f3211bce462509b31cb701534866fb28bcf",
+        "0 start 0 -16 xor": "8628efbe2a04dd174ae2a23e2de516110d164e41882acf6c4d106393e3c2e3f8",
+        "0 start 0 -16 alternating": "e1265141b00396fc062609b8876e0b750a3e44b54d2f2a9b3676ff791428603b",
+        "0 start 0 0 forward": "bd1480ab1eddb2cad7edf667a453e5a53ebab52539672e89161d141c97dff78c",
+        "0 start 0 0 backward": "0e129342aa2b9ea281839e43056711931af95ba34dc42b6c3b1ca24aea103b5c",
+        "0 start 0 0 xor": "40fc88b6f53676ed1a93a396f7cc3c73299d085378c6d4847b76759264f2555d",
+        "0 start 0 0 alternating": "02372174ed16172b6e962e4db004167cf8ab028456a80ddb8233a8dbd6c153cd",
+        "0 end interval": "509f571296a7a0d25a9deffa98a5de8c31bda92b971f1f61b914f53f4025264a",
+        "0 end -16 -16 forward": "e75021998abf1fbadf8fb6156ccdce959f10dc2566a0292886f5a958b173f9a4",
+        "0 end -16 -16 backward": "bd61df8bd481794738bbb42c491626afda6e560a6cf430c0a110084eafb5f951",
+        "0 end -16 -16 xor": "3cb304e43143f6210a57964828cd6079c30b29af6d6bd01ce71bdc50f6636f57",
+        "0 end -16 -16 alternating": "2b984e5a3c282bb93de7059d13a6bb892bf3426bc6671498a2935c6bae02e807",
+        "0 end -16 0 forward": "d711013688755b63c56e89fbb97ca1ac5bd04e2c3af413b31b9f4384ce45e192",
+        "0 end -16 0 backward": "ea9eecb1545c235c75a6dead90b91c845f31d4c10994c998d51bd27564e245b8",
+        "0 end -16 0 xor": "dd2be41ce6228e4f75bfca766c4f7d6763e91238dc0fef61bafefc3d886ef19c",
+        "0 end -16 0 alternating": "4c893dc22722021cf06e7abb0e58c6befe809342b5d535cd06d7d6df3857f4d5",
+        "0 end 0 -16 forward": "f14324287b70de9090a5a54a81513ac911933d4561f40667ac7c006cc9309a2d",
+        "0 end 0 -16 backward": "de8dd188fed2737f3710c5f007f212df34d41643a1c7e46eab522c741ba6e760",
+        "0 end 0 -16 xor": "3542434e57c73d4f650f699bc74b0d8ab9bc971797d28b332ab5de36bb39904d",
+        "0 end 0 -16 alternating": "ee3d7e2e71fc2153b645e7784627de04988f945ac5dbf957cca49e209db6f0c9",
+        "0 end 0 0 forward": "059888b8cd9823e5abb2eba03f064ca89c0069b275bfbf355d6e17f614fa3754",
+        "0 end 0 0 backward": "7cb477b2047081d02d10f34820b1d9af2b6948411130bb2c408a9d4b00f934c7",
+        "0 end 0 0 xor": "809ee1558b3232b9e8d53c2b39ff23240cb95e57950a8f0aee0f79f2874f506c",
+        "0 end 0 0 alternating": "124af858003bfa5f008f08e8397af8d82575223af0692e99f5a4fb4c39487cb9",
+        "1 start interval": "509f571296a7a0d25a9deffa98a5de8c31bda92b971f1f61b914f53f4025264a",
+        "1 start -16 -16 forward": "e75021998abf1fbadf8fb6156ccdce959f10dc2566a0292886f5a958b173f9a4",
+        "1 start -16 -16 backward": "bd61df8bd481794738bbb42c491626afda6e560a6cf430c0a110084eafb5f951",
+        "1 start -16 -16 xor": "3cb304e43143f6210a57964828cd6079c30b29af6d6bd01ce71bdc50f6636f57",
+        "1 start -16 -16 alternating": "2b984e5a3c282bb93de7059d13a6bb892bf3426bc6671498a2935c6bae02e807",
+        "1 start -16 0 forward": "d711013688755b63c56e89fbb97ca1ac5bd04e2c3af413b31b9f4384ce45e192",
+        "1 start -16 0 backward": "ea9eecb1545c235c75a6dead90b91c845f31d4c10994c998d51bd27564e245b8",
+        "1 start -16 0 xor": "dd2be41ce6228e4f75bfca766c4f7d6763e91238dc0fef61bafefc3d886ef19c",
+        "1 start -16 0 alternating": "4c893dc22722021cf06e7abb0e58c6befe809342b5d535cd06d7d6df3857f4d5",
+        "1 start 0 -16 forward": "f14324287b70de9090a5a54a81513ac911933d4561f40667ac7c006cc9309a2d",
+        "1 start 0 -16 backward": "de8dd188fed2737f3710c5f007f212df34d41643a1c7e46eab522c741ba6e760",
+        "1 start 0 -16 xor": "3542434e57c73d4f650f699bc74b0d8ab9bc971797d28b332ab5de36bb39904d",
+        "1 start 0 -16 alternating": "ee3d7e2e71fc2153b645e7784627de04988f945ac5dbf957cca49e209db6f0c9",
+        "1 start 0 0 forward": "059888b8cd9823e5abb2eba03f064ca89c0069b275bfbf355d6e17f614fa3754",
+        "1 start 0 0 backward": "7cb477b2047081d02d10f34820b1d9af2b6948411130bb2c408a9d4b00f934c7",
+        "1 start 0 0 xor": "809ee1558b3232b9e8d53c2b39ff23240cb95e57950a8f0aee0f79f2874f506c",
+        "1 start 0 0 alternating": "124af858003bfa5f008f08e8397af8d82575223af0692e99f5a4fb4c39487cb9",
+        "1 end interval": "d15d24227c60739f5eb8e0ab77cf649d8e0befcd668dbbdb68d997dbed45aad0",
+        "1 end -16 -16 forward": "93354e338defeeab6823007cfbc8c832aafbd1c9807c65feab420ba733059400",
+        "1 end -16 -16 backward": "714c18deb9b845c8ac17343daea7f036e93fcf388be063ce1c733bea6cc2a95a",
+        "1 end -16 -16 xor": "7130aac6acf9634afc510eb5c8a181b7f7ec4919a9e1a0cb2c010122b016bf81",
+        "1 end -16 -16 alternating": "741148eb8bcb5cf9f2ef62d0ad8d4ef34efa965e3d0516114826b7c94373b040",
+        "1 end -16 0 forward": "be55e6f3d0a8484cd9f97160493e1908de2e9a02cd5c942f902abe73546f0e08",
+        "1 end -16 0 backward": "b0f531467b7a255b94669a76864fa09b47699d6b1ba03e4d921d62197caecb44",
+        "1 end -16 0 xor": "9358da2097c25bb59762fe679d741c0752b685c2392adc5578c97284a0c5b2c6",
+        "1 end -16 0 alternating": "0d6883806c1e7decfb8e98a27827a1dcc49ea5ef279d63b6b7305171f806946a",
+        "1 end 0 -16 forward": "e8c3701f405d48f0250eb6761abcc95c32d8588354ff4ff3ce8f090cb7068c60",
+        "1 end 0 -16 backward": "00006c4a460f3bd9eeb925df662fbe0cc205d3074fa48667e706e2d95e89919f",
+        "1 end 0 -16 xor": "bd80ad7f07a77ab6ea33666c974ba445981515c1c4e23548e29d0f51fcf0385f",
+        "1 end 0 -16 alternating": "d154de4b8c49fbcb9d4b0e69f593ca5dfa1af59da38835c2aa61432eb6bc73a6",
+        "1 end 0 0 forward": "a6148ba9fa1af25f799cad7b71891b983727299b9a789466c6eb2aec21d35fff",
+        "1 end 0 0 backward": "fc4d47afeb41008ac08eee9f54074b21c55043e4d09558f77b2383e9f0ea2103",
+        "1 end 0 0 xor": "c082a06b5e46189119b04c1dc27543ce5837849dcbeda0402971db18994d0766",
+        "1 end 0 0 alternating": "a33caf16e6aa9ed0057169748a6e4a9b4322ade6a8b537ebb21c48159c62396b"
+      }
+    },
+    "preceding_groups": {
+      "distinct_answers": 27,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 27,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 38,
+              "sha256": "db2e72060f1a5d8792267635e1a790520be6c02aa17142eac729265156cd6c2b",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 27,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 27,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 43,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 43,
+          "uncompressed": 43,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 43,
+          "uncompressed": 43,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "direct_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 16,
+          "valid_padding": 1,
+          "full_attempts": 25,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 16,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 16,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      },
+      "recipe_hashes": {
+        "plain first": "550d55930076d131106d2aa9e849c9d594f15f2f97189023a0acc030702f304e",
+        "plain second": "6bf2015b689918216f2229a0544b5377de2bea99983626b2e851f6e850ada98b",
+        "plain xor": "d79ea53198b840124aa5166a5b46024c520cc6a1b108c89917c30d2ec0742bf1",
+        "plain 0": "8e7575d59aa07d9a7840a8004e03f1aa5be3fc781b20295a6fce36cbefa57718",
+        "plain 0 interleaved": "554acb527e6f50d6120d1881437de2ef8d4312bdb4939291eff1892b74f0861a",
+        "plain 1": "ea485afb8cafd20247355160a376dcddb46667bb60750bee94f27bbb51ea9016",
+        "plain 1 interleaved": "bbd7cdb65a939debe0b6010ad8aa56990fc0d8d8e07bd757d7bdaf5e45040fcc",
+        "uppercase first": "ea916dea3bde6ed00f60d6f50a6399f1917b348a6346a2d0c4962a1d606dc758",
+        "uppercase second": "07c3ce50cb2c5132b03d5b05c9f303b9fdd4c7ac5bcfef46a006bdc845189259",
+        "uppercase xor": "d79ea53198b840124aa5166a5b46024c520cc6a1b108c89917c30d2ec0742bf1",
+        "uppercase 0": "985c07bef5b24b88a5f060ce4fa87ec764d85d8a7830836d6c830c375a376810",
+        "uppercase 0 interleaved": "7490715cfe510b46f0c59ca2190563bc3d147fae1da643ed3e98883115e3fbe7",
+        "uppercase 1": "49f392cbf7a04fcbaf1d10305fa28257ebc4df556697b886641f68d944fc4405",
+        "uppercase 1 interleaved": "5d28a9f0ba85659f17c7fbe3c3db78f913dd3567b80e0228571e722750d892b4",
+        "beaufort first": "05841639859f74970f6a48ea9cb03a83d11fd2f6f901b408e5d810f2aa8a0615",
+        "beaufort second": "15085b6e6d3638cd0abd11d25b75dc363921051115cb0457c722af43ad03f96f",
+        "beaufort xor": "30181b3c2fe49277e67513bdb940e5359940a7123afec4e2d8c82a7da5cf6c48",
+        "beaufort 0": "344132d87222f9111d08bcf9e437c50be0085c3a78fcd886b1212127531ad04a",
+        "beaufort 0 interleaved": "3e9039f0672633e64d5fde04766b0a0b03dff726d24a9f226afb018dfa67acd8",
+        "beaufort 1": "23416567b61a7ef2dc06d32809af261120b28a7c053805ae94a209652648faa8",
+        "beaufort 1 interleaved": "17cd6ef50de2cc1261ed0c00455cc20a852fc7faf462ff9c01fc6c72b92a06b4",
+        "raw first": "390b38f3f9152a4465cfeb5364b3b46ad4f645098b838fb37ce24332a919c70a",
+        "raw second": "7403c78564331cc4bb4b5b28cb55c797c12f6652a99e3836e9e38f19bba4e83f",
+        "raw xor": "fb3f06a2d8421a2f31632074bb059b3b8d3cce625fb7b3674f83cb2cd35b445d",
+        "raw 0": "b9710a9449e634601f7ecef6b715a4fed5823d7883168189772874d5b978c1a3",
+        "raw 0 interleaved": "0395bdc08c7217057bbc0f6ad63cf75779db082a591955a95bc5fb310960f1a3",
+        "raw 1": "cc9ce327c60a8afc74b524ff2f7bc0c4ebc926cb6ad2aa1d291ca40d1ecbc6a1",
+        "raw 1 interleaved": "dedaeb0503f5314a65aef82d7c775487d143ce16571d0ac99a5e04a5ff6f7b8c"
+      }
+    },
+    "running_sums": {
+      "distinct_answers": 158,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 158,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 27,
+              "sha256": "a0d3e5e070a4e810df5b8decb59a5fe58fc5f790a015e563ab46c7239b62c6b3",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 30,
+              "sha256": "e5551753981057c6357916db938cfb700794c41db10cb664c5b57abedd415eb2",
+              "readable": false
+            }
+          ]
+        },
+        "SalPhaseIon": {
+          "attempts": 158,
+          "valid_padding": [
+            {
+              "length": 79,
+              "printable": 32,
+              "sha256": "8958cf9eecc7ada1b8421e10797e75e53e366fbbd84bcdcd376579e3a655cd81",
+              "readable": false
+            },
+            {
+              "length": 79,
+              "printable": 37,
+              "sha256": "7ad75b4ef83240fd071fe67ad504a6f788393215de716d08479c4d6e06bfe384",
+              "readable": false
+            }
+          ]
+        },
+        "Cosmic Duality": {
+          "attempts": 158,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 159,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 159,
+          "uncompressed": 159,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 159,
+          "uncompressed": 159,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "direct_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 1,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 1,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 1,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      },
+      "recipe_hashes": {
+        "before 7 rows last''": "921379147badcf7e5f6e1bd229c334fccc660192e3c40559b633acf8e35fc363",
+        "before 7 rows last' '": "dfaa57716360f92807d8b7e66c51df0724ad421df47f06b0710ad0d5f9642f73",
+        "before 7 rows last initial": "22fc58aa282541cadd93a7b913f8f4325bb1910a192bd10de086c4e858c2e01d",
+        "before 7 rows last final": "28c711d3dd4290662831759d7eedf823ba1c685d9514994385c8d1025da5245c",
+        "before 7 rows first''": "8c112b5437f04110c9c32c96159d8e1201de588e69155156b7b7d8afc4a8eea9",
+        "before 7 rows first' '": "b96f0118b53130ff1ae5bac8910cd72485205e65a541d7f2b828ed7107bb44cb",
+        "before 7 rows first initial": "1baf4e8b9983176347f2aba59c92ed15e3df7277d5e46473fb07bd01bfa93587",
+        "before 7 rows first final": "55b2da46eeb3a2055db7c3a34ee99d33d3ded6f1bb26b972daa88a71a1a2ba76",
+        "before 7 rows sums": "417c4c005ef37f9afe3bf160662848ac1f0bc6fc621ee5893ed8ff69fed4adb4",
+        "before 7 columns last''": "101f8dec4616778a58f420af1e6703d1b72609155df02e7fbbde63875f11eba3",
+        "before 7 columns last' '": "95da45059e5047bb8bbbf1789e6af4add9d7a853db4fd4f692f47c8816164f9b",
+        "before 7 columns last initial": "e78ee717d6a26a79be51cbcbdf716248aa5a67e811c325bf5d8c3a6896574877",
+        "before 7 columns last final": "00211d509a213c16ae7746accd9e89ce4d91453a3e3692f91e56d21d33664e20",
+        "before 7 columns first''": "d1cfdb795d2e2603e488570f47873743119d3fa7703d03678d8aa678e9ed6261",
+        "before 7 columns first' '": "92be54ecad65ff0c494af843610c463ea019211c6595f170896a5ba61f0ae9e6",
+        "before 7 columns first initial": "6043cb0ad91102e56ac3d85375c03778e98340a9e8bb581e7a298541812cf52d",
+        "before 7 columns first final": "0a698c3fe8a2dc738ee39fffd32b9909b994a5e84c3622692feffa82088be370",
+        "before 7 columns sums": "70b6a325626c65a69c52c9ca526cb10cb346951ddac1bc2889866b4fb0efaa22",
+        "beforeeverylast''": "4f7a4d18a3d58f38cf3b15e5f9fa075ce983c97baf7218fc755dc5800a4ef537",
+        "beforeeverylast' '": "4056b84205b9025d3952d75d1c95deccab31c54dd27abc568d5fe35d3e7246c9",
+        "beforeeverylast initial": "e2ce47fd742348e8d65901e5fa8dc0cbac9e31771fe4cd0eb1ef00333ca11bfc",
+        "beforeeverylast final": "2878a30b930bf90fa5027ad088e5f7ef18920d0e94037a64336b12faa628b5f2",
+        "beforeeveryfirst''": "3e963407976a308b100df71a38cbdfca0303e29738264e206d0a6328a623070e",
+        "beforeeveryfirst' '": "43fd80c246d9c0818f25491712f8ec26a061ec4f9a530a27a8d5cef7969396d4",
+        "beforeeveryfirst initial": "b2b16274ce4634f6e3eda3bd63765938383a54548c81360681c0d959b9006ab4",
+        "beforeeveryfirst final": "dff9f9de0058d44e8427d7bf7f3cb2dfe13c5124ded149a5a0b8800e13167cf0",
+        "beforeevery repeated on zero''": "d96e1063a114733b143e27ae09899b5398f1b598af1879e5915c271a2e731efa",
+        "beforeevery repeated on zero' '": "9079e790512e60dc799e985938373add92a8abeaaf27ec5bfa6fa7c6e6d26f77",
+        "beforeevery repeated on zero initial": "9b43f3ec2add57a10df4f792b4f47f9aead8f25a21986356f68de6356db4eb79",
+        "beforeevery repeated on zero final": "37beb1b6ddca909299fd3202a6fe7df3ede1bf8b4ccb6e5a0048042c425f74ce",
+        "beforeevery whole groups''": "474b7eab5457c7948dbc9511f8df13932094927bfc0adcabc766267cb5aaf6ff",
+        "beforeevery whole groups' '": "6c00a38fa440d54b9c1068d55707e0d1a15d0d3a05e00a0c42e7d32ce32840c5",
+        "beforeevery whole groups initial": "6fc07bab7fe5193b39fc61e052c5f699d7a5c93b495a30989c0c0d61093827a3",
+        "beforeevery whole groups final": "9c33a0ff7396130ee90c7bebfb022efb77bb95af9a8148e295b4b1b6e50a6fd6",
+        "beforeprimelast''": "301f205716596ed476b36c1b07c75672f79fcb9ecc6e97e4fa6b217f85e6990d",
+        "beforeprimelast' '": "b51ac23c719355367e8eefb84912457b1e9d9dc4181d08eedd1af29e63b4725f",
+        "beforeprimelast initial": "6ed2439218d64358e3d83cec3265df5d2e0cad239089ff5899a6c52853f85b4a",
+        "beforeprimelast final": "b47c4b259b7d240d4fa9a8a815bf2c0443bb28a23616bb1b09fab04c13addbf1",
+        "beforeprimefirst''": "04650c49d11f15527a51ac648f3bec9932fbcfe85d185dab5efa3be7e00b85ca",
+        "beforeprimefirst' '": "6e138120db15b7d538e17c785919983e8ffba739b57db300ce969ac59344e309",
+        "beforeprimefirst initial": "7044bd207434980f31024dc92e576cd81986bc56bbcd284b01adf0bca829dd36",
+        "beforeprimefirst final": "ce1cfb29368b32b2bba81e8440685787dedc4554d99a6dbef32aa97abff83e8b",
+        "beforeprime repeated on zero''": "0ccf1d90f86a144fcbd4b2ffb9e0bc7b8a7ab30deb3511c49e5090da02109b18",
+        "beforeprime repeated on zero' '": "4dc4e00cfb9f42fb4134da8d45998bcf224942996bcab4dfa60c45bf3f9b871d",
+        "beforeprime repeated on zero initial": "1a82265b015796ecf07ba5313ea09d2c3e418a245ea5f0c0ebda46d9ea486da3",
+        "beforeprime repeated on zero final": "e842ce2ec1ff814bbf5afc37df19b085ea293f1f0e462997717f858373ed4ba8",
+        "beforeprime whole groups''": "d67ac229010a2c5ece04e1d023d4069a73577bbd62aff7ea941e12a0d230c764",
+        "beforeprime whole groups' '": "463444e81eb1e8d2bd0ad804a19781e832fa18af878f048e330486c05d6b8f7a",
+        "beforeprime whole groups initial": "27f61f73953a51cb80aa0e873f9c23d1ce2efcf86e8eedc808e8ca1af7fc045f",
+        "beforeprime whole groups final": "11d44e79951dbe0c83aaa469756af25c3c05a592b2ef67eb021abeb038c98b51",
+        "beforeotherlast''": "ddfa47035d702fda35987c9340df259aac9e87bc32be6aa1f5ff11e4c7b70962",
+        "beforeotherlast' '": "20f83ea3eb809c142bd0f8243b1518f66045ec3af69a6c3346ca596fc59eea71",
+        "beforeotherlast initial": "d8719f797d12ddbaaf324f6fb8313f0289e9334962a3e2ebf780f6b3b475d8e9",
+        "beforeotherlast final": "28994d994d3475eef93740184d5125d8f6810da8459fff5d3bd72fd1d2389fac",
+        "beforeotherfirst''": "19a5421eb4bd25a9266963ff65e39f43964a19b3abea8a284caa4fed2cf1eb03",
+        "beforeotherfirst' '": "f0b228cdd374c30cf37f2cab1da91b82e29f6930e77b6507c4a63f17fcb19f4a",
+        "beforeotherfirst initial": "eab539f992d5c6dba41a267e8f83b03ee2134078c28998e52e180cd512fbc18c",
+        "beforeotherfirst final": "75ae97af0869eca5af11fb5ffdb5cfaab2e18ec13bec061d8fe691d686bf1eb1",
+        "beforeother repeated on zero''": "faa444c1f1237ec3be85de87ef8f01a666bb218a1711360d2a1a356a2697241a",
+        "beforeother repeated on zero' '": "efba11ebc0bbbfd60a98cd63c6cedaddaa7951e864edf4b6e33a82dafc08d8b8",
+        "beforeother repeated on zero initial": "83eca06414fbbcddca8d1404d001059507f8dc276dc40762bf1f9bb9a081fd0b",
+        "beforeother repeated on zero final": "1c76b77ebe08929aa522fa3ef0e122921f32316ce55f825d0462e9cb55620cfe",
+        "beforeother whole groups''": "7eed1ec59bc97d1adbb18756d41ec67e4e148e4da72b806997f5b489cdfbc15a",
+        "beforeother whole groups' '": "6a2e4593335c8ee52406d736baa2febea6c702b7350bacea44762497974dbcc2",
+        "beforeother whole groups initial": "1ee2aca4557a5f9db7ee48e061f108205c5344e95444f78e6fde8f7b1fccf81c",
+        "beforeother whole groups final": "c4b9120e1c540e7d2eeb092b9a404af044807c097255175337812d4ccf8e6575",
+        "before middle''": "d9691b74d381873c8f3e75a935aa44b02bfbe949f8409e8e25dce84954b2fe1c",
+        "before middle' '": "b1afb3e685aa5094b5ab966d716469e8a35fcc1151e554d52c8cf84a43ee061f",
+        "before middle initial": "d26dd73b7c3f80b4f18ea41aed86461ad784cd1c6fdb743122b87448e142ceaa",
+        "before middle final": "3247864754106c77e5093f5384aa8c46e64c86a75b2e8bde12679b80d8e94652",
+        "all 7 rows last''": "2a471d69cbe4bf0ad28babd3b2b9eed54ad134257f3bb31c71f142500044afad",
+        "all 7 rows last' '": "f2deccf2a06033edf5d8d1f9e775eca3ef670b980e1070b4615287609d6936d7",
+        "all 7 rows last initial": "0165721f856e0f073ca1dc17be364bddc828ad958b9b1746d2b809c54861231c",
+        "all 7 rows last final": "c51b1898a9c6acecd12951bb8fe777ba831330c91528fb08516905a4a668f453",
+        "all 7 rows first''": "42fc79d4e15de464175fcfe4d7e62ed72365dd13e079d420fc01a8594d4d51b2",
+        "all 7 rows first' '": "60a72a4e96c613c56fbd36d25320929182000d5b4638f3d8fe1ee5758795abaf",
+        "all 7 rows first initial": "6ea205b06c786a8250ccc8d9452a3ff38de61b946f9598f0a3df61cc33ecaf0a",
+        "all 7 rows first final": "3c2632d281dcf86b15c640e2eb2c9181dacce732aa77176e181fac699891bc9b",
+        "all 7 rows sums": "4efa8bc5f50a7e38046cf968ab2466f02891558c297db76754028c252f50973d",
+        "all 7 columns last''": "a1a27f9a61c52273da68b149fbde85279a61a59a961c9ff341e5ff4994862f3a",
+        "all 7 columns last' '": "2fa9eab2c74ad8374538808bf354375c9c62bfa861291594a9ad5cc6536dda9c",
+        "all 7 columns last initial": "5452442a3bb9e8c796f934a01aee61a6d34a78dc212e01f951c18e2c387b0651",
+        "all 7 columns last final": "2f66658560259aade3fd0f2b2ef92f5ad68f43655059640651955ef16b863df1",
+        "all 7 columns first''": "6420b39f3018265fe11fa9e0193312d09d7df14e633d835ff76e4e2ccecd6892",
+        "all 7 columns first' '": "9a2f2f238cfb2e2adf52541064c8d9ec073b0edfd49b856d964058a8add7cf2a",
+        "all 7 columns first initial": "12498e17e3842fea27ee357486559b0f4ada639553b5cabd7bf4583ade036bf7",
+        "all 7 columns first final": "c1d78a5beb147245b1de1bcf62765630c0e9d02018fdf31fc8eb226a49facb88",
+        "all 7 columns sums": "6b9715f544a7ea22f04021be4110ca272f1fc5c854bbd9b54c0901e5c42fabe2",
+        "all 13 rows last''": "65c1be12c8ddeadb5701db841e905af70c56e4bb1a3f0a23d6d49c24813bac6f",
+        "all 13 rows last' '": "a857584affbcfe4d2db753c6e2685e807d2fc52107e857f636136229ad3243f4",
+        "all 13 rows last initial": "241b3728cd76a0c8101f4cb399384c739db88a32d54892ab8c85ceb49163f0f6",
+        "all 13 rows last final": "01fac2cbcfe238179c7787dfc00bbf29ea4956ea4de5002064f10cd888852180",
+        "all 13 rows first''": "69d80db88ffc68692b3df56bfa587264ee7ad5fcca36a822ef236b470ab60381",
+        "all 13 rows first' '": "45053d2077e3c158eacd7408ede90dafbf8bf18c3d3085b054d1e39614137d3f",
+        "all 13 rows first initial": "a79f05a281cfa4cc50f052db6b66e43cf713be21970485b09934ed13474575cd",
+        "all 13 rows first final": "f29fa71637d173bc97367ee47da19336d420dd75c7eb7f83cd73f853b8eddd30",
+        "all 13 rows sums": "074589ca4bd9fd5407a27a08d869dd2fa4ad0e14c6c5e0803dd87d09f6e35a9e",
+        "all 13 columns last''": "b82657397e30b6654f1fbbe641b5295e1fb60c2d50c926bb46c3eb8aa4e263c9",
+        "all 13 columns last' '": "8f01a401b441cecbb066933c843d25fab2ec3a44fd1db55ef9eab396c8d912e4",
+        "all 13 columns last initial": "d2e73ec45f93159bce716502775cebab082696662f9850e2eca9358075ea27e1",
+        "all 13 columns last final": "5c7d290e39f8c5a773b078f875d87ba88f92472441dfb901e30b983c4c269f14",
+        "all 13 columns first''": "f0525830f243b413684863a85d771107952be72793ff5e066bcc1165df52db76",
+        "all 13 columns first' '": "7b664376e1a63b4e34bae9f25a9281d3c3fdbd346f707d383694260c65eb7891",
+        "all 13 columns first initial": "b7117e66f6267ac942543229e306fb94e500a3b7d23ccff2334320913568a861",
+        "all 13 columns first final": "74819a0282f914bea16ba501617d24a972a9d1e07426917901224bd83e7f0c60",
+        "all 13 columns sums": "d72eb3ce8f9ff80f4a51c4cabf16ec492d053efd73d679697032dcb59f264d20",
+        "alleverylast''": "75688f5406ef7cc9d38d1d2903c1370ff12c3d59d9b6e88887decd4dc18b399c",
+        "alleverylast' '": "16b796422248cee17ac7282985771369d93d38b9b59ad1067527445035b615a8",
+        "alleverylast initial": "9f72a1214890771608b4f58509a17e7a4afe28bb47335454bfee65ca4bab7080",
+        "alleverylast final": "82277d1540a5106fdf74ffa24aec57e5e496d73ed59b5613290e8457ecc9cc56",
+        "alleveryfirst''": "c14b45c62ab1fa19db2e83fc7f65fc772b58521e7deb14e64c4fa4dbfeb86028",
+        "alleveryfirst' '": "4cf422d7307504232701a81bd7274a7c47536751c3712a1a8879fc531ca17333",
+        "alleveryfirst initial": "624b5ed022d5fe0fa2175496ad0557c6105721ad33f1b2ccf7ae6785f8acd7cd",
+        "alleveryfirst final": "7eb9f9eee1fcf645df947f738d01d04e88d475659ed138eeeffabc6e8796e6eb",
+        "allevery repeated on zero''": "600ff199ad88b23722fde44e07e7306cb040202622d8cef040535ea4675112eb",
+        "allevery repeated on zero' '": "fd4b97675f5aa0d94453638946b348a41b6a14a957b6d531578debd5adadebfb",
+        "allevery repeated on zero initial": "857a556093e7d584ccc0b1cf40073d0058828ab3e618578892d92654629dd716",
+        "allevery repeated on zero final": "3445147c75176632b0fe4b1062c5c5cb1bc54017df5d34c90c29621e4c601532",
+        "allevery whole groups''": "09ec35c5544fb06ce1297187862b55a104d645852fa9873902930427ef76bcab",
+        "allevery whole groups' '": "188042d580a188ec58525a86d896e651f075d98fd1c1cb6ae16d9047eb5a9ce1",
+        "allevery whole groups initial": "65881cab4d215a6d8ecc572ce848ab0ddaddab7e3dd6fdc46491df71e840113f",
+        "allevery whole groups final": "3d1ebf7230c967532f91fe100fb6b8f48ee5d7987c098ac504282a5f8ce37e4a",
+        "allprimelast''": "e70b801ea771019a50ff763d1eb03cb39b1ea0509917b1c3c07cc7eda3d1a6ba",
+        "allprimelast' '": "7f167c77346ae2cfa4c5d0b09c12a695eac2ebe8580cba43e0db254c6175d96a",
+        "allprimelast initial": "fec8b6825f9a9cbec6dfe68a7bdd38b360f044aec224122ce0a5c7d2493579ac",
+        "allprimelast final": "16ada60eb44f07db68aefacefcdaea365c8e0c0e3e69c3062d978d6b49222636",
+        "allprimefirst''": "e10d4ef5e0a156cec05c4ac00333e9c4ad5cffd38c503c2aa399244bca8ccdc1",
+        "allprimefirst' '": "31ab6a4a516a60b591c8818be6f9d3aca6fb32ea98265a97350fbfeb10207e96",
+        "allprimefirst initial": "383bc9860e8c78d9f3911785d5b1914c3336de5bdc963531921bbbe9038fed7c",
+        "allprimefirst final": "7f802f375c128e851cf3f9f4b7a85547de5f3345a1fb756a95e0b6a8dffe8e3b",
+        "allprime repeated on zero''": "90126eef8a3d1adbe4f2886732e82a77577124439826b04438ced423562fd037",
+        "allprime repeated on zero' '": "9f66e58364778068f2dca656d36f9c5b1a2f047be17100d779aae9e7ce6c032a",
+        "allprime repeated on zero initial": "44902fd711ad2ff2704dd0fe5ca5f258b5e20f678a84beb66a7c4976dac77332",
+        "allprime repeated on zero final": "f3555fca4bcb3d37842ca429f6f8434c99b8fed144daf479d9046d4fac214985",
+        "allprime whole groups''": "f0608ec98e8b65c7957791270e4e68fac8dbaeeff4850245512c8da4ae02e855",
+        "allprime whole groups' '": "89d27f419928a4e24d9f770b1c29acc0a24a74373f8e7547fe9993154f56cb0b",
+        "allprime whole groups initial": "de2aa3560b58cef209d6600670150d9ad053328cd149ace28ada3d0fa988f442",
+        "allprime whole groups final": "6b36a5966a131f1b16f49c200bf565e02ead3ad0d5e3e7b850985c62919a90e9",
+        "allotherlast''": "f489e98e4a6a936c6bb7653b2c83a016578d6d4c7d38355345650c9ffa36012b",
+        "allotherlast' '": "54059ae3eb76b652691c8738a99828ffc36f320b4a8d986e939e043fa5ff8bf5",
+        "allotherlast initial": "d276bd9c903b9fda69c01d36067d9ce87b3322e63dd736a88c020c92a55f47d7",
+        "allotherlast final": "453edb6a747623db63696d29dd315df61df57745c8b85679ff65e0319f90a488",
+        "allotherfirst''": "299524bbfbbce76595579301465478c2ca5ab2f704281480608568a50744e46b",
+        "allotherfirst' '": "0e8535c5dfc7e689a82556c351ca82582d432f91e64a027a98bdbd95fbbdf48c",
+        "allotherfirst initial": "8fa22c184f690d63b26157882449391c2069c048356a9a5545aa9d1f3932d052",
+        "allotherfirst final": "987f6fe693f60f19fafae8cd03a14f54d9ca57982f28c2eda9ee959c372cf28f",
+        "allother repeated on zero''": "4e0fc4df51f3af5935eb985762f2bae5bb103db00a95411441ae88485ad85822",
+        "allother repeated on zero' '": "2e572cabcb9adacdf63ecd1e3d89861854a064ba68dd4a33c85becc8f7f6d570",
+        "allother repeated on zero initial": "ec714814d93ca87244c2b95b3ec4e174de2b99680ee8c0a059f8bd6ded3542d1",
+        "allother repeated on zero final": "89411639163c67d647c98bfdb1e6900c9b846a530d506e4f52340b9e9b86705b",
+        "allother whole groups''": "15bc250e21838465c8b2fc0c0beddfb2d4f0d4388b1f899621134a0e9dc65cdb",
+        "allother whole groups' '": "8c3f0fb785c54eb647a6b7cdade0be81347bbe7ba4a78c4b9f344bab0743e91d",
+        "allother whole groups initial": "f6d54952d0907c18a36af00257f201f498be51c5cfa852f6e170cc921119a9c5",
+        "allother whole groups final": "4076651d766e62e4c4168b073db0ec837697f3b20a27e41bbdebae0fd0149530",
+        "all middle''": "ba1fe9420188c4a81f90f8e58d66d68a452787582ebeb81966e81269aeecbeb8",
+        "all middle' '": "798e8686c652623afaab436ddc233b25d42a2209ee99a6b8e62273362f7a0f83",
+        "all middle initial": "4bf9533c92581fa499468f7c93b167b7badbfd4401b2325aa2105af1a53ba334",
+        "all middle final": "4c6c70fdeb055c76891c1b9f5d0ec2d2d87c95a79b68741b9a1788fea86c6280"
+      }
+    },
+    "matrix_61_by_16": {
+      "distinct_answers": 55,
+      "AES": {
+        "Phase 3.2 terminal": {
+          "attempts": 55,
+          "valid_padding": []
+        },
+        "SalPhaseIon": {
+          "attempts": 55,
+          "valid_padding": []
+        },
+        "Cosmic Duality": {
+          "attempts": 55,
+          "valid_padding": []
+        }
+      },
+      "distinct_candidates": 55,
+      "address_results": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+          "compressed": 55,
+          "uncompressed": 55,
+          "matches": [],
+          "status": "no-match"
+        },
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+          "compressed": 55,
+          "uncompressed": 55,
+          "matches": [],
+          "status": "no-match"
+        }
+      },
+      "direct_AES": {
+        "Phase 3.2 terminal": {
+          "keys": 0,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "SalPhaseIon": {
+          "keys": 0,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        },
+        "Cosmic Duality": {
+          "keys": 0,
+          "valid_padding": 0,
+          "full_attempts": 0,
+          "reviews": []
+        }
+      },
+      "recipe_hashes": {
+        "rows 0 1 1": "4822908ddd84762f80f8662c4d0f4bdda8c7d5d24bd156b67058de8be0bd0eb9",
+        "rows 0 1 -1": "6483cc5ed8e3a0ac65d57c5a915fe6dc21d25ed810466bcb15cdfa64b1641c52",
+        "rows 0 -1 1": "137afb879b1b55554b1067e6cc1c50bad0e7c8070573fe562852636443c39fcb",
+        "rows 0 -1 -1": "0a37065448246f5d7539f13e8e7ae1830431ff7f7ac454d9bc0378b3f936aa46",
+        "rows 0 tall 0 digits": "617c92b8494117789c7fcb418ad80f81f6b582f8713cacf35b18b14121990a8a",
+        "rows 0 tall 0 bytes": "b9d8bb71141e1a7cf8fcf9ebbd2ff3064b20be3f19b69727fdcc974ab65fa5b2",
+        "rows 0 tall 0 back''": "01b399ac4e6b336359b3c6cb0210ccc947174de48fe781f91d4a392503d8b312",
+        "rows 0 tall 0 back' '": "6d8ae77682ec48c7cc672bfbd01156a30aef6f12554e48faf97ff8f01913e925",
+        "rows 0 tall 0 back initial": "80ee57bc038cc4df88d8737ef3bb417ca032f4bb203a00b29f5425d892c98e96",
+        "rows 0 tall 0 back final": "97d71d42e0094f7ad9cac99aa1a02d246c5a5ab65fa645861fc13fbb7a143430",
+        "rows 0 tall 1 digits": "7f9fa962c683455e3bb246303b2a52b5afbc4aad1ae79f4fcbfcd907e8537d40",
+        "rows 0 wide 0 digits": "a208d47463225368b40131b44c8021e38df4a3f03ccb3329eac9533554a5d2f9",
+        "rows 0 wide 1 digits": "708670a95ff4800584469c7483fec3b29a1169bab8ff00365767977d08792561",
+        "columns 0 1 1": "aedca09250104ea7c011e069bffba1c82e9c4faa5ac5282de2972559e0690070",
+        "columns 0 1 -1": "e7b31283281f0b3824176c46a2e129e32c7877e676d7cf7cc4707983387f84f2",
+        "columns 0 -1 1": "69e4e07f53116e7ac0d2f13455e6fe7daeeb71173e3d42fe23171ac1d8fe4b81",
+        "columns 0 -1 -1": "cb9f4cc49b3e7f461149a7df422b764d3c67e0be5f0126407c9cfaead34a3cf2",
+        "columns 0 tall 0 digits": "1e153a7dd604120f0705825d2195a37887d79bc9c7d7ab1c1224a116170c4457",
+        "columns 0 tall 0 back''": "5caab55293a780e40d5d26ac2dc082a085a182180bd5f1ffa280386700f0adf1",
+        "columns 0 tall 0 back' '": "c9e2242efaea6c10eb535a0b5adacb64bb6f10893b80620c3c758ad235910ed3",
+        "columns 0 tall 0 back initial": "be6601f9260b5201f6aecedc6af5899d64d6dbd33f5d73246ca631eb88fa796f",
+        "columns 0 tall 0 back final": "ae63d791fa979ef82db1e07d0ca8288943d86cc29950afc7309b53a4b9f55270",
+        "columns 0 tall 1 digits": "29d601844e9927ef3cda99ebaf9ff252025b407d18ab46cdcb423bcc26acfeb7",
+        "columns 0 wide 0 digits": "b08916fcbcda145dccc4548fd57296d4eb48bcc84bfcc73838e72fb1144b8111",
+        "columns 0 wide 1 digits": "ccfa8163e97ed472ba522347fa5b5b0863014d3db307ab67fa701b755459e770",
+        "rows 4 1 1": "994dc6613d56eb979feff43cd4fe82ea37fd4c44dfebb6b56fe708c404e7d76e",
+        "rows 4 1 -1": "33dc783060d0cff9527b4c5abd73c72fcaf24bfcb0d9675c8fe86cf42bc5b388",
+        "rows 4 -1 1": "12a59c3200938a9e957520a4000fd2b565d6767064e42fd893a5014f3e24b857",
+        "rows 4 -1 -1": "49386be35c6eaf137eaa09cf814052a7bd35575fae7b45da8282fdbf680fac8c",
+        "rows 4 tall 0 digits": "86ff9e7bff5c5991aec5e836d96e9db60856fbb2981a94a2f1918b6ac5fcbd45",
+        "rows 4 tall 0 bytes": "1a17c1c4ab0eca43610802f52bef8c17ba5906553cab261d921ce69b7994fa63",
+        "rows 4 tall 0 back''": "33a5cef58ec8eefeeed3c4bfe21ef1a2373aa9de9f6f96d2486a5b7f97399297",
+        "rows 4 tall 0 back' '": "0d75ec83ec0b1ad74a91890154b9d2e505e030cd1afbf02d475c2824539e4870",
+        "rows 4 tall 0 back initial": "166175a25f171748bfde01424ad9a4830f407f117e945ba882604706b0d44e69",
+        "rows 4 tall 0 back final": "de0c166aaf9ade685cca4bc5112fbd9ea743c16a945a95581f36e11ee840e763",
+        "rows 4 tall 1 digits": "73651a3eace0c945278d7a3bc924e1f24546a49445ace0aa366dd9009b527673",
+        "rows 4 tall 1 bytes": "9c72eb078fed96437c01aeee0dfbe4427a5c46be12c9aff884caa3f93864d94c",
+        "rows 4 tall 1 back''": "d25a48c1f81d3aad4fe99bd540fab1efcbe4b9a695f6b9cef9c8f6131591a640",
+        "rows 4 tall 1 back' '": "7a488a67c92ce8b739bbebcb9e3feebdf04802494f98c198efd5c08ee6cb1f23",
+        "rows 4 tall 1 back initial": "423f8920e1f3e7a3168cff24f768747afcf6695ed1413cb20f3d0d893de68786",
+        "rows 4 tall 1 back final": "c313caa41d5d1b77c67279a8198e81eef007e62ef7c0ed59a8c970c22e715025",
+        "rows 4 wide 0 digits": "085a2524fe6d6814b842355e7b37cb51b9b70f77e1563b228a6d94b3c690edfd",
+        "rows 4 wide 1 digits": "d27934186d457c2913a6bbc52f6b8b76091625d19b508bded13309f35448e84e",
+        "columns 4 1 1": "d42937146d484c451737c8ba7506d873766bec65e56827928facf0b78e474287",
+        "columns 4 1 -1": "97f4922b4f4af8d90268ae0ab07c638ccec2686c2ff7cbe7dfce6b1457dd4473",
+        "columns 4 -1 1": "4502d0dc623f0433cfeb62460ca87246347f1977312ea0a7837b8281e31d3665",
+        "columns 4 -1 -1": "287488384b5c86b34bf3d63853ace5d519f6944e2fe3e810f8acbef0ec8392c3",
+        "columns 4 tall 0 digits": "504fb24be342b5fd7d87e2842fdf94220dd6fcd0da5e952a46a6b288dca778cc",
+        "columns 4 tall 0 back''": "5106dd0fe155ba9e2d09bcd0e01457b1a6ede404cf08df51341ff3d6c4ca5194",
+        "columns 4 tall 0 back' '": "d986ee3ddbfc38f6ec167f10da83fd077c61941d4f8d8469af47e73c74f61fb2",
+        "columns 4 tall 0 back initial": "c708c654023941fea4f5b72b37db33ed394823f6e6681a6d116c4f3020d607c9",
+        "columns 4 tall 0 back final": "15e182f31c7d454d4bc59835cec076a10f548cb15007f5f9b5ace4177e199d8b",
+        "columns 4 tall 1 digits": "eae584d2f7e36e1bf488ba9267ee22dfeac12c6fab227e675d39d26eafe897b4",
+        "columns 4 wide 0 digits": "aefaaa2431763b5587e46fb7d5e0d4badc689414c2b9ef4b58cc2fd8cc9dacac",
+        "columns 4 wide 1 digits": "2b636418badf6715f02e28bc8bb0144f9fca3aab9dbb51d997f66e5ac8b087f3"
+      }
+    }
+  },
+  "totals": {
+    "password_attempts": 1095,
+    "aes128_attempts": 24,
+    "aes128_reviews": 0,
+    "fully_readable": 0,
+    "direct_aes_tests": 171,
+    "direct_aes_reviews": 0,
+    "address_results": {
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+        "comparisons": 844,
+        "matches": 0
+      },
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+        "comparisons": 844,
+        "matches": 0
+      }
+    }
+  }
+}

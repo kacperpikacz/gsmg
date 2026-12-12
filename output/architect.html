@@ -58,6 +58,46 @@ aside h3 {margin-top:1.2rem}
 .architect-letters .letter-block {background:#162b3c}
 .architect-letters .be-highlight,.word.be-highlight {background:#4b3714;color:var(--yellow);font-weight:700}
 .architect-letters .anchor-highlight {color:var(--choice);font-weight:700}
+#will {scroll-margin-top:1rem}
+#will p {max-width:84ch}
+#will details {margin-top:.85rem}
+#will summary {cursor:pointer;color:var(--blue)}
+.fold {max-width:48rem;margin:.9rem 0;padding:.85rem;border:1px solid var(--line);border-radius:.5rem}
+.fold-pair {display:grid;grid-template-columns:1fr auto 1fr;gap:.45rem;align-items:center;text-align:center}
+.fold-pair button {background:#162b3c;color:var(--blue);padding:.35rem;overflow-wrap:anywhere;min-width:0}
+.fold-pair button span {display:block;font-size:.81rem;font-variant-numeric:tabular-nums}
+.fold-pair[data-match] button {background:#203d34;color:var(--choice)}
+.fold input {display:block;width:100%;margin:.8rem 0;accent-color:var(--choice)}
+.fold label {display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.fold #pair-info {font-variant-numeric:tabular-nums}
+#select-from {scroll-margin-top:1rem}
+#select-from p {max-width:83ch}
+#select-from summary {cursor:pointer;color:var(--blue)}
+.paired-layout {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(1rem,3vw,2.4rem);margin:.95rem 0}
+.paired-list {overflow:auto;max-height:30rem;border:1px solid var(--line);border-radius:.35rem}
+.paired-list table {width:100%;border-spacing:0;font-size:.94rem;text-align:center;font-variant-numeric:tabular-nums}
+.paired-list :is(td,th) {padding:.25rem .4rem;border-bottom:1px solid var(--line)}
+.paired-list th {position:sticky;top:0;background:#14212c;color:var(--muted);font-size:.84rem}
+.paired-list [data-kind=Y] {color:var(--yellow);background:#382f1a}
+.paired-list [data-kind=B] {color:var(--blue);background:#122c40}
+.paired-list [data-kind=center] {font-weight:650;color:var(--choice);background:#19362e}
+.paired-settings {display:flex;flex-wrap:wrap;gap:.45rem;margin:.75rem 0}
+.paired-settings button {border-color:var(--line);padding:.25rem .6rem}
+.paired-settings button[aria-pressed=true] {background:#29435c;color:var(--blue)}
+.paired-output {border-left:3px solid var(--line);padding-left:.85rem;margin:.6rem 0 1.1rem}
+.paired-output:has(.yellow-label) {border-left-color:var(--yellow)}
+.paired-output:has(.blue-label) {border-left-color:var(--blue)}
+.paired-output p {font-size:.95rem}
+#select-from .muted {font-size:.92rem}
+#literal {scroll-margin-top:1rem}
+#literal p {max-width:83ch}
+#literal table {width:100%;max-width:51rem;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#literal :is(td,th) {text-align:right;padding:.45rem .5rem;border-bottom:1px solid var(--line)}
+#literal :is(td,th):first-child {text-align:left}
+#literal summary {cursor:pointer;color:var(--blue)}
+#literal details {margin-top:.75rem}
+@media(max-width:540px){#literal :is(td,th){font-size:.8rem;padding:.4rem .2rem}}
+@media(max-width:800px){.paired-layout{grid-template-columns:1fr}.paired-list table{font-size:.84rem}.paired-list :is(th,td){padding:.25rem .15rem}.paired-list{max-height:20rem}}
 @media(max-width:720px){.layout{grid-template-columns:1fr}aside{grid-row:1;position:static}}
 </style>
 </head>
@@ -67,8 +107,13 @@ aside h3 {margin-top:1.2rem}
 <header>
 <h1>The Architect’s Message</h1>
 <p class="muted">The puzzle’s rewritten speech, with word positions and the proposed blue/yellow reading.</p>
-<p><a href="architect-poem-grid.html">Try the poem experiment on the original grid</a>.</p>
+<p><a href="architect-cell-grid.html">Open the full DBBI word grid</a>.</p>
+<p><a href="architect-running-sums.html">Follow the DBBI running sums to ELIMINATE FROM and SELECT FROM</a>.</p>
+<p><a href="#literal">Which literal readings have been ruled out?</a></p>
 <p><a href="architect-simple-selection.html">Compare four ways the BIP39 words could carry a raw key</a>.</p>
+<p><a href="#will">Compare the 77 word pairs around SELECT</a>.</p>
+<p><a href="#select-from">Inspect the two 128-letter passages at SELECT FROM</a>.</p>
+<p><a href="architect-key-span.html">Read the 168-word gap between the two keys in rows of seven or eight</a>.</p>
 </header>
 <section class="architect-grid" aria-labelledby="architect-grid-title">
 <h2 id="architect-grid-title">Full speech in 15 columns</h2>
@@ -104,6 +149,83 @@ aside h3 {margin-top:1.2rem}
 <div class="weave" data-weave></div>
 </aside>
 </div>
+<section class="results" id="literal" aria-labelledby="literal-title">
+<h2 id="literal-title">Can the password be read straight from the speech?</h2>
+<p><strong>No tested passage opened a message or matched either prize address.</strong> The literal test covers every possible start and end in the 1,539 decrypted letters. That includes all possible endings before <code>SELECT</code>, <code>FROM</code>, either <code>KEY</code> and every other proposed choice point.</p>
+<table>
+<thead><tr><th>Reading</th><th>Attempts per message</th><th>Checks per address</th></tr></thead>
+<tbody>
+<tr><td>Every unspaced letter span</td><td>1,185,030</td><td>2,370,558</td></tr>
+<tr><td>Every whole-word span with spaces</td><td>55,945</td><td>111,970</td></tr>
+<tr><td>Word lengths and matrix sums</td><td>16,384</td><td>49,154</td></tr>
+<tr><td>Fixed poster and DBBI readings</td><td>12,110</td><td>24,618</td></tr>
+</tbody>
+<tfoot><tr><th>Total</th><th>1,269,469</th><th>2,556,300</th></tr></tfoot>
+</table>
+<p>Each row counts attempts, including repeated text across positions or groups. Each answer was hashed with SHA-256. Its lowercase hexadecimal digest was tried as the password for the final Phase 3.2, inner SalPhaseIon and Cosmic Duality messages, using the earlier solved stages’ AES convention. We checked the binary digest and any valid direct 32-byte value against both prize addresses in compressed and uncompressed form.</p>
+<details>
+<summary>Scope, controls and reproducible results</summary>
+<p><strong>Literal text.</strong> The underlying speech has no spaces. The separate 334-word transcription uses the project’s word breaks. The scan used lowercase text in source order. The three earlier encrypted messages reopened as controls. An independent pass verified the input hashes for all 64 batches. One output began with the gzip signature, but the next byte specified an invalid compression method and decompression failed. An unknown binary format could escape these checks.</p>
+<p><strong>Word lengths.</strong> The 256 words before SELECT use every length from 1 to 13. Testing one fixed bit for each length gives 8,190 nonconstant rules, including a bit for every prime length. We tested the packed bytes and literal bit strings. One packed value was outside the valid scalar range. Four additional tests used the row and column sums of a 16 × 16 square.</p>
+<p><strong>Colors.</strong> We applied the original poster and both DBBI color sequences in each direction across every word window of their respective lengths. We also used only the prime positions of 83- and 84-word windows. The tests include every consecutive phrase from the four <a href="#select-from">SELECT FROM color lists</a>, including “you prime the code”.</p>
+<p><a href="../research/architect-literal-spans.json">Literal results</a> · <a href="../research/architect-length-rule.json">Length results</a> · <a href="../research/architect-fixed-readings.json">Color results and combined totals</a></p>
+<p>Reproduction scripts for <a href="../research/architect-literal-spans.py">spans</a>, <a href="../research/architect-length-rule.py">lengths</a> and <a href="../research/architect-fixed-readings.py">fixed readings</a>.</p>
+</details>
+</section>
+<section class="results" id="select-from" aria-labelledby="select-from-title">
+<h2 id="select-from-title">128 letters on each side of SELECT FROM</h2>
+<p>Read words 234–257 from <strong>source</strong> through <strong>select</strong>, then 258–281 from <strong>from</strong> through <strong>might</strong>. Each side has 24 words and 128 letters. Of 287 consecutive 48-word passages in this transcription, only this one has 256 letters.</p>
+<p>Keep SELECT and FROM in the center. Read the other 23 words on each side outward, applying the <a href="dbbi.html">DBBI marker colors</a> to the pairs. The colors here come from DBBI, independently of dictionary membership.</p>
+<div class="paired-settings" role="group" aria-label="DBBI reading">
+<button type="button" data-reading="84" aria-pressed="true">84 slots · 16 blue, 7 yellow</button>
+<button type="button" data-reading="83" aria-pressed="false">83 slots · 15 blue, 8 yellow</button>
+</div>
+<div class="paired-layout">
+<div class="paired-list" tabindex="0" aria-label="Scroll through the 23 pairs">
+<table>
+<thead><tr><th>Left ←</th><th>Pair</th><th>→ Right</th></tr></thead>
+<tbody id="paired-words"></tbody>
+</table>
+</div>
+<div aria-live="polite">
+<div id="paired-totals"></div>
+<p class="muted" id="paired-note"></p>
+</div>
+</div>
+<p>The first four yellow words on the left read <strong>you prime the code</strong>. The rest of the line is harder to interpret. On the right, the first two yellow words are <em>sixteen</em> and <em>seven</em>. The passage itself discusses those numbers.</p>
+<p>There is a second way to split the right side. After FROM, the first 16 words end at <em>private</em>. The last seven are <em>key note that also brute forcing might</em>, exactly 32 letters. Using those letters directly as a key failed on all three encrypted messages.</p>
+<details>
+<summary>How specific is the match?</summary>
+<p>The 84-slot reading selects 80 blue letters per side. Counting the two center words with their respective yellow groups leaves 48 per side. Both short encrypted messages have 128 Base64 characters, representing a 16-byte header and salt followed by 80 encrypted bytes. The counts suggest a test. They do not establish that the letters encode those bytes.</p>
+<p>Of 245,157 ways to put seven yellow marks among 23 pairs, 350 select 80 blue letters on both sides. Allowing either reading direction on each side raises that count to 1,599. These tests hold the word breaks, boundaries and target lengths fixed after seeing the puzzle. Of 2,048 documented spacing combinations, 512 retain the equal halves and the two 80-letter selections.</p>
+<p>Tests included both DBBI readings, the 350 length matches, direct 32-byte keys, paired encrypted messages, binary masks and matrix sums. Across six groups, 12,420 password attempts yielded no readable message. Each published prize address had 11,412 comparisons with zero matches. These counts include repeats across groups.</p>
+<p><a href="../research/architect-select-from.json">Evidence and address results</a> · <a href="../research/architect-select-from.py">Reproduction script</a></p>
+</details>
+</section>
+<section class="results" id="will" aria-labelledby="will-title">
+<h2 id="will-title">The only matching pair around SELECT</h2>
+<p>Start at word 257, <code>SELECT</code>. Read outward one word at a time in both directions. Of the 77 pairs, only <strong>will</strong> matches. It sits 54 words from the center on either side, leaving 23 words at each outer end of this window.</p>
+<div class="fold">
+<label for="distance">Distance from SELECT <output id="radius" for="distance"></output></label>
+<input id="distance" type="range" min="1" max="77" value="54">
+<div class="fold-pair" id="pair"><button type="button" id="left-word"></button><code>SELECT</code><button type="button" id="right-word"></button></div>
+<p id="pair-info" aria-live="polite"></p>
+<div class="legend"><button class="choice" type="button" id="reset-pair">Return to WILL</button><span class="muted">Select either word to see it in the transcript.</span></div>
+</div>
+<p>The two passages read “this will not be” and “will ultimately result”. From word 203 through 311 there are <strong>528 letters</strong> without spaces. The wider window, words 180–334, contains <strong>48 BIP39 occurrences</strong> including SELECT. Their 11-bit indices also total 528 bits.</p>
+<p>Only SELECT gave this length match among the 180 possible centers with 77 words on both sides. The choice of window and comparison came from inspecting the speech. Even the best of eight tested index orders missed at least 209 of 528 bits when each letter could represent either zero or one consistently.</p>
+<details>
+<summary>How WILL and RESULT connect to FAED markers 21 and 24</summary>
+<p>Before SELECT there are 75 BIP39 occurrences and 51 distinct words. Omit each word’s final occurrence and <strong>will</strong> is number 21 of 24. Omit each first occurrence instead and it is number 24 of 24. The 84-slot DBBI reading changes marker 21 and omits 24. WILL is the only BIP39 word that occurs at least twice on each side.</p>
+<p>After SELECT, <strong>result</strong> is the 15th and 21st BIP39 entry. Those <a href="faed-grid-architect.html#architect">FAED packets</a> have prime positions 29 and 7. Their product is 203, the first WILL. The other WILL before SELECT, word 253, factors as 23 × 11 and gives <em>system</em> and <em>will</em>. The multiplication has no confirmed general rule.</p>
+<p>Of 2,048 combinations of documented word breaks, 32 give both 24-entry lists. All 32 also give these WILL and RESULT ranks, so the ranks and list sizes are dependent. The match at distance 54 and the 11-bit length equality survive together in 64 variants.</p>
+</details>
+<details>
+<summary>What the tests ruled out</summary>
+<p>The three words that immediately follow <code>last</code> before SELECT are <em>part</em>, <em>task</em> and <em>time</em>. Tests covered these readings, the repeated words, the 256 positions before SELECT, pairs of 24-word lists and the 528-letter passage. None yielded readable text from the three encrypted messages. Neither published address matched in 870 comparisons per address, counting each test group separately.</p>
+<p><a href="../research/architect-last-occurrences.json">Results and controls</a> · <a href="../research/architect-last-occurrences.py">Reproduction script</a></p>
+</details>
+</section>
 <section class="results" id="bella-ciao" aria-labelledby="bella-ciao-title">
 <h2 id="bella-ciao-title">The last three words</h2>
 <p><code>CIAO BELLA O</code> becomes <code>O BELLA CIAO</code> when read in reverse word order. The original Beaufort decryption ends in <code>ciaobellao</code>, and the April 2020 transcript already uses this word break.</p>
@@ -277,6 +399,72 @@ for (const [i, word] of selected.entries()) {
   weave.append(btn);
 }
 selectWord(cut);
+function drawChoice(reading) {
+  const mask = reading === '84' ? 'BBBBYBBBYYBBBBYBBYYBBYB' : 'BBBBYBBBYYBBBBYBBYYBBYY';
+  const halves = [words.slice(cut-23,cut+1).reverse(),words.slice(cut+1,cut+25)];
+  const table = document.getElementById('paired-words');
+  table.replaceChildren();
+  for (let i=0; i<=mask.length; i++) {
+    const row = table.insertRow();
+    row.dataset.kind = i===0 ? 'center' : mask[i-1];
+    for (const cell of [halves[0][i],i===0 ? '·' : i+' '+mask[i-1],halves[1][i]]) {
+      row.insertCell().textContent = i===0 ? cell.toUpperCase() : cell;
+    }
+  }
+  const results=document.getElementById('paired-totals');
+  results.replaceChildren();
+  for (const color of ['Y','B']) {
+    const block=document.createElement('div');
+    block.className='paired-output';
+    const heading=document.createElement('h3');
+    const blue=color==='B';
+    heading.className=blue?'blue-label':'yellow-label';
+    const selected=halves.map(seq=>seq.slice(1).filter((_,i)=>mask[i]===color));
+    const [left,right]=selected.map(seq=>seq.join('').length);
+    heading.textContent=(blue?'Blue':'Yellow')+' · '+left+' left / '+right+' right letters';
+    block.append(heading);
+    selected.forEach((seq,i)=>{
+      const line=document.createElement('p');
+      const side=document.createElement('strong');
+      side.textContent=(i?'Right':'Left')+' · ';
+      line.append(side,seq.join(' '));
+      block.append(line);
+    });
+    results.append(block);
+  }
+  document.getElementById('paired-note').textContent=reading==='84'
+    ? 'The counts exclude SELECT and FROM. Adding those words to yellow gives 48 letters on each side.'
+    : 'Pair 23 changes to yellow. SOURCE adds six letters on the left and MIGHT adds five on the right.';
+  document.querySelectorAll('[data-reading]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.reading===reading)));
+}
+document.querySelectorAll('[data-reading]').forEach(btn=>btn.onclick=()=>drawChoice(btn.dataset.reading));
+drawChoice('84');
+const slider = document.getElementById('distance');
+slider.max = Math.min(cut, words.length-cut-1);
+function drawPair() {
+  const distance = Number(slider.value);
+  const i = cut-distance, j = cut+distance;
+  document.getElementById('radius').textContent = distance + ' of ' + slider.max;
+  for (const [id, index] of [['left-word',i],['right-word',j]]) {
+    const btn = document.getElementById(id);
+    const pos = document.createElement('span');
+    pos.textContent = 'Word ' + (index+1);
+    btn.replaceChildren(pos, words[index]);
+    btn.onclick = () => {
+      selectWord(index);
+      buttons[index].scrollIntoView({block:'center'});
+      buttons[index].focus({preventScroll:true});
+    };
+  }
+  const same = words[i]===words[j];
+  document.getElementById('pair').toggleAttribute('data-match',same);
+  document.getElementById('pair-info').textContent =
+    (same ? 'Same word' : 'Different words') + ' · ' + (j-i+1) + ' words · ' +
+    (offsets[j]+words[j].length-offsets[i]) + ' letters including both endpoints';
+}
+slider.addEventListener('input',drawPair);
+document.getElementById('reset-pair').onclick = () => { slider.value=54; drawPair(); };
+drawPair();
 </script>
 </body>
 </html>

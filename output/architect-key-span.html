@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 168-word KEY alignment · GSMG Puzzle Research</title>
+<style>
+:root {color-scheme:dark; background:#0b1117; color:#eff5fa; font:16px/1.53 system-ui,sans-serif; --line:#314554; --muted:#aec1cf; --blue:#a4d5ff; --mint:#91e7ca; --yellow:#ffe294}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:76rem; margin:auto; padding:1rem clamp(1rem,4vw,2.4rem) 3rem}
+a {color:var(--blue);text-underline-offset:.2em}
+nav,.controls,.modes {display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center}
+nav {border-bottom:1px solid var(--line);padding-bottom:.8rem;font-size:.94rem}
+nav a:first-child {margin-right:auto; font-weight:650;color:inherit}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.07;letter-spacing:-.04em;margin:1.3rem 0 .65rem}
+h2 {font-size:1.35rem;line-height:1.2;margin-bottom:.6rem}
+p {max-width:84ch}
+p+p {margin-top:.65rem}
+code {font-family:ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+section,footer {border-top:1px solid var(--line);padding-top:1.15rem;margin-top:1.45rem}
+footer,.muted,small {color:var(--muted)}
+.controls {margin:1.2rem 0 .9rem;justify-content:space-between}
+.modes {gap:.4rem}
+button {border:1px solid #485e71;background:#152432;color:inherit;border-radius:.32rem;padding:.45rem .66rem;cursor:pointer;font:inherit}
+button:hover {border-color:var(--blue)}
+button:focus-visible {outline:2px solid white;outline-offset:2px}
+.modes button[aria-pressed=true] {background:var(--blue);color:#0b1117;border-color:var(--blue);font-weight:650}
+input {accent-color:var(--mint);width:1rem;height:1rem;vertical-align:middle}
+.controls label {cursor:pointer}
+#sample {border-left:3px solid var(--mint);background:#101f28;padding:.7rem 1rem;margin-bottom:.8rem}
+#sample strong {color:var(--mint)}
+#sample p+p {margin-top:.25rem}
+#picked {color:var(--muted);font-size:.92rem}
+.board {overflow:auto;max-height:30rem;border:1px solid var(--line);border-radius:.3rem;scrollbar-color:#50687a #111c25}
+#rows {display:grid;min-width:55rem;grid-template-columns:2.5rem repeat(var(--cols),minmax(0,1fr));gap:3px;align-items:stretch;padding:4px}
+#rows [data-title] {position:sticky;top:0;background:#0b1117;color:var(--muted);font-size:.81rem;padding:.2rem 0;text-align:center;z-index:2}
+.number {display:grid;place-items:center;color:var(--muted);font-size:.86rem}
+#rows button {display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px solid transparent;padding:.25rem .1rem;font-size:.84rem;line-height:1.45;overflow-wrap:anywhere;min-width:0;background:#15222f}
+#rows button span {color:var(--muted);font: .75rem/1.55 ui-monospace,monospace}
+#rows button[data-be] {background:#322d44;color:#e4caff}
+#rows button[data-phrase] {background:#16372f;color:var(--mint)}
+#rows button[data-flag] {background:#fefefe;color:#111a22;font-weight:650}
+#rows button[data-flag] span {color:#273945}
+#rows button[data-color=B] {background:#263b85;color:#f5f7ff}
+#rows button[data-color=Y] {background:#493c1d;color:var(--yellow)}
+#rows button[data-color] span {color:inherit}
+#rows button[aria-pressed=true],#rows button:hover {border-color:#ff9e59;box-shadow:inset 0 0 0 1px #ff9e59}
+#rows button:focus-visible {outline-offset:-3px}
+#rows .focus {color:var(--mint);font-weight:700}
+.line {display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.7rem}
+.line button {font-size:.875rem}
+table {border-collapse:collapse;font-variant-numeric:tabular-nums;margin:.65rem 0;width:100%;max-width:53rem}
+th,td {padding:.45rem .65rem;border-bottom:1px solid var(--line);text-align:left}
+th {color:var(--muted);font-size:.9rem}
+td:first-child {color:var(--yellow)}
+@media(max-width:680px){
+ nav a:first-child {width:100%} .controls {font-size:.88rem}
+ #rows {min-width:49rem} #rows button {font-size:.8rem}
+ .board {max-height:22rem}
+ th,td {padding:.35rem .2rem;font-size:.81rem}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">GSMG Puzzle Research</a><a href="architect.html#will">SELECT mirror</a><a href="faed-grid-architect.html">FAED and the grid</a><a href="salphaseion.html">SalPhaseIon</a></nav>
+<h1>Two ways to read 168 words</h1>
+<p>The Architect says <strong>private key</strong> twice. Count from the word after the first <code>KEY</code> (107) through the second <code>KEY</code> (275). Align one word with each letter of the 24 long FAED packets or each bit of the first 21 poster bytes. Compare row 21 in both layouts.</p>
+<div class="controls">
+<div class="modes" role="group" aria-label="Words per row">
+<button type="button" data-width="8" aria-pressed="true">8 · Poster bytes</button>
+<button type="button" data-width="7" aria-pressed="false">7 · FAED packets</button>
+</div>
+<label><input type="checkbox" id="reverse"> Count back from the second KEY</label>
+</div>
+<div id="sample" aria-live="polite">
+<p><strong id="row-label"></strong> <span id="phrase"></span></p>
+<p id="picked"></p>
+</div>
+<div class="board" tabindex="0" aria-label="Word rows. Scroll to inspect more rows."><div id="rows"></div></div>
+<div class="line"><button id="jump">Return to row 21</button><button id="first">First row</button><button id="last">Last row</button><small id="legend"></small></div>
+<section>
+<h2>What row 21 tells us</h2>
+<p><strong>Eight words per row.</strong> The near-white tile at spiral step 164 falls on word 271, <em>find</em>. The yellow marker at step 168 falls on word 275, <em>key</em>. The five words <strong>find the actual private key</strong> contain 23 letters without spaces. The zero-based BIP39 index of <em>actual</em> is also 23.</p>
+<p><strong>Seven words per row.</strong> Row 21 runs from word 248, <em>prime</em>, through word 254, <em>be</em>. This is the row where DBBI position 7 gives <code>b</code> and the extra FAED letter gives <code>e</code>. All three occurrences of <em>be</em> sit on this seven-word spacing, 14, 21 and 25 rows after the first KEY. The last lies beyond the 168 words.</p>
+<p>The two readings depend on the same starting word. Choosing the two keys already fixes the last word. Of the 24 DBBI and FAED letter pairs, only <code>be</code> occurs anywhere as a complete word in this transcript. It cannot confirm the rest of the table.</p>
+</section>
+<section>
+<h2>Could the two halves mean yin-yang?</h2>
+<p>There is a second way to mark the interval. Start <strong>on the first PRIVATE</strong> at 106 and stop just before the second PRIVATE at 274. This moves the word window two positions earlier than the table above. Split the 168 words into two groups of 84, the length of one DBBI reading.</p>
+<table>
+<thead><tr><th>Speech positions</th><th>First word</th><th>Last word</th><th>Letters</th></tr></thead>
+<tbody>
+<tr><td>106–189</td><td>private</td><td>well</td><td>357</td></tr>
+<tr><td>190–273</td><td>denial</td><td>actual</td><td>402</td></tr>
+</tbody>
+</table>
+<p>The second half contains exactly <strong>67 × 6 letters</strong>. Its endpoints are six-letter words with prime BIP39 indices, 467 and 23. Of 251 windows of 84 words, three have 402 letters and only this one has prime indices at both ends.</p>
+<p>The 402 letters overlap the 168 words. These two measurements use different units and cannot by themselves explain how FAED encodes the speech. None of the 84 opposing word pairs is identical. Even a letter substitution fitted to the entire text matched at most 101 of the 402 FAED letters tested.</p>
+<details><summary>Inspect all 67 six-letter groups from DENIAL through ACTUAL</summary><p><code id="chunks"></code></p></details>
+</section>
+<section>
+<h2>Which word marks the choice?</h2>
+<p>Counting all dictionary occurrences, including repeats, gives 100 BIP39 words. Of all 334 positions, only SELECT and FROM leave 24 after them. Only the first KEY has exactly 24 before it.</p>
+<table>
+<thead><tr><th>Word</th><th>Position</th><th>BIP39 before</th><th>BIP39 after</th></tr></thead>
+<tbody>
+<tr><td>KEY</td><td>107</td><td>24</td><td>75</td></tr>
+<tr><td>SELECT</td><td>257</td><td>75</td><td>24</td></tr>
+<tr><td>FROM</td><td>258</td><td>76</td><td>24</td></tr>
+<tr><td>OR</td><td>266</td><td>79</td><td>21</td></tr>
+<tr><td>KEY</td><td>275</td><td>83</td><td>16</td></tr>
+</tbody>
+</table>
+<p>SELECT has a further distinction. Only <em>will</em> appears at the same distance on both sides, 54 words away. FROM has no such pair. The <a href="architect.html#will">mirror</a> is a possible reading of <em>yin-yang</em>. The creator’s hint leaves that interpretation open.</p>
+<p>Reading the final words backward gives <em>O Bella Ciao</em>. In reverse order, <em>seven</em> is dictionary occurrence 21 after SELECT, paired with FAED packet position 7. Both are fourth in forward order. Reversing both lists preserves their pairing, so this observation cannot choose a direction.</p>
+</section>
+<section>
+<h2>Does the 67/24 split decode FAED?</h2>
+<p><code>67 × 6 + 24 × 7 = 570</code> exactly. The 24 occurrences after SELECT use 21 of the 67 distinct words in the full speech. Pairing those lists with the packets is a hypothesis. The equation alone gives no letter values or ordering.</p>
+<p>In reverse encounter order the short packet assigned to <em>will</em> is <code>fbehgb</code>. Its three long packets are <code>beibbei</code>, <code>ehhfdeg</code> and <code>gifdehe</code>. None of the 24 long packets begins with any of the 67 short packets, even if we allow any order. Reading each letter as a bit to point into the list fits at most 150 of 168 bits in the tested orders.</p>
+<p>Seven base-nine digits have room for two 11-bit BIP39 indices. Testing the 24 entries through SELECT against the 24 after it, every tested ordering requires at least one group of seven different digits. All 24 long packets repeat a letter. That rules out this direct packing, including any reordering of the digits or one-to-one relabeling.</p>
+<p>Across 2,048 combinations of documented word breaks, 64 keep the 67/24 totals, 64 keep the 168-word gap and four keep both. All 64 with the gap also keep the 402-letter half. These variations share the same underlying letters. The counts measure sensitivity to spacing.</p>
+</section>
+<section>
+<h2>Verification</h2>
+<p>Tests covered both layouts, the 84-word halves, reverse readings, alternative choice points, the five-word phrase and the 32 positions after the near-white tile. None of the 38 tested 24-word orders passed the BIP39 checksum. Across five groups, 3,936 decryption attempts produced no readable message. Both published prize addresses had 2,828 comparisons each and zero matches. These totals count repeated attempts across groups.</p>
+</section>
+<footer><a href="../research/architect-faed-packets.json">Results for every test group and address</a> · <a href="../research/architect-faed-packets.py">Reproduction script</a> · <a href="../src/primary-path/phase3/assets/architect_word_message.txt">Transcript</a> · <a href="../src/primary-path/phase0/puzzle.png">Poster</a></footer>
+</main>
+<script src="original-grid.js"></script>
+<script type="application/json" id="data">{"words":["your","life","is","the","sum","of","a","remainder","of","an","unbalanced","equation","inherent","to","the","programming","of","this","puzzle","you","are","the","eventuality","of","an","anomaly","which","despite","my","sincerest","efforts","i","have","been","unable","to","eliminate","from","what","is","otherwise","a","harmony","of","mathematical","precision","while","it","remains","a","burden","to","sedulously","avoid","it","it","is","not","unexpected","and","thus","not","beyond","a","measure","of","control","which","has","led","you","inexorably","here","you","you","havent","answered","my","question","me","quite","right","interesting","that","was","quicker","than","the","others","please","if","you","find","a","way","to","complete","the","last","part","of","the","puzzle","take","the","private","key","youve","earned","it","but","please","take","this","to","heart","that","what","a","wise","man","above","hinted","at","is","worth","hundred","fourty","of","the","investment","thats","what","us","guys","at","gsmg","are","trying","to","accomplish","in","the","end","please","just","help","us","build","it","instead","of","just","waisting","your","lifetime","by","hunting","for","worthless","prices","and","throphies","like","this","im","sorry","to","tell","you","that","youve","come","this","far","but","youll","never","finish","the","last","task","i","expect","you","to","say","bullshit","well","denial","is","the","most","predictable","of","all","human","responses","but","rest","assured","this","will","not","be","the","last","time","i","have","destroyed","a","restless","soul","and","i","have","become","exceedingly","efficient","at","it","the","function","of","the","you","is","now","to","return","to","the","source","codes","allowing","a","temporary","dissemination","of","the","code","you","hopefully","carry","reinserting","the","prime","basics","after","which","you","will","be","required","to","select","from","over","twenty","three","ciphers","sixteen","encryptions","and","or","seven","intertwined","passwords","to","find","the","actual","private","key","note","that","also","brute","forcing","might","be","required","failure","to","comply","with","this","process","will","result","in","a","cataclysmic","system","crash","killing","your","willpower","which","coupled","with","the","extermination","of","your","will","to","live","and","will","ultimately","result","in","the","extinction","of","the","entireness","of","yourself","self","good","luck","nevertheless","i","really","hope","youre","the","one","ciao","bella","o"],"packets":[[89,"a","ibdcbah"],[83,"i","gfaaigg"],[79,"b","ehceabf"],[73,"e","hieeeie"],[71,"c","beibbei"],[67,"e","ggaccde"],[61,"c","ehhfdeg"],[59,"c","gfhhghb"],[53,"f","hhdfdch"],[47,"f","ehahghh"],[43,"f","gifdehe"],[41,"h","ibgibgg"],[37,"h","fifhggc"],[31,"b","ecbceia"],[29,"g","fbigaic"],[23,"h","debhheg"],[19,"e","iffaafc"],[17,"a","ggafbac"],[13,"g","ifabifa"],[11,"b","gceifgb"],[7,"b","ggiafae"],[5,"b","dgfdgbg"],[3,"b","abhhggc"],[2,"b","eedfcbd"]]}</script>
+<script>
+const $=id=>document.getElementById(id);
+const {words,packets}=JSON.parse($('data').textContent);
+const keys=words.flatMap((w,i)=>w==='key'?[i]:[]);
+const count=keys[1]-keys[0];
+const chunks=words.slice(keys[1]-1-count/2,keys[1]-1).join('').match(/.{1,6}/g);
+if(chunks.length!==67 || chunks[0]!=='denial' || chunks[66]!=='actual') throw Error('Transcript spacing mismatch');
+$('chunks').textContent=chunks.join(' ');
+const tape=gsmgGrid.spiral.map(i=>'01BYX'[gsmgGrid.rows.join('')[i]]);
+const flag=tape.indexOf('X')+1;
+const board=document.querySelector('.board');
+const rows=$('rows');
+let width=8;
+let buttons=[];
+const source=step=>$('reverse').checked?keys[1]-step:keys[0]+step;
+const wordAt=step=>words[source(step)];
+function pick(step,move){
+  const row=Math.ceil(step/width);
+  const [prime,key,text]=packets[row-1];
+  const info=width===7?'DBBI '+prime+' · '+key+' / FAED '+text+' · pair '+key+text[6]:
+    'Spiral byte '+row+' · '+tape.slice((row-1)*8,row*8).join('')+' · '+({X:'near-white',B:'blue',Y:'yellow',0:'white',1:'black'})[tape[step-1]];
+  $('row-label').textContent='Row '+row+' · ';
+  $('phrase').textContent=Array.from({length:width},(_,i)=>wordAt((row-1)*width+i+1)).join(' ');
+  $('picked').textContent='Step '+step+' · word '+(source(step)+1)+' · '+wordAt(step).toUpperCase()+' · '+info;
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===step-1)));
+  rows.querySelectorAll('.number').forEach((el,i)=>el.classList.toggle('focus',i+1===row));
+  if(move){
+    const target=buttons[step-1];
+    const rect=target.getBoundingClientRect(), view=board.getBoundingClientRect();
+    board.scrollTop+=rect.top-view.top-(view.height-rect.height)/2;
+    board.scrollLeft+=rect.left-view.left-(view.width-rect.width)/2;
+  }
+}
+function draw(){
+  rows.replaceChildren();
+  buttons=[];
+  rows.style.setProperty('--cols',width);
+  for(const btn of document.querySelectorAll('[data-width]')) btn.setAttribute('aria-pressed',String(+btn.dataset.width===width));
+  for(let n=0;n<=width;n++){
+    const head=document.createElement('span');
+    head.dataset.title='';
+    head.textContent=n?'Column '+n:'Row';
+    rows.append(head);
+  }
+  for(let step=1;step<=count;step++){
+    const col=(step-1)%width, row=Math.ceil(step/width);
+    if(!col){
+      const label=document.createElement('div');
+      label.className='number';
+      label.textContent=row;
+      rows.append(label);
+    }
+    const b=document.createElement('button'), s=document.createElement('span');
+    if(width===8){
+      if(step===flag)b.dataset.flag='';
+      if(step>=flag && step<=168)b.dataset.phrase='';
+      if('BY'.includes(tape[step-1]))b.dataset.color=tape[step-1];
+    }else if(row===21)b.dataset.be='';
+    s.textContent=step+' · '+(width===7?packets[row-1][2][col]:tape[step-1]);
+    b.setAttribute('aria-label','Step '+step+', transcript word '+(source(step)+1)+', '+wordAt(step));
+    b.append(s,wordAt(step));
+    b.onclick=()=>pick(step,false);
+    buttons.push(b);
+    rows.append(b);
+  }
+  $('legend').textContent=width===8?'Step · poster bit or color. X marks the near-white tile.':'Step · FAED letter. Purple marks the packet with b/e.';
+  pick(width===8?flag:21*7,true);
+}
+document.querySelectorAll('[data-width]').forEach(btn=>btn.onclick=()=>{width=+btn.dataset.width;draw()});
+$('reverse').onchange=draw;
+$('jump').onclick=()=>pick(width===8?flag:21*7,true);
+$('first').onclick=()=>pick(1,true);
+$('last').onclick=()=>pick(count,true);
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-12",
+  "sources": {
+    "src/secondary-path/phase.html": "0eeb42e361a2781846ce16d2fdadd1a879793d969aa624c5fa43552347d6c4d0",
+    "src/primary-path/phase3/assets/architect_word_message.txt": "099497f5e6f71e4df74aa07341a18980cfc6b90b81d0d6ffdeef37b54b15b5a0",
+    "research/faed-502-architect-sums.json": "d56ed87c6b3e8163f657382f2015afcf09deaa047a711b0fe7536a80bd98c0e2",
+    "research/author-telegram/sowut_messages.json": "1340a2123f45d6b3f38c3f11a526856b394777671209c3a4a308032019e598fd"
+  },
+  "question": "How surprising is a compact odd/even tie for FAED minus DBBI modulo 9?",
+  "hints": {
+    "messages": 512,
+    "ids": [
+      8000,
+      8446,
+      39224,
+      3923
+    ],
+    "decoded_8446": "yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyangwewontgiveawaythepassworditsinfrontofyoureyesbutyourenotseeingitverylaststepisatruegiveawaypromised",
+    "numeric_mentions": [],
+    "scope": "Local author messages only, excluding quoted replies. The references to primes, zeroing, matrixsumlist and yinyang do not specify this split or a target of 990."
+  },
+  "mask_sensitivity": {
+    "neither": {
+      "compact": [
+        1123,
+        1182
+      ],
+      "in_place": [
+        1123,
+        1182
+      ]
+    },
+    "poster": {
+      "compact": [
+        1073,
+        1128
+      ],
+      "in_place": [
+        1073,
+        1128
+      ]
+    },
+    "fixed": {
+      "compact": [
+        1053,
+        1022
+      ],
+      "in_place": [
+        1000,
+        1075
+      ]
+    },
+    "both": {
+      "compact": [
+        990,
+        990
+      ],
+      "in_place": [
+        958,
+        1022
+      ]
+    }
+  },
+  "exact": {
+    "null": "Independently permute the retained letters within each of the 91 original variable-length packets. All 68 color inputs remain fixed. The sum is always 1980. Any compact tie must be 990 each.",
+    "method": "Count all indexed permutations within each packet. Convolve their distributions of odd-position sums using integers. Compute the joint distribution conditional on a compact tie by separating packets that preserve, invert, or mix the two parities.",
+    "mixed_packet_ids": [
+      86
+    ],
+    "compact_tie": {
+      "numerator": "2925012760229917879694676226755393100444095864225037893999409421675711678613021261895461836117252683",
+      "denominator": "203282392447840896882957090816000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frequency": 0.014388913496186989
+    },
+    "in_place_observed_order": {
+      "numerator": "3693904940805326544673459921919138750346383448803323590636631144562664621111279259824533132403878089",
+      "denominator": "542086379860909058354552242176000000000000000000000000000000000000000000000000000000000000000000000000",
+      "frequency": 0.006814236767492895
+    },
+    "compact_tie_and_observed_in_place": {
+      "numerator": "75994207175947238223042129943886369715601040057856897746853837146638097241427829548949535553820123",
+      "denominator": "975755483749636305038194035916800000000000000000000000000000000000000000000000000000000000000000000000",
+      "frequency": 7.788242899124323e-05
+    },
+    "given_compact_tie": {
+      "exact_observed_in_place_order": {
+        "numerator": "379971035879736191115210649719431848578005200289284488734269185733190486207139147744747677769100615",
+        "denominator": "70200306245518029112672229442129434410658300741400909455985826120217080286712510285491084066814064392",
+        "frequency": 0.005412669206183066
+      },
+      "either_order_32_letters_after_halving": {
+        "numerator": "415681072627713876149328403619070680006418164419441920456740561211332179765347736655666242302989789",
+        "denominator": "35100153122759014556336114721064717205329150370700454727992913060108540143356255142745542033407032196",
+        "frequency": 0.011842713938423972
+      },
+      "any_forward_nonempty_whole_words_after_exact_halving": {
+        "numerator": "380055389276467355040659612628328273640619774485649891350385360795997365468042485363441369126649173",
+        "denominator": "70200306245518029112672229442129434410658300741400909455985826120217080286712510285491084066814064392",
+        "frequency": 0.005413870816279126
+      },
+      "possible_forward_whole_word_windows": [
+        [
+          306,
+          684
+        ],
+        [
+          318,
+          672
+        ],
+        [
+          327,
+          663
+        ],
+        [
+          344,
+          646
+        ],
+        [
+          353,
+          637
+        ],
+        [
+          383,
+          607
+        ],
+        [
+          415,
+          575
+        ],
+        [
+          421,
+          569
+        ],
+        [
+          437,
+          553
+        ],
+        [
+          479,
+          511
+        ]
+      ]
+    },
+    "caution": "The in-place values, halving, and reference text were selected retrospectively. Their exact joint frequency is descriptive only. No global author-intent probability follows."
+  },
+  "simulation": {
+    "seed": 990502,
+    "method": "Independent uniform shuffles within packets as above, sampling the distinct equally likely assignments to parity and half. The same draw evaluates all tests. Ten checks use the five earlier scoring rules on both alternating positions and contiguous halves. Alignment comparison holds packet boundaries and masks fixed across all 91 rotations and 91 reversed rotations of DBBI.",
+    "prior_scores": [
+      "a=1",
+      "a=0",
+      "FAED minus DBBI modulo 9",
+      "b/e/h count",
+      "a/b/e/h/i count"
+    ],
+    "observed_differences": [
+      88,
+      -74,
+      88,
+      -74,
+      0,
+      30,
+      14,
+      -10,
+      19,
+      -19
+    ],
+    "controls": {
+      "specified_tie": {
+        "events": 2994,
+        "trials": 200000,
+        "frequency": 0.01497,
+        "monte_carlo_standard_error": 0.000271531757811126
+      },
+      "tie_any_of_original_ten": {
+        "events": 21123,
+        "trials": 200000,
+        "frequency": 0.105615,
+        "monte_carlo_standard_error": 0.0006872425764422632
+      },
+      "tie_any_arithmetic": {
+        "events": 5762,
+        "trials": 200000,
+        "frequency": 0.02881,
+        "monte_carlo_standard_error": 0.0003740319765741961
+      },
+      "any_of_182_alignments_tied": {
+        "events": 132488,
+        "trials": 200000,
+        "frequency": 0.66244,
+        "monte_carlo_standard_error": 0.0010573865102222555
+      },
+      "only_original_alignment_tied": {
+        "events": 713,
+        "trials": 200000,
+        "frequency": 0.003565,
+        "monte_carlo_standard_error": 0.00013327210463934304
+      },
+      "unique_given_original_tied": {
+        "events": 713,
+        "trials": 2994,
+        "frequency": 0.23814295257181028,
+        "monte_carlo_standard_error": 0.007784481906620757
+      }
+    },
+    "caveat": "The ten checks are dependent. This is a local family, not a reconstruction of every hypothesis ever examined. Other key rotations need not preserve the colors. Uniqueness given the native tie is the relevant check for added evidence."
+  },
+  "alternative_null": {
+    "seed": 502990,
+    "method": "Uniformly shuffle all 502 raw letters across the retained positions, keeping both color models fixed. Recompute the modulo-9 differences at destination packets. The overall sum may change. The exact value of 990 was not a predeclared target.",
+    "controls": {
+      "compact_tie": {
+        "events": 721,
+        "trials": 100000,
+        "frequency": 0.00721,
+        "monte_carlo_standard_error": 0.0002675446859872197
+      },
+      "compact_990_each": {
+        "events": 95,
+        "trials": 100000,
+        "frequency": 0.00095,
+        "monte_carlo_standard_error": 9.742163517412341e-05
+      },
+      "any_arithmetic": {
+        "events": 4183,
+        "trials": 100000,
+        "frequency": 0.04183,
+        "monte_carlo_standard_error": 0.0006330896547883246
+      },
+      "any_of_ten": {
+        "events": 18427,
+        "trials": 100000,
+        "frequency": 0.18427,
+        "monte_carlo_standard_error": 0.0012260284136185425
+      },
+      "in_place_958_1022": {
+        "events": 49,
+        "trials": 100000,
+        "frequency": 0.00049,
+        "monte_carlo_standard_error": 6.998284789861012e-05
+      },
+      "joint_exact": {
+        "events": 2,
+        "trials": 100000,
+        "frequency": 2e-05,
+        "monte_carlo_standard_error": 1.4141994201667599e-05
+      }
+    }
+  },
+  "address_results": {
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Statistical controls only. No candidate private keys or passwords derived in this test."
+    },
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": {
+      "status": "not-run",
+      "comparisons": 0,
+      "reason": "Statistical controls only. No candidate private keys or passwords derived in this test."
+    }
+  },
+  "prior_verification_file": "research/faed-502-architect-sums.json",
+  "conclusion": "The balance is real but exploratory. Treat it as a weak clue until it predicts an independent fact."
+}
